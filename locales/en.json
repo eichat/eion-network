@@ -150,5 +150,7 @@
   "tok_price": "Price",
   "tok_price_v": "100 🪙 = $1",
   "footer_refunds": "Refund policy",
-  "footer_pricing": "Pricing"
+  "footer_pricing": "Pricing",
+  "seo_title": "EION — Secure Encrypted Messenger: Chats, Calls, Channels",
+  "seo_desc": "EION is a free messenger with end-to-end encrypted chats and calls, groups, channels with comments and live streams, games and an AI assistant. For Android and Linux."
 }

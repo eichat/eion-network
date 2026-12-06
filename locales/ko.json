@@ -150,5 +150,7 @@
   "tok_price": "가격",
   "tok_price_v": "100 🪙 = $1",
   "footer_refunds": "환불 정책",
-  "footer_pricing": "요금"
+  "footer_pricing": "요금",
+  "seo_title": "EION — 안전한 암호화 메신저: 채팅, 통화, 채널",
+  "seo_desc": "EION은 종단간 암호화 채팅과 통화, 그룹, 댓글과 라이브 방송이 있는 채널, 게임, AI 어시스턴트를 갖춘 무료 메신저입니다. Android와 Linux 지원."
 }

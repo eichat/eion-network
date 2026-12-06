@@ -3,10 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EION — Messenger</title>
-<meta name="description" content="EION — a messenger with end-to-end encrypted chats and calls, groups, channels, an AI assistant and in-app coins.">
-<meta property="og:title" content="EION — Messenger">
-<meta property="og:description" content="Chats, groups and channels, end-to-end encrypted calls, an AI assistant and in-app coins.">
+<title>EION — Secure Encrypted Messenger: Chats, Calls, Channels</title>
+<meta name="description" content="EION is a free messenger with end-to-end encrypted chats and calls, groups, channels with comments and live streams, games and an AI assistant. For Android and Linux.">
+<link rel="canonical" href="https://eion.network/">
+<link rel="alternate" hreflang="en" href="https://eion.network/">
+<link rel="alternate" hreflang="fr" href="https://eion.network/fr/">
+<link rel="alternate" hreflang="de" href="https://eion.network/de/">
+<link rel="alternate" hreflang="ja" href="https://eion.network/ja/">
+<link rel="alternate" hreflang="ko" href="https://eion.network/ko/">
+<link rel="alternate" hreflang="zh" href="https://eion.network/zh/">
+<link rel="alternate" hreflang="es" href="https://eion.network/es/">
+<link rel="alternate" hreflang="ar" href="https://eion.network/ar/">
+<link rel="alternate" hreflang="pt" href="https://eion.network/pt/">
+<link rel="alternate" hreflang="ru" href="https://eion.network/ru/">
+<link rel="alternate" hreflang="tr" href="https://eion.network/tr/">
+<link rel="alternate" hreflang="hi" href="https://eion.network/hi/">
+<link rel="alternate" hreflang="vi" href="https://eion.network/vi/">
+<link rel="alternate" hreflang="uk" href="https://eion.network/uk/">
+<link rel="alternate" hreflang="id" href="https://eion.network/id/">
+<link rel="alternate" hreflang="th" href="https://eion.network/th/">
+<link rel="alternate" hreflang="tl" href="https://eion.network/tl/">
+<link rel="alternate" hreflang="nl" href="https://eion.network/nl/">
+<link rel="alternate" hreflang="pl" href="https://eion.network/pl/">
+<link rel="alternate" hreflang="it" href="https://eion.network/it/">
+<link rel="alternate" hreflang="bn" href="https://eion.network/bn/">
+<link rel="alternate" hreflang="x-default" href="https://eion.network/">
+<meta property="og:title" content="EION — Secure Encrypted Messenger: Chats, Calls, Channels">
+<meta property="og:description" content="EION is a free messenger with end-to-end encrypted chats and calls, groups, channels with comments and live streams, games and an AI assistant. For Android and Linux.">
+<meta property="og:site_name" content="EION">
 <meta property="og:image" content="https://eion.network/EION-256.png">
 <meta property="og:url" content="https://eion.network/">
 <meta property="og:type" content="website">
@@ -344,6 +368,13 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
 
 
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://eion.network/#org","name":"EION","url":"https://eion.network/","logo":"https://eion.network/EION-256.png","email":"support@eion.network"},
+{"@type":"WebSite","@id":"https://eion.network/#site","name":"EION","url":"https://eion.network/","publisher":{"@id":"https://eion.network/#org"}},
+{"@type":"MobileApplication","name":"EION","operatingSystem":"Android, Linux","applicationCategory":"CommunicationApplication","url":"https://eion.network/","downloadUrl":"https://play.google.com/store/apps/details?id=network.eion.app","installUrl":"https://play.google.com/store/apps/details?id=network.eion.app","image":"https://eion.network/EION-256.png","publisher":{"@id":"https://eion.network/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Messenger with end-to-end encrypted chats and calls, groups, channels with comments and live streams, games and an AI assistant."}
+]}
+</script>
 </head>
 <body>
 
@@ -407,7 +438,7 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
   <div class="hero-orb"></div>
   <div class="logo-wrap">
     <canvas id="logoGlobe" aria-hidden="true"></canvas>
-    <img src="EION-mark.png" alt="EION" onerror="this.src='EION-256.png'">
+    <img src="/EION-mark.png" alt="EION" onerror="this.src='EION-256.png'">
   </div>
   <h1>EION</h1>
   <div class="hero-sub" data-i18n="hero_sub">A messenger that belongs to you</div>
@@ -593,7 +624,7 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
   <div class="footer-tagline" data-i18n="footer_tagline">Talk. Share. Own your data.</div>
   <div class="footer-social">
     <a id="eionChannelLink" href="https://c.eion.network/64" target="_blank" rel="noopener">
-      <img src="EION-mark.png" alt="" aria-hidden="true" style="width:19px;height:19px">
+      <img src="/EION-mark.png" alt="" aria-hidden="true" style="width:19px;height:19px">
       EION
     </a>
     <a href="https://t.me/eion_network" target="_blank" rel="noopener">
@@ -634,6 +665,8 @@ let cache = {};
 
 // ─── DETECT BROWSER LANGUAGE ────────────────────────────────────────────────
 function detectLang() {
+  // Мовна сторінка (/uk/, /ru/…) — завжди своєю мовою: її бачить пошук.
+  if (window.EION_PAGE_LANG) return window.EION_PAGE_LANG;
   const saved = localStorage.getItem('eion_lang');
   if (saved && LANGS.includes(saved)) return saved;
   const br = (navigator.language || 'en').slice(0,2).toLowerCase();
@@ -644,7 +677,7 @@ function detectLang() {
 async function loadLocale(lang) {
   if (cache[lang]) return cache[lang];
   try {
-    const r = await fetch(`locales/${lang}.json`);
+    const r = await fetch(`/locales/${lang}.json`);
     const data = await r.json();
     cache[lang] = data;
     return data;
@@ -672,6 +705,10 @@ async function setLang(lang) {
   if (!LANGS.includes(lang)) lang = 'en';
   currentLang = lang;
   localStorage.setItem('eion_lang', lang);
+  // На мовній сторінці вибір іншої мови — перехід на її сторінку.
+  if (window.EION_PAGE_LANG && lang !== window.EION_PAGE_LANG) {
+    location.href = lang === 'en' ? '/' : '/' + lang + '/'; return;
+  }
 
   const t = await loadLocale(lang);
   applyTranslations(t);

@@ -150,5 +150,7 @@
   "tok_price": "Cena",
   "tok_price_v": "100 🪙 = $1",
   "footer_refunds": "Zwroty",
-  "footer_pricing": "Cennik"
+  "footer_pricing": "Cennik",
+  "seo_title": "EION — bezpieczny szyfrowany komunikator: czaty, rozmowy, kanały",
+  "seo_desc": "EION to darmowy komunikator z szyfrowaniem end-to-end czatów i rozmów, grupami, kanałami z komentarzami i transmisjami, grami i asystentem AI. Na Androida i Linuksa."
 }

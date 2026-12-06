@@ -150,5 +150,7 @@
   "tok_price": "Precio",
   "tok_price_v": "100 🪙 = $1",
   "footer_refunds": "Reembolsos",
-  "footer_pricing": "Precios"
+  "footer_pricing": "Precios",
+  "seo_title": "EION — mensajería segura y cifrada: chats, llamadas, canales",
+  "seo_desc": "EION es una app de mensajería gratuita con chats y llamadas cifrados de extremo a extremo, grupos, canales con comentarios y directos, juegos y asistente de IA. Para Android y Linux."
 }
