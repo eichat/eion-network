@@ -162,6 +162,15 @@ section { padding:100px 24px;position:relative;z-index:1; }
 .section-title { font-family:'Orbitron',monospace;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:var(--text);margin-bottom:48px;line-height:1.3; }
 .section-title span { color:var(--neon); }
 
+/* DOME */
+#dome { background:linear-gradient(180deg,var(--bg2) 0%,var(--bg) 100%); }
+#dome .section-title { margin-bottom:20px; }
+.dome-lead { max-width:760px;font-size:1.05rem;line-height:1.7;color:var(--text2);margin-bottom:32px; }
+.dome-strip { display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:32px; }
+.dome-strip img { width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid rgba(0,212,255,0.12);display:block; }
+@media(max-width:768px){ .dome-strip{grid-template-columns:repeat(3,1fr);gap:8px} }
+.dome-how { margin-top:28px;color:var(--text);line-height:1.7; }
+
 /* FEATURES */
 #features { background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%); }
 .features-grid { display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px; }
@@ -395,6 +404,7 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
   <a href="#hero" class="nav-logo">EION</a>
   <ul class="nav-links">
     <li><a href="#features" data-i18n="nav_features">Fitur</a></li>
+    <li><a href="#dome" data-i18n="nav_dome">DOME</a></li>
     <li><a href="#download" data-i18n="nav_download">Unduh</a></li>
     <li><a href="#token" data-i18n="nav_token">Koin</a></li>
     <li><a href="#roadmap" data-i18n="nav_roadmap">Peta Jalan</a></li>
@@ -461,6 +471,29 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
       <div class="feature-card reveal"><span class="feature-icon">📱</span><h3 data-i18n="f7_title">Beberapa perangkat</h3><p data-i18n="f7_desc">Satu akun di ponsel dan komputer sekaligus. Pesan, status dibaca, penghapusan, stiker, dan obrolan senyap tetap sama di mana saja.</p></div>
       <div class="feature-card reveal"><span class="feature-icon">🎲</span><h3 data-i18n="f8_title">Permainan</h3><p data-i18n="f8_desc">Permainan papan langsung di dalam chat — melawan teman atau komputer dengan tiga tingkat, beberapa untuk tiga atau empat pemain, dan Mafia untuk 5–12. Tanpa taruhan: koin hanya untuk tampilan dan membatalkan langkah.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="dome">
+  <div class="section-inner">
+    <div class="section-label" data-i18n="dome_label">Game</div>
+    <h2 class="section-title" data-i18n="dome_title">DOME: <span>game di dalam EION</span></h2>
+    <p class="dome-lead" data-i18n="dome_desc">Kota di bawah kubah, jalanan tempat yang cerdik bertahan, dan petarung milikmu sendiri. Mulailah sebagai pemula lemah di Kawasan Kumuh dan capai Kawasan industri. Gratis dimainkan.</p>
+    <div class="dome-strip" aria-hidden="true">
+      <img src="/img/dome/city.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fighter-shop.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/tavern.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fortune.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/arena.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/scrap.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal"><span class="feature-icon">🥊</span><h3 data-i18n="d1_title">Pertarungan bergiliran</h3><p data-i18n="d1_desc">Pukulan, elakan, lemparan, dan mundur memakai poin aksi, jadi otak mengalahkan kecepatan jari. Lawan bot dan tikus, teman, atau pemain lain.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🗡️</span><h3 data-i18n="d2_title">Perlengkapan dan sihir</h3><p data-i18n="d2_desc">Senjata, pakaian, perhiasan, dan mantra. Jadilah petarung, penembak, atau penyihir. Barang bisa ditemukan, dibeli, atau dijual ke pemain lain.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏴</span><h3 data-i18n="d3_title">Geng</h3><p data-i18n="d3_desc">Bangun gengmu sendiri dengan bendera, lambang, dan obrolan sendiri.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏙️</span><h3 data-i18n="d4_title">Kota yang berkarakter</h3><p data-i18n="d4_desc">Tempat sampah penuh temuan, bengkel, arena, tugas harian, pemilik toko yang unik, dan rahasia yang tidak akan kami ceritakan.</p></div>
+    </div>
+    <p class="dome-how" data-i18n="dome_how">Cara mulai: buka EION 1.0.0 (460) atau lebih baru, ketuk 🎮 di atas, lalu pilih DOME.</p>
   </div>
 </section>
 

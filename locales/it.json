@@ -152,5 +152,18 @@
   "footer_refunds": "Rimborsi",
   "footer_pricing": "Prezzi",
   "seo_title": "EION — messenger sicuro e crittografato: chat, chiamate, canali",
-  "seo_desc": "EION è un messenger gratuito con chat e chiamate crittografate end-to-end, gruppi, canali con commenti e dirette, giochi e assistente IA. Per Android e Linux."
+  "seo_desc": "EION è un messenger gratuito con chat e chiamate crittografate end-to-end, gruppi, canali con commenti e dirette, giochi e assistente IA. Per Android e Linux.",
+  "nav_dome": "DOME",
+  "dome_label": "Gioco",
+  "dome_title": "DOME: <span>un gioco dentro EION</span>",
+  "dome_desc": "Una città sotto una cupola, strade dove sopravvive il più furbo e un lottatore tutto tuo. Parti da novellino nei Bassifondi e fatti strada fino alla Zona industriale. Si gioca gratis.",
+  "d1_title": "Combattimenti a turni",
+  "d1_desc": "Colpi, schivate, lanci e ritirate costano punti azione: conta la testa, non la velocità. Combatti contro bot e ratti, amici o altri giocatori.",
+  "d2_title": "Equipaggiamento e magia",
+  "d2_desc": "Armi, vestiti, gioielli e incantesimi. Diventa picchiatore, tiratore o mago. Gli oggetti si trovano, si comprano o si vendono ad altri giocatori.",
+  "d3_title": "Bande",
+  "d3_desc": "Crea la tua banda con bandiera, stemma e chat.",
+  "d4_title": "Una città con carattere",
+  "d4_desc": "Una discarica piena di sorprese, un’officina, un’arena, compiti quotidiani, negozianti pittoreschi e segreti che non ti sveleremo.",
+  "dome_how": "Come iniziare: apri EION 1.0.0 (460) o successivo, tocca 🎮 in alto e scegli DOME."
 }

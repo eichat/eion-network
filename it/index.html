@@ -162,6 +162,15 @@ section { padding:100px 24px;position:relative;z-index:1; }
 .section-title { font-family:'Orbitron',monospace;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:var(--text);margin-bottom:48px;line-height:1.3; }
 .section-title span { color:var(--neon); }
 
+/* DOME */
+#dome { background:linear-gradient(180deg,var(--bg2) 0%,var(--bg) 100%); }
+#dome .section-title { margin-bottom:20px; }
+.dome-lead { max-width:760px;font-size:1.05rem;line-height:1.7;color:var(--text2);margin-bottom:32px; }
+.dome-strip { display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:32px; }
+.dome-strip img { width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid rgba(0,212,255,0.12);display:block; }
+@media(max-width:768px){ .dome-strip{grid-template-columns:repeat(3,1fr);gap:8px} }
+.dome-how { margin-top:28px;color:var(--text);line-height:1.7; }
+
 /* FEATURES */
 #features { background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%); }
 .features-grid { display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px; }
@@ -395,6 +404,7 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
   <a href="#hero" class="nav-logo">EION</a>
   <ul class="nav-links">
     <li><a href="#features" data-i18n="nav_features">Funzionalità</a></li>
+    <li><a href="#dome" data-i18n="nav_dome">DOME</a></li>
     <li><a href="#download" data-i18n="nav_download">Scarica</a></li>
     <li><a href="#token" data-i18n="nav_token">Monete</a></li>
     <li><a href="#roadmap" data-i18n="nav_roadmap">Roadmap</a></li>
@@ -461,6 +471,29 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
       <div class="feature-card reveal"><span class="feature-icon">📱</span><h3 data-i18n="f7_title">Più dispositivi</h3><p data-i18n="f7_desc">Un account su telefono e computer allo stesso tempo. Messaggi, letture, eliminazioni, sticker e chat silenziate restano uguali ovunque.</p></div>
       <div class="feature-card reveal"><span class="feature-icon">🎲</span><h3 data-i18n="f8_title">Giochi</h3><p data-i18n="f8_desc">Giochi da tavolo dentro la chat: contro un amico o contro il computer su tre livelli, alcuni in tre o quattro e Mafia da 5 a 12. Senza scommesse: le monete pagano solo l’aspetto e l’annullamento di una mossa.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="dome">
+  <div class="section-inner">
+    <div class="section-label" data-i18n="dome_label">Gioco</div>
+    <h2 class="section-title" data-i18n="dome_title">DOME: <span>un gioco dentro EION</span></h2>
+    <p class="dome-lead" data-i18n="dome_desc">Una città sotto una cupola, strade dove sopravvive il più furbo e un lottatore tutto tuo. Parti da novellino nei Bassifondi e fatti strada fino alla Zona industriale. Si gioca gratis.</p>
+    <div class="dome-strip" aria-hidden="true">
+      <img src="/img/dome/city.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fighter-shop.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/tavern.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fortune.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/arena.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/scrap.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal"><span class="feature-icon">🥊</span><h3 data-i18n="d1_title">Combattimenti a turni</h3><p data-i18n="d1_desc">Colpi, schivate, lanci e ritirate costano punti azione: conta la testa, non la velocità. Combatti contro bot e ratti, amici o altri giocatori.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🗡️</span><h3 data-i18n="d2_title">Equipaggiamento e magia</h3><p data-i18n="d2_desc">Armi, vestiti, gioielli e incantesimi. Diventa picchiatore, tiratore o mago. Gli oggetti si trovano, si comprano o si vendono ad altri giocatori.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏴</span><h3 data-i18n="d3_title">Bande</h3><p data-i18n="d3_desc">Crea la tua banda con bandiera, stemma e chat.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏙️</span><h3 data-i18n="d4_title">Una città con carattere</h3><p data-i18n="d4_desc">Una discarica piena di sorprese, un’officina, un’arena, compiti quotidiani, negozianti pittoreschi e segreti che non ti sveleremo.</p></div>
+    </div>
+    <p class="dome-how" data-i18n="dome_how">Come iniziare: apri EION 1.0.0 (460) o successivo, tocca 🎮 in alto e scegli DOME.</p>
   </div>
 </section>
 

@@ -162,6 +162,15 @@ section { padding:100px 24px;position:relative;z-index:1; }
 .section-title { font-family:'Orbitron',monospace;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:var(--text);margin-bottom:48px;line-height:1.3; }
 .section-title span { color:var(--neon); }
 
+/* DOME */
+#dome { background:linear-gradient(180deg,var(--bg2) 0%,var(--bg) 100%); }
+#dome .section-title { margin-bottom:20px; }
+.dome-lead { max-width:760px;font-size:1.05rem;line-height:1.7;color:var(--text2);margin-bottom:32px; }
+.dome-strip { display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:32px; }
+.dome-strip img { width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid rgba(0,212,255,0.12);display:block; }
+@media(max-width:768px){ .dome-strip{grid-template-columns:repeat(3,1fr);gap:8px} }
+.dome-how { margin-top:28px;color:var(--text);line-height:1.7; }
+
 /* FEATURES */
 #features { background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%); }
 .features-grid { display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px; }
@@ -395,6 +404,7 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
   <a href="#hero" class="nav-logo">EION</a>
   <ul class="nav-links">
     <li><a href="#features" data-i18n="nav_features">المميزات</a></li>
+    <li><a href="#dome" data-i18n="nav_dome">DOME</a></li>
     <li><a href="#download" data-i18n="nav_download">تحميل</a></li>
     <li><a href="#token" data-i18n="nav_token">العملات</a></li>
     <li><a href="#roadmap" data-i18n="nav_roadmap">خارطة الطريق</a></li>
@@ -461,6 +471,29 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
       <div class="feature-card reveal"><span class="feature-icon">📱</span><h3 data-i18n="f7_title">أجهزة متعددة</h3><p data-i18n="f7_desc">حساب واحد على هاتفك وحاسوبك في الوقت نفسه. الرسائل وحالة القراءة والمحذوفات والملصقات والمحادثات المكتومة تبقى واحدة في كل مكان.</p></div>
       <div class="feature-card reveal"><span class="feature-icon">🎲</span><h3 data-i18n="f8_title">الألعاب</h3><p data-i18n="f8_desc">ألعاب لوحية داخل المحادثة نفسها — مع صديق أو مع الحاسوب على ثلاثة مستويات، وبعضها لثلاثة أو أربعة لاعبين، و«المافيا» من 5 إلى 12. بلا مراهنات: العملات للمظهر وللتراجع عن نقلة فقط.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="dome">
+  <div class="section-inner">
+    <div class="section-label" data-i18n="dome_label">لعبة</div>
+    <h2 class="section-title" data-i18n="dome_title">DOME: <span>لعبة داخل EION</span></h2>
+    <p class="dome-lead" data-i18n="dome_desc">مدينة تحت قبة، وشوارع لا ينجو فيها إلا الأذكى، ومقاتل خاص بك. ابدأ مبتدئًا ضعيفًا في الأحياء الفقيرة وشق طريقك إلى المنطقة الصناعية. اللعب مجاني.</p>
+    <div class="dome-strip" aria-hidden="true">
+      <img src="/img/dome/city.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fighter-shop.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/tavern.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fortune.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/arena.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/scrap.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal"><span class="feature-icon">🥊</span><h3 data-i18n="d1_title">قتال بالأدوار</h3><p data-i18n="d1_desc">الضربات والمراوغة والرمي والتراجع تكلّف نقاط حركة، لذلك يفوز العقل لا سرعة الأصابع. قاتل الروبوتات والجرذان أو أصدقاءك أو لاعبين آخرين.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🗡️</span><h3 data-i18n="d2_title">العتاد والسحر</h3><p data-i18n="d2_desc">أسلحة وملابس وحليّ وتعاويذ. كن مقاتلًا أو راميًا أو ساحرًا. يمكن العثور على الأغراض أو شراؤها أو بيعها للاعبين آخرين.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏴</span><h3 data-i18n="d3_title">العصابات</h3><p data-i18n="d3_desc">كوّن عصابتك الخاصة بعلمها وشعارها ومحادثتها.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏙️</span><h3 data-i18n="d4_title">مدينة لها طابعها</h3><p data-i18n="d4_desc">مكبّ مليء باللقى، وورشة، وحلبة، ومهام يومية، وأصحاب متاجر طريفون، وأسرار لن نخبرك بها.</p></div>
+    </div>
+    <p class="dome-how" data-i18n="dome_how">كيف تبدأ: افتح EION 1.0.0 (460) أو أحدث، واضغط 🎮 في الأعلى ثم اختر DOME.</p>
   </div>
 </section>
 

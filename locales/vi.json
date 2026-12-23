@@ -152,5 +152,18 @@
   "footer_refunds": "Chính sách hoàn tiền",
   "footer_pricing": "Bảng giá",
   "seo_title": "EION — ứng dụng nhắn tin bảo mật, mã hóa: chat, gọi, kênh",
-  "seo_desc": "EION là ứng dụng nhắn tin miễn phí với chat và cuộc gọi mã hóa đầu cuối, nhóm, kênh có bình luận và phát trực tiếp, trò chơi và trợ lý AI. Dành cho Android và Linux."
+  "seo_desc": "EION là ứng dụng nhắn tin miễn phí với chat và cuộc gọi mã hóa đầu cuối, nhóm, kênh có bình luận và phát trực tiếp, trò chơi và trợ lý AI. Dành cho Android và Linux.",
+  "nav_dome": "DOME",
+  "dome_label": "Trò chơi",
+  "dome_title": "DOME: <span>trò chơi trong EION</span>",
+  "dome_desc": "Một thành phố dưới mái vòm, những con phố nơi kẻ khôn ngoan sống sót và một đấu sĩ của riêng bạn. Bắt đầu là tân binh yếu ớt ở Khu ổ chuột và tiến tới Khu công nghiệp. Chơi miễn phí.",
+  "d1_title": "Đấu theo lượt",
+  "d1_desc": "Ra đòn, né, ném và rút lui đều tốn điểm hành động, nên cái đầu thắng ngón tay nhanh. Đấu với bot và chuột, bạn bè hoặc người chơi khác.",
+  "d2_title": "Trang bị và phép thuật",
+  "d2_desc": "Vũ khí, quần áo, trang sức và phép thuật. Trở thành võ sĩ, xạ thủ hoặc pháp sư. Đồ có thể nhặt được, mua hoặc bán cho người chơi khác.",
+  "d3_title": "Băng nhóm",
+  "d3_desc": "Lập băng nhóm của riêng bạn với cờ, huy hiệu và phòng chat riêng.",
+  "d4_title": "Thành phố có cá tính",
+  "d4_desc": "Bãi rác đầy món hay, xưởng, đấu trường, nhiệm vụ hằng ngày, các chủ tiệm độc đáo và những bí mật chúng tôi sẽ không tiết lộ.",
+  "dome_how": "Cách bắt đầu: mở EION 1.0.0 (460) trở lên, chạm 🎮 ở trên cùng và chọn DOME."
 }

@@ -152,5 +152,18 @@
   "footer_refunds": "Patakaran sa refund",
   "footer_pricing": "Presyo",
   "seo_title": "EION — ligtas at encrypted na messenger: chat, tawag, channel",
-  "seo_desc": "Ang EION ay libreng messenger na may end-to-end encrypted na chat at tawag, mga grupo, channel na may komento at live stream, mga laro at AI assistant. Para sa Android at Linux."
+  "seo_desc": "Ang EION ay libreng messenger na may end-to-end encrypted na chat at tawag, mga grupo, channel na may komento at live stream, mga laro at AI assistant. Para sa Android at Linux.",
+  "nav_dome": "DOME",
+  "dome_label": "Laro",
+  "dome_title": "DOME: <span>laro sa loob ng EION</span>",
+  "dome_desc": "Isang lungsod sa ilalim ng simboryo, mga kalyeng ang tuso ang nabubuhay, at sarili mong mandirigma. Magsimula bilang mahinang baguhan sa Iskwater at umabot sa Industriyal na sona. Libreng laruin.",
+  "d1_title": "Salitang laban",
+  "d1_desc": "May katumbas na action points ang suntok, iwas, hagis at atras, kaya utak ang panalo, hindi bilis ng daliri. Labanan ang mga bot at daga, kaibigan o ibang manlalaro.",
+  "d2_title": "Gamit at mahika",
+  "d2_desc": "Mga sandata, damit, alahas at engkanto. Maging mambubuno, mamamaril o salamangkero. Ang gamit ay puwedeng mahanap, mabili o maibenta sa ibang manlalaro.",
+  "d3_title": "Mga gang",
+  "d3_desc": "Bumuo ng sarili mong gang na may sariling bandila, sagisag at chat.",
+  "d4_title": "Lungsod na may karakter",
+  "d4_desc": "Tambakang puno ng mahahanap, talyer, arena, araw-araw na gawain, makukulay na tindero at mga lihim na hindi namin sasabihin.",
+  "dome_how": "Paano magsimula: buksan ang EION 1.0.0 (460) o mas bago, i-tap ang 🎮 sa itaas at piliin ang DOME."
 }

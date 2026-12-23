@@ -152,5 +152,18 @@
   "footer_refunds": "Refund policy",
   "footer_pricing": "Pricing",
   "seo_title": "EION — Secure Encrypted Messenger: Chats, Calls, Channels",
-  "seo_desc": "EION is a free messenger with end-to-end encrypted chats and calls, groups, channels with comments and live streams, games and an AI assistant. For Android and Linux."
+  "seo_desc": "EION is a free messenger with end-to-end encrypted chats and calls, groups, channels with comments and live streams, games and an AI assistant. For Android and Linux.",
+  "nav_dome": "DOME",
+  "dome_label": "Game",
+  "dome_title": "DOME: <span>a game inside EION</span>",
+  "dome_desc": "A city under a dome, streets where the cunning survive, and a fighter of your own. Start as a weak rookie in the Slums and make your way to the Industrial zone. Free to play.",
+  "d1_title": "Turn-based fights",
+  "d1_desc": "Strikes, dodges, throws and retreats cost action points, so thinking beats fast fingers. Fight bots and rats, friends or other players.",
+  "d2_title": "Gear and magic",
+  "d2_desc": "Weapons, clothes, jewellery and spells. Become a brawler, a shooter or a mage. Gear can be found, bought or sold to other players.",
+  "d3_title": "Gangs",
+  "d3_desc": "Build your own gang with its own flag, emblem and chat.",
+  "d4_title": "A city with character",
+  "d4_desc": "A dump full of finds, a workshop, an arena, daily tasks, colourful shopkeepers and secrets we won’t tell you about.",
+  "dome_how": "How to start: open EION 1.0.0 (460) or newer, tap 🎮 at the top and choose DOME."
 }

@@ -162,6 +162,15 @@ section { padding:100px 24px;position:relative;z-index:1; }
 .section-title { font-family:'Orbitron',monospace;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:var(--text);margin-bottom:48px;line-height:1.3; }
 .section-title span { color:var(--neon); }
 
+/* DOME */
+#dome { background:linear-gradient(180deg,var(--bg2) 0%,var(--bg) 100%); }
+#dome .section-title { margin-bottom:20px; }
+.dome-lead { max-width:760px;font-size:1.05rem;line-height:1.7;color:var(--text2);margin-bottom:32px; }
+.dome-strip { display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:32px; }
+.dome-strip img { width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid rgba(0,212,255,0.12);display:block; }
+@media(max-width:768px){ .dome-strip{grid-template-columns:repeat(3,1fr);gap:8px} }
+.dome-how { margin-top:28px;color:var(--text);line-height:1.7; }
+
 /* FEATURES */
 #features { background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%); }
 .features-grid { display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px; }
@@ -395,6 +404,7 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
   <a href="#hero" class="nav-logo">EION</a>
   <ul class="nav-links">
     <li><a href="#features" data-i18n="nav_features">功能</a></li>
+    <li><a href="#dome" data-i18n="nav_dome">DOME</a></li>
     <li><a href="#download" data-i18n="nav_download">下载</a></li>
     <li><a href="#token" data-i18n="nav_token">金币</a></li>
     <li><a href="#roadmap" data-i18n="nav_roadmap">路线图</a></li>
@@ -461,6 +471,29 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
       <div class="feature-card reveal"><span class="feature-icon">📱</span><h3 data-i18n="f7_title">多设备</h3><p data-i18n="f7_desc">手机和电脑可同时登录同一账号。消息、已读状态、删除、贴纸和已静音的聊天在各处保持一致。</p></div>
       <div class="feature-card reveal"><span class="feature-icon">🎲</span><h3 data-i18n="f8_title">游戏</h3><p data-i18n="f8_desc">棋盘游戏就在聊天里——和朋友对战，或和三个难度的电脑对战，有些可三到四人玩，「黑手党」可 5–12 人。没有下注，硬币只用于外观和悔棋。</p></div>
     </div>
+  </div>
+</section>
+
+<section id="dome">
+  <div class="section-inner">
+    <div class="section-label" data-i18n="dome_label">游戏</div>
+    <h2 class="section-title" data-i18n="dome_title">DOME：<span>EION 里的游戏</span></h2>
+    <p class="dome-lead" data-i18n="dome_desc">穹顶之下的城市，机灵者才能活下来的街道，还有属于你自己的斗士。从贫民窟的弱小新手开始，一路打到工业区。免费畅玩。</p>
+    <div class="dome-strip" aria-hidden="true">
+      <img src="/img/dome/city.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fighter-shop.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/tavern.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fortune.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/arena.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/scrap.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal"><span class="feature-icon">🥊</span><h3 data-i18n="d1_title">回合制战斗</h3><p data-i18n="d1_desc">出击、闪避、投掷和后退都要消耗行动点，靠的是头脑而不是手速。可以与机器人和老鼠、朋友或其他玩家对战。</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🗡️</span><h3 data-i18n="d2_title">装备与魔法</h3><p data-i18n="d2_desc">武器、服装、首饰和法术。成为格斗者、射手或法师。装备可以捡到、购买，也可以卖给其他玩家。</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏴</span><h3 data-i18n="d3_title">帮派</h3><p data-i18n="d3_desc">组建自己的帮派，拥有专属旗帜、徽章和聊天群。</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏙️</span><h3 data-i18n="d4_title">有个性的城市</h3><p data-i18n="d4_desc">能淘到宝贝的垃圾场、作坊、竞技场、每日任务、性格鲜明的店主，还有我们不会告诉你的秘密。</p></div>
+    </div>
+    <p class="dome-how" data-i18n="dome_how">如何开始：打开 EION 1.0.0 (460) 或更新版本，点击顶部的 🎮，选择 DOME。</p>
   </div>
 </section>
 

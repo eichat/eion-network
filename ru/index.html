@@ -162,6 +162,15 @@ section { padding:100px 24px;position:relative;z-index:1; }
 .section-title { font-family:'Orbitron',monospace;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:var(--text);margin-bottom:48px;line-height:1.3; }
 .section-title span { color:var(--neon); }
 
+/* DOME */
+#dome { background:linear-gradient(180deg,var(--bg2) 0%,var(--bg) 100%); }
+#dome .section-title { margin-bottom:20px; }
+.dome-lead { max-width:760px;font-size:1.05rem;line-height:1.7;color:var(--text2);margin-bottom:32px; }
+.dome-strip { display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:32px; }
+.dome-strip img { width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid rgba(0,212,255,0.12);display:block; }
+@media(max-width:768px){ .dome-strip{grid-template-columns:repeat(3,1fr);gap:8px} }
+.dome-how { margin-top:28px;color:var(--text);line-height:1.7; }
+
 /* FEATURES */
 #features { background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%); }
 .features-grid { display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px; }
@@ -395,6 +404,7 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
   <a href="#hero" class="nav-logo">EION</a>
   <ul class="nav-links">
     <li><a href="#features" data-i18n="nav_features">Функции</a></li>
+    <li><a href="#dome" data-i18n="nav_dome">КУПОЛ</a></li>
     <li><a href="#download" data-i18n="nav_download">Скачать</a></li>
     <li><a href="#token" data-i18n="nav_token">Монеты</a></li>
     <li><a href="#roadmap" data-i18n="nav_roadmap">Дорожная карта</a></li>
@@ -461,6 +471,29 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
       <div class="feature-card reveal"><span class="feature-icon">📱</span><h3 data-i18n="f7_title">Несколько устройств</h3><p data-i18n="f7_desc">Один аккаунт на телефоне и компьютере одновременно. Сообщения, прочитанное, удалённое, стикеры и отключённые уведомления — одинаковы везде.</p></div>
       <div class="feature-card reveal"><span class="feature-icon">🎲</span><h3 data-i18n="f8_title">Игры</h3><p data-i18n="f8_desc">Настольные игры прямо в чате — с другом или с компьютером на трёх уровнях, некоторые на трёх-четырёх игроков, а «Мафия» — на 5–12. Без ставок: монетами оплачиваются только оформление и отмена хода.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="dome">
+  <div class="section-inner">
+    <div class="section-label" data-i18n="dome_label">Игра</div>
+    <h2 class="section-title" data-i18n="dome_title">КУПОЛ: <span>игра внутри EION</span></h2>
+    <p class="dome-lead" data-i18n="dome_desc">Город под куполом, улицы, где выживает хитрейший, и ваш собственный боец. Начните со слабенького новичка в Трущобах и доберитесь до Промзоны. Играть можно бесплатно.</p>
+    <div class="dome-strip" aria-hidden="true">
+      <img src="/img/dome/city.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fighter-shop.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/tavern.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fortune.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/arena.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/scrap.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal"><span class="feature-icon">🥊</span><h3 data-i18n="d1_title">Пошаговые бои</h3><p data-i18n="d1_desc">Удары, уклонения, броски и отступление стоят очков действия, поэтому решает голова, а не скорость пальцев. Деритесь с ботами и крысами, с друзьями или другими игроками.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🗡️</span><h3 data-i18n="d2_title">Вещи и магия</h3><p data-i18n="d2_desc">Оружие, одежда, украшения и заклинания. Станьте бойцом, стрелком или магом. Вещи можно найти, купить или продать другим игрокам.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏴</span><h3 data-i18n="d3_title">Банды</h3><p data-i18n="d3_desc">Соберите свою банду с собственным флагом, гербом и чатом.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏙️</span><h3 data-i18n="d4_title">Город с характером</h3><p data-i18n="d4_desc">Свалка с находками, мастерская, арена, ежедневные задания, колоритные хозяева и тайны, о которых мы не расскажем.</p></div>
+    </div>
+    <p class="dome-how" data-i18n="dome_how">Как начать: откройте EION 1.0.0 (460) или новее, нажмите 🎮 вверху и выберите КУПОЛ.</p>
   </div>
 </section>
 

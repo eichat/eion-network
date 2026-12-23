@@ -162,6 +162,15 @@ section { padding:100px 24px;position:relative;z-index:1; }
 .section-title { font-family:'Orbitron',monospace;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:var(--text);margin-bottom:48px;line-height:1.3; }
 .section-title span { color:var(--neon); }
 
+/* DOME */
+#dome { background:linear-gradient(180deg,var(--bg2) 0%,var(--bg) 100%); }
+#dome .section-title { margin-bottom:20px; }
+.dome-lead { max-width:760px;font-size:1.05rem;line-height:1.7;color:var(--text2);margin-bottom:32px; }
+.dome-strip { display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:32px; }
+.dome-strip img { width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid rgba(0,212,255,0.12);display:block; }
+@media(max-width:768px){ .dome-strip{grid-template-columns:repeat(3,1fr);gap:8px} }
+.dome-how { margin-top:28px;color:var(--text);line-height:1.7; }
+
 /* FEATURES */
 #features { background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%); }
 .features-grid { display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px; }
@@ -395,6 +404,7 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
   <a href="#hero" class="nav-logo">EION</a>
   <ul class="nav-links">
     <li><a href="#features" data-i18n="nav_features">기능</a></li>
+    <li><a href="#dome" data-i18n="nav_dome">DOME</a></li>
     <li><a href="#download" data-i18n="nav_download">다운로드</a></li>
     <li><a href="#token" data-i18n="nav_token">코인</a></li>
     <li><a href="#roadmap" data-i18n="nav_roadmap">로드맵</a></li>
@@ -461,6 +471,29 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
       <div class="feature-card reveal"><span class="feature-icon">📱</span><h3 data-i18n="f7_title">여러 기기</h3><p data-i18n="f7_desc">휴대폰과 컴퓨터에서 하나의 계정을 동시에 사용합니다. 메시지, 읽음 상태, 삭제, 스티커, 음소거한 채팅이 어디서나 같습니다.</p></div>
       <div class="feature-card reveal"><span class="feature-icon">🎲</span><h3 data-i18n="f8_title">게임</h3><p data-i18n="f8_desc">채팅 안에서 바로 하는 보드 게임 — 친구와, 또는 세 단계의 컴퓨터와 대전하고, 일부는 3~4명, '마피아'는 5~12명이 함께 합니다. 베팅은 없고, 코인은 외형과 무르기에만 쓰입니다.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="dome">
+  <div class="section-inner">
+    <div class="section-label" data-i18n="dome_label">게임</div>
+    <h2 class="section-title" data-i18n="dome_title">DOME: <span>EION 속 게임</span></h2>
+    <p class="dome-lead" data-i18n="dome_desc">돔 아래의 도시, 영리한 자가 살아남는 거리, 그리고 나만의 파이터. 빈민가의 약한 신참으로 시작해 공업 지대까지 올라가세요. 무료로 즐길 수 있습니다.</p>
+    <div class="dome-strip" aria-hidden="true">
+      <img src="/img/dome/city.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fighter-shop.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/tavern.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/fortune.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/arena.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+      <img src="/img/dome/scrap.webp" width="480" height="720" loading="lazy" decoding="async" alt="">
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal"><span class="feature-icon">🥊</span><h3 data-i18n="d1_title">턴제 전투</h3><p data-i18n="d1_desc">공격, 회피, 던지기, 후퇴에는 행동 포인트가 들기 때문에 손보다 머리가 중요합니다. 봇과 쥐, 친구, 다른 플레이어와 싸우세요.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🗡️</span><h3 data-i18n="d2_title">장비와 마법</h3><p data-i18n="d2_desc">무기, 옷, 장신구, 주문. 싸움꾼, 사수, 마법사 중 무엇이든 될 수 있습니다. 장비는 찾거나 사거나 다른 플레이어에게 팔 수 있습니다.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏴</span><h3 data-i18n="d3_title">갱</h3><p data-i18n="d3_desc">고유한 깃발과 문장, 채팅을 갖춘 나만의 갱을 만드세요.</p></div>
+      <div class="feature-card reveal"><span class="feature-icon">🏙️</span><h3 data-i18n="d4_title">개성 있는 도시</h3><p data-i18n="d4_desc">보물이 숨은 쓰레기장, 작업장, 아레나, 일일 과제, 개성 넘치는 상인들, 그리고 알려 드리지 않을 비밀들.</p></div>
+    </div>
+    <p class="dome-how" data-i18n="dome_how">시작 방법: EION 1.0.0 (460) 이상을 열고 위쪽의 🎮를 누른 뒤 DOME을 선택하세요.</p>
   </div>
 </section>
 

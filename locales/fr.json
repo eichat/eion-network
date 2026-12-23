@@ -152,5 +152,18 @@
   "footer_refunds": "Remboursements",
   "footer_pricing": "Tarifs",
   "seo_title": "EION — messagerie sécurisée et chiffrée : chats, appels, chaînes",
-  "seo_desc": "EION est une messagerie gratuite avec chats et appels chiffrés de bout en bout, groupes, chaînes avec commentaires et directs, jeux et assistant IA. Pour Android et Linux."
+  "seo_desc": "EION est une messagerie gratuite avec chats et appels chiffrés de bout en bout, groupes, chaînes avec commentaires et directs, jeux et assistant IA. Pour Android et Linux.",
+  "nav_dome": "DOME",
+  "dome_label": "Jeu",
+  "dome_title": "DOME : <span>un jeu dans EION</span>",
+  "dome_desc": "Une ville sous un dôme, des rues où survivent les plus rusés, et un combattant rien qu’à vous. Commencez faible dans les Bas-fonds et frayez-vous un chemin jusqu’à la Zone industrielle. Gratuit.",
+  "d1_title": "Combats au tour par tour",
+  "d1_desc": "Coups, esquives, lancers et replis coûtent des points d’action : la réflexion l’emporte sur la vitesse. Affrontez des bots et des rats, vos amis ou d’autres joueurs.",
+  "d2_title": "Équipement et magie",
+  "d2_desc": "Armes, vêtements, bijoux et sorts. Devenez bagarreur, tireur ou mage. L’équipement se trouve, s’achète ou se vend à d’autres joueurs.",
+  "d3_title": "Bandes",
+  "d3_desc": "Montez votre propre bande avec son drapeau, son emblème et son chat.",
+  "d4_title": "Une ville de caractère",
+  "d4_desc": "Une décharge pleine de trouvailles, un atelier, une arène, des tâches quotidiennes, des commerçants hauts en couleur et des secrets que nous ne dévoilerons pas.",
+  "dome_how": "Pour commencer : ouvrez EION 1.0.0 (460) ou plus récent, touchez 🎮 en haut et choisissez DOME."
 }

@@ -152,5 +152,18 @@
   "footer_refunds": "Kebijakan pengembalian dana",
   "footer_pricing": "Harga",
   "seo_title": "EION — messenger aman terenkripsi: chat, panggilan, kanal",
-  "seo_desc": "EION adalah messenger gratis dengan chat dan panggilan terenkripsi end-to-end, grup, kanal dengan komentar dan siaran langsung, game, dan asisten AI. Untuk Android dan Linux."
+  "seo_desc": "EION adalah messenger gratis dengan chat dan panggilan terenkripsi end-to-end, grup, kanal dengan komentar dan siaran langsung, game, dan asisten AI. Untuk Android dan Linux.",
+  "nav_dome": "DOME",
+  "dome_label": "Game",
+  "dome_title": "DOME: <span>game di dalam EION</span>",
+  "dome_desc": "Kota di bawah kubah, jalanan tempat yang cerdik bertahan, dan petarung milikmu sendiri. Mulailah sebagai pemula lemah di Kawasan Kumuh dan capai Kawasan industri. Gratis dimainkan.",
+  "d1_title": "Pertarungan bergiliran",
+  "d1_desc": "Pukulan, elakan, lemparan, dan mundur memakai poin aksi, jadi otak mengalahkan kecepatan jari. Lawan bot dan tikus, teman, atau pemain lain.",
+  "d2_title": "Perlengkapan dan sihir",
+  "d2_desc": "Senjata, pakaian, perhiasan, dan mantra. Jadilah petarung, penembak, atau penyihir. Barang bisa ditemukan, dibeli, atau dijual ke pemain lain.",
+  "d3_title": "Geng",
+  "d3_desc": "Bangun gengmu sendiri dengan bendera, lambang, dan obrolan sendiri.",
+  "d4_title": "Kota yang berkarakter",
+  "d4_desc": "Tempat sampah penuh temuan, bengkel, arena, tugas harian, pemilik toko yang unik, dan rahasia yang tidak akan kami ceritakan.",
+  "dome_how": "Cara mulai: buka EION 1.0.0 (460) atau lebih baru, ketuk 🎮 di atas, lalu pilih DOME."
 }

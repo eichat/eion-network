@@ -152,5 +152,18 @@
   "footer_refunds": "İade politikası",
   "footer_pricing": "Fiyatlar",
   "seo_title": "EION — güvenli şifreli mesajlaşma: sohbet, arama, kanallar",
-  "seo_desc": "EION; uçtan uca şifreli sohbet ve aramalar, gruplar, yorumlu ve canlı yayınlı kanallar, oyunlar ve yapay zekâ asistanı sunan ücretsiz bir mesajlaşma uygulamasıdır. Android ve Linux için."
+  "seo_desc": "EION; uçtan uca şifreli sohbet ve aramalar, gruplar, yorumlu ve canlı yayınlı kanallar, oyunlar ve yapay zekâ asistanı sunan ücretsiz bir mesajlaşma uygulamasıdır. Android ve Linux için.",
+  "nav_dome": "DOME",
+  "dome_label": "Oyun",
+  "dome_title": "DOME: <span>EION içinde bir oyun</span>",
+  "dome_desc": "Kubbe altında bir şehir, kurnaz olanın hayatta kaldığı sokaklar ve kendi dövüşçün. Varoşlarda zayıf bir acemi olarak başla, Sanayi bölgesine kadar yüksel. Oynamak ücretsiz.",
+  "d1_title": "Sıra tabanlı dövüşler",
+  "d1_desc": "Vuruş, kaçınma, atış ve geri çekilme aksiyon puanı harcar; hızlı parmaklar değil, akıl kazanır. Botlarla ve farelerle, arkadaşlarınla veya diğer oyuncularla dövüş.",
+  "d2_title": "Eşya ve büyü",
+  "d2_desc": "Silahlar, giysiler, takılar ve büyüler. Dövüşçü, nişancı veya büyücü ol. Eşyalar bulunabilir, satın alınabilir veya diğer oyunculara satılabilir.",
+  "d3_title": "Çeteler",
+  "d3_desc": "Kendi bayrağı, amblemi ve sohbeti olan çeteni kur.",
+  "d4_title": "Karakteri olan bir şehir",
+  "d4_desc": "Buluntularla dolu bir çöplük, atölye, arena, günlük görevler, renkli dükkâncılar ve sana söylemeyeceğimiz sırlar.",
+  "dome_how": "Nasıl başlanır: EION 1.0.0 (460) veya daha yenisini aç, üstteki 🎮 simgesine dokun ve DOME’u seç."
 }
