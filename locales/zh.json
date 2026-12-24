@@ -4,8 +4,8 @@
   "nav_token": "金币",
   "nav_roadmap": "路线图",
   "nav_faq": "常见问题",
-  "hero_sub": "属于你的即时通讯",
-  "hero_desc": "端到端加密的聊天、群组和通话。还有频道、AI 助手和游戏。",
+  "hero_sub": "你的对话，只有你能看到",
+  "hero_desc": "端到端加密的聊天、群组和通话。密钥保存在你的设备上，而不是我们的服务器上。",
   "hero_btn1": "↓ 下载",
   "hero_btn2": "金币 →",
   "feat_label": "应用程序",
@@ -181,5 +181,16 @@
   "tok_d_mb2": "之后每 10 MB 🪙 1",
   "tok_d_tr": "次翻译（Linux）",
   "tok_d_tr2": "之后每 10 次 🪙 1；Android 不限",
-  "tok_all_prices": "全部价格"
+  "tok_all_prices": "全部价格",
+  "hero_trust": "免费 · 聊天无广告 · Android 和 Linux",
+  "hero_how": "我们如何加密",
+  "diff_title": "EION <span>有何不同</span>",
+  "w1_title": "坦诚说明局限",
+  "w1_desc": "我们明确写出服务器能看到什么，以及还缺少哪些保护。",
+  "w2_title": "群组同样加密",
+  "w2_desc": "新成员看不到旧消息，被移除的成员看不到新消息。",
+  "w3_title": "通话不限时",
+  "w3_desc": "语音和视频想聊多久就聊多久，不收费。",
+  "w4_title": "创作者有收入",
+  "w4_desc": "每售出一套贴纸，可获得 70% 的金币。"
 }

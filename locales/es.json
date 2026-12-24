@@ -4,8 +4,8 @@
   "nav_token": "Monedas",
   "nav_roadmap": "Hoja de ruta",
   "nav_faq": "FAQ",
-  "hero_sub": "Una mensajería que te pertenece",
-  "hero_desc": "Chats, grupos y llamadas cifrados de extremo a extremo. Y además canales, un asistente de IA y juegos.",
+  "hero_sub": "Solo tú ves tus conversaciones",
+  "hero_desc": "Chats, grupos y llamadas con cifrado de extremo a extremo. La clave está en tu dispositivo, no en nuestro servidor.",
   "hero_btn1": "↓ Descargar",
   "hero_btn2": "Monedas →",
   "feat_label": "Aplicación",
@@ -181,5 +181,16 @@
   "tok_d_mb2": "después 🪙 1 por 10 MB",
   "tok_d_tr": "traducciones en Linux",
   "tok_d_tr2": "después 🪙 1 por 10; en Android sin límite",
-  "tok_all_prices": "Todos los precios"
+  "tok_all_prices": "Todos los precios",
+  "hero_trust": "Gratis · Sin anuncios en los chats · Android y Linux",
+  "hero_how": "Cómo ciframos",
+  "diff_title": "Qué hace <span>diferente</span> a EION",
+  "w1_title": "Claros sobre los límites",
+  "w1_desc": "Decimos abiertamente qué ve el servidor y qué protección falta todavía.",
+  "w2_title": "Los grupos también van cifrados",
+  "w2_desc": "Quien entra no lee lo anterior y quien sale no lee lo nuevo.",
+  "w3_title": "Llamadas sin límites",
+  "w3_desc": "Audio y vídeo todo el tiempo que quieras, sin coste.",
+  "w4_title": "Los autores ganan",
+  "w4_desc": "70 % en monedas por cada paquete de stickers vendido."
 }

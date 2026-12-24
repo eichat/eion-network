@@ -4,8 +4,8 @@
   "nav_token": "Coins",
   "nav_roadmap": "Roadmap",
   "nav_faq": "FAQ",
-  "hero_sub": "A messenger that belongs to you",
-  "hero_desc": "End-to-end encrypted chats, groups and calls. Plus channels, an AI assistant and games.",
+  "hero_sub": "Only you see your conversations",
+  "hero_desc": "End-to-end encrypted chats, groups and calls. The key stays on your device, not on our server.",
   "hero_btn1": "↓ Download",
   "hero_btn2": "Coins →",
   "feat_label": "Application",
@@ -181,5 +181,16 @@
   "d4_desc": "A dump full of finds, a workshop, an arena, daily tasks, colourful shopkeepers and secrets we won’t tell you about.",
   "dome_how": "How to start: open EION 1.0.0 (460) or newer, tap 🎮 at the top and choose DOME.",
   "hero_other": "Other platforms",
-  "rm_ready": "Already done"
+  "rm_ready": "Already done",
+  "hero_trust": "Free · No ads in chats · Android and Linux",
+  "hero_how": "How we encrypt",
+  "diff_title": "What makes EION <span>different</span>",
+  "w1_title": "Open about the limits",
+  "w1_desc": "We say plainly what the server can see and what protection is still missing.",
+  "w2_title": "Groups are encrypted too",
+  "w2_desc": "New members can’t read old messages, and removed members can’t read new ones.",
+  "w3_title": "Calls without limits",
+  "w3_desc": "Audio and video for as long as you like, at no charge.",
+  "w4_title": "Creators earn",
+  "w4_desc": "70% in coins from every sticker pack sold."
 }

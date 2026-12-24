@@ -4,8 +4,8 @@
   "nav_token": "Koin",
   "nav_roadmap": "Peta Jalan",
   "nav_faq": "FAQ",
-  "hero_sub": "Aplikasi pesan yang menjadi milikmu",
-  "hero_desc": "Obrolan, grup, dan panggilan terenkripsi end-to-end. Ditambah kanal, asisten AI, dan permainan.",
+  "hero_sub": "Hanya Anda yang melihat percakapan Anda",
+  "hero_desc": "Obrolan, grup, dan panggilan terenkripsi ujung ke ujung. Kuncinya ada di perangkat Anda, bukan di server kami.",
   "hero_btn1": "↓ Unduh",
   "hero_btn2": "Koin →",
   "feat_label": "Aplikasi",
@@ -181,5 +181,16 @@
   "tok_d_mb2": "selanjutnya 🪙 1 per 10 MB",
   "tok_d_tr": "terjemahan di Linux",
   "tok_d_tr2": "selanjutnya 🪙 1 per 10; di Android tanpa batas",
-  "tok_all_prices": "Semua harga"
+  "tok_all_prices": "Semua harga",
+  "hero_trust": "Gratis · Tanpa iklan di obrolan · Android dan Linux",
+  "hero_how": "Cara kami mengenkripsi",
+  "diff_title": "Yang membuat EION <span>berbeda</span>",
+  "w1_title": "Terbuka soal batasan",
+  "w1_desc": "Kami menulis dengan jelas apa yang dilihat server dan perlindungan apa yang belum ada.",
+  "w2_title": "Grup juga terenkripsi",
+  "w2_desc": "Anggota baru tidak bisa membaca pesan lama, yang dikeluarkan tidak bisa membaca pesan baru.",
+  "w3_title": "Panggilan tanpa batas",
+  "w3_desc": "Audio dan video sepuasnya, tanpa biaya.",
+  "w4_title": "Kreator mendapat hasil",
+  "w4_desc": "70% dalam koin dari setiap paket stiker yang terjual."
 }

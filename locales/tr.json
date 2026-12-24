@@ -4,8 +4,8 @@
   "nav_token": "Jeton",
   "nav_roadmap": "Yol Haritası",
   "nav_faq": "SSS",
-  "hero_sub": "Size ait bir mesajlaşma uygulaması",
-  "hero_desc": "Uçtan uca şifreli sohbetler, gruplar ve aramalar. Ayrıca kanallar, yapay zekâ asistanı ve oyunlar.",
+  "hero_sub": "Konuşmalarınızı yalnızca siz görürsünüz",
+  "hero_desc": "Uçtan uca şifreli sohbetler, gruplar ve aramalar. Anahtar sunucumuzda değil, cihazınızda durur.",
   "hero_btn1": "↓ İndir",
   "hero_btn2": "Jeton →",
   "feat_label": "Uygulama",
@@ -181,5 +181,16 @@
   "tok_d_mb2": "sonra 10 MB başına 🪙 1",
   "tok_d_tr": "Linux’ta çeviri",
   "tok_d_tr2": "sonra 10 çeviri 🪙 1; Android’de sınırsız",
-  "tok_all_prices": "Tüm fiyatlar"
+  "tok_all_prices": "Tüm fiyatlar",
+  "hero_trust": "Ücretsiz · Sohbetlerde reklam yok · Android ve Linux",
+  "hero_how": "Nasıl şifreliyoruz",
+  "diff_title": "EION’u <span>farklı kılan</span>",
+  "w1_title": "Sınırları da söylüyoruz",
+  "w1_desc": "Sunucunun neyi gördüğünü ve hangi korumanın henüz olmadığını açıkça yazıyoruz.",
+  "w2_title": "Gruplar da şifreli",
+  "w2_desc": "Yeni üye eski mesajları, çıkarılan üye yenileri okuyamaz.",
+  "w3_title": "Sınırsız arama",
+  "w3_desc": "İstediğiniz kadar sesli ve görüntülü arama, ücretsiz.",
+  "w4_title": "Üreticiler kazanır",
+  "w4_desc": "Satılan her çıkartma paketinden jeton olarak %70."
 }

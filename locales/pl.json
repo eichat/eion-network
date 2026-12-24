@@ -4,8 +4,8 @@
   "nav_token": "Monety",
   "nav_roadmap": "Plan działania",
   "nav_faq": "FAQ",
-  "hero_sub": "Komunikator, który należy do ciebie",
-  "hero_desc": "Czaty, grupy i połączenia szyfrowane end-to-end. A do tego kanały, asystent AI i gry.",
+  "hero_sub": "Twoje rozmowy widzisz tylko ty",
+  "hero_desc": "Czaty, grupy i połączenia szyfrowane end-to-end. Klucz jest na twoim urządzeniu, a nie na naszym serwerze.",
   "hero_btn1": "↓ Pobierz",
   "hero_btn2": "Monety →",
   "feat_label": "Aplikacja",
@@ -181,5 +181,16 @@
   "tok_d_mb2": "potem 🪙 1 za 10 MB",
   "tok_d_tr": "tłumaczeń na Linuksie",
   "tok_d_tr2": "potem 🪙 1 za 10; na Androidzie bez limitu",
-  "tok_all_prices": "Wszystkie ceny"
+  "tok_all_prices": "Wszystkie ceny",
+  "hero_trust": "Za darmo · Bez reklam w czatach · Android i Linux",
+  "hero_how": "Jak szyfrujemy",
+  "diff_title": "Czym EION <span>się wyróżnia</span>",
+  "w1_title": "Mówimy też o granicach",
+  "w1_desc": "Otwarcie piszemy, co widzi serwer i jakiej ochrony jeszcze brakuje.",
+  "w2_title": "Grupy też są szyfrowane",
+  "w2_desc": "Nowa osoba nie przeczyta starych wiadomości, a usunięta - nowych.",
+  "w3_title": "Połączenia bez limitów",
+  "w3_desc": "Audio i wideo tak długo, jak chcesz, bez opłat.",
+  "w4_title": "Autorzy zarabiają",
+  "w4_desc": "70% w monetach z każdego sprzedanego zestawu naklejek."
 }

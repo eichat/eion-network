@@ -4,8 +4,8 @@
   "nav_token": "Pièces",
   "nav_roadmap": "Feuille de route",
   "nav_faq": "FAQ",
-  "hero_sub": "Une messagerie qui vous appartient",
-  "hero_desc": "Discussions, groupes et appels chiffrés de bout en bout. Et aussi des chaînes, un assistant IA et des jeux.",
+  "hero_sub": "Vous seul voyez vos conversations",
+  "hero_desc": "Discussions, groupes et appels chiffrés de bout en bout. La clé reste sur votre appareil, pas sur notre serveur.",
   "hero_btn1": "↓ Télécharger",
   "hero_btn2": "Pièces →",
   "feat_label": "Application",
@@ -181,5 +181,16 @@
   "tok_d_mb2": "puis 🪙 1 par 10 Mo",
   "tok_d_tr": "traductions sous Linux",
   "tok_d_tr2": "puis 🪙 1 pour 10 ; sans limite sur Android",
-  "tok_all_prices": "Tous les tarifs"
+  "tok_all_prices": "Tous les tarifs",
+  "hero_trust": "Gratuit · Sans pub dans les discussions · Android et Linux",
+  "hero_how": "Notre chiffrement",
+  "diff_title": "Ce qui rend EION <span>différent</span>",
+  "w1_title": "Francs sur les limites",
+  "w1_desc": "Nous disons clairement ce que voit le serveur et ce qui manque encore à la protection.",
+  "w2_title": "Les groupes aussi sont chiffrés",
+  "w2_desc": "Un nouveau membre ne lit pas les anciens messages, un membre exclu ne lit pas les nouveaux.",
+  "w3_title": "Appels sans limite",
+  "w3_desc": "Audio et vidéo aussi longtemps que vous voulez, sans frais.",
+  "w4_title": "Les créateurs gagnent",
+  "w4_desc": "70 % en pièces sur chaque pack de stickers vendu."
 }

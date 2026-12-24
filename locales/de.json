@@ -4,8 +4,8 @@
   "nav_token": "Coins",
   "nav_roadmap": "Roadmap",
   "nav_faq": "FAQ",
-  "hero_sub": "Ein Messenger, der Ihnen gehört",
-  "hero_desc": "Ende-zu-Ende-verschlüsselte Chats, Gruppen und Anrufe. Dazu Kanäle, ein KI-Assistent und Spiele.",
+  "hero_sub": "Ihre Gespräche sehen nur Sie",
+  "hero_desc": "Ende-zu-Ende-verschlüsselte Chats, Gruppen und Anrufe. Der Schlüssel liegt auf Ihrem Gerät, nicht auf unserem Server.",
   "hero_btn1": "↓ Herunterladen",
   "hero_btn2": "Coins →",
   "feat_label": "Anwendung",
@@ -181,5 +181,16 @@
   "tok_d_mb2": "danach 🪙 1 pro 10 MB",
   "tok_d_tr": "Übersetzungen unter Linux",
   "tok_d_tr2": "danach 🪙 1 pro 10; auf Android ohne Limit",
-  "tok_all_prices": "Alle Preise"
+  "tok_all_prices": "Alle Preise",
+  "hero_trust": "Kostenlos · Keine Werbung in Chats · Android und Linux",
+  "hero_how": "So verschlüsseln wir",
+  "diff_title": "Was EION <span>anders macht</span>",
+  "w1_title": "Offen über Grenzen",
+  "w1_desc": "Wir sagen klar, was der Server sieht und welcher Schutz noch fehlt.",
+  "w2_title": "Auch Gruppen sind verschlüsselt",
+  "w2_desc": "Neue Mitglieder lesen keine alten Nachrichten, entfernte keine neuen.",
+  "w3_title": "Anrufe ohne Limit",
+  "w3_desc": "Audio und Video, so lange Sie möchten, ohne Kosten.",
+  "w4_title": "Kreative verdienen mit",
+  "w4_desc": "70 % in Münzen für jedes verkaufte Stickerpaket."
 }

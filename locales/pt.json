@@ -4,8 +4,8 @@
   "nav_token": "Moedas",
   "nav_roadmap": "Roteiro",
   "nav_faq": "FAQ",
-  "hero_sub": "Um mensageiro que pertence a você",
-  "hero_desc": "Conversas, grupos e chamadas com criptografia de ponta a ponta. E também canais, um assistente de IA e jogos.",
+  "hero_sub": "Só você vê suas conversas",
+  "hero_desc": "Conversas, grupos e chamadas com criptografia de ponta a ponta. A chave fica no seu aparelho, não no nosso servidor.",
   "hero_btn1": "↓ Baixar",
   "hero_btn2": "Moedas →",
   "feat_label": "Aplicação",
@@ -181,5 +181,16 @@
   "tok_d_mb2": "depois 🪙 1 por 10 MB",
   "tok_d_tr": "traduções no Linux",
   "tok_d_tr2": "depois 🪙 1 por 10; no Android sem limite",
-  "tok_all_prices": "Todos os preços"
+  "tok_all_prices": "Todos os preços",
+  "hero_trust": "Grátis · Sem anúncios nas conversas · Android e Linux",
+  "hero_how": "Como criptografamos",
+  "diff_title": "O que torna o EION <span>diferente</span>",
+  "w1_title": "Abertos sobre os limites",
+  "w1_desc": "Dizemos com clareza o que o servidor vê e que proteção ainda falta.",
+  "w2_title": "Grupos também são criptografados",
+  "w2_desc": "Quem entra não lê as mensagens antigas, quem é removido não lê as novas.",
+  "w3_title": "Chamadas sem limites",
+  "w3_desc": "Áudio e vídeo pelo tempo que quiser, sem custo.",
+  "w4_title": "Autores ganham",
+  "w4_desc": "70% em moedas por cada pacote de figurinhas vendido."
 }

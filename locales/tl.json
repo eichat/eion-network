@@ -4,8 +4,8 @@
   "nav_token": "Coins",
   "nav_roadmap": "Mga plano",
   "nav_faq": "FAQ",
-  "hero_sub": "Isang messenger na sa iyo",
-  "hero_desc": "Mga chat, grupo at tawag na end-to-end encrypted. May mga channel, AI assistant at laro pa.",
+  "hero_sub": "Ikaw lang ang nakakakita ng mga usapan mo",
+  "hero_desc": "Mga chat, grupo at tawag na end-to-end encrypted. Nasa device mo ang susi, wala sa server namin.",
   "hero_btn1": "↓ I-download",
   "hero_btn2": "Coins →",
   "feat_label": "Aplikasyon",
@@ -181,5 +181,16 @@
   "tok_d_mb2": "pagkatapos 🪙 1 bawat 10 MB",
   "tok_d_tr": "salin sa Linux",
   "tok_d_tr2": "pagkatapos 🪙 1 bawat 10; walang limitasyon sa Android",
-  "tok_all_prices": "Lahat ng presyo"
+  "tok_all_prices": "Lahat ng presyo",
+  "hero_trust": "Libre · Walang ads sa mga chat · Android at Linux",
+  "hero_how": "Paano kami nag-e-encrypt",
+  "diff_title": "Ano ang <span>kaibahan</span> ng EION",
+  "w1_title": "Tapat kami sa mga limitasyon",
+  "w1_desc": "Malinaw naming sinasabi kung ano ang nakikita ng server at anong proteksyon ang wala pa.",
+  "w2_title": "Encrypted din ang mga grupo",
+  "w2_desc": "Hindi mababasa ng bagong miyembro ang mga lumang mensahe, at ng inalis ang mga bago.",
+  "w3_title": "Tawag na walang limitasyon",
+  "w3_desc": "Audio at video hangga’t gusto mo, walang bayad.",
+  "w4_title": "Kumikita ang mga gumagawa",
+  "w4_desc": "70% sa coins mula sa bawat sticker pack na nabenta."
 }

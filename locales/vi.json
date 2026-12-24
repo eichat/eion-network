@@ -4,8 +4,8 @@
   "nav_token": "Xu",
   "nav_roadmap": "Lộ trình",
   "nav_faq": "Câu hỏi thường gặp",
-  "hero_sub": "Một ứng dụng nhắn tin thuộc về bạn",
-  "hero_desc": "Trò chuyện, nhóm và cuộc gọi mã hóa đầu cuối. Cùng với kênh, trợ lý AI và trò chơi.",
+  "hero_sub": "Chỉ bạn thấy cuộc trò chuyện của mình",
+  "hero_desc": "Trò chuyện, nhóm và cuộc gọi mã hóa đầu cuối. Khóa nằm trên thiết bị của bạn, không phải trên máy chủ của chúng tôi.",
   "hero_btn1": "↓ Tải xuống",
   "hero_btn2": "Xu →",
   "feat_label": "Ứng dụng",
@@ -181,5 +181,16 @@
   "tok_d_mb2": "sau đó 🪙 1 mỗi 10 MB",
   "tok_d_tr": "bản dịch trên Linux",
   "tok_d_tr2": "sau đó 🪙 1 cho 10 bản; trên Android không giới hạn",
-  "tok_all_prices": "Xem mọi mức giá"
+  "tok_all_prices": "Xem mọi mức giá",
+  "hero_trust": "Miễn phí · Không quảng cáo trong trò chuyện · Android và Linux",
+  "hero_how": "Cách chúng tôi mã hóa",
+  "diff_title": "Điều làm EION <span>khác biệt</span>",
+  "w1_title": "Nói rõ cả giới hạn",
+  "w1_desc": "Chúng tôi viết rõ máy chủ thấy gì và lớp bảo vệ nào còn thiếu.",
+  "w2_title": "Nhóm cũng được mã hóa",
+  "w2_desc": "Thành viên mới không đọc được tin cũ, người bị xóa không đọc được tin mới.",
+  "w3_title": "Gọi không giới hạn",
+  "w3_desc": "Âm thanh và video bao lâu tùy thích, không mất phí.",
+  "w4_title": "Tác giả có thu nhập",
+  "w4_desc": "70% bằng xu từ mỗi bộ nhãn dán bán được."
 }

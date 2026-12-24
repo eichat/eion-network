@@ -4,8 +4,8 @@
   "nav_token": "Munten",
   "nav_roadmap": "Routekaart",
   "nav_faq": "FAQ",
-  "hero_sub": "Een messenger die van jou is",
-  "hero_desc": "End-to-end versleutelde chats, groepen en gesprekken. Plus kanalen, een AI-assistent en spellen.",
+  "hero_sub": "Alleen jij ziet je gesprekken",
+  "hero_desc": "End-to-end versleutelde chats, groepen en gesprekken. De sleutel staat op jouw apparaat, niet op onze server.",
   "hero_btn1": "↓ Downloaden",
   "hero_btn2": "Munten →",
   "feat_label": "Applicatie",
@@ -181,5 +181,16 @@
   "tok_d_mb2": "daarna 🪙 1 per 10 MB",
   "tok_d_tr": "vertalingen op Linux",
   "tok_d_tr2": "daarna 🪙 1 per 10; op Android zonder limiet",
-  "tok_all_prices": "Alle prijzen"
+  "tok_all_prices": "Alle prijzen",
+  "hero_trust": "Gratis · Geen reclame in chats · Android en Linux",
+  "hero_how": "Zo versleutelen we",
+  "diff_title": "Wat EION <span>anders maakt</span>",
+  "w1_title": "Open over de grenzen",
+  "w1_desc": "We zeggen eerlijk wat de server ziet en welke bescherming nog ontbreekt.",
+  "w2_title": "Groepen zijn ook versleuteld",
+  "w2_desc": "Nieuwe leden lezen geen oude berichten, verwijderde leden geen nieuwe.",
+  "w3_title": "Bellen zonder limiet",
+  "w3_desc": "Audio en video zo lang je wilt, zonder kosten.",
+  "w4_title": "Makers verdienen",
+  "w4_desc": "70% in munten voor elk verkocht stickerpakket."
 }
