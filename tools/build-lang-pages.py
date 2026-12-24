@@ -76,6 +76,8 @@ def main():
         s = sub1(s, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{title}">')
         s = sub1(s, r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{desc}">')
         s = sub1(s, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url(l)}">')
+        s = sub1(s, r'<script>/\*root-lang\*/.*?</script>\n', '')
+        s = sub1(s, r'/img/og/en\.jpg', f'/img/og/{l}.jpg')
         s = sub1(s, r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url(l)}">')
         s = sub1(s, r'<script>\n', f'<script>window.EION_PAGE_LANG = {json.dumps(l)};</script>\n<script>\n')
         if l in ('uk', 'ru'):  # знімки застосунку є трьома мовами
