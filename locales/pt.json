@@ -1,7 +1,7 @@
 {
   "nav_features": "Funcionalidades",
   "nav_download": "Baixar",
-  "nav_token": "Moedas",
+  "nav_token": "Preços",
   "nav_roadmap": "Roteiro",
   "nav_faq": "FAQ",
   "hero_sub": "Só você vê suas conversas",
@@ -118,12 +118,6 @@
   "tok_plan": "Como comprar",
   "tok_plan_text": "As moedas compram-se na app EION para Android através do Google Play e aparecem logo em todos os seus dispositivos. Os preços estão na página «Preços» (eion.network/pricing).",
   "tok_disclaimer": "Hoje as moedas são uma unidade de conta interna do serviço. Não são dinheiro, valores mobiliários nem criptomoeda. Por agora, não se trocam por dinheiro; o levantamento das moedas ganhas está previsto. Esta página não é uma oferta de investimento.",
-  "tok_live_title": "As moedas agora",
-  "tok_live_minted": "Emitidas dos fundos",
-  "tok_live_burned": "Queimadas para sempre",
-  "tok_live_treasury": "Na tesouraria",
-  "tok_live_note": "Números ao vivo do servidor da aplicação.",
-  "tok_live_soon": "Nada foi emitido: as moedas surgem apenas de pagamentos reais dentro da app, não da atividade.",
   "footer_privacy": "Política de Privacidade",
   "footer_terms": "Termos de Uso",
   "footer_delete": "Excluir conta",
@@ -192,5 +186,15 @@
   "w3_title": "Chamadas sem limites",
   "w3_desc": "Áudio e vídeo pelo tempo que quiser, sem custo.",
   "w4_title": "Autores ganham",
-  "w4_desc": "70% em moedas por cada pacote de figurinhas vendido."
+  "w4_desc": "70% em moedas por cada pacote de figurinhas vendido.",
+  "paid_label": "O que é pago",
+  "paid_title": "O mensageiro <span>é grátis</span>",
+  "paid_lead": "Conversas, grupos e chamadas não custam nada. Só o Premium e pequenos extras são pagos.",
+  "paid_or": "ou",
+  "paid_save": "30% mais barato que o mensal",
+  "paid_note": "O Google Play mostra o preço na sua moeda.",
+  "coins_title": "Moedas para coisas pequenas",
+  "coins_lead": "Figurinhas, canais pagos e tudo além do limite grátis. 100 🪙 ≈ $1.",
+  "paid_month": "/ mês",
+  "paid_year": "/ ano"
 }

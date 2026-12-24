@@ -1,7 +1,7 @@
 {
   "nav_features": "Features",
   "nav_download": "Download",
-  "nav_token": "Coins",
+  "nav_token": "Pricing",
   "nav_roadmap": "Roadmap",
   "nav_faq": "FAQ",
   "hero_sub": "Only you see your conversations",
@@ -132,12 +132,6 @@
   "tok_plan": "How to buy",
   "tok_plan_text": "Coins are bought in the EION app on Android through Google Play and appear on all your devices right away. Prices are on the Pricing page (eion.network/pricing).",
   "tok_disclaimer": "Today coins are an internal accounting unit of the service. They are not money, securities or cryptocurrency. Right now they cannot be exchanged for money; cashing out earned coins is planned. This page is not an offer to invest.",
-  "tok_live_title": "Coins right now",
-  "tok_live_minted": "Issued from funds",
-  "tok_live_burned": "Burned for good",
-  "tok_live_treasury": "In the treasury",
-  "tok_live_note": "Live numbers from the app server.",
-  "tok_live_soon": "Nothing has been issued: coins appear only from real payments inside the app, not from activity.",
   "footer_privacy": "Privacy Policy",
   "footer_terms": "Terms of Service",
   "footer_delete": "Delete account",
@@ -192,5 +186,15 @@
   "w3_title": "Calls without limits",
   "w3_desc": "Audio and video for as long as you like, at no charge.",
   "w4_title": "Creators earn",
-  "w4_desc": "70% in coins from every sticker pack sold."
+  "w4_desc": "70% in coins from every sticker pack sold.",
+  "paid_label": "What’s paid",
+  "paid_title": "The messenger <span>is free</span>",
+  "paid_lead": "Chats, groups and calls cost nothing. Only Premium and small extras are paid.",
+  "paid_or": "or",
+  "paid_save": "30% cheaper than paying monthly",
+  "paid_note": "Google Play shows the price in your currency.",
+  "coins_title": "Coins for small things",
+  "coins_lead": "Stickers, paid channels and anything beyond the free allowance. 100 🪙 ≈ $1.",
+  "paid_month": "/ month",
+  "paid_year": "/ year"
 }

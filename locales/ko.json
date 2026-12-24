@@ -1,7 +1,7 @@
 {
   "nav_features": "기능",
   "nav_download": "다운로드",
-  "nav_token": "코인",
+  "nav_token": "요금",
   "nav_roadmap": "로드맵",
   "nav_faq": "자주 묻는 질문",
   "hero_sub": "내 대화는 나만 봅니다",
@@ -118,12 +118,6 @@
   "tok_plan": "구매 방법",
   "tok_plan_text": "코인은 Android용 EION 앱에서 Google Play로 구매하며, 모든 기기에 바로 표시됩니다. 가격은 «가격» 페이지(eion.network/pricing)에 있습니다.",
   "tok_disclaimer": "현재 코인은 서비스 내부의 계산 단위입니다. 화폐도, 증권도, 암호화폐도 아닙니다. 현재는 현금으로 바꿀 수 없으며, 벌어들인 코인의 출금은 계획 중입니다. 이 페이지는 투자 권유가 아닙니다.",
-  "tok_live_title": "지금의 코인",
-  "tok_live_minted": "펀드에서 발행",
-  "tok_live_burned": "영구 소각",
-  "tok_live_treasury": "트레저리",
-  "tok_live_note": "앱 서버에서 실시간으로 가져온 수치입니다.",
-  "tok_live_soon": "발행된 것은 없습니다. 코인은 앱 안의 실제 결제에서만 생기며 활동으로는 생기지 않습니다.",
   "footer_privacy": "개인정보 처리방침",
   "footer_terms": "이용약관",
   "footer_delete": "계정 삭제",
@@ -192,5 +186,15 @@
   "w3_title": "제한 없는 통화",
   "w3_desc": "음성과 영상을 원하는 만큼, 무료로.",
   "w4_title": "창작자는 수익을 얻습니다",
-  "w4_desc": "스티커 팩이 팔릴 때마다 70%를 코인으로 받습니다."
+  "w4_desc": "스티커 팩이 팔릴 때마다 70%를 코인으로 받습니다.",
+  "paid_label": "유료 항목",
+  "paid_title": "메신저는 <span>무료입니다</span>",
+  "paid_lead": "채팅, 그룹, 통화는 비용이 없습니다. 프리미엄과 작은 추가 기능만 유료입니다.",
+  "paid_or": "또는",
+  "paid_save": "월 결제보다 30% 저렴",
+  "paid_note": "Google Play에서 사용자의 통화로 가격을 보여 줍니다.",
+  "coins_title": "작은 것에는 코인",
+  "coins_lead": "스티커, 유료 채널, 무료 한도를 넘는 사용에 씁니다. 100 🪙 ≈ $1.",
+  "paid_month": "/ 월",
+  "paid_year": "/ 년"
 }

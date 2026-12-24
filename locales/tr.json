@@ -1,7 +1,7 @@
 {
   "nav_features": "Özellikler",
   "nav_download": "İndir",
-  "nav_token": "Jeton",
+  "nav_token": "Fiyatlar",
   "nav_roadmap": "Yol Haritası",
   "nav_faq": "SSS",
   "hero_sub": "Konuşmalarınızı yalnızca siz görürsünüz",
@@ -118,12 +118,6 @@
   "tok_plan": "Nasıl satın alınır",
   "tok_plan_text": "Coinler, Android’deki EION uygulamasında Google Play üzerinden satın alınır ve hemen tüm cihazlarınızda görünür. Fiyatlar «Fiyatlar» sayfasında (eion.network/pricing).",
   "tok_disclaimer": "Bugün jetonlar hizmetin dâhilî hesap birimidir. Para, menkul kıymet veya kripto para değildir. Şu an paraya çevrilemez; kazanılan jetonların çekilmesi planlanıyor. Bu sayfa bir yatırım teklifi değildir.",
-  "tok_live_title": "Coinler şu anda",
-  "tok_live_minted": "Fonlardan verildi",
-  "tok_live_burned": "Kalıcı olarak yakıldı",
-  "tok_live_treasury": "Hazinede",
-  "tok_live_note": "Uygulama sunucusundan canlı sayılar.",
-  "tok_live_soon": "Hiçbir şey ihraç edilmedi: paralar yalnızca uygulama içindeki gerçek ödemelerden doğar, etkinlikten değil.",
   "footer_privacy": "Gizlilik Politikası",
   "footer_terms": "Kullanım Şartları",
   "footer_delete": "Hesabı sil",
@@ -192,5 +186,15 @@
   "w3_title": "Sınırsız arama",
   "w3_desc": "İstediğiniz kadar sesli ve görüntülü arama, ücretsiz.",
   "w4_title": "Üreticiler kazanır",
-  "w4_desc": "Satılan her çıkartma paketinden jeton olarak %70."
+  "w4_desc": "Satılan her çıkartma paketinden jeton olarak %70.",
+  "paid_label": "Ücretli olanlar",
+  "paid_title": "Mesajlaşma <span>ücretsiz</span>",
+  "paid_lead": "Sohbetler, gruplar ve aramalar ücretsizdir. Yalnızca Premium ve küçük ekler ücretlidir.",
+  "paid_or": "veya",
+  "paid_save": "Aylık ödemeye göre %30 daha ucuz",
+  "paid_note": "Google Play fiyatı kendi para biriminizde gösterir.",
+  "coins_title": "Küçük şeyler için jeton",
+  "coins_lead": "Çıkartmalar, ücretli kanallar ve ücretsiz sınırın üstündeki her şey. 100 🪙 ≈ $1.",
+  "paid_month": "/ ay",
+  "paid_year": "/ yıl"
 }

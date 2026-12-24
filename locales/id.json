@@ -1,7 +1,7 @@
 {
   "nav_features": "Fitur",
   "nav_download": "Unduh",
-  "nav_token": "Koin",
+  "nav_token": "Harga",
   "nav_roadmap": "Peta Jalan",
   "nav_faq": "FAQ",
   "hero_sub": "Hanya Anda yang melihat percakapan Anda",
@@ -118,12 +118,6 @@
   "tok_plan": "Cara membeli",
   "tok_plan_text": "Koin dibeli di aplikasi EION untuk Android lewat Google Play dan langsung muncul di semua perangkat Anda. Harga ada di halaman «Harga» (eion.network/pricing).",
   "tok_disclaimer": "Saat ini koin adalah satuan pembukuan internal layanan. Koin ini bukan uang, bukan efek, bukan mata uang kripto. Saat ini koin belum dapat ditukar dengan uang; pencairan koin yang diperoleh sedang direncanakan. Halaman ini bukan penawaran investasi.",
-  "tok_live_title": "Koin saat ini",
-  "tok_live_minted": "Dikeluarkan dari dana",
-  "tok_live_burned": "Dibakar selamanya",
-  "tok_live_treasury": "Di perbendaharaan",
-  "tok_live_note": "Angka langsung dari server aplikasi.",
-  "tok_live_soon": "Belum ada yang diterbitkan: koin muncul hanya dari pembayaran nyata di dalam aplikasi, bukan dari aktivitas.",
   "footer_privacy": "Kebijakan Privasi",
   "footer_terms": "Ketentuan Penggunaan",
   "footer_delete": "Hapus akun",
@@ -192,5 +186,15 @@
   "w3_title": "Panggilan tanpa batas",
   "w3_desc": "Audio dan video sepuasnya, tanpa biaya.",
   "w4_title": "Kreator mendapat hasil",
-  "w4_desc": "70% dalam koin dari setiap paket stiker yang terjual."
+  "w4_desc": "70% dalam koin dari setiap paket stiker yang terjual.",
+  "paid_label": "Yang berbayar",
+  "paid_title": "Aplikasi pesan ini <span>gratis</span>",
+  "paid_lead": "Obrolan, grup, dan panggilan tidak dikenai biaya. Hanya Premium dan tambahan kecil yang berbayar.",
+  "paid_or": "atau",
+  "paid_save": "30% lebih hemat daripada bulanan",
+  "paid_note": "Google Play menampilkan harga dalam mata uang Anda.",
+  "coins_title": "Koin untuk hal kecil",
+  "coins_lead": "Stiker, kanal berbayar, dan semua yang melebihi jatah gratis. 100 🪙 ≈ $1.",
+  "paid_month": "/ bulan",
+  "paid_year": "/ tahun"
 }

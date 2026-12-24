@@ -1,7 +1,7 @@
 {
   "nav_features": "Tính năng",
   "nav_download": "Tải xuống",
-  "nav_token": "Xu",
+  "nav_token": "Giá",
   "nav_roadmap": "Lộ trình",
   "nav_faq": "Câu hỏi thường gặp",
   "hero_sub": "Chỉ bạn thấy cuộc trò chuyện của mình",
@@ -118,12 +118,6 @@
   "tok_plan": "Cách mua",
   "tok_plan_text": "Xu được mua trong ứng dụng EION trên Android qua Google Play và xuất hiện ngay trên mọi thiết bị của bạn. Giá có ở trang «Giá» (eion.network/pricing).",
   "tok_disclaimer": "Hiện nay xu là đơn vị hạch toán nội bộ của dịch vụ. Chúng không phải tiền, chứng khoán hay tiền mã hóa. Hiện chưa đổi được ra tiền; việc rút xu kiếm được đang được lên kế hoạch. Trang này không phải lời mời đầu tư.",
-  "tok_live_title": "Xu ngay lúc này",
-  "tok_live_minted": "Đã phát từ quỹ",
-  "tok_live_burned": "Đã đốt vĩnh viễn",
-  "tok_live_treasury": "Trong ngân quỹ",
-  "tok_live_note": "Số liệu trực tiếp từ máy chủ ứng dụng.",
-  "tok_live_soon": "Chưa phát hành gì: xu chỉ sinh ra từ các khoản thanh toán thật trong ứng dụng, không phải từ hoạt động.",
   "footer_privacy": "Chính sách quyền riêng tư",
   "footer_terms": "Điều khoản sử dụng",
   "footer_delete": "Xóa tài khoản",
@@ -192,5 +186,15 @@
   "w3_title": "Gọi không giới hạn",
   "w3_desc": "Âm thanh và video bao lâu tùy thích, không mất phí.",
   "w4_title": "Tác giả có thu nhập",
-  "w4_desc": "70% bằng xu từ mỗi bộ nhãn dán bán được."
+  "w4_desc": "70% bằng xu từ mỗi bộ nhãn dán bán được.",
+  "paid_label": "Những gì phải trả phí",
+  "paid_title": "Ứng dụng nhắn tin <span>miễn phí</span>",
+  "paid_lead": "Trò chuyện, nhóm và cuộc gọi không mất tiền. Chỉ Premium và vài tiện ích nhỏ là có phí.",
+  "paid_or": "hoặc",
+  "paid_save": "Rẻ hơn 30% so với trả theo tháng",
+  "paid_note": "Google Play hiển thị giá theo tiền tệ của bạn.",
+  "coins_title": "Xu cho những thứ nhỏ",
+  "coins_lead": "Nhãn dán, kênh trả phí và mọi thứ vượt mức miễn phí. 100 🪙 ≈ $1.",
+  "paid_month": "/ tháng",
+  "paid_year": "/ năm"
 }

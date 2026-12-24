@@ -1,7 +1,7 @@
 {
   "nav_features": "Características",
   "nav_download": "Descargar",
-  "nav_token": "Monedas",
+  "nav_token": "Precios",
   "nav_roadmap": "Hoja de ruta",
   "nav_faq": "FAQ",
   "hero_sub": "Solo tú ves tus conversaciones",
@@ -118,12 +118,6 @@
   "tok_plan": "Cómo comprar",
   "tok_plan_text": "Las monedas se compran en la app EION para Android a través de Google Play y aparecen al instante en todos tus dispositivos. Los precios están en la página «Precios» (eion.network/pricing).",
   "tok_disclaimer": "Hoy las monedas son una unidad de cuenta interna del servicio. No son dinero, ni valores, ni criptomoneda. Por ahora no se pueden cambiar por dinero; el retiro de las monedas ganadas está previsto. Esta página no es una oferta de inversión.",
-  "tok_live_title": "Las monedas ahora",
-  "tok_live_minted": "Emitidas de los fondos",
-  "tok_live_burned": "Quemadas para siempre",
-  "tok_live_treasury": "En la tesorería",
-  "tok_live_note": "Cifras en vivo desde el servidor de la app.",
-  "tok_live_soon": "No se ha emitido nada: las monedas surgen solo de pagos reales dentro de la app, no de la actividad.",
   "footer_privacy": "Política de privacidad",
   "footer_terms": "Términos de uso",
   "footer_delete": "Eliminar cuenta",
@@ -192,5 +186,15 @@
   "w3_title": "Llamadas sin límites",
   "w3_desc": "Audio y vídeo todo el tiempo que quieras, sin coste.",
   "w4_title": "Los autores ganan",
-  "w4_desc": "70 % en monedas por cada paquete de stickers vendido."
+  "w4_desc": "70 % en monedas por cada paquete de pegatinas vendido.",
+  "paid_label": "Qué es de pago",
+  "paid_title": "El mensajero <span>es gratis</span>",
+  "paid_lead": "Los chats, grupos y llamadas no cuestan nada. Solo son de pago Premium y pequeños extras.",
+  "paid_or": "o",
+  "paid_save": "Un 30 % más barato que mes a mes",
+  "paid_note": "Google Play muestra el precio en tu moneda.",
+  "coins_title": "Monedas para lo pequeño",
+  "coins_lead": "Pegatinas, canales de pago y todo lo que supere el límite gratuito. 100 🪙 ≈ $1.",
+  "paid_month": "/ mes",
+  "paid_year": "/ año"
 }

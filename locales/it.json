@@ -1,7 +1,7 @@
 {
   "nav_features": "Funzionalità",
   "nav_download": "Scarica",
-  "nav_token": "Monete",
+  "nav_token": "Prezzi",
   "nav_roadmap": "Roadmap",
   "nav_faq": "FAQ",
   "hero_sub": "Le tue conversazioni le vedi solo tu",
@@ -118,12 +118,6 @@
   "tok_plan": "Come acquistare",
   "tok_plan_text": "Le monete si acquistano nell’app EION su Android tramite Google Play e compaiono subito su tutti i tuoi dispositivi. I prezzi sono nella pagina «Prezzi» (eion.network/pricing).",
   "tok_disclaimer": "Oggi le monete sono un’unità di conto interna al servizio. Non sono denaro, titoli o criptovaluta. Al momento non si possono cambiare in denaro; il prelievo delle monete guadagnate è previsto. Questa pagina non è un’offerta di investimento.",
-  "tok_live_title": "Le monete adesso",
-  "tok_live_minted": "Emesse dai fondi",
-  "tok_live_burned": "Bruciate per sempre",
-  "tok_live_treasury": "Nella tesoreria",
-  "tok_live_note": "Numeri in tempo reale dal server dell'app.",
-  "tok_live_soon": "Non è stato emesso nulla: le monete nascono solo da pagamenti reali nell’app, non dall’attività.",
   "footer_privacy": "Informativa sulla privacy",
   "footer_terms": "Termini di servizio",
   "footer_delete": "Elimina account",
@@ -192,5 +186,15 @@
   "w3_title": "Chiamate senza limiti",
   "w3_desc": "Audio e video quanto vuoi, senza costi.",
   "w4_title": "Gli autori guadagnano",
-  "w4_desc": "Il 70% in monete per ogni pacchetto di sticker venduto."
+  "w4_desc": "Il 70% in monete per ogni pacchetto di adesivi venduto.",
+  "paid_label": "Cosa si paga",
+  "paid_title": "Il messenger <span>è gratuito</span>",
+  "paid_lead": "Chat, gruppi e chiamate non costano nulla. Si pagano solo Premium e piccoli extra.",
+  "paid_or": "o",
+  "paid_save": "30% in meno rispetto al mensile",
+  "paid_note": "Google Play mostra il prezzo nella tua valuta.",
+  "coins_title": "Monete per le piccole cose",
+  "coins_lead": "Adesivi, canali a pagamento e tutto ciò che supera la quota gratuita. 100 🪙 ≈ $1.",
+  "paid_month": "/ mese",
+  "paid_year": "/ anno"
 }

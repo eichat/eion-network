@@ -1,7 +1,7 @@
 {
   "nav_features": "Mga Feature",
   "nav_download": "I-download",
-  "nav_token": "Coins",
+  "nav_token": "Presyo",
   "nav_roadmap": "Mga plano",
   "nav_faq": "FAQ",
   "hero_sub": "Ikaw lang ang nakakakita ng mga usapan mo",
@@ -118,12 +118,6 @@
   "tok_plan": "Paano bumili",
   "tok_plan_text": "Binibili ang coins sa EION app sa Android sa pamamagitan ng Google Play at agad lumalabas sa lahat ng device mo. Nasa pahinang «Presyo» ang mga presyo (eion.network/pricing).",
   "tok_disclaimer": "Sa ngayon, ang coins ay panloob na yunit ng pagtutuos ng serbisyo. Hindi ito pera, sekyuridad o cryptocurrency. Sa ngayon ay hindi ito mapapalitan ng pera; nakaplano ang pag-withdraw ng kinitang coins. Ang pahinang ito ay hindi alok na mamuhunan.",
-  "tok_live_title": "Ang barya ngayon",
-  "tok_live_minted": "Inilabas mula sa pondo",
-  "tok_live_burned": "Sinunog nang tuluyan",
-  "tok_live_treasury": "Nasa ingatang-yaman",
-  "tok_live_note": "Live na numero mula sa server ng app.",
-  "tok_live_soon": "Wala pang na-isyu: lumilitaw lang ang mga barya mula sa totoong bayad sa loob ng app, hindi mula sa aktibidad.",
   "footer_privacy": "Patakaran sa Privacy",
   "footer_terms": "Mga Tuntunin ng Paggamit",
   "footer_delete": "Burahin ang account",
@@ -192,5 +186,15 @@
   "w3_title": "Tawag na walang limitasyon",
   "w3_desc": "Audio at video hangga’t gusto mo, walang bayad.",
   "w4_title": "Kumikita ang mga gumagawa",
-  "w4_desc": "70% sa coins mula sa bawat sticker pack na nabenta."
+  "w4_desc": "70% sa coins mula sa bawat sticker pack na nabenta.",
+  "paid_label": "Ano ang may bayad",
+  "paid_title": "Libre <span>ang messenger</span>",
+  "paid_lead": "Walang bayad ang mga chat, grupo at tawag. Premium at maliliit na dagdag lang ang may bayad.",
+  "paid_or": "o",
+  "paid_save": "30% mas mura kaysa buwanan",
+  "paid_note": "Ipinapakita ng Google Play ang presyo sa pera mo.",
+  "coins_title": "Coins para sa maliliit na bagay",
+  "coins_lead": "Mga sticker, bayad na channel at lahat ng lampas sa libreng limitasyon. 100 🪙 ≈ $1.",
+  "paid_month": "/ buwan",
+  "paid_year": "/ taon"
 }

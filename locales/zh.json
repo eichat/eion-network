@@ -1,7 +1,7 @@
 {
   "nav_features": "功能",
   "nav_download": "下载",
-  "nav_token": "金币",
+  "nav_token": "价格",
   "nav_roadmap": "路线图",
   "nav_faq": "常见问题",
   "hero_sub": "你的对话，只有你能看到",
@@ -118,12 +118,6 @@
   "tok_plan": "如何购买",
   "tok_plan_text": "金币可在 Android 版 EION 应用中通过 Google Play 购买，并立即显示在您的所有设备上。价格见「价格」页面（eion.network/pricing）。",
   "tok_disclaimer": "目前金币是本服务的内部记账单位。它不是货币、证券或加密货币。目前不能兑换成现金；赚取的金币提现正在计划中。本页面不构成投资要约。",
-  "tok_live_title": "此刻的金币",
-  "tok_live_minted": "已从基金发放",
-  "tok_live_burned": "已永久销毁",
-  "tok_live_treasury": "国库中",
-  "tok_live_note": "数据实时来自应用服务器。",
-  "tok_live_soon": "尚未发行：金币只来自应用内的真实支付，而不是活跃度。",
   "footer_privacy": "隐私政策",
   "footer_terms": "使用条款",
   "footer_delete": "删除账号",
@@ -192,5 +186,15 @@
   "w3_title": "通话不限时",
   "w3_desc": "语音和视频想聊多久就聊多久，不收费。",
   "w4_title": "创作者有收入",
-  "w4_desc": "每售出一套贴纸，可获得 70% 的金币。"
+  "w4_desc": "每售出一套贴纸，可获得 70% 的金币。",
+  "paid_label": "哪些收费",
+  "paid_title": "通讯应用 <span>免费</span>",
+  "paid_lead": "聊天、群组和通话都不收费。只有高级版和一些小功能需要付费。",
+  "paid_or": "或",
+  "paid_save": "比按月付费便宜 30%",
+  "paid_note": "Google Play 会以您的货币显示价格。",
+  "coins_title": "金币用于小额消费",
+  "coins_lead": "贴纸、付费频道，以及超出免费额度的部分。100 🪙 ≈ $1。",
+  "paid_month": "/ 月",
+  "paid_year": "/ 年"
 }
