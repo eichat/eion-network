@@ -66,7 +66,7 @@ def main():
         t = dict(loc['en']); t.update(loc[l])
         s = replace_inner(src, 'data-i18n', t)
         faq = ''.join(
-            f'\n    <div class="faq-item" onclick="toggleFAQ({i})">\n      <div class="faq-q">{f["q"]}<span class="arrow">+</span></div>\n      <div class="faq-a">{f["a"]}</div>\n    </div>'
+            f'\n    <details class="faq-item">\n      <summary class="faq-q">{f["q"]}<span class="arrow" aria-hidden="true">+</span></summary>\n      <div class="faq-a">{f["a"]}</div>\n    </details>'
             for i, f in enumerate(t.get('faq', [])))
         s = sub1(s, r'<div class="faq-list" id="faqList"></div>', f'<div class="faq-list" id="faqList">{faq}</div>')
         title = html.escape(t['seo_title']); desc = html.escape(t['seo_desc'])
