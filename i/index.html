@@ -10,16 +10,17 @@
 <meta property="og:description" content="Invitation to a group or channel in EION">
 <meta property="og:image" content="https://eion.network/EION-256.png">
 <meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 :root{--neon:#00d4ff;--bg:#020c14;--text:#e8f4f8;--text2:#7ab8cc;--line:rgba(0,212,255,.16);--card:rgba(10,22,40,.5)}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:'Syne',system-ui,-apple-system,sans-serif;
+body{background:var(--bg);color:var(--text);font-family:'Onest',system-ui,-apple-system,sans-serif;
   line-height:1.7;font-size:16px;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
 .glow{position:fixed;top:-40vh;left:50%;transform:translateX(-50%);width:120vw;height:80vh;pointer-events:none;z-index:0;
   background:radial-gradient(ellipse at center,rgba(0,212,255,.08),transparent 62%)}
 .card{position:relative;z-index:1;max-width:420px;width:100%;text-align:center}
 .logo{width:88px;height:88px;border-radius:20px;margin:0 auto 22px;display:block}
-h1{font-family:'Orbitron',monospace;font-size:clamp(22px,5.5vw,28px);font-weight:700;letter-spacing:.05em;margin-bottom:10px}
+h1{font-size:clamp(22px,5.5vw,28px);font-weight:700;letter-spacing:-.01em;margin-bottom:10px}
 p{color:var(--text2);margin-bottom:28px}
 .btn{display:block;width:100%;padding:15px 20px;border-radius:12px;font:inherit;font-weight:600;
   text-decoration:none;cursor:pointer;border:1px solid var(--neon);transition:.2s;margin-bottom:12px}
@@ -28,7 +29,7 @@ p{color:var(--text2);margin-bottom:28px}
 .btn.ghost{background:var(--card);color:var(--text2);border-color:var(--line)}
 .btn.ghost:hover{color:var(--neon);border-color:var(--neon)}
 .hint{font-size:13.5px;color:var(--text2);opacity:.7;margin:18px 0 0}
-.brand{display:inline-flex;align-items:center;gap:8px;margin-top:34px;font-family:'Orbitron',monospace;
+.brand{display:inline-flex;align-items:center;gap:8px;margin-top:34px;font-family:'Orbitron',sans-serif;
   font-size:13px;letter-spacing:.14em;color:var(--text2);text-decoration:none;opacity:.7}
 .brand:hover{color:var(--neon);opacity:1}
 [hidden]{display:none!important}

@@ -78,6 +78,8 @@ def main():
         s = sub1(s, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url(l)}">')
         s = sub1(s, r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url(l)}">')
         s = sub1(s, r'<script>\n', f'<script>window.EION_PAGE_LANG = {json.dumps(l)};</script>\n<script>\n')
+        if l in ('uk', 'ru'):  # знімки застосунку є трьома мовами
+            s = s.replace('/img/app/en-', f'/img/app/{l}-')
         s = s.replace('<body>', f'<body class="lang-{l}">', 1)
         os.makedirs(os.path.join(ROOT, l), exist_ok=True)
         open(os.path.join(ROOT, l, 'index.html'), 'w', encoding='utf-8').write(
