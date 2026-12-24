@@ -66,8 +66,8 @@ footer a:hover{color:var(--neon)}
   </ul>
   <div class="nav-right">
     <div class="lang">
-      <button id="b-uk" type="button" aria-pressed="true" aria-label="Українська">UA</button>
-      <button id="b-en" type="button" aria-pressed="false" aria-label="English">EN</button>
+      <button id="b-uk" type="button" aria-pressed="true" aria-label="UA - Українська">UA</button>
+      <button id="b-en" type="button" aria-pressed="false" aria-label="EN - English">EN</button>
     </div>
     <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
   </div>
@@ -76,7 +76,7 @@ footer a:hover{color:var(--neon)}
 
 <div class="glow"></div>
 <!-- ======================= УКРАЇНСЬКА ======================= -->
-<section id="uk">
+<section id="uk" role="main">
 <h1>Безпека й шифрування</h1>
 <p class="meta">Оновлено 6 листопада 2026 року.</p>
 <p>Тут описано, як EION захищає ваше листування: що саме шифрується, якими алгоритмами, що бачить наш сервер і де пролягають межі захисту. Ми пишемо й про те, чого ще немає, — щоб ви могли судити самі.</p>
@@ -147,7 +147,7 @@ footer a:hover{color:var(--neon)}
 </section>
 
 <!-- ======================= ENGLISH ======================= -->
-<section id="en" hidden>
+<section id="en" role="main" hidden>
 <h1>Security and encryption</h1>
 <p class="meta">Updated 6 November 2026.</p>
 <p>This page explains how EION protects your conversations: what is encrypted, with which algorithms, what our server can see and where the protection ends. We also list what is not there yet, so you can judge for yourself.</p>
@@ -219,7 +219,7 @@ footer a:hover{color:var(--neon)}
 
 <footer>
   <a href="/" data-home="">eion.network</a>·<a href="/privacy/" data-uk="Політика конфіденційності" data-en="Privacy">Privacy</a>·<a href="/terms/" data-uk="Умови використання" data-en="Terms">Terms</a>·<a href="/pricing/" data-uk="Ціни" data-en="Pricing">Pricing</a>·<a href="/refunds/" data-uk="Повернення коштів" data-en="Refunds">Refunds</a>·<a href="/delete-account/" data-uk="Видалити акаунт" data-en="Delete account">Delete account</a>·<a href="/security/" data-uk="Безпека" data-en="Security">Security</a>·<a href="mailto:support@eion.network">support@eion.network</a>
-  <p style="margin-top:14px;opacity:.6">© 2026 EION</p>
+  <p style="margin-top:14px">© 2026 EION</p>
 </footer>
 </div>
 

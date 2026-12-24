@@ -24,4 +24,4 @@ nav.open .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}nav.open
   .nav-links li:last-child a{border:0}
 }
 /* Підвал: посилання стоять без пробілів, тож без цього рядок не переноситься на телефоні */
-footer a{display:inline-block;margin:3px 9px}
+footer a{display:inline-block;margin:0 9px;padding:9px 0}
