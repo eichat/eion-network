@@ -51,17 +51,29 @@ footer a:hover{color:var(--neon)}
 [hidden]{display:none!important}
 @media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
 </style>
+<link rel="stylesheet" href="/service.css">
 </head>
 <body>
+<nav id="nav"><a class="brand" href="/" data-home="">EION</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/#features" data-home="#features" data-uk="Можливості" data-en="Features">Можливості</a></li>
+    <li><a href="/#dome" data-home="#dome" data-uk="КУПОЛ" data-en="DOME">КУПОЛ</a></li>
+    <li><a href="/#download" data-home="#download" data-uk="Завантажити" data-en="Download">Завантажити</a></li>
+    <li><a href="/pricing/" aria-current="page" data-uk="Ціни" data-en="Pricing">Ціни</a></li>
+    <li><a href="/#roadmap" data-home="#roadmap" data-uk="Плани" data-en="Roadmap">Плани</a></li>
+    <li><a href="/#faq" data-home="#faq" data-uk="Питання" data-en="FAQ">Питання</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang">
+      <button id="b-uk" type="button" aria-pressed="true" aria-label="Українська">UA</button>
+      <button id="b-en" type="button" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+  </div>
+</nav>
 <div class="wrap">
 
 <div class="glow"></div>
-<nav><a class="brand" href="/"><img src="/EION-256.png" alt="">EION</a>
-  <div class="lang">
-  <button id="b-uk" aria-pressed="true" onclick="setLang('uk')">Українська</button>
-  <button id="b-en" aria-pressed="false" onclick="setLang('en')">English</button>
-</div>
-</nav>
 
 <section id="uk">
 <h1>Ціни</h1>
@@ -130,38 +142,11 @@ footer a:hover{color:var(--neon)}
 </section>
 
 <footer>
-  <a href="/">eion.network</a>·<a href="/privacy/" data-uk="Політика конфіденційності" data-en="Privacy">Privacy</a>·<a href="/terms/" data-uk="Умови використання" data-en="Terms">Terms</a>·<a href="/pricing/" data-uk="Ціни" data-en="Pricing">Pricing</a>·<a href="/refunds/" data-uk="Повернення коштів" data-en="Refunds">Refunds</a>·<a href="/delete-account/" data-uk="Видалити акаунт" data-en="Delete account">Delete account</a>·<a href="/security/" data-uk="Безпека" data-en="Security">Security</a>·<a href="mailto:support@eion.network">support@eion.network</a>
+  <a href="/" data-home="">eion.network</a>·<a href="/privacy/" data-uk="Політика конфіденційності" data-en="Privacy">Privacy</a>·<a href="/terms/" data-uk="Умови використання" data-en="Terms">Terms</a>·<a href="/pricing/" data-uk="Ціни" data-en="Pricing">Pricing</a>·<a href="/refunds/" data-uk="Повернення коштів" data-en="Refunds">Refunds</a>·<a href="/delete-account/" data-uk="Видалити акаунт" data-en="Delete account">Delete account</a>·<a href="/security/" data-uk="Безпека" data-en="Security">Security</a>·<a href="mailto:support@eion.network">support@eion.network</a>
   <p style="margin-top:14px;opacity:.6">© 2026 EION</p>
 </footer>
 </div>
 
-<script>
-function setLang(l){
-  document.getElementById('uk').hidden = (l!=='uk');
-  document.getElementById('en').hidden = (l!=='en');
-  document.getElementById('b-uk').setAttribute('aria-pressed', l==='uk');
-  document.getElementById('b-en').setAttribute('aria-pressed', l==='en');
-  document.documentElement.lang = l;
-  // Написи навколо тексту мають бути тією ж мовою, що й сам текст: раніше
-  // підвал лишався англійським навіть під українською політикою.
-  document.querySelectorAll('[data-uk][data-en]').forEach(function(el){
-    el.textContent = el.getAttribute('data-' + l);
-  });
-  try{ localStorage.setItem('eion-legal-lang', l); }catch(e){}
-}
-try{
-  var saved = localStorage.getItem('eion-legal-lang');
-  // Мова головного сайту (eion_lang) має перевагу над мовою браузера: людина
-  // прийшла сюди з уже обраної мови, і кидати її в англійську — несподіванка.
-  // Документи двомовні, тож усе, крім української, лишається англійським.
-  if(!saved){
-    var site = null;
-    try{ site = localStorage.getItem('eion_lang'); }catch(e){}
-    var pick = site || (navigator.language||'').slice(0,2);
-    saved = (pick === 'uk') ? 'uk' : 'en';
-  }
-  setLang(saved);
-}catch(e){}
-</script>
+<script src="/service.js"></script>
 </body>
 </html>
