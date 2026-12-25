@@ -86,11 +86,11 @@
     },
     {
       "q": "Czy EION jest darmowy?",
-      "a": "Tak. Komunikator jest w pełni darmowy. Codziennie masz darmowy limit — 15 zapytań do AI i 200 MB przesyłania; powyżej płacisz monetami. Na Androidzie wiadomości tłumaczy sam telefon — za darmo i bez limitu; na Linuksie — 200 tłumaczeń dziennie. Premium zwiększa limit, dodaje automatyczne tłumaczenie czatów i podnosi limit pliku do 20 MB: 🪙 300 miesięcznie lub 🪙 2520 rocznie. Połączenia bez limitów. Nowe konto bez potwierdzonego numeru przez pierwsze 3 dni ma 5 zapytań do AI dziennie."
+      "a": "<p>Tak. Czaty, grupy i połączenia nic nie kosztują. Płatne są tylko Premium i drobne dodatki.</p><p><a href=\"/pricing/\">Wszystkie ceny</a></p>"
     },
     {
       "q": "Czy moje wiadomości są szyfrowane?",
-      "a": "Tak, z wyjątkiem kanałów — i mówimy dokładnie, co. Połączenia są szyfrowane end-to-end przez WebRTC. W czatach prywatnych i grupach szyfrowane są tekst, odpowiedzi i załączniki — zdjęcia, filmy, wiadomości głosowe i dokumenty wraz z podpisami. Klucz powstaje na Twoim urządzeniu i nigdy go nie opuszcza, więc serwer przechowuje tylko szyfrogram, którego nie możemy odczytać ani odzyskać nawet na Twoją prośbę. Nowy członek grupy widzi tylko wiadomości wysłane po dołączeniu. Kanały celowo nie są szyfrowane: są publiczne i każdy może je subskrybować. Zastrzeżenia: nazwa pliku, rozmiar i długość wiadomości głosowej są widoczne dla serwera; klucze publiczne rozdaje nasz serwer, więc dopóki nie ma kodów weryfikacyjnych, szyfrowanie chroni przed kradzieżą bazy i dostępem z zewnątrz, ale formalnie nie przed nami."
+      "a": "<p>Tak, czaty prywatne, grupy i połączenia są szyfrowane end-to-end.</p><p><b>Zaszyfrowane:</b></p><ul><li>Czaty prywatne i grupy: tekst, zdjęcia, filmy, wiadomości głosowe, dokumenty</li><li>Połączenia</li></ul><p><b>Niezaszyfrowane:</b></p><ul><li>Kanały: są publiczne i każdy może je subskrybować</li><li>Rozmowy z asystentem, gdy odpowiada z naszego serwera</li><li>Grupy, w których jest ponad 255 urządzeń albo ktoś ma przestarzałą wersję EION</li></ul><p><b>Czego jeszcze nie ma:</b></p><ul><li>Kodów weryfikacyjnych: na razie nie możesz samodzielnie sprawdzić, czy klucz rozmówcy nie został podmieniony</li><li>Niezależnego audytu bezpieczeństwa</li></ul><p><a href=\"/security/\">Jak szyfrujemy</a></p>"
     },
     {
       "q": "Czym są monety EION?",
@@ -201,5 +201,25 @@
   "coins_title": "Monety na drobiazgi",
   "coins_lead": "Naklejki, płatne kanały i wszystko ponad darmowy limit. 100 🪙 ≈ $1.",
   "paid_month": "/ miesiąc",
-  "paid_year": "/ rok"
+  "paid_year": "/ rok",
+  "enc_lead": "Tak, czaty prywatne, grupy i połączenia są szyfrowane end-to-end.",
+  "enc_yes": "Zaszyfrowane",
+  "enc_yes1": "Czaty prywatne i grupy: tekst, zdjęcia, filmy, wiadomości głosowe, dokumenty",
+  "enc_yes2": "Połączenia",
+  "enc_no": "Niezaszyfrowane",
+  "enc_no1": "Kanały: są publiczne i każdy może je subskrybować",
+  "enc_no2": "Rozmowy z asystentem, gdy odpowiada z naszego serwera",
+  "enc_no3": "Grupy, w których jest ponad 255 urządzeń albo ktoś ma przestarzałą wersję EION",
+  "enc_srv": "Co widzi serwer",
+  "enc_srv1": "Kto do kogo pisze i kiedy, kto jest w której grupie",
+  "enc_srv2": "Nazwę i rozmiar pliku, długość wiadomości głosowej",
+  "enc_todo": "Czego jeszcze nie ma",
+  "enc_todo1": "Kodów weryfikacyjnych: na razie nie możesz samodzielnie sprawdzić, czy klucz rozmówcy nie został podmieniony",
+  "enc_todo2": "Niezależnego audytu bezpieczeństwa",
+  "enc_you": "Twoje urządzenie",
+  "enc_peer": "Urządzenie rozmówcy",
+  "enc_server": "Serwer EION",
+  "enc_key": "Klucz jest tutaj",
+  "enc_msg": "Spotkamy się o siódmej?",
+  "enc_cipher": "Brak klucza"
 }

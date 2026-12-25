@@ -372,6 +372,10 @@ section{scroll-margin-top:60px}
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
 .faq-a { font-size:0.875rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
+.faq-a p+p,.faq-a ul+p { margin-top:12px; }
+.faq-a b { color:var(--text);font-weight:600; }
+.faq-a ul { margin:4px 0 0;padding-inline-start:20px; }
+.faq-a a { color:var(--neon); }
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.faq-item[open] .faq-a{animation:none}}
 

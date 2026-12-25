@@ -86,11 +86,11 @@
     },
     {
       "q": "Apakah EION gratis?",
-      "a": "Ya. Messenger ini sepenuhnya gratis. Setiap hari ada kuota gratis — 15 permintaan AI dan unggahan 200 MB; di atas itu Anda membayar dengan koin. Di Android, pesan diterjemahkan oleh ponsel itu sendiri — gratis dan tanpa batas; di Linux 200 terjemahan per hari. Premium memperluas kuota, menambah terjemahan otomatis chat, dan menaikkan batas berkas menjadi 20 MB: 🪙 300 per bulan atau 🪙 2520 per tahun. Panggilan tanpa batas. Akun baru tanpa nomor terkonfirmasi mendapat 5 permintaan AI per hari selama 3 hari pertama."
+      "a": "<p>Ya. Obrolan, grup, dan panggilan tidak dikenai biaya. Hanya Premium dan tambahan kecil yang berbayar.</p><p><a href=\"/pricing/\">Semua harga</a></p>"
     },
     {
       "q": "Apakah pesan saya terenkripsi?",
-      "a": "Ya, kecuali kanal — dan kami sebutkan persis apa saja. Panggilan dienkripsi end-to-end melalui WebRTC. Di obrolan pribadi dan grup, teks, balasan, dan lampiran dienkripsi — foto, video, pesan suara, dan dokumen beserta keterangannya. Kunci dibuat di perangkat Anda dan tidak pernah meninggalkannya, sehingga server hanya menyimpan teks terenkripsi yang tidak bisa kami baca atau pulihkan, bahkan atas permintaan Anda. Anggota baru grup hanya melihat pesan yang dikirim setelah ia bergabung. Kanal sengaja tidak dienkripsi: kanal bersifat publik dan siapa pun bisa berlangganan. Catatan: nama file, ukuran, dan durasi pesan suara terlihat oleh server; dan server kami yang membagikan kunci publik, jadi selama belum ada kode verifikasi, enkripsi melindungi dari pencurian basis data dan akses luar, tetapi secara formal tidak dari kami."
+      "a": "<p>Ya, chat pribadi, grup, dan panggilan dienkripsi ujung ke ujung.</p><p><b>Terenkripsi:</b></p><ul><li>Chat pribadi dan grup: teks, foto, video, pesan suara, dokumen</li><li>Panggilan</li></ul><p><b>Tidak terenkripsi:</b></p><ul><li>Kanal: bersifat publik dan siapa pun bisa berlangganan</li><li>Percakapan dengan asisten saat ia menjawab dari server kami</li><li>Grup dengan lebih dari 255 perangkat atau yang anggotanya memakai versi EION lama</li></ul><p><b>Yang belum ada:</b></p><ul><li>Kode verifikasi: untuk saat ini Anda belum bisa memeriksa sendiri apakah kunci kontak Anda telah ditukar</li><li>Audit keamanan independen</li></ul><p><a href=\"/security/\">Cara kami mengenkripsi</a></p>"
     },
     {
       "q": "Apa itu koin EION?",
@@ -201,5 +201,25 @@
   "coins_title": "Koin untuk hal kecil",
   "coins_lead": "Stiker, kanal berbayar, dan semua yang melebihi jatah gratis. 100 🪙 ≈ $1.",
   "paid_month": "/ bulan",
-  "paid_year": "/ tahun"
+  "paid_year": "/ tahun",
+  "enc_lead": "Ya, chat pribadi, grup, dan panggilan dienkripsi ujung ke ujung.",
+  "enc_yes": "Terenkripsi",
+  "enc_yes1": "Chat pribadi dan grup: teks, foto, video, pesan suara, dokumen",
+  "enc_yes2": "Panggilan",
+  "enc_no": "Tidak terenkripsi",
+  "enc_no1": "Kanal: bersifat publik dan siapa pun bisa berlangganan",
+  "enc_no2": "Percakapan dengan asisten saat ia menjawab dari server kami",
+  "enc_no3": "Grup dengan lebih dari 255 perangkat atau yang anggotanya memakai versi EION lama",
+  "enc_srv": "Yang dilihat server",
+  "enc_srv1": "Siapa menulis kepada siapa dan kapan, siapa ada di grup mana",
+  "enc_srv2": "Nama dan ukuran file, durasi pesan suara",
+  "enc_todo": "Yang belum ada",
+  "enc_todo1": "Kode verifikasi: untuk saat ini Anda belum bisa memeriksa sendiri apakah kunci kontak Anda telah ditukar",
+  "enc_todo2": "Audit keamanan independen",
+  "enc_you": "Perangkat Anda",
+  "enc_peer": "Perangkat lawan bicara",
+  "enc_server": "Server EION",
+  "enc_key": "Kunci ada di sini",
+  "enc_msg": "Ketemu jam tujuh?",
+  "enc_cipher": "Tidak ada kunci"
 }

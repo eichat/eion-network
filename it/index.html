@@ -372,6 +372,10 @@ section{scroll-margin-top:60px}
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
 .faq-a { font-size:0.875rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
+.faq-a p+p,.faq-a ul+p { margin-top:12px; }
+.faq-a b { color:var(--text);font-weight:600; }
+.faq-a ul { margin:4px 0 0;padding-inline-start:20px; }
+.faq-a a { color:var(--neon); }
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.faq-item[open] .faq-a{animation:none}}
 
@@ -695,11 +699,11 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     </details>
     <details class="faq-item">
       <summary class="faq-q">EION è gratuito?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Sì. Il messenger è completamente gratuito. Ogni giorno hai una quota gratuita: 15 richieste all’IA e 200 MB di caricamenti; oltre paghi con le monete. Su Android i messaggi li traduce il telefono stesso, gratis e senza limite; su Linux 200 traduzioni al giorno. Premium amplia la quota, aggiunge la traduzione automatica delle chat e alza il limite dei file a 20 MB: 🪙 300 al mese o 🪙 2520 all’anno. Le chiamate sono illimitate. Un nuovo account senza numero confermato ha 5 richieste all’IA al giorno per i primi 3 giorni.</div>
+      <div class="faq-a"><p>Sì. Chat, gruppi e chiamate non costano nulla. Si pagano solo Premium e piccoli extra.</p><p><a href="/pricing/">Tutti i prezzi</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">I miei messaggi sono cifrati?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Sì, tranne i canali, e diciamo esattamente cosa. Le chiamate sono cifrate end-to-end tramite WebRTC. Nelle chat private e nei gruppi sono cifrati testo, risposte e allegati: foto, video, messaggi vocali e documenti con le relative didascalie. La chiave nasce sul tuo dispositivo e non lo lascia mai, quindi il server conserva solo testo cifrato che non possiamo leggere né recuperare, nemmeno su tua richiesta. Un nuovo membro del gruppo vede solo i messaggi inviati dopo il suo ingresso. I canali volutamente non sono cifrati: sono pubblici e chiunque può iscriversi. Avvertenze: nome del file, dimensione e durata di un messaggio vocale restano visibili al server; e le chiavi pubbliche sono distribuite dal nostro server, quindi finché non esistono codici di verifica la crittografia protegge dal furto del database e dagli accessi esterni, ma formalmente non da noi.</div>
+      <div class="faq-a"><p>Sì, le chat private, i gruppi e le chiamate sono crittografati end-to-end.</p><p><b>Crittografato:</b></p><ul><li>Chat private e gruppi: testo, foto, video, messaggi vocali, documenti</li><li>Chiamate</li></ul><p><b>Non crittografato:</b></p><ul><li>I canali: sono pubblici e chiunque può iscriversi</li><li>Le conversazioni con l’assistente quando risponde dal nostro server</li><li>I gruppi con più di 255 dispositivi o in cui qualcuno ha una versione vecchia di EION</li></ul><p><b>Cosa manca ancora:</b></p><ul><li>I codici di verifica: per ora non puoi controllare da solo che la chiave del tuo contatto non sia stata sostituita</li><li>Una verifica di sicurezza indipendente</li></ul><p><a href="/security/">Come crittografiamo</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Che cosa sono le monete EION?<span class="arrow" aria-hidden="true">+</span></summary>

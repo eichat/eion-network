@@ -86,11 +86,11 @@
     },
     {
       "q": "Is EION gratis?",
-      "a": "Ja. De messenger is volledig gratis. Elke dag krijg je een gratis tegoed — 15 AI-verzoeken en 200 MB uploads; daarboven betaal je met munten. Op Android vertaalt je telefoon berichten zelf — gratis en zonder limiet; op Linux krijg je 200 vertalingen per dag. Premium vergroot het tegoed, voegt automatisch vertalen van chats toe en verhoogt de bestandslimiet naar 20 MB: 🪙 300 per maand of 🪙 2520 per jaar. Bellen is onbeperkt. Een nieuw account zonder bevestigd telefoonnummer heeft de eerste 3 dagen 5 AI-verzoeken per dag."
+      "a": "<p>Ja. Chats, groepen en bellen kosten niets. Alleen Premium en kleine extra’s zijn betaald.</p><p><a href=\"/pricing/\">Alle prijzen</a></p>"
     },
     {
       "q": "Zijn mijn berichten versleuteld?",
-      "a": "Ja, behalve kanalen — en we zeggen precies wat. Gesprekken zijn end-to-end versleuteld via WebRTC. In privéchats en groepen worden tekst, antwoorden en bijlagen versleuteld — foto’s, video’s, spraakberichten en documenten met hun bijschriften. De sleutel ontstaat op je apparaat en verlaat het nooit, dus de server bewaart alleen versleutelde tekst die wij niet kunnen lezen of herstellen, ook niet op jouw verzoek. Een nieuw groepslid ziet alleen berichten die na zijn toetreding zijn verstuurd. Kanalen worden bewust niet versleuteld: ze zijn openbaar en iedereen kan zich abonneren. Kanttekeningen: bestandsnaam, grootte en duur van een spraakbericht zijn zichtbaar voor de server; en onze server verdeelt de publieke sleutels, dus zolang er geen verificatiecodes zijn, beschermt de versleuteling tegen diefstal van de database en toegang van buitenaf, maar formeel niet tegen ons."
+      "a": "<p>Ja, privéchats, groepen en gesprekken zijn end-to-end versleuteld.</p><p><b>Versleuteld:</b></p><ul><li>Privéchats en groepen: tekst, foto’s, video’s, spraakberichten, documenten</li><li>Gesprekken</li></ul><p><b>Niet versleuteld:</b></p><ul><li>Kanalen: ze zijn openbaar en iedereen kan zich abonneren</li><li>Gesprekken met de assistent als die vanaf onze server antwoordt</li><li>Groepen met meer dan 255 apparaten of waar iemand een verouderde EION-versie heeft</li></ul><p><b>Wat er nog ontbreekt:</b></p><ul><li>Verificatiecodes: je kunt nu nog niet zelf controleren of de sleutel van je contact is verwisseld</li><li>Een onafhankelijke beveiligingsaudit</li></ul><p><a href=\"/security/\">Zo versleutelen we</a></p>"
     },
     {
       "q": "Wat zijn munten?",
@@ -201,5 +201,25 @@
   "coins_title": "Munten voor kleine dingen",
   "coins_lead": "Stickers, betaalde kanalen en alles boven de gratis limiet. 100 🪙 ≈ $1.",
   "paid_month": "/ maand",
-  "paid_year": "/ jaar"
+  "paid_year": "/ jaar",
+  "enc_lead": "Ja, privéchats, groepen en gesprekken zijn end-to-end versleuteld.",
+  "enc_yes": "Versleuteld",
+  "enc_yes1": "Privéchats en groepen: tekst, foto’s, video’s, spraakberichten, documenten",
+  "enc_yes2": "Gesprekken",
+  "enc_no": "Niet versleuteld",
+  "enc_no1": "Kanalen: ze zijn openbaar en iedereen kan zich abonneren",
+  "enc_no2": "Gesprekken met de assistent als die vanaf onze server antwoordt",
+  "enc_no3": "Groepen met meer dan 255 apparaten of waar iemand een verouderde EION-versie heeft",
+  "enc_srv": "Wat de server ziet",
+  "enc_srv1": "Wie wanneer aan wie schrijft en wie in welke groep zit",
+  "enc_srv2": "De naam en grootte van een bestand, de lengte van een spraakbericht",
+  "enc_todo": "Wat er nog ontbreekt",
+  "enc_todo1": "Verificatiecodes: je kunt nu nog niet zelf controleren of de sleutel van je contact is verwisseld",
+  "enc_todo2": "Een onafhankelijke beveiligingsaudit",
+  "enc_you": "Jouw apparaat",
+  "enc_peer": "Apparaat van je contact",
+  "enc_server": "EION-server",
+  "enc_key": "De sleutel is hier",
+  "enc_msg": "Zien we elkaar om zeven uur?",
+  "enc_cipher": "Geen sleutel"
 }

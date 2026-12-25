@@ -25,3 +25,21 @@ nav.open .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}nav.open
 }
 /* Підвал: посилання стоять без пробілів, тож без цього рядок не переноситься на телефоні */
 footer a{display:inline-block;margin:0 9px;padding:9px 0}
+
+/* Схема шифрування на /security/ */
+.enc{width:min(980px,100vw - 44px);margin:30px 0 46px;margin-inline-start:50%;transform:translateX(-50%)}
+.enc[dir="rtl"]{transform:none;margin-inline:auto;position:relative;left:50%;translate:-50% 0}
+.enc svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;color:var(--neon)}
+.enc-flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:14px;margin-bottom:18px}
+.enc-node{display:grid;justify-items:center;gap:8px;text-align:center;padding:24px 16px;border-radius:18px;border:1px solid rgba(52,211,153,.4);background:rgba(52,211,153,.06)}
+.enc-node svg,.enc-node small{color:#6ee7b7}.enc-node small{font-size:.92rem}
+.enc-msg{padding:10px 16px;border-radius:14px;background:#0c4a63;color:#fff;line-height:1.4;max-width:100%}
+.enc-mid{border-color:var(--line);background:var(--card)}.enc-mid svg,.enc-mid small{color:var(--text2)}
+.enc-mid .enc-msg{background:rgba(255,255,255,.06)}.enc-mid code{color:var(--text2);overflow-wrap:anywhere}
+.enc-arrow{font-size:1.7rem;color:var(--neon)}[dir="rtl"] .enc-arrow{transform:scaleX(-1)}
+.enc-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.enc-card{padding:24px;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.enc-card h2{margin:10px 0 10px;font-size:1.15rem;color:var(--text)}
+.enc-card ul{padding:0;padding-inline-start:20px;margin:0}.enc-card li{margin:7px 0;line-height:1.5}
+.enc-card.ok svg,.enc-card.ok li::marker{color:#34d399}.enc-card.no svg,.enc-card.no li::marker{color:#fbbf24}
+@media(max-width:720px){.enc-flow{grid-template-columns:minmax(0,1fr);gap:6px}.enc-arrow{text-align:center;transform:rotate(90deg)!important;line-height:1}.enc-node{padding:18px 14px}.enc-cards{grid-template-columns:minmax(0,1fr)}.enc-card{padding:20px}}

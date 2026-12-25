@@ -372,6 +372,10 @@ section{scroll-margin-top:60px}
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
 .faq-a { font-size:0.875rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
+.faq-a p+p,.faq-a ul+p { margin-top:12px; }
+.faq-a b { color:var(--text);font-weight:600; }
+.faq-a ul { margin:4px 0 0;padding-inline-start:20px; }
+.faq-a a { color:var(--neon); }
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.faq-item[open] .faq-a{animation:none}}
 
@@ -695,11 +699,11 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     </details>
     <details class="faq-item">
       <summary class="faq-q">هل EION مجاني؟<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">نعم. المراسلة مجانية بالكامل. كل يوم لديك حصة مجانية — 15 طلبًا للذكاء الاصطناعي و200 ميغابايت من الرفع؛ وما زاد تدفعه بالعملات. على Android يترجم الهاتف نفسه الرسائل — مجانًا وبلا حد؛ وعلى Linux ‏200 ترجمة يوميًا. يوسّع Premium الحصة ويضيف الترجمة التلقائية للمحادثات ويرفع حد الملف إلى 20 ميغابايت: 🪙 300 شهريًا أو 🪙 2520 سنويًا. المكالمات بلا حدود. الحساب الجديد دون رقم مؤكد يحصل على 5 طلبات للذكاء الاصطناعي يوميًا في أول 3 أيام.</div>
+      <div class="faq-a"><p>نعم. المحادثات والمجموعات والمكالمات لا تكلّف شيئًا. المدفوع فقط هو الاشتراك المميز وإضافات صغيرة.</p><p><a href="/pricing/">كل الأسعار</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">هل رسائلي مشفّرة؟<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">نعم، باستثناء القنوات — ونقول بدقة ما المشفّر. المكالمات مشفّرة من طرف إلى طرف عبر WebRTC. في المحادثات الخاصة والمجموعات تُشفَّر النصوص والردود والمرفقات — الصور والفيديو والرسائل الصوتية والمستندات مع تعليقاتها. يُنشأ المفتاح على جهازك ولا يغادره أبدًا، لذلك لا يحفظ الخادم سوى نص مشفّر لا نستطيع قراءته أو استعادته حتى بطلب منك. العضو الجديد في المجموعة يرى فقط الرسائل المرسلة بعد انضمامه. القنوات غير مشفّرة عن قصد: فهي عامة ويمكن لأي شخص الاشتراك فيها. تحفظات: اسم الملف وحجمه ومدة الرسالة الصوتية مرئية للخادم؛ وخادمنا يوزّع المفاتيح العامة، لذا إلى أن تتوفر رموز التحقق يحمي التشفير من سرقة قاعدة البيانات ومن الوصول الخارجي، لكنه رسميًا لا يحمي منّا نحن.</div>
+      <div class="faq-a"><p>نعم، المحادثات الخاصة والمجموعات والمكالمات مشفّرة من طرف إلى طرف.</p><p><b>مشفّر:</b></p><ul><li>المحادثات الخاصة والمجموعات: النصوص والصور والفيديو والرسائل الصوتية والمستندات</li><li>المكالمات</li></ul><p><b>غير مشفّر:</b></p><ul><li>القنوات: فهي عامة ويمكن لأي شخص الاشتراك فيها</li><li>المحادثات مع المساعد عندما يجيب من خادمنا</li><li>المجموعات التي تضم أكثر من 255 جهازًا أو يستخدم أحد أعضائها إصدارًا قديمًا من EION</li></ul><p><b>ما لا يتوفر بعد:</b></p><ul><li>رموز التحقق: لا يمكنك حاليًا التأكد بنفسك من أن مفتاح جهة الاتصال لم يُستبدل</li><li>تدقيق أمني مستقل</li></ul><p><a href="/security/">كيف نشفّر</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">ما هي عملات EION؟<span class="arrow" aria-hidden="true">+</span></summary>

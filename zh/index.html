@@ -372,6 +372,10 @@ section{scroll-margin-top:60px}
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
 .faq-a { font-size:0.875rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
+.faq-a p+p,.faq-a ul+p { margin-top:12px; }
+.faq-a b { color:var(--text);font-weight:600; }
+.faq-a ul { margin:4px 0 0;padding-inline-start:20px; }
+.faq-a a { color:var(--neon); }
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.faq-item[open] .faq-a{animation:none}}
 
@@ -695,11 +699,11 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     </details>
     <details class="faq-item">
       <summary class="faq-q">EION 免费吗？<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">是的。消息应用完全免费。每天有免费额度——15 次 AI 请求和 200 MB 上传；超出部分用金币支付。在 Android 上，消息由手机本身翻译——免费且不限次数；在 Linux 上每天 200 次翻译。Premium 扩大额度、增加聊天自动翻译，并把文件上限提高到 20 MB：每月 🪙 300 或每年 🪙 2520。通话不限。未验证手机号的新账号在前 3 天每天有 5 次 AI 请求。</div>
+      <div class="faq-a"><p>是的。聊天、群组和通话都不收费。只有高级版和一些小功能需要付费。</p><p><a href="/pricing/">全部价格</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">我的消息加密吗？<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">是的，频道除外——我们会准确说明加密了什么。通话通过 WebRTC 进行端到端加密。在私聊和群组中，文字、回复和附件都会加密——照片、视频、语音消息和文件及其说明文字。密钥在你的设备上生成且从不离开设备，因此服务器上只有密文，即使你提出请求，我们也无法读取或恢复。群组新成员只能看到自己加入后发送的消息。频道有意不加密：频道是公开的，任何人都可以订阅。说明：文件名、大小和语音消息时长对服务器可见；此外公钥由我们的服务器分发，因此在提供验证码之前，加密能防止数据库被盗和外部访问，但在形式上不能防范我们自己。</div>
+      <div class="faq-a"><p>是的，私聊、群组和通话都采用端到端加密。</p><p><b>已加密：</b></p><ul><li>私聊和群组：文字、照片、视频、语音消息、文档</li><li>通话</li></ul><p><b>未加密：</b></p><ul><li>频道：公开，任何人都可以订阅</li><li>助手由我们的服务器回答时的对话</li><li>设备超过 255 台，或有人使用旧版 EION 的群组</li></ul><p><b>目前还没有：</b></p><ul><li>验证码：您暂时无法自行确认对方的密钥没有被调换</li><li>独立安全审计</li></ul><p><a href="/security/">我们如何加密</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">EION 代币是什么？<span class="arrow" aria-hidden="true">+</span></summary>

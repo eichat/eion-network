@@ -372,6 +372,10 @@ section{scroll-margin-top:60px}
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
 .faq-a { font-size:0.875rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
+.faq-a p+p,.faq-a ul+p { margin-top:12px; }
+.faq-a b { color:var(--text);font-weight:600; }
+.faq-a ul { margin:4px 0 0;padding-inline-start:20px; }
+.faq-a a { color:var(--neon); }
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.faq-item[open] .faq-a{animation:none}}
 
@@ -695,11 +699,11 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     </details>
     <details class="faq-item">
       <summary class="faq-q">Czy EION jest darmowy?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Tak. Komunikator jest w pełni darmowy. Codziennie masz darmowy limit — 15 zapytań do AI i 200 MB przesyłania; powyżej płacisz monetami. Na Androidzie wiadomości tłumaczy sam telefon — za darmo i bez limitu; na Linuksie — 200 tłumaczeń dziennie. Premium zwiększa limit, dodaje automatyczne tłumaczenie czatów i podnosi limit pliku do 20 MB: 🪙 300 miesięcznie lub 🪙 2520 rocznie. Połączenia bez limitów. Nowe konto bez potwierdzonego numeru przez pierwsze 3 dni ma 5 zapytań do AI dziennie.</div>
+      <div class="faq-a"><p>Tak. Czaty, grupy i połączenia nic nie kosztują. Płatne są tylko Premium i drobne dodatki.</p><p><a href="/pricing/">Wszystkie ceny</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Czy moje wiadomości są szyfrowane?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Tak, z wyjątkiem kanałów — i mówimy dokładnie, co. Połączenia są szyfrowane end-to-end przez WebRTC. W czatach prywatnych i grupach szyfrowane są tekst, odpowiedzi i załączniki — zdjęcia, filmy, wiadomości głosowe i dokumenty wraz z podpisami. Klucz powstaje na Twoim urządzeniu i nigdy go nie opuszcza, więc serwer przechowuje tylko szyfrogram, którego nie możemy odczytać ani odzyskać nawet na Twoją prośbę. Nowy członek grupy widzi tylko wiadomości wysłane po dołączeniu. Kanały celowo nie są szyfrowane: są publiczne i każdy może je subskrybować. Zastrzeżenia: nazwa pliku, rozmiar i długość wiadomości głosowej są widoczne dla serwera; klucze publiczne rozdaje nasz serwer, więc dopóki nie ma kodów weryfikacyjnych, szyfrowanie chroni przed kradzieżą bazy i dostępem z zewnątrz, ale formalnie nie przed nami.</div>
+      <div class="faq-a"><p>Tak, czaty prywatne, grupy i połączenia są szyfrowane end-to-end.</p><p><b>Zaszyfrowane:</b></p><ul><li>Czaty prywatne i grupy: tekst, zdjęcia, filmy, wiadomości głosowe, dokumenty</li><li>Połączenia</li></ul><p><b>Niezaszyfrowane:</b></p><ul><li>Kanały: są publiczne i każdy może je subskrybować</li><li>Rozmowy z asystentem, gdy odpowiada z naszego serwera</li><li>Grupy, w których jest ponad 255 urządzeń albo ktoś ma przestarzałą wersję EION</li></ul><p><b>Czego jeszcze nie ma:</b></p><ul><li>Kodów weryfikacyjnych: na razie nie możesz samodzielnie sprawdzić, czy klucz rozmówcy nie został podmieniony</li><li>Niezależnego audytu bezpieczeństwa</li></ul><p><a href="/security/">Jak szyfrujemy</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Czym są monety EION?<span class="arrow" aria-hidden="true">+</span></summary>

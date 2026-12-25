@@ -372,6 +372,10 @@ section{scroll-margin-top:60px}
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
 .faq-a { font-size:0.875rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
+.faq-a p+p,.faq-a ul+p { margin-top:12px; }
+.faq-a b { color:var(--text);font-weight:600; }
+.faq-a ul { margin:4px 0 0;padding-inline-start:20px; }
+.faq-a a { color:var(--neon); }
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.faq-item[open] .faq-a{animation:none}}
 
@@ -695,11 +699,11 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     </details>
     <details class="faq-item">
       <summary class="faq-q">EION ücretsiz mi?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Evet. Mesajlaşma tamamen ücretsiz. Her gün ücretsiz bir kotanız var — 15 yapay zekâ isteği ve 200 MB yükleme; fazlası için jetonla ödersiniz. Android’de mesajları telefonun kendisi çevirir — ücretsiz ve sınırsız; Linux’ta günde 200 çeviri. Premium kotayı genişletir, sohbetlerde otomatik çeviri ekler ve dosya sınırını 20 MB’a çıkarır: ayda 🪙 300 veya yılda 🪙 2520. Aramalar sınırsız. Telefon numarası onaylanmamış yeni bir hesap ilk 3 gün günde 5 yapay zekâ isteği alır.</div>
+      <div class="faq-a"><p>Evet. Sohbetler, gruplar ve aramalar ücretsizdir. Yalnızca Premium ve küçük ekler ücretlidir.</p><p><a href="/pricing/">Tüm fiyatlar</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Mesajlarım şifreli mi?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Evet, kanallar hariç — ve tam olarak neyin şifrelendiğini söylüyoruz. Aramalar WebRTC ile uçtan uca şifrelenir. Özel sohbetlerde ve gruplarda metin, yanıtlar ve ekler şifrelenir — fotoğraflar, videolar, sesli mesajlar ve belgeler açıklamalarıyla birlikte. Anahtar cihazınızda oluşturulur ve oradan hiç çıkmaz; sunucuda yalnızca, sizin isteğinizle bile okuyamayacağımız ve kurtaramayacağımız şifreli metin durur. Gruba yeni katılan kişi yalnızca katıldıktan sonra gönderilen mesajları görür. Kanallar bilerek şifrelenmez: herkese açıktırlar ve herkes abone olabilir. Uyarılar: dosya adı, boyutu ve sesli mesajın süresi sunucu tarafından görülür; genel anahtarları sunucumuz dağıtır, bu yüzden doğrulama kodları gelene kadar şifreleme veritabanı hırsızlığına ve dış erişime karşı korur, ancak resmî olarak bize karşı değil.</div>
+      <div class="faq-a"><p>Evet, özel sohbetler, gruplar ve aramalar uçtan uca şifrelidir.</p><p><b>Şifreli:</b></p><ul><li>Özel sohbetler ve gruplar: metin, fotoğraf, video, sesli mesaj, belge</li><li>Aramalar</li></ul><p><b>Şifreli değil:</b></p><ul><li>Kanallar: herkese açıktır, isteyen abone olabilir</li><li>Sunucumuzdan yanıt verdiğinde asistanla konuşmalar</li><li>255’ten fazla cihazın olduğu veya birinin eski EION sürümü kullandığı gruplar</li></ul><p><b>Henüz olmayanlar:</b></p><ul><li>Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendin kontrol edemezsin</li><li>Bağımsız güvenlik denetimi</li></ul><p><a href="/security/">Nasıl şifreliyoruz</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Jeton nedir?<span class="arrow" aria-hidden="true">+</span></summary>

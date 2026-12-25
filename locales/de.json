@@ -86,11 +86,11 @@
     },
     {
       "q": "Ist EION kostenlos?",
-      "a": "Ja. Der Messenger ist vollständig kostenlos. Jeden Tag gibt es ein Gratiskontingent — 15 KI-Anfragen und 200 MB Uploads; darüber hinaus zahlst du mit Münzen. Unter Android übersetzt dein Telefon Nachrichten selbst — kostenlos und ohne Limit; unter Linux gibt es 200 Übersetzungen pro Tag. Premium erweitert das Kontingent, bringt die automatische Chat-Übersetzung und hebt das Dateilimit auf 20 MB: 🪙 300 im Monat oder 🪙 2520 im Jahr. Anrufe sind unbegrenzt. Ein neues Konto ohne bestätigte Telefonnummer hat in den ersten 3 Tagen 5 KI-Anfragen pro Tag."
+      "a": "<p>Ja. Chats, Gruppen und Anrufe kosten nichts. Kostenpflichtig sind nur Premium und kleine Extras.</p><p><a href=\"/pricing/\">Alle Preise</a></p>"
     },
     {
       "q": "Sind meine Nachrichten verschlüsselt?",
-      "a": "Ja, außer bei Kanälen — und wir sagen genau, was. Anrufe sind per WebRTC Ende-zu-Ende-verschlüsselt. In Einzelchats und Gruppen werden Text, Antworten und Anhänge verschlüsselt — Fotos, Videos, Sprachnachrichten und Dokumente samt Bildunterschriften. Der Schlüssel entsteht auf deinem Gerät und verlässt es nie; der Server speichert nur Chiffretext, den wir weder lesen noch wiederherstellen können, auch nicht auf deine Bitte. Neue Gruppenmitglieder sehen nur Nachrichten ab ihrem Beitritt. Kanäle werden bewusst nicht verschlüsselt: Sie sind öffentlich, jeder kann sie abonnieren. Einschränkungen: Dateiname, Größe und Länge einer Sprachnachricht sind für den Server sichtbar; und unser Server verteilt die öffentlichen Schlüssel — solange es keine Sicherheitscodes gibt, schützt die Verschlüsselung vor Datenbankdiebstahl und fremdem Zugriff, formal aber nicht vor uns."
+      "a": "<p>Ja, Einzelchats, Gruppen und Anrufe sind Ende-zu-Ende-verschlüsselt.</p><p><b>Verschlüsselt:</b></p><ul><li>Einzelchats und Gruppen: Text, Fotos, Videos, Sprachnachrichten, Dokumente</li><li>Anrufe</li></ul><p><b>Nicht verschlüsselt:</b></p><ul><li>Kanäle: Sie sind öffentlich, jeder kann sie abonnieren</li><li>Gespräche mit dem Assistenten, wenn er über unseren Server antwortet</li><li>Gruppen mit mehr als 255 Geräten oder mit einer veralteten EION-Version bei einem Mitglied</li></ul><p><b>Was noch fehlt:</b></p><ul><li>Prüfcodes: Du kannst derzeit nicht selbst prüfen, ob der Schlüssel deines Kontakts ausgetauscht wurde</li><li>Eine unabhängige Sicherheitsprüfung</li></ul><p><a href=\"/security/\">So verschlüsseln wir</a></p>"
     },
     {
       "q": "Was sind Coins?",
@@ -201,5 +201,25 @@
   "coins_title": "Coins für Kleinigkeiten",
   "coins_lead": "Sticker, bezahlte Kanäle und alles über dem kostenlosen Kontingent. 100 🪙 ≈ $1.",
   "paid_month": "/ Monat",
-  "paid_year": "/ Jahr"
+  "paid_year": "/ Jahr",
+  "enc_lead": "Ja, Einzelchats, Gruppen und Anrufe sind Ende-zu-Ende-verschlüsselt.",
+  "enc_yes": "Verschlüsselt",
+  "enc_yes1": "Einzelchats und Gruppen: Text, Fotos, Videos, Sprachnachrichten, Dokumente",
+  "enc_yes2": "Anrufe",
+  "enc_no": "Nicht verschlüsselt",
+  "enc_no1": "Kanäle: Sie sind öffentlich, jeder kann sie abonnieren",
+  "enc_no2": "Gespräche mit dem Assistenten, wenn er über unseren Server antwortet",
+  "enc_no3": "Gruppen mit mehr als 255 Geräten oder mit einer veralteten EION-Version bei einem Mitglied",
+  "enc_srv": "Was der Server sieht",
+  "enc_srv1": "Wer wem wann schreibt und wer in welcher Gruppe ist",
+  "enc_srv2": "Name und Größe einer Datei, Länge einer Sprachnachricht",
+  "enc_todo": "Was noch fehlt",
+  "enc_todo1": "Prüfcodes: Du kannst derzeit nicht selbst prüfen, ob der Schlüssel deines Kontakts ausgetauscht wurde",
+  "enc_todo2": "Eine unabhängige Sicherheitsprüfung",
+  "enc_you": "Dein Gerät",
+  "enc_peer": "Gerät deines Kontakts",
+  "enc_server": "EION-Server",
+  "enc_key": "Der Schlüssel ist hier",
+  "enc_msg": "Treffen wir uns um sieben?",
+  "enc_cipher": "Kein Schlüssel"
 }

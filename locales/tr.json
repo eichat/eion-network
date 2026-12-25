@@ -86,11 +86,11 @@
     },
     {
       "q": "EION ücretsiz mi?",
-      "a": "Evet. Mesajlaşma tamamen ücretsiz. Her gün ücretsiz bir kotanız var — 15 yapay zekâ isteği ve 200 MB yükleme; fazlası için jetonla ödersiniz. Android’de mesajları telefonun kendisi çevirir — ücretsiz ve sınırsız; Linux’ta günde 200 çeviri. Premium kotayı genişletir, sohbetlerde otomatik çeviri ekler ve dosya sınırını 20 MB’a çıkarır: ayda 🪙 300 veya yılda 🪙 2520. Aramalar sınırsız. Telefon numarası onaylanmamış yeni bir hesap ilk 3 gün günde 5 yapay zekâ isteği alır."
+      "a": "<p>Evet. Sohbetler, gruplar ve aramalar ücretsizdir. Yalnızca Premium ve küçük ekler ücretlidir.</p><p><a href=\"/pricing/\">Tüm fiyatlar</a></p>"
     },
     {
       "q": "Mesajlarım şifreli mi?",
-      "a": "Evet, kanallar hariç — ve tam olarak neyin şifrelendiğini söylüyoruz. Aramalar WebRTC ile uçtan uca şifrelenir. Özel sohbetlerde ve gruplarda metin, yanıtlar ve ekler şifrelenir — fotoğraflar, videolar, sesli mesajlar ve belgeler açıklamalarıyla birlikte. Anahtar cihazınızda oluşturulur ve oradan hiç çıkmaz; sunucuda yalnızca, sizin isteğinizle bile okuyamayacağımız ve kurtaramayacağımız şifreli metin durur. Gruba yeni katılan kişi yalnızca katıldıktan sonra gönderilen mesajları görür. Kanallar bilerek şifrelenmez: herkese açıktırlar ve herkes abone olabilir. Uyarılar: dosya adı, boyutu ve sesli mesajın süresi sunucu tarafından görülür; genel anahtarları sunucumuz dağıtır, bu yüzden doğrulama kodları gelene kadar şifreleme veritabanı hırsızlığına ve dış erişime karşı korur, ancak resmî olarak bize karşı değil."
+      "a": "<p>Evet, özel sohbetler, gruplar ve aramalar uçtan uca şifrelidir.</p><p><b>Şifreli:</b></p><ul><li>Özel sohbetler ve gruplar: metin, fotoğraf, video, sesli mesaj, belge</li><li>Aramalar</li></ul><p><b>Şifreli değil:</b></p><ul><li>Kanallar: herkese açıktır, isteyen abone olabilir</li><li>Sunucumuzdan yanıt verdiğinde asistanla konuşmalar</li><li>255’ten fazla cihazın olduğu veya birinin eski EION sürümü kullandığı gruplar</li></ul><p><b>Henüz olmayanlar:</b></p><ul><li>Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendin kontrol edemezsin</li><li>Bağımsız güvenlik denetimi</li></ul><p><a href=\"/security/\">Nasıl şifreliyoruz</a></p>"
     },
     {
       "q": "Jeton nedir?",
@@ -201,5 +201,25 @@
   "coins_title": "Küçük şeyler için jeton",
   "coins_lead": "Çıkartmalar, ücretli kanallar ve ücretsiz sınırın üstündeki her şey. 100 🪙 ≈ $1.",
   "paid_month": "/ ay",
-  "paid_year": "/ yıl"
+  "paid_year": "/ yıl",
+  "enc_lead": "Evet, özel sohbetler, gruplar ve aramalar uçtan uca şifrelidir.",
+  "enc_yes": "Şifreli",
+  "enc_yes1": "Özel sohbetler ve gruplar: metin, fotoğraf, video, sesli mesaj, belge",
+  "enc_yes2": "Aramalar",
+  "enc_no": "Şifreli değil",
+  "enc_no1": "Kanallar: herkese açıktır, isteyen abone olabilir",
+  "enc_no2": "Sunucumuzdan yanıt verdiğinde asistanla konuşmalar",
+  "enc_no3": "255’ten fazla cihazın olduğu veya birinin eski EION sürümü kullandığı gruplar",
+  "enc_srv": "Sunucu ne görür",
+  "enc_srv1": "Kimin kime ne zaman yazdığını, kimin hangi grupta olduğunu",
+  "enc_srv2": "Dosyanın adını ve boyutunu, sesli mesajın süresini",
+  "enc_todo": "Henüz olmayanlar",
+  "enc_todo1": "Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendin kontrol edemezsin",
+  "enc_todo2": "Bağımsız güvenlik denetimi",
+  "enc_you": "Senin cihazın",
+  "enc_peer": "Karşı tarafın cihazı",
+  "enc_server": "EION sunucusu",
+  "enc_key": "Anahtar burada",
+  "enc_msg": "Yedide buluşalım mı?",
+  "enc_cipher": "Anahtar yok"
 }

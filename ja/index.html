@@ -372,6 +372,10 @@ section{scroll-margin-top:60px}
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
 .faq-a { font-size:0.875rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
+.faq-a p+p,.faq-a ul+p { margin-top:12px; }
+.faq-a b { color:var(--text);font-weight:600; }
+.faq-a ul { margin:4px 0 0;padding-inline-start:20px; }
+.faq-a a { color:var(--neon); }
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.faq-item[open] .faq-a{animation:none}}
 
@@ -695,11 +699,11 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     </details>
     <details class="faq-item">
       <summary class="faq-q">EION は無料ですか？<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">はい。メッセンジャーは完全無料です。毎日、無料枠として AI への質問15回と 200 MB のアップロードがあり、超えた分はコインで支払います。Android ではメッセージの翻訳を端末自体が行うため、無料で無制限です。Linux では1日200回まで。Premium は無料枠を広げ、チャットの自動翻訳を追加し、ファイル上限を 20 MB に引き上げます:月 🪙 300 または年 🪙 2520。通話は無制限です。電話番号未確認の新規アカウントは、最初の3日間 AI への質問が1日5回です。</div>
+      <div class="faq-a"><p>はい。チャット、グループ、通話に料金はかかりません。有料なのはプレミアムと小さな追加機能だけです。</p><p><a href="/pricing/">すべての料金</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">メッセージは暗号化されますか？<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">はい、チャンネルを除いて暗号化されています。何が対象かも正確にお伝えします。通話はWebRTCによりエンドツーエンドで暗号化されます。個人チャットとグループでは、テキスト、返信、添付ファイル（写真、動画、音声メッセージ、文書とそのキャプション）が暗号化されます。鍵はあなたの端末で作られ、外に出ることはありません。そのためサーバーには暗号文しかなく、あなたの依頼があっても私たちは読むことも復元することもできません。グループの新しいメンバーは、参加後に送られたメッセージだけを見られます。チャンネルは公開で誰でも購読できるため、あえて暗号化していません。注意点：ファイル名、サイズ、音声メッセージの長さはサーバーから見えます。また公開鍵は当社サーバーが配布するため、確認コードが導入されるまでは、暗号化はデータベースの盗難や外部からのアクセスを防ぎますが、形式上は私たち自身を防ぐものではありません。</div>
+      <div class="faq-a"><p>はい。個人チャット、グループ、通話はエンドツーエンドで暗号化されています。</p><p><b>暗号化されるもの：</b></p><ul><li>個人チャットとグループ：テキスト、写真、動画、音声メッセージ、書類</li><li>通話</li></ul><p><b>暗号化されないもの：</b></p><ul><li>チャンネル：公開されており、誰でも登録できます</li><li>サーバーから回答するときのアシスタントとの会話</li><li>255 台を超える端末があるグループや、古い EION を使う人がいるグループ</li></ul><p><b>まだないもの：</b></p><ul><li>照合コード：相手の鍵がすり替えられていないことを、今はご自身で確かめられません</li><li>第三者によるセキュリティ監査</li></ul><p><a href="/security/">暗号化の仕組み</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">コインとは？<span class="arrow" aria-hidden="true">+</span></summary>

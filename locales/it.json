@@ -86,11 +86,11 @@
     },
     {
       "q": "EION è gratuito?",
-      "a": "Sì. Il messenger è completamente gratuito. Ogni giorno hai una quota gratuita: 15 richieste all’IA e 200 MB di caricamenti; oltre paghi con le monete. Su Android i messaggi li traduce il telefono stesso, gratis e senza limite; su Linux 200 traduzioni al giorno. Premium amplia la quota, aggiunge la traduzione automatica delle chat e alza il limite dei file a 20 MB: 🪙 300 al mese o 🪙 2520 all’anno. Le chiamate sono illimitate. Un nuovo account senza numero confermato ha 5 richieste all’IA al giorno per i primi 3 giorni."
+      "a": "<p>Sì. Chat, gruppi e chiamate non costano nulla. Si pagano solo Premium e piccoli extra.</p><p><a href=\"/pricing/\">Tutti i prezzi</a></p>"
     },
     {
       "q": "I miei messaggi sono cifrati?",
-      "a": "Sì, tranne i canali, e diciamo esattamente cosa. Le chiamate sono cifrate end-to-end tramite WebRTC. Nelle chat private e nei gruppi sono cifrati testo, risposte e allegati: foto, video, messaggi vocali e documenti con le relative didascalie. La chiave nasce sul tuo dispositivo e non lo lascia mai, quindi il server conserva solo testo cifrato che non possiamo leggere né recuperare, nemmeno su tua richiesta. Un nuovo membro del gruppo vede solo i messaggi inviati dopo il suo ingresso. I canali volutamente non sono cifrati: sono pubblici e chiunque può iscriversi. Avvertenze: nome del file, dimensione e durata di un messaggio vocale restano visibili al server; e le chiavi pubbliche sono distribuite dal nostro server, quindi finché non esistono codici di verifica la crittografia protegge dal furto del database e dagli accessi esterni, ma formalmente non da noi."
+      "a": "<p>Sì, le chat private, i gruppi e le chiamate sono crittografati end-to-end.</p><p><b>Crittografato:</b></p><ul><li>Chat private e gruppi: testo, foto, video, messaggi vocali, documenti</li><li>Chiamate</li></ul><p><b>Non crittografato:</b></p><ul><li>I canali: sono pubblici e chiunque può iscriversi</li><li>Le conversazioni con l’assistente quando risponde dal nostro server</li><li>I gruppi con più di 255 dispositivi o in cui qualcuno ha una versione vecchia di EION</li></ul><p><b>Cosa manca ancora:</b></p><ul><li>I codici di verifica: per ora non puoi controllare da solo che la chiave del tuo contatto non sia stata sostituita</li><li>Una verifica di sicurezza indipendente</li></ul><p><a href=\"/security/\">Come crittografiamo</a></p>"
     },
     {
       "q": "Che cosa sono le monete EION?",
@@ -201,5 +201,25 @@
   "coins_title": "Monete per le piccole cose",
   "coins_lead": "Adesivi, canali a pagamento e tutto ciò che supera la quota gratuita. 100 🪙 ≈ $1.",
   "paid_month": "/ mese",
-  "paid_year": "/ anno"
+  "paid_year": "/ anno",
+  "enc_lead": "Sì, le chat private, i gruppi e le chiamate sono crittografati end-to-end.",
+  "enc_yes": "Crittografato",
+  "enc_yes1": "Chat private e gruppi: testo, foto, video, messaggi vocali, documenti",
+  "enc_yes2": "Chiamate",
+  "enc_no": "Non crittografato",
+  "enc_no1": "I canali: sono pubblici e chiunque può iscriversi",
+  "enc_no2": "Le conversazioni con l’assistente quando risponde dal nostro server",
+  "enc_no3": "I gruppi con più di 255 dispositivi o in cui qualcuno ha una versione vecchia di EION",
+  "enc_srv": "Cosa vede il server",
+  "enc_srv1": "Chi scrive a chi e quando, chi è in quale gruppo",
+  "enc_srv2": "Nome e dimensione di un file, durata di un messaggio vocale",
+  "enc_todo": "Cosa manca ancora",
+  "enc_todo1": "I codici di verifica: per ora non puoi controllare da solo che la chiave del tuo contatto non sia stata sostituita",
+  "enc_todo2": "Una verifica di sicurezza indipendente",
+  "enc_you": "Il tuo dispositivo",
+  "enc_peer": "Il dispositivo del tuo contatto",
+  "enc_server": "Server EION",
+  "enc_key": "La chiave è qui",
+  "enc_msg": "Ci vediamo alle sette?",
+  "enc_cipher": "Nessuna chiave"
 }

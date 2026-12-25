@@ -372,6 +372,10 @@ section{scroll-margin-top:60px}
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
 .faq-a { font-size:0.875rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
+.faq-a p+p,.faq-a ul+p { margin-top:12px; }
+.faq-a b { color:var(--text);font-weight:600; }
+.faq-a ul { margin:4px 0 0;padding-inline-start:20px; }
+.faq-a a { color:var(--neon); }
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.faq-item[open] .faq-a{animation:none}}
 
@@ -695,11 +699,11 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     </details>
     <details class="faq-item">
       <summary class="faq-q">EION est-il gratuit ?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Oui. La messagerie est entièrement gratuite. Chaque jour, vous disposez d’un quota gratuit — 15 requêtes à l’IA et 200 Mo d’envois ; au-delà, vous payez en pièces. Sur Android, c’est votre téléphone qui traduit les messages — gratuitement et sans limite ; sur Linux, 200 traductions par jour. Premium élargit le quota, ajoute la traduction automatique des discussions et porte la taille maximale des fichiers à 20 Mo : 🪙 300 par mois ou 🪙 2520 par an. Les appels sont illimités. Un nouveau compte sans numéro confirmé a 5 requêtes à l’IA par jour pendant les 3 premiers jours.</div>
+      <div class="faq-a"><p>Oui. Discussions, groupes et appels ne coûtent rien. Seuls Premium et de petits extras sont payants.</p><p><a href="/pricing/">Tous les tarifs</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Mes messages sont-ils chiffrés ?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Oui, sauf les chaînes — et nous disons précisément quoi. Les appels sont chiffrés de bout en bout via WebRTC. Dans les discussions privées et les groupes, le texte, les réponses et les pièces jointes sont chiffrés — photos, vidéos, messages vocaux et documents avec leurs légendes. La clé est créée sur votre appareil et ne le quitte jamais : le serveur ne conserve que du texte chiffré que nous ne pouvons ni lire ni restaurer, même à votre demande. Un nouveau membre d’un groupe ne voit que les messages envoyés après son arrivée. Les chaînes ne sont volontairement pas chiffrées : elles sont publiques et tout le monde peut s’y abonner. Réserves : le nom du fichier, sa taille et la durée d’un message vocal restent visibles pour le serveur ; et notre serveur distribue les clés publiques, donc tant qu’il n’existe pas de codes de vérification, le chiffrement protège contre le vol de la base et les accès extérieurs, mais formellement pas contre nous.</div>
+      <div class="faq-a"><p>Oui, les discussions privées, les groupes et les appels sont chiffrés de bout en bout.</p><p><b>Chiffré :</b></p><ul><li>Discussions privées et groupes : texte, photos, vidéos, messages vocaux, documents</li><li>Appels</li></ul><p><b>Non chiffré :</b></p><ul><li>Les chaînes : elles sont publiques et tout le monde peut s’abonner</li><li>Les échanges avec l’assistant quand il répond depuis notre serveur</li><li>Les groupes de plus de 255 appareils ou dont un membre a une version obsolète d’EION</li></ul><p><b>Ce qui manque encore :</b></p><ul><li>Les codes de vérification : pour l’instant, vous ne pouvez pas vérifier vous-même que la clé de votre contact n’a pas été remplacée</li><li>Un audit de sécurité indépendant</li></ul><p><a href="/security/">Notre chiffrement</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Que sont les pièces EION ?<span class="arrow" aria-hidden="true">+</span></summary>

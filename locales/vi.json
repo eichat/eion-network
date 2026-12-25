@@ -86,11 +86,11 @@
     },
     {
       "q": "EION có miễn phí không?",
-      "a": "Có. Ứng dụng nhắn tin hoàn toàn miễn phí. Mỗi ngày bạn có hạn mức miễn phí — 15 yêu cầu AI và 200 MB tải lên; vượt quá thì trả bằng xu. Trên Android, chính điện thoại dịch tin nhắn — miễn phí và không giới hạn; trên Linux là 200 lượt dịch mỗi ngày. Premium mở rộng hạn mức, thêm tự động dịch trò chuyện và nâng giới hạn tệp lên 20 MB: 🪙 300 mỗi tháng hoặc 🪙 2520 mỗi năm. Cuộc gọi không giới hạn. Tài khoản mới chưa xác nhận số điện thoại có 5 yêu cầu AI mỗi ngày trong 3 ngày đầu."
+      "a": "<p>Có. Trò chuyện, nhóm và cuộc gọi không mất tiền. Chỉ Premium và vài tiện ích nhỏ là có phí.</p><p><a href=\"/pricing/\">Xem mọi mức giá</a></p>"
     },
     {
       "q": "Tin nhắn của tôi có được mã hóa không?",
-      "a": "Có, trừ kênh — và chúng tôi nói rõ những gì được mã hóa. Cuộc gọi được mã hóa đầu cuối qua WebRTC. Trong trò chuyện riêng và nhóm, văn bản, trả lời và tệp đính kèm được mã hóa — ảnh, video, tin nhắn thoại và tài liệu cùng chú thích. Khóa được tạo trên thiết bị của bạn và không bao giờ rời khỏi đó, nên máy chủ chỉ lưu bản mã mà chúng tôi không thể đọc hay khôi phục, kể cả khi bạn yêu cầu. Thành viên mới của nhóm chỉ thấy tin nhắn gửi sau khi tham gia. Kênh có chủ ý không được mã hóa: chúng công khai và ai cũng có thể theo dõi. Lưu ý: tên tệp, kích thước và thời lượng tin nhắn thoại hiển thị với máy chủ; và máy chủ của chúng tôi phân phối khóa công khai, nên cho đến khi có mã xác minh, mã hóa bảo vệ khỏi việc đánh cắp cơ sở dữ liệu và truy cập từ bên ngoài, nhưng về hình thức thì không bảo vệ khỏi chính chúng tôi."
+      "a": "<p>Có, chat riêng, nhóm và cuộc gọi đều được mã hóa đầu cuối.</p><p><b>Được mã hóa:</b></p><ul><li>Chat riêng và nhóm: văn bản, ảnh, video, tin nhắn thoại, tài liệu</li><li>Cuộc gọi</li></ul><p><b>Không mã hóa:</b></p><ul><li>Kênh: công khai, ai cũng có thể đăng ký</li><li>Trò chuyện với trợ lý khi trợ lý trả lời từ máy chủ của chúng tôi</li><li>Nhóm có hơn 255 thiết bị hoặc có người dùng phiên bản EION cũ</li></ul><p><b>Những gì chưa có:</b></p><ul><li>Mã xác minh: hiện bạn chưa thể tự kiểm tra xem khóa của người kia có bị tráo hay không</li><li>Kiểm toán bảo mật độc lập</li></ul><p><a href=\"/security/\">Cách chúng tôi mã hóa</a></p>"
     },
     {
       "q": "Xu EION là gì?",
@@ -201,5 +201,25 @@
   "coins_title": "Xu cho những thứ nhỏ",
   "coins_lead": "Nhãn dán, kênh trả phí và mọi thứ vượt mức miễn phí. 100 🪙 ≈ $1.",
   "paid_month": "/ tháng",
-  "paid_year": "/ năm"
+  "paid_year": "/ năm",
+  "enc_lead": "Có, chat riêng, nhóm và cuộc gọi đều được mã hóa đầu cuối.",
+  "enc_yes": "Được mã hóa",
+  "enc_yes1": "Chat riêng và nhóm: văn bản, ảnh, video, tin nhắn thoại, tài liệu",
+  "enc_yes2": "Cuộc gọi",
+  "enc_no": "Không mã hóa",
+  "enc_no1": "Kênh: công khai, ai cũng có thể đăng ký",
+  "enc_no2": "Trò chuyện với trợ lý khi trợ lý trả lời từ máy chủ của chúng tôi",
+  "enc_no3": "Nhóm có hơn 255 thiết bị hoặc có người dùng phiên bản EION cũ",
+  "enc_srv": "Máy chủ thấy gì",
+  "enc_srv1": "Ai nhắn cho ai và khi nào, ai ở nhóm nào",
+  "enc_srv2": "Tên và dung lượng tệp, độ dài tin nhắn thoại",
+  "enc_todo": "Những gì chưa có",
+  "enc_todo1": "Mã xác minh: hiện bạn chưa thể tự kiểm tra xem khóa của người kia có bị tráo hay không",
+  "enc_todo2": "Kiểm toán bảo mật độc lập",
+  "enc_you": "Thiết bị của bạn",
+  "enc_peer": "Thiết bị của người kia",
+  "enc_server": "Máy chủ EION",
+  "enc_key": "Khóa ở đây",
+  "enc_msg": "Bảy giờ gặp nhau nhé?",
+  "enc_cipher": "Không có khóa"
 }

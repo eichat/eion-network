@@ -372,6 +372,10 @@ section{scroll-margin-top:60px}
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
 .faq-a { font-size:0.875rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
+.faq-a p+p,.faq-a ul+p { margin-top:12px; }
+.faq-a b { color:var(--text);font-weight:600; }
+.faq-a ul { margin:4px 0 0;padding-inline-start:20px; }
+.faq-a a { color:var(--neon); }
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.faq-item[open] .faq-a{animation:none}}
 
@@ -695,11 +699,11 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     </details>
     <details class="faq-item">
       <summary class="faq-q">EION có miễn phí không?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Có. Ứng dụng nhắn tin hoàn toàn miễn phí. Mỗi ngày bạn có hạn mức miễn phí — 15 yêu cầu AI và 200 MB tải lên; vượt quá thì trả bằng xu. Trên Android, chính điện thoại dịch tin nhắn — miễn phí và không giới hạn; trên Linux là 200 lượt dịch mỗi ngày. Premium mở rộng hạn mức, thêm tự động dịch trò chuyện và nâng giới hạn tệp lên 20 MB: 🪙 300 mỗi tháng hoặc 🪙 2520 mỗi năm. Cuộc gọi không giới hạn. Tài khoản mới chưa xác nhận số điện thoại có 5 yêu cầu AI mỗi ngày trong 3 ngày đầu.</div>
+      <div class="faq-a"><p>Có. Trò chuyện, nhóm và cuộc gọi không mất tiền. Chỉ Premium và vài tiện ích nhỏ là có phí.</p><p><a href="/pricing/">Xem mọi mức giá</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Tin nhắn của tôi có được mã hóa không?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Có, trừ kênh — và chúng tôi nói rõ những gì được mã hóa. Cuộc gọi được mã hóa đầu cuối qua WebRTC. Trong trò chuyện riêng và nhóm, văn bản, trả lời và tệp đính kèm được mã hóa — ảnh, video, tin nhắn thoại và tài liệu cùng chú thích. Khóa được tạo trên thiết bị của bạn và không bao giờ rời khỏi đó, nên máy chủ chỉ lưu bản mã mà chúng tôi không thể đọc hay khôi phục, kể cả khi bạn yêu cầu. Thành viên mới của nhóm chỉ thấy tin nhắn gửi sau khi tham gia. Kênh có chủ ý không được mã hóa: chúng công khai và ai cũng có thể theo dõi. Lưu ý: tên tệp, kích thước và thời lượng tin nhắn thoại hiển thị với máy chủ; và máy chủ của chúng tôi phân phối khóa công khai, nên cho đến khi có mã xác minh, mã hóa bảo vệ khỏi việc đánh cắp cơ sở dữ liệu và truy cập từ bên ngoài, nhưng về hình thức thì không bảo vệ khỏi chính chúng tôi.</div>
+      <div class="faq-a"><p>Có, chat riêng, nhóm và cuộc gọi đều được mã hóa đầu cuối.</p><p><b>Được mã hóa:</b></p><ul><li>Chat riêng và nhóm: văn bản, ảnh, video, tin nhắn thoại, tài liệu</li><li>Cuộc gọi</li></ul><p><b>Không mã hóa:</b></p><ul><li>Kênh: công khai, ai cũng có thể đăng ký</li><li>Trò chuyện với trợ lý khi trợ lý trả lời từ máy chủ của chúng tôi</li><li>Nhóm có hơn 255 thiết bị hoặc có người dùng phiên bản EION cũ</li></ul><p><b>Những gì chưa có:</b></p><ul><li>Mã xác minh: hiện bạn chưa thể tự kiểm tra xem khóa của người kia có bị tráo hay không</li><li>Kiểm toán bảo mật độc lập</li></ul><p><a href="/security/">Cách chúng tôi mã hóa</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Xu EION là gì?<span class="arrow" aria-hidden="true">+</span></summary>

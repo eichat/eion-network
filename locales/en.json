@@ -100,11 +100,11 @@
     },
     {
       "q": "Is EION free?",
-      "a": "Yes. The full messenger is free. Every day you get a free allowance — 15 AI requests and 200 MB of uploads; beyond it you pay in coins. On Android, messages are translated by your phone itself — free and with no limit; on Linux you get 200 translations a day. Premium widens the allowance, adds chat auto-translate and raises the file limit to 20 MB: 🪙 300 a month or 🪙 2520 a year. Calls have no limits. A new account without a confirmed phone number gets 5 AI requests a day for the first 3 days."
+      "a": "<p>Yes. Chats, groups and calls cost nothing. Only Premium and small extras are paid.</p><p><a href=\"/pricing/\">All prices</a></p>"
     },
     {
       "q": "Are my messages encrypted?",
-      "a": "Yes, except channels — and we say exactly what. Calls are end-to-end encrypted via WebRTC. In direct chats and groups the text, replies and attachments are encrypted — photos, videos, voice messages and documents, with their captions. The key is created on your device and never leaves it, so the server holds only ciphertext that we cannot read or restore, even at your request. A new group member sees only messages sent after they joined. Channels are not encrypted on purpose: they are public and anyone can subscribe. Caveats: the file name, size and voice-message length remain visible to the server; and our server distributes the public keys, so until verification codes exist, encryption protects against a database breach and outside access, but formally not against us."
+      "a": "<p>Yes, direct chats, groups and calls are end-to-end encrypted.</p><p><b>Encrypted:</b></p><ul><li>Direct chats and groups: text, photos, videos, voice messages, documents</li><li>Calls</li></ul><p><b>Not encrypted:</b></p><ul><li>Channels: they are public and anyone can subscribe</li><li>Conversations with the assistant when it answers from our server</li><li>Groups with more than 255 devices or where someone has an outdated EION version</li></ul><p><b>What is still missing:</b></p><ul><li>Verification codes: for now you cannot check for yourself that your contact’s key has not been swapped</li><li>An independent security audit</li></ul><p><a href=\"/security/\">How we encrypt</a></p>"
     },
     {
       "q": "What are coins?",
@@ -201,5 +201,25 @@
   "coins_title": "Coins for small things",
   "coins_lead": "Stickers, paid channels and anything beyond the free allowance. 100 🪙 ≈ $1.",
   "paid_month": "/ month",
-  "paid_year": "/ year"
+  "paid_year": "/ year",
+  "enc_lead": "Yes, direct chats, groups and calls are end-to-end encrypted.",
+  "enc_yes": "Encrypted",
+  "enc_yes1": "Direct chats and groups: text, photos, videos, voice messages, documents",
+  "enc_yes2": "Calls",
+  "enc_no": "Not encrypted",
+  "enc_no1": "Channels: they are public and anyone can subscribe",
+  "enc_no2": "Conversations with the assistant when it answers from our server",
+  "enc_no3": "Groups with more than 255 devices or where someone has an outdated EION version",
+  "enc_srv": "What the server sees",
+  "enc_srv1": "Who writes to whom and when, who is in which group",
+  "enc_srv2": "A file’s name and size, a voice message’s length",
+  "enc_todo": "What is still missing",
+  "enc_todo1": "Verification codes: for now you cannot check for yourself that your contact’s key has not been swapped",
+  "enc_todo2": "An independent security audit",
+  "enc_you": "Your device",
+  "enc_peer": "Your contact’s device",
+  "enc_server": "EION server",
+  "enc_key": "The key is here",
+  "enc_msg": "Shall we meet at seven?",
+  "enc_cipher": "No key"
 }

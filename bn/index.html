@@ -372,6 +372,10 @@ section{scroll-margin-top:60px}
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
 .faq-a { font-size:0.875rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
+.faq-a p+p,.faq-a ul+p { margin-top:12px; }
+.faq-a b { color:var(--text);font-weight:600; }
+.faq-a ul { margin:4px 0 0;padding-inline-start:20px; }
+.faq-a a { color:var(--neon); }
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.faq-item[open] .faq-a{animation:none}}
 
@@ -695,11 +699,11 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     </details>
     <details class="faq-item">
       <summary class="faq-q">EION কি বিনামূল্যে?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">হ্যাঁ। মেসেঞ্জার সম্পূর্ণ বিনামূল্যে। প্রতিদিন একটি বিনামূল্যের সীমা থাকে — AI-তে ১৫টি অনুরোধ ও ২০০ MB আপলোড; এর বেশি হলে কয়েনে দিতে হয়। Android-এ বার্তার অনুবাদ ফোন নিজেই করে — বিনামূল্যে ও সীমা ছাড়া; Linux-এ দিনে ২০০টি অনুবাদ। Premium সীমা বাড়ায়, চ্যাটের স্বয়ংক্রিয় অনুবাদ যোগ করে এবং ফাইলের সীমা ২০ MB করে: মাসে 🪙 ৩০০ বা বছরে 🪙 ২৫২০। কল সীমাহীন। নিশ্চিত নম্বর ছাড়া নতুন অ্যাকাউন্ট প্রথম ৩ দিন দিনে AI-তে ৫টি অনুরোধ পায়।</div>
+      <div class="faq-a"><p>হ্যাঁ। চ্যাট, গ্রুপ ও কলের কোনো খরচ নেই। শুধু প্রিমিয়াম ও ছোটখাটো বাড়তি জিনিসের দাম আছে।</p><p><a href="/pricing/">সব দাম</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">আমার বার্তা কি এনক্রিপ্টেড?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">হ্যাঁ, চ্যানেল ছাড়া — এবং আমরা ঠিক কী এনক্রিপ্ট হয় তা বলি। কল WebRTC-এর মাধ্যমে এন্ড-টু-এন্ড এনক্রিপ্টেড। ব্যক্তিগত চ্যাট ও গ্রুপে টেক্সট, উত্তর ও অ্যাটাচমেন্ট এনক্রিপ্ট হয় — ছবি, ভিডিও, ভয়েস মেসেজ ও ডকুমেন্ট ক্যাপশনসহ। চাবি আপনার ডিভাইসে তৈরি হয় এবং কখনো সেখান থেকে বের হয় না, তাই সার্ভারে শুধু এনক্রিপ্ট করা লেখা থাকে, যা আপনার অনুরোধেও আমরা পড়তে বা ফেরাতে পারি না। গ্রুপের নতুন সদস্য শুধু যোগ দেওয়ার পরে পাঠানো বার্তা দেখেন। চ্যানেল ইচ্ছাকৃতভাবে এনক্রিপ্ট করা হয় না: সেগুলো পাবলিক, যে কেউ সাবস্ক্রাইব করতে পারে। সতর্কতা: ফাইলের নাম, আকার ও ভয়েস মেসেজের দৈর্ঘ্য সার্ভার দেখতে পায়; আর পাবলিক চাবি আমাদের সার্ভার বিতরণ করে, তাই যাচাই কোড না আসা পর্যন্ত এনক্রিপশন ডেটাবেস চুরি ও বাইরের প্রবেশ থেকে রক্ষা করে, কিন্তু আনুষ্ঠানিকভাবে আমাদের থেকে নয়।</div>
+      <div class="faq-a"><p>হ্যাঁ, ব্যক্তিগত চ্যাট, গ্রুপ ও কল এন্ড-টু-এন্ড এনক্রিপ্টেড।</p><p><b>এনক্রিপ্টেড:</b></p><ul><li>ব্যক্তিগত চ্যাট ও গ্রুপ: লেখা, ছবি, ভিডিও, ভয়েস মেসেজ, নথি</li><li>কল</li></ul><p><b>এনক্রিপ্টেড নয়:</b></p><ul><li>চ্যানেল: এগুলো সবার জন্য উন্মুক্ত, যে কেউ সাবস্ক্রাইব করতে পারে</li><li>অ্যাসিস্ট্যান্টের সঙ্গে কথোপকথন, যখন সে আমাদের সার্ভার থেকে উত্তর দেয়</li><li>যেসব গ্রুপে ২৫৫টির বেশি ডিভাইস আছে বা কারও EION সংস্করণ পুরোনো</li></ul><p><b>যা এখনো নেই:</b></p><ul><li>যাচাই কোড: আপনার পরিচিতের কী বদলে দেওয়া হয়েছে কি না, তা আপাতত নিজে যাচাই করতে পারবেন না</li><li>স্বাধীন নিরাপত্তা নিরীক্ষা</li></ul><p><a href="/security/">আমরা যেভাবে এনক্রিপ্ট করি</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">কয়েন কী?<span class="arrow" aria-hidden="true">+</span></summary>

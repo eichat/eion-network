@@ -372,6 +372,10 @@ section{scroll-margin-top:60px}
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
 .faq-a { font-size:0.875rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
+.faq-a p+p,.faq-a ul+p { margin-top:12px; }
+.faq-a b { color:var(--text);font-weight:600; }
+.faq-a ul { margin:4px 0 0;padding-inline-start:20px; }
+.faq-a a { color:var(--neon); }
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.faq-item[open] .faq-a{animation:none}}
 
@@ -695,11 +699,11 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     </details>
     <details class="faq-item">
       <summary class="faq-q">Libre ba ang EION?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Oo. Libre ang buong messenger. Bawat araw may libreng allowance — 15 tanong sa AI at 200 MB na upload; lampas doon, nagbabayad ka ng coins. Sa Android, ang phone mismo ang nagsasalin ng mga mensahe — libre at walang limitasyon; sa Linux, 200 pagsasalin bawat araw. Pinalalawak ng Premium ang allowance, nagdadagdag ng awtomatikong pagsasalin ng chat at itinataas ang limitasyon ng file sa 20 MB: 🪙 300 bawat buwan o 🪙 2520 bawat taon. Walang limitasyon ang tawag. Ang bagong account na walang kumpirmadong numero ay may 5 tanong sa AI bawat araw sa unang 3 araw.</div>
+      <div class="faq-a"><p>Oo. Walang bayad ang mga chat, grupo at tawag. Premium at maliliit na dagdag lang ang may bayad.</p><p><a href="/pricing/">Lahat ng presyo</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Naka-encrypt ba ang mga mensahe ko?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a">Oo, maliban sa mga channel — at sinasabi namin kung ano ang eksakto. Ang mga tawag ay end-to-end encrypted gamit ang WebRTC. Sa mga pribadong chat at grupo, naka-encrypt ang text, mga reply at attachment — mga larawan, video, voice message at dokumento kasama ang caption. Ang susi ay nilikha sa iyong device at hindi kailanman umaalis dito, kaya ang server ay may hawak lamang na naka-encrypt na text na hindi kami makakabasa o makakabawi, kahit hilingin mo. Ang bagong miyembro ng grupo ay nakakakita lamang ng mga mensaheng ipinadala matapos sumali. Ang mga channel ay kusang hindi naka-encrypt: pampubliko ang mga ito at sinuman ay maaaring mag-subscribe. Mga paalala: ang pangalan ng file, laki at haba ng voice message ay nakikita ng server; at ang aming server ang namamahagi ng mga public key, kaya hangga't walang verification code, pinoprotektahan ng encryption laban sa pagnanakaw ng database at panlabas na access, ngunit pormal na hindi laban sa amin.</div>
+      <div class="faq-a"><p>Oo, end-to-end encrypted ang mga pribadong chat, grupo at tawag.</p><p><b>Naka-encrypt:</b></p><ul><li>Mga pribadong chat at grupo: text, larawan, video, voice message, dokumento</li><li>Mga tawag</li></ul><p><b>Hindi naka-encrypt:</b></p><ul><li>Mga channel: pampubliko ang mga ito at puwedeng mag-subscribe ang kahit sino</li><li>Mga usapan sa assistant kapag sumasagot ito mula sa aming server</li><li>Mga grupong may higit sa 255 device o may miyembrong luma ang bersyon ng EION</li></ul><p><b>Ano ang wala pa:</b></p><ul><li>Mga verification code: sa ngayon, hindi mo pa masusuri nang mag-isa kung napalitan ang key ng kausap mo</li><li>Independiyenteng security audit</li></ul><p><a href="/security/">Paano kami nag-e-encrypt</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Ano ang coins?<span class="arrow" aria-hidden="true">+</span></summary>
