@@ -113,7 +113,7 @@ Yes. Gear and spells are bought with credits, and credits are earned in the game
 Who do I fight?
 Bots and rats, friends or other players. Post a challenge and wait for an opponent in the Dive Bar.
 More about the game'''),
-'de': ('Slums|Industriegebiet|Laden|Kneipe|Wahrsagerin|Werkstatt|Müllkippe|Arena|Bandenturm|Schrottplatz', '''DOME: rundenbasiertes Kampfspiel im Messenger EION
+'de': ('Slums|Industriegebiet|Laden|Kneipe|Wahrsagerin|Werkstatt|Müllkippe|Arena|Bandenturm|Schrottplatz', '''KUPPEL: rundenbasiertes Kampfspiel im Messenger EION
 Kostenloses Rollenspiel in EION: rundenbasierte Kämpfe, Waffen, Magie, Banden und eine Stadt unter der Kuppel. Für Android und Linux.
 Tag
 Nacht
@@ -150,7 +150,7 @@ Ja. Ausrüstung und Zauber kaufst du mit Credits, und die verdienst du im Spiel:
 Gegen wen kämpfe ich?
 Gegen Bots und Ratten, Freunde oder andere Spieler. Stelle eine Herausforderung ein und warte in der Kneipe auf einen Gegner.
 Mehr über das Spiel'''),
-'fr': ('Bas-fonds|Zone industrielle|Boutique|Troquet|Voyante|Atelier|Décharge|Arène|Tour des gangs|Casse', '''DOME : jeu de combat au tour par tour dans EION
+'fr': ('Bas-fonds|Zone industrielle|Boutique|Troquet|Voyante|Atelier|Décharge|Arène|Tour des gangs|Casse', '''DÔME : jeu de combat au tour par tour dans EION
 Un jeu de rôle gratuit dans la messagerie EION : combats au tour par tour, armes, magie, gangs et une ville sous un dôme. Pour Android et Linux.
 Jour
 Nuit
@@ -187,7 +187,7 @@ Oui. L’équipement et les sorts s’achètent en crédits, et les crédits se 
 Contre qui se bat-on ?
 Des bots et des rats, des amis ou d’autres joueurs. Lancez un défi et attendez un adversaire au Troquet.
 En savoir plus sur le jeu'''),
-'es': ('Barrios bajos|Zona industrial|Tienda|Taberna|Adivina|Taller|Vertedero|Arena|Torre de bandas|Desguace', '''DOME: juego de combate por turnos dentro de EION
+'es': ('Barrios bajos|Zona industrial|Tienda|Taberna|Adivina|Taller|Vertedero|Arena|Torre de bandas|Desguace', '''CÚPULA: juego de combate por turnos dentro de EION
 Un juego de rol gratis dentro del mensajero EION: combates por turnos, armas, magia, bandas y una ciudad bajo una cúpula. Para Android y Linux.
 Día
 Noche
@@ -224,7 +224,7 @@ Sí. El equipo y los hechizos se compran con créditos, y los créditos se ganan
 ¿Contra quién se lucha?
 Contra bots y ratas, amigos u otros jugadores. Publica un desafío y espera rival en la Taberna.
 Más sobre el juego'''),
-'it': ('Bassifondi|Zona industriale|Negozio|Bettola|Indovina|Officina|Discarica|Arena|Torre delle bande|Sfasciacarrozze', '''DOME: gioco di combattimento a turni dentro EION
+'it': ('Bassifondi|Zona industriale|Negozio|Bettola|Indovina|Officina|Discarica|Arena|Torre delle bande|Sfasciacarrozze', '''CUPOLA: gioco di combattimento a turni dentro EION
 Un gioco di ruolo gratuito dentro il messenger EION: combattimenti a turni, armi, magia, bande e una città sotto una cupola. Per Android e Linux.
 Giorno
 Notte
@@ -261,7 +261,7 @@ Sì. Equipaggiamento e incantesimi si comprano con i crediti, e i crediti si gua
 Contro chi si combatte?
 Contro bot e ratti, amici o altri giocatori. Lancia una sfida e aspetta un avversario nella Bettola.
 Scopri di più sul gioco'''),
-'pt': ('Favela|Zona industrial|Loja|Boteco|Cartomante|Oficina|Lixão|Arena|Torre das gangues|Ferro-velho', '''DOME: jogo de luta por turnos dentro do EION
+'pt': ('Favela|Zona industrial|Loja|Boteco|Cartomante|Oficina|Lixão|Arena|Torre das gangues|Ferro-velho', '''CÚPULA: jogo de luta por turnos dentro do EION
 Um RPG gratuito dentro do mensageiro EION: lutas por turnos, armas, magia, gangues e uma cidade sob uma cúpula. Para Android e Linux.
 Dia
 Noite
@@ -298,7 +298,7 @@ Sim. Itens e feitiços são comprados com créditos, e os créditos se ganham jo
 Contra quem eu luto?
 Contra bots e ratos, amigos ou outros jogadores. Publique um desafio e espere um adversário no Boteco.
 Mais sobre o jogo'''),
-'pl': ('Slumsy|Strefa przemysłowa|Sklep|Knajpa|Wróżka|Warsztat|Wysypisko|Arena|Wieża gangów|Złomowisko', '''DOME: turowa gra walki w komunikatorze EION
+'pl': ('Slumsy|Strefa przemysłowa|Sklep|Knajpa|Wróżka|Warsztat|Wysypisko|Arena|Wieża gangów|Złomowisko', '''KOPUŁA: turowa gra walki w komunikatorze EION
 Darmowa gra fabularna w EION: turowe walki, broń, magia, gangi i miasto pod kopułą. Na Androida i Linuksa.
 Dzień
 Noc
@@ -335,7 +335,7 @@ Tak. Rzeczy i zaklęcia kupuje się za kredyty, a kredyty zdobywa się w grze: z
 Z kim się tu walczy?
 Z botami i szczurami, ze znajomymi albo z innymi graczami. Zgłoś walkę i poczekaj na przeciwnika w Knajpie.
 Więcej o grze'''),
-'nl': ('Sloppenwijk|Industrieterrein|Winkel|Kroeg|Waarzegster|Werkplaats|Vuilnisbelt|Arena|Bendetoren|Schroothoop', '''DOME: beurtelings vechtspel in de messenger EION
+'nl': ('Sloppenwijk|Industrieterrein|Winkel|Kroeg|Waarzegster|Werkplaats|Vuilnisbelt|Arena|Bendetoren|Schroothoop', '''KOEPEL: beurtelings vechtspel in de messenger EION
 Een gratis rollenspel in EION: gevechten om de beurt, wapens, magie, bendes en een stad onder een koepel. Voor Android en Linux.
 Dag
 Nacht
@@ -372,7 +372,7 @@ Ja. Spullen en spreuken koop je met credits, en credits verdien je in het spel: 
 Tegen wie vecht ik?
 Tegen bots en ratten, vrienden of andere spelers. Plaats een uitdaging en wacht in de Kroeg op een tegenstander.
 Meer over het spel'''),
-'tr': ('Varoşlar|Sanayi bölgesi|Mağaza|Meyhane|Falcı|Atölye|Çöplük|Arena|Çete kulesi|Hurdalık', '''DOME: EION içinde sıra tabanlı dövüş oyunu
+'tr': ('Varoşlar|Sanayi bölgesi|Mağaza|Meyhane|Falcı|Atölye|Çöplük|Arena|Çete kulesi|Hurdalık', '''KUBBE: EION içinde sıra tabanlı dövüş oyunu
 EION mesajlaşma uygulamasında ücretsiz rol yapma oyunu: sıra tabanlı dövüşler, silahlar, büyü, çeteler ve kubbe altında bir şehir. Android ve Linux için.
 Gündüz
 Gece
@@ -409,7 +409,7 @@ Evet. Eşyalar ve büyüler krediyle alınır; kredi de oyunda kazanılır: gali
 Kiminle dövüşülür?
 Botlar ve farelerle, arkadaşlarınla ya da diğer oyuncularla. Dövüş ilanı ver ve rakibini Meyhane’de bekle.
 Oyun hakkında daha fazlası'''),
-'ar': ('الأحياء الفقيرة|المنطقة الصناعية|المتجر|المقهى|العرّافة|الورشة|المكبّ|الحلبة|برج العصابات|ساحة الخردة', '''DOME: لعبة قتال بالأدوار داخل EION
+'ar': ('الأحياء الفقيرة|المنطقة الصناعية|المتجر|المقهى|العرّافة|الورشة|المكبّ|الحلبة|برج العصابات|ساحة الخردة', '''القبة: لعبة قتال بالأدوار داخل EION
 لعبة أدوار مجانية داخل تطبيق المراسلة EION: معارك بالأدوار وأسلحة وسحر وعصابات ومدينة تحت القبة. لأجهزة Android وLinux.
 نهار
 ليل
@@ -446,7 +446,7 @@ Oyun hakkında daha fazlası'''),
 مع من أتقاتل؟
 مع الروبوتات والجرذان، أو الأصدقاء، أو لاعبين آخرين. أعلن عن نزال وانتظر خصمك في المقهى.
 المزيد عن اللعبة'''),
-'hi': ('झुग्गियाँ|औद्योगिक क्षेत्र|दुकान|ढाबा|ज्योतिषी|कार्यशाला|कूड़ाघर|अखाड़ा|गैंग टावर|कबाड़ का अड्डा', '''DOME: EION के अंदर बारी-बारी वाला लड़ाई का गेम
+'hi': ('झुग्गियाँ|औद्योगिक क्षेत्र|दुकान|ढाबा|ज्योतिषी|कार्यशाला|कूड़ाघर|अखाड़ा|गैंग टावर|कबाड़ का अड्डा', '''गुंबद: EION के अंदर बारी-बारी वाला लड़ाई का गेम
 EION मैसेंजर के अंदर मुफ़्त रोल-प्लेइंग गेम: बारी-बारी की लड़ाइयाँ, हथियार, जादू, गैंग और गुंबद के नीचे बसा शहर। Android और Linux के लिए।
 दिन
 रात
@@ -483,7 +483,7 @@ EION मैसेंजर के अंदर मुफ़्त रोल-प�
 यहाँ किससे लड़ना है?
 बॉट और चूहों से, दोस्तों से या दूसरे खिलाड़ियों से। लड़ाई की चुनौती डालिए और ढाबे में प्रतिद्वंद्वी का इंतज़ार कीजिए।
 गेम के बारे में और'''),
-'bn': ('বস্তি|শিল্পাঞ্চল|দোকান|ঢাবা|গণক|কারখানা|ভাগাড়|অ্যারেনা|গ্যাং টাওয়ার|লোহার ভাগাড়', '''DOME: EION-এর ভেতরে পালাভিত্তিক লড়াইয়ের গেম
+'bn': ('বস্তি|শিল্পাঞ্চল|দোকান|ঢাবা|গণক|কারখানা|ভাগাড়|অ্যারেনা|গ্যাং টাওয়ার|লোহার ভাগাড়', '''গম্বুজ: EION-এর ভেতরে পালাভিত্তিক লড়াইয়ের গেম
 EION মেসেঞ্জারের ভেতরে বিনামূল্যের রোল-প্লেয়িং গেম: পালাভিত্তিক লড়াই, অস্ত্র, জাদু, গ্যাং আর গম্বুজের নিচের শহর। Android ও Linux-এর জন্য।
 দিন
 রাত
@@ -520,7 +520,7 @@ EION মেসেঞ্জারের ভেতরে বিনামূল্�
 কার সঙ্গে লড়ব?
 বট ও ইঁদুর, বন্ধু কিংবা অন্য খেলোয়াড়দের সঙ্গে। লড়াইয়ের ডাক দিন আর ঢাবায় প্রতিপক্ষের জন্য অপেক্ষা করুন।
 গেমটি সম্পর্কে আরও'''),
-'id': ('Kawasan Kumuh|Kawasan industri|Toko|Warung|Peramal|Bengkel|Tempat sampah|Arena|Menara geng|Tempat besi tua', '''DOME: game pertarungan bergiliran di dalam EION
+'id': ('Kawasan Kumuh|Kawasan industri|Toko|Warung|Peramal|Bengkel|Tempat sampah|Arena|Menara geng|Tempat besi tua', '''KUBAH: game pertarungan bergiliran di dalam EION
 Game RPG gratis di dalam aplikasi pesan EION: pertarungan bergiliran, senjata, sihir, geng, dan kota di bawah kubah. Untuk Android dan Linux.
 Siang
 Malam
@@ -557,7 +557,7 @@ Ya. Barang dan mantra dibeli dengan kredit, dan kredit didapat di dalam game: da
 Saya bertarung melawan siapa?
 Bot dan tikus, teman, atau pemain lain. Pasang tantangan dan tunggu lawan di Warung.
 Selengkapnya tentang game'''),
-'vi': ('Khu ổ chuột|Khu công nghiệp|Cửa hàng|Quán nhậu|Thầy bói|Xưởng|Bãi rác|Đấu trường|Tháp băng nhóm|Bãi sắt vụn', '''DOME: game chiến đấu theo lượt trong EION
+'vi': ('Khu ổ chuột|Khu công nghiệp|Cửa hàng|Quán nhậu|Thầy bói|Xưởng|Bãi rác|Đấu trường|Tháp băng nhóm|Bãi sắt vụn', '''MÁI VÒM: game chiến đấu theo lượt trong EION
 Game nhập vai miễn phí trong ứng dụng nhắn tin EION: đánh theo lượt, vũ khí, phép thuật, băng nhóm và thành phố dưới mái vòm. Cho Android và Linux.
 Ngày
 Đêm
@@ -594,7 +594,7 @@ Có. Đồ và phép thuật mua bằng tín dụng, còn tín dụng kiếm đ�
 Tôi đánh với ai?
 Với bot và chuột, bạn bè hoặc người chơi khác. Đăng lời thách đấu và chờ đối thủ ở Quán nhậu.
 Tìm hiểu thêm về game'''),
-'tl': ('Iskwater|Industriyal na sona|Tindahan|Karinderya|Manghuhula|Talyer|Tambakan|Arena|Tore ng mga gang|Tambakan ng bakal', '''DOME: turn-based na larong labanan sa loob ng EION
+'tl': ('Iskwater|Industriyal na sona|Tindahan|Karinderya|Manghuhula|Talyer|Tambakan|Arena|Tore ng mga gang|Tambakan ng bakal', '''SIMBORYO: turn-based na larong labanan sa loob ng EION
 Libreng role-playing game sa loob ng EION messenger: turn-based na laban, sandata, mahika, mga gang at lungsod sa ilalim ng simboryo. Para sa Android at Linux.
 Araw
 Gabi
@@ -631,7 +631,7 @@ Oo. Credits ang pambili ng gamit at engkanto, at kinikita ang credits sa laro: s
 Sino ang kalaban ko?
 Mga bot at daga, mga kaibigan o ibang manlalaro. Mag-post ng hamon at hintayin ang kalaban sa Karinderya.
 Higit pa tungkol sa laro'''),
-'th': ('สลัม|เขตอุตสาหกรรม|ร้านค้า|ร้านข้างทาง|หมอดู|โรงช่าง|กองขยะ|สนามประลอง|หอคอยแก๊ง|ลานเศษเหล็ก', '''DOME: เกมต่อสู้แบบผลัดตาใน EION
+'th': ('สลัม|เขตอุตสาหกรรม|ร้านค้า|ร้านข้างทาง|หมอดู|โรงช่าง|กองขยะ|สนามประลอง|หอคอยแก๊ง|ลานเศษเหล็ก', '''โดม: เกมต่อสู้แบบผลัดตาใน EION
 เกมสวมบทบาทฟรีในแอปแชท EION: การต่อสู้แบบผลัดตา อาวุธ เวทมนตร์ แก๊ง และเมืองใต้โดม สำหรับ Android และ Linux
 กลางวัน
 กลางคืน
@@ -668,7 +668,7 @@ Higit pa tungkol sa laro'''),
 ฉันจะสู้กับใคร
 บอตและหนู เพื่อน หรือผู้เล่นคนอื่น ประกาศท้าสู้แล้วรอคู่ต่อสู้ที่ร้านข้างทาง
 ดูเพิ่มเติมเกี่ยวกับเกม'''),
-'ja': ('スラム|工業地帯|ショップ|居酒屋|占い師|工房|ゴミ捨て場|アリーナ|ギャングの塔|スクラップ置き場', '''DOME：EION の中で遊べるターン制バトルゲーム
+'ja': ('スラム|工業地帯|ショップ|居酒屋|占い師|工房|ゴミ捨て場|アリーナ|ギャングの塔|スクラップ置き場', '''ドーム：EION の中で遊べるターン制バトルゲーム
 メッセンジャー EION の中で遊べる無料 RPG。ターン制バトル、武器、魔法、ギャング、そしてドームの下の街。Android と Linux に対応。
 昼
 夜
@@ -705,7 +705,7 @@ Higit pa tungkol sa laro'''),
 誰と戦うのですか？
 ボットやネズミ、友だち、ほかのプレイヤーです。対戦を申し込んで、居酒屋で相手を待ちましょう。
 ゲームについて詳しく'''),
-'ko': ('빈민가|공업 지대|상점|선술집|점쟁이|작업장|쓰레기장|아레나|갱단 탑|고철장', '''DOME: EION 속 턴제 전투 게임
+'ko': ('빈민가|공업 지대|상점|선술집|점쟁이|작업장|쓰레기장|아레나|갱단 탑|고철장', '''돔: EION 속 턴제 전투 게임
 메신저 EION 안에서 즐기는 무료 롤플레잉 게임. 턴제 전투, 무기, 마법, 갱단, 그리고 돔 아래의 도시. Android 및 Linux 지원.
 낮
 밤
@@ -742,7 +742,7 @@ Higit pa tungkol sa laro'''),
 누구와 싸우나요?
 봇과 쥐, 친구 또는 다른 플레이어와 싸웁니다. 대결을 신청하고 선술집에서 상대를 기다리세요.
 게임 더 알아보기'''),
-'zh': ('贫民窟|工业区|商店|小酒馆|算命婆|作坊|垃圾场|竞技场|帮派塔|废铁场', '''DOME：EION 里的回合制格斗游戏
+'zh': ('贫民窟|工业区|商店|小酒馆|算命婆|作坊|垃圾场|竞技场|帮派塔|废铁场', '''穹顶：EION 里的回合制格斗游戏
 通讯应用 EION 内的免费角色扮演游戏：回合制战斗、武器、魔法、帮派和一座穹顶之下的城市。支持 Android 和 Linux。
 白天
 夜晚
