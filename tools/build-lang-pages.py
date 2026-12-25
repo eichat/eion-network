@@ -7,7 +7,7 @@ data-i18n, FAQ, мова, заголовок, опис, canonical). Плюс sit
 Запуск після будь-якої зміни index.html або locales/*.json:
     python3 tools/build-lang-pages.py
 """
-import json, os, re, html
+import json, os, re, html, runpy
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://eion.network'
@@ -82,6 +82,7 @@ def main():
         s = sub1(s, r'<script>\n', f'<script>window.EION_PAGE_LANG = {json.dumps(l)};</script>\n<script>\n')
         if l in ('uk', 'ru'):  # знімки застосунку є трьома мовами
             s = s.replace('/img/app/en-', f'/img/app/{l}-')
+        s = sub1(s, r'href="/dome/"', f'href="/{l}/dome/"')
         s = s.replace('<body>', f'<body class="lang-{l}">', 1)
         os.makedirs(os.path.join(ROOT, l), exist_ok=True)
         open(os.path.join(ROOT, l, 'index.html'), 'w', encoding='utf-8').write(
@@ -89,7 +90,11 @@ def main():
 
     alts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{url(l)}"/>' for l in LANGS) + \
         f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/"/>'
+    dome, _ = runpy.run_path(os.path.join(ROOT, 'tools', 'build-dome.py'))['build'](LANGS, loc)
+    dalts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{u}"/>' for l, u in dome.items()) + \
+        f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/dome/"/>'
     items = [f'  <url>\n    <loc>{url(l)}</loc>{alts}\n  </url>' for l in LANGS]
+    items += [f'  <url>\n    <loc>{u}</loc>{dalts}\n  </url>' for u in dome.values()]
     items += [f'  <url>\n    <loc>{SITE}/{p}/</loc>\n  </url>' for p in OTHER_PAGES]
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
