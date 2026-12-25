@@ -221,5 +221,7 @@
   "enc_server": "Server EION",
   "enc_key": "Kunci ada di sini",
   "enc_msg": "Ketemu jam tujuh?",
-  "enc_cipher": "Tidak ada kunci"
+  "enc_cipher": "Tidak ada kunci",
+  "ai_q": "Tulis ucapan ulang tahun singkat untuk teman",
+  "ai_a": "Selamat ulang tahun! Semoga tahun ini membawa pertemuan hangat, kabar baik, dan banyak tawa 🎉"
 }

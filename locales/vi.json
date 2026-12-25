@@ -221,5 +221,7 @@
   "enc_server": "Máy chủ EION",
   "enc_key": "Khóa ở đây",
   "enc_msg": "Bảy giờ gặp nhau nhé?",
-  "enc_cipher": "Không có khóa"
+  "enc_cipher": "Không có khóa",
+  "ai_q": "Viết lời chúc sinh nhật ngắn cho một người bạn",
+  "ai_a": "Chúc mừng sinh nhật! Chúc bạn một năm nhiều cuộc gặp ấm áp, tin vui và thật nhiều tiếng cười 🎉"
 }

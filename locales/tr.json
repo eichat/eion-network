@@ -221,5 +221,7 @@
   "enc_server": "EION sunucusu",
   "enc_key": "Anahtar burada",
   "enc_msg": "Yedide buluşalım mı?",
-  "enc_cipher": "Anahtar yok"
+  "enc_cipher": "Anahtar yok",
+  "ai_q": "Bir arkadaşım için kısa bir doğum günü mesajı yaz",
+  "ai_a": "Doğum günün kutlu olsun! Yeni yaşın sıcak buluşmalar, güzel haberler ve bol kahkaha getirsin 🎉"
 }

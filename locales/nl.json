@@ -221,5 +221,7 @@
   "enc_server": "EION-server",
   "enc_key": "De sleutel is hier",
   "enc_msg": "Zien we elkaar om zeven uur?",
-  "enc_cipher": "Geen sleutel"
+  "enc_cipher": "Geen sleutel",
+  "ai_q": "Schrijf een korte verjaardagswens voor een vriendin",
+  "ai_a": "Gefeliciteerd! Dat dit jaar je mooie ontmoetingen, goed nieuws en veel plezier mag brengen 🎉"
 }

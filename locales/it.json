@@ -221,5 +221,7 @@
   "enc_server": "Server EION",
   "enc_key": "La chiave è qui",
   "enc_msg": "Ci vediamo alle sette?",
-  "enc_cipher": "Nessuna chiave"
+  "enc_cipher": "Nessuna chiave",
+  "ai_q": "Scrivi un breve augurio di compleanno per un’amica",
+  "ai_a": "Buon compleanno! Che quest’anno ti porti begli incontri, buone notizie e tante risate 🎉"
 }

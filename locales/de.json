@@ -221,5 +221,7 @@
   "enc_server": "EION-Server",
   "enc_key": "Der Schlüssel ist hier",
   "enc_msg": "Treffen wir uns um sieben?",
-  "enc_cipher": "Kein Schlüssel"
+  "enc_cipher": "Kein Schlüssel",
+  "ai_q": "Schreib einen kurzen Geburtstagsgruß für eine Freundin",
+  "ai_a": "Alles Gute zum Geburtstag! Das neue Jahr bringe dir schöne Begegnungen, gute Nachrichten und viel Lachen 🎉"
 }

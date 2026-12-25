@@ -65,6 +65,7 @@ def main():
             continue
         t = dict(loc['en']); t.update(loc[l])
         s = replace_inner(src, 'data-i18n', t)
+        s = re.sub(r'alt="[^"]*" data-alt="(\w+)"', lambda m: f'alt="EION: {html.escape(t[m[1]])}" data-alt="{m[1]}"', s)
         faq = ''.join(
             f'\n    <details class="faq-item">\n      <summary class="faq-q">{f["q"]}<span class="arrow" aria-hidden="true">+</span></summary>\n      <div class="faq-a">{f["a"]}</div>\n    </details>'
             for i, f in enumerate(t.get('faq', [])))

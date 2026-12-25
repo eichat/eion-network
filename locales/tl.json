@@ -221,5 +221,7 @@
   "enc_server": "Server ng EION",
   "enc_key": "Narito ang key",
   "enc_msg": "Kita tayo ng alas-siyete?",
-  "enc_cipher": "Walang key"
+  "enc_cipher": "Walang key",
+  "ai_q": "Sumulat ng maikling pagbati sa kaarawan ng kaibigan",
+  "ai_a": "Maligayang kaarawan! Nawa’y maghatid ang taong ito ng masasayang pagkikita, magandang balita at maraming tawanan 🎉"
 }

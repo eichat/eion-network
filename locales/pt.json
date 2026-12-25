@@ -221,5 +221,7 @@
   "enc_server": "Servidor do EION",
   "enc_key": "A chave está aqui",
   "enc_msg": "Vamos nos ver às sete?",
-  "enc_cipher": "Sem chave"
+  "enc_cipher": "Sem chave",
+  "ai_q": "Escreva uma mensagem curta de aniversário para uma amiga",
+  "ai_a": "Feliz aniversário! Que este ano traga bons encontros, boas notícias e muitas risadas 🎉"
 }

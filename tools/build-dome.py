@@ -34,9 +34,9 @@ def build(langs, loc):
         e = lambda k: html.escape(t[k], quote=False)
         q = lambda k: html.escape(t[k])
         btn = f'<a class="btn" data-dl="play" href="{PLAY}" rel="noopener">{icon}Google Play</a>'
-        menu = ''.join(f'<li><a href="{home}#{a}">{c[k]}</a></li>' for a, k in (('features', 'nav_features'),)) + \
+        menu = ''.join(f'<li><a href="{home}#{a}">{c[k]}</a></li>' for a, k in (('features', 'nav_features'), ('download', 'nav_download'))) + \
             f'<li><a href="{url(l)}" aria-current="page">{c["nav_dome"]}</a></li>' + \
-            ''.join(f'<li><a href="{home}#{a}">{c[k]}</a></li>' for a, k in (('download', 'nav_download'), ('token', 'nav_token'), ('roadmap', 'nav_roadmap'), ('faq', 'nav_faq')))
+            ''.join(f'<li><a href="{home}#{a}">{c[k]}</a></li>' for a, k in (('token', 'nav_token'), ('roadmap', 'nav_roadmap'), ('faq', 'nav_faq')))
         langm = ''.join(f'<a href="{url(x)}" hreflang="{x}" lang="{x}"{" aria-current=true" if x == l else ""}>{n}</a>' for x, n in names)
         redirect = '' if l != 'en' else "<script>(function(){var l;try{l=localStorage.getItem('eion_lang')}catch(e){return}l=l||(navigator.language||'en').slice(0,2).toLowerCase();if('" + others + "'.split(' ').indexOf(l)<0)return;location.replace('/'+l+'/dome/'+location.search+location.hash)})();</script>\n"
         noto = f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+{NOTO[l]}:wght@400;600;700&amp;display=swap">\n' if l in NOTO else ''
