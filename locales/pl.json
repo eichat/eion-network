@@ -64,7 +64,7 @@
   "rm_2_2": "Automatyczne aktualizacje",
   "rm_2_3": "Mniejszy rozmiar pobierania",
   "rm_2_4": "Weryfikacja numeru telefonu",
-  "rm_2_5": "Własne serwery w Europie",
+  "rm_2_5": "Serwery w Europie",
   "rm_ph3": "Etap 3 — teraz",
   "rm_h3": "Prywatność i platformy",
   "rm_3_1": "Szyfrowanie grup",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Czy moje wiadomości są szyfrowane?",
-      "a": "<p>Tak, czaty prywatne, grupy i połączenia są szyfrowane end-to-end.</p><p><b>Zaszyfrowane:</b></p><ul><li>Czaty prywatne i grupy: tekst, zdjęcia, filmy, wiadomości głosowe, dokumenty</li><li>Połączenia</li></ul><p><b>Niezaszyfrowane:</b></p><ul><li>Kanały: są publiczne i każdy może je subskrybować</li><li>Rozmowy z asystentem, gdy odpowiada z naszego serwera</li><li>Grupy, w których jest ponad 255 urządzeń albo ktoś ma przestarzałą wersję EION</li></ul><p><b>Czego jeszcze nie ma:</b></p><ul><li>Kodów weryfikacyjnych: na razie nie możesz samodzielnie sprawdzić, czy klucz rozmówcy nie został podmieniony</li><li>Niezależnego audytu bezpieczeństwa</li></ul><p><a href=\"/security/\">Jak szyfrujemy</a></p>"
+      "a": "<p>Tak, czaty prywatne, grupy i połączenia są szyfrowane end-to-end.</p><p><b>Zaszyfrowane:</b></p><ul><li>Czaty prywatne i grupy: tekst, zdjęcia, filmy, wiadomości głosowe, dokumenty</li><li>Połączenia</li></ul><p><b>Niezaszyfrowane:</b></p><ul><li>Kanały: są publiczne i każdy może je subskrybować</li><li>Rozmowy z asystentem, gdy odpowiada z naszego serwera</li><li>Grupy, w których jest ponad 255 urządzeń albo ktoś ma przestarzałą wersję EION</li></ul><p><b>Czego jeszcze nie ma:</b></p><ul><li>Kodów weryfikacyjnych: na razie nie możesz samodzielnie sprawdzić, czy klucz rozmówcy nie został podmieniony</li><li>Niezależnego audytu bezpieczeństwa</li><li>Utajniania z wyprzedzeniem: skradzionym kluczem urządzenia można odszyfrować to, co serwer jeszcze przechowuje</li></ul><p><a href=\"/security/\">Jak szyfrujemy</a></p>"
     },
     {
       "q": "Czym są monety EION?",
@@ -187,11 +187,11 @@
   "w1_title": "Mówimy też o granicach",
   "w1_desc": "Otwarcie piszemy, co widzi serwer i jakiej ochrony jeszcze brakuje.",
   "w2_title": "Grupy też są szyfrowane",
-  "w2_desc": "Nowa osoba nie przeczyta starych wiadomości, a usunięta - nowych.",
+  "w2_desc": "Nowa osoba nie przeczyta starych wiadomości, a usunięta - nowych. Oprócz grup, w których jest ponad 255 urządzeń albo ktoś ma starą wersję EION.",
   "w3_title": "Połączenia bez limitów",
   "w3_desc": "Audio i wideo tak długo, jak chcesz, bez opłat.",
   "w4_title": "Autorzy zarabiają",
-  "w4_desc": "70% w monetach z każdego sprzedanego zestawu naklejek.",
+  "w4_desc": "70% w monetach z każdego sprzedanego zestawu naklejek. Wypłata w pieniądzach jest w planach.",
   "paid_label": "Co jest płatne",
   "paid_title": "Komunikator <span>jest darmowy</span>",
   "paid_lead": "Czaty, grupy i połączenia nic nie kosztują. Płatne są tylko Premium i drobne dodatki.",
@@ -223,5 +223,6 @@
   "enc_msg": "Spotkamy się o siódmej?",
   "enc_cipher": "Brak klucza",
   "ai_q": "Napisz krótkie życzenia urodzinowe dla przyjaciółki",
-  "ai_a": "Wszystkiego najlepszego! Niech ten rok przyniesie ciepłe spotkania, dobre wieści i dużo śmiechu 🎉"
+  "ai_a": "Wszystkiego najlepszego! Niech ten rok przyniesie ciepłe spotkania, dobre wieści i dużo śmiechu 🎉",
+  "enc_todo3": "Utajniania z wyprzedzeniem: skradzionym kluczem urządzenia można odszyfrować to, co serwer jeszcze przechowuje"
 }

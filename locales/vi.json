@@ -64,7 +64,7 @@
   "rm_2_2": "Cập nhật tự động",
   "rm_2_3": "Dung lượng tải nhỏ hơn",
   "rm_2_4": "Xác minh số điện thoại",
-  "rm_2_5": "Máy chủ riêng tại châu Âu",
+  "rm_2_5": "Máy chủ tại châu Âu",
   "rm_ph3": "Giai đoạn 3 — hiện tại",
   "rm_h3": "Quyền riêng tư và nền tảng",
   "rm_3_1": "Mã hóa nhóm",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Tin nhắn của tôi có được mã hóa không?",
-      "a": "<p>Có, chat riêng, nhóm và cuộc gọi đều được mã hóa đầu cuối.</p><p><b>Được mã hóa:</b></p><ul><li>Chat riêng và nhóm: văn bản, ảnh, video, tin nhắn thoại, tài liệu</li><li>Cuộc gọi</li></ul><p><b>Không mã hóa:</b></p><ul><li>Kênh: công khai, ai cũng có thể đăng ký</li><li>Trò chuyện với trợ lý khi trợ lý trả lời từ máy chủ của chúng tôi</li><li>Nhóm có hơn 255 thiết bị hoặc có người dùng phiên bản EION cũ</li></ul><p><b>Những gì chưa có:</b></p><ul><li>Mã xác minh: hiện bạn chưa thể tự kiểm tra xem khóa của người kia có bị tráo hay không</li><li>Kiểm toán bảo mật độc lập</li></ul><p><a href=\"/security/\">Cách chúng tôi mã hóa</a></p>"
+      "a": "<p>Có, chat riêng, nhóm và cuộc gọi đều được mã hóa đầu cuối.</p><p><b>Được mã hóa:</b></p><ul><li>Chat riêng và nhóm: văn bản, ảnh, video, tin nhắn thoại, tài liệu</li><li>Cuộc gọi</li></ul><p><b>Không mã hóa:</b></p><ul><li>Kênh: công khai, ai cũng có thể đăng ký</li><li>Trò chuyện với trợ lý khi trợ lý trả lời từ máy chủ của chúng tôi</li><li>Nhóm có hơn 255 thiết bị hoặc có người dùng phiên bản EION cũ</li></ul><p><b>Những gì chưa có:</b></p><ul><li>Mã xác minh: hiện bạn chưa thể tự kiểm tra xem khóa của người kia có bị tráo hay không</li><li>Kiểm toán bảo mật độc lập</li><li>Bảo mật chuyển tiếp: khóa thiết bị bị đánh cắp có thể giải mã những gì máy chủ còn lưu</li></ul><p><a href=\"/security/\">Cách chúng tôi mã hóa</a></p>"
     },
     {
       "q": "Xu EION là gì?",
@@ -187,11 +187,11 @@
   "w1_title": "Nói rõ cả giới hạn",
   "w1_desc": "Chúng tôi viết rõ máy chủ thấy gì và lớp bảo vệ nào còn thiếu.",
   "w2_title": "Nhóm cũng được mã hóa",
-  "w2_desc": "Thành viên mới không đọc được tin cũ, người bị xóa không đọc được tin mới.",
+  "w2_desc": "Thành viên mới không đọc được tin cũ, người bị xóa không đọc được tin mới. Trừ nhóm có hơn 255 thiết bị hoặc có phiên bản EION cũ.",
   "w3_title": "Gọi không giới hạn",
   "w3_desc": "Âm thanh và video bao lâu tùy thích, không mất phí.",
   "w4_title": "Tác giả có thu nhập",
-  "w4_desc": "70% bằng xu từ mỗi bộ nhãn dán bán được.",
+  "w4_desc": "70% bằng xu từ mỗi bộ nhãn dán bán được. Rút thành tiền nằm trong kế hoạch.",
   "paid_label": "Những gì phải trả phí",
   "paid_title": "Ứng dụng nhắn tin <span>miễn phí</span>",
   "paid_lead": "Trò chuyện, nhóm và cuộc gọi không mất tiền. Chỉ Premium và vài tiện ích nhỏ là có phí.",
@@ -223,5 +223,6 @@
   "enc_msg": "Bảy giờ gặp nhau nhé?",
   "enc_cipher": "Không có khóa",
   "ai_q": "Viết lời chúc sinh nhật ngắn cho một người bạn",
-  "ai_a": "Chúc mừng sinh nhật! Chúc bạn một năm nhiều cuộc gặp ấm áp, tin vui và thật nhiều tiếng cười 🎉"
+  "ai_a": "Chúc mừng sinh nhật! Chúc bạn một năm nhiều cuộc gặp ấm áp, tin vui và thật nhiều tiếng cười 🎉",
+  "enc_todo3": "Bảo mật chuyển tiếp: khóa thiết bị bị đánh cắp có thể giải mã những gì máy chủ còn lưu"
 }

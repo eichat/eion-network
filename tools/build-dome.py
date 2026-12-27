@@ -39,7 +39,7 @@ def build(langs, loc):
             ''.join(f'<li><a href="{home}#{a}">{c[k]}</a></li>' for a, k in (('token', 'nav_token'), ('roadmap', 'nav_roadmap'), ('faq', 'nav_faq')))
         langm = ''.join(f'<a href="{url(x)}" hreflang="{x}" lang="{x}"{" aria-current=true" if x == l else ""}>{n}</a>' for x, n in names)
         redirect = '' if l != 'en' else "<script>(function(){var l;try{l=localStorage.getItem('eion_lang')}catch(e){return}l=l||(navigator.language||'en').slice(0,2).toLowerCase();if('" + others + "'.split(' ').indexOf(l)<0)return;location.replace('/'+l+'/dome/'+location.search+location.hash)})();</script>\n"
-        noto = f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+{NOTO[l]}:wght@400;600;700&amp;display=swap">\n' if l in NOTO else ''
+        noto = f'<link rel="stylesheet" href="/fonts/noto-{l}.css">\n' if l in NOTO else ''
         places = ''.join(f'<div class="place">{pair(img, 480, 640)}<div><h3>{e("n_" + n)}</h3><p>{e(n)}</p></div></div>\n' for n, img in CITY)
         looks = ''.join(f'<img src="/img/dome/l-{x}.webp" width="{SIZES[x]}" height="257" loading="lazy" decoding="async" alt="">' for x in LOOKS)
         styles = ''.join(f'<div><img src="/img/dome/l-{i}.webp" width="{SIZES[i]}" height="257" loading="lazy" alt=""><h3>{e(k)}</h3><p>{e(k + "_p")}</p></div>' for k, i in (('bra', 'gladiator'), ('sho', 'musket'), ('mag', 'venice')))

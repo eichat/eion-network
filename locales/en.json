@@ -78,7 +78,7 @@
   "rm_2_2": "Automatic updates",
   "rm_2_3": "Smaller download size",
   "rm_2_4": "Phone number verification",
-  "rm_2_5": "Own servers in Europe",
+  "rm_2_5": "Servers in Europe",
   "rm_ph3": "Phase 3 — now",
   "rm_h3": "Privacy and platforms",
   "rm_3_1": "Encryption for groups",
@@ -104,7 +104,7 @@
     },
     {
       "q": "Are my messages encrypted?",
-      "a": "<p>Yes, direct chats, groups and calls are end-to-end encrypted.</p><p><b>Encrypted:</b></p><ul><li>Direct chats and groups: text, photos, videos, voice messages, documents</li><li>Calls</li></ul><p><b>Not encrypted:</b></p><ul><li>Channels: they are public and anyone can subscribe</li><li>Conversations with the assistant when it answers from our server</li><li>Groups with more than 255 devices or where someone has an outdated EION version</li></ul><p><b>What is still missing:</b></p><ul><li>Verification codes: for now you cannot check for yourself that your contact’s key has not been swapped</li><li>An independent security audit</li></ul><p><a href=\"/security/\">How we encrypt</a></p>"
+      "a": "<p>Yes, direct chats, groups and calls are end-to-end encrypted.</p><p><b>Encrypted:</b></p><ul><li>Direct chats and groups: text, photos, videos, voice messages, documents</li><li>Calls</li></ul><p><b>Not encrypted:</b></p><ul><li>Channels: they are public and anyone can subscribe</li><li>Conversations with the assistant when it answers from our server</li><li>Groups with more than 255 devices or where someone has an outdated EION version</li></ul><p><b>What is still missing:</b></p><ul><li>Verification codes: for now you cannot check for yourself that your contact’s key has not been swapped</li><li>An independent security audit</li><li>Forward secrecy: a stolen device key can decrypt what the server still stores</li></ul><p><a href=\"/security/\">How we encrypt</a></p>"
     },
     {
       "q": "What are coins?",
@@ -187,11 +187,11 @@
   "w1_title": "Open about the limits",
   "w1_desc": "We say plainly what the server can see and what protection is still missing.",
   "w2_title": "Groups are encrypted too",
-  "w2_desc": "New members can’t read old messages, and removed members can’t read new ones.",
+  "w2_desc": "New members can’t read old messages, and removed members can’t read new ones. Except groups with over 255 devices or an outdated EION version.",
   "w3_title": "Calls without limits",
   "w3_desc": "Audio and video for as long as you like, at no charge.",
   "w4_title": "Creators earn",
-  "w4_desc": "70% in coins from every sticker pack sold.",
+  "w4_desc": "70% in coins from every sticker pack sold. Cashing out is planned.",
   "paid_label": "What’s paid",
   "paid_title": "The messenger <span>is free</span>",
   "paid_lead": "Chats, groups and calls cost nothing. Only Premium and small extras are paid.",
@@ -223,5 +223,6 @@
   "enc_msg": "Shall we meet at seven?",
   "enc_cipher": "No key",
   "ai_q": "Write a short birthday message for a friend",
-  "ai_a": "Happy birthday! May the year bring warm meetings, good news and plenty of laughter 🎉"
+  "ai_a": "Happy birthday! May the year bring warm meetings, good news and plenty of laughter 🎉",
+  "enc_todo3": "Forward secrecy: a stolen device key can decrypt what the server still stores"
 }

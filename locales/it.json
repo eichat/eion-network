@@ -64,7 +64,7 @@
   "rm_2_2": "Aggiornamenti automatici",
   "rm_2_3": "Download più leggero",
   "rm_2_4": "Verifica del numero di telefono",
-  "rm_2_5": "Server propri in Europa",
+  "rm_2_5": "Server in Europa",
   "rm_ph3": "Fase 3 — ora",
   "rm_h3": "Riservatezza e piattaforme",
   "rm_3_1": "Crittografia dei gruppi",
@@ -90,7 +90,7 @@
     },
     {
       "q": "I miei messaggi sono cifrati?",
-      "a": "<p>Sì, le chat private, i gruppi e le chiamate sono crittografati end-to-end.</p><p><b>Crittografato:</b></p><ul><li>Chat private e gruppi: testo, foto, video, messaggi vocali, documenti</li><li>Chiamate</li></ul><p><b>Non crittografato:</b></p><ul><li>I canali: sono pubblici e chiunque può iscriversi</li><li>Le conversazioni con l’assistente quando risponde dal nostro server</li><li>I gruppi con più di 255 dispositivi o in cui qualcuno ha una versione vecchia di EION</li></ul><p><b>Cosa manca ancora:</b></p><ul><li>I codici di verifica: per ora non puoi controllare da solo che la chiave del tuo contatto non sia stata sostituita</li><li>Una verifica di sicurezza indipendente</li></ul><p><a href=\"/security/\">Come crittografiamo</a></p>"
+      "a": "<p>Sì, le chat private, i gruppi e le chiamate sono crittografati end-to-end.</p><p><b>Crittografato:</b></p><ul><li>Chat private e gruppi: testo, foto, video, messaggi vocali, documenti</li><li>Chiamate</li></ul><p><b>Non crittografato:</b></p><ul><li>I canali: sono pubblici e chiunque può iscriversi</li><li>Le conversazioni con l’assistente quando risponde dal nostro server</li><li>I gruppi con più di 255 dispositivi o in cui qualcuno ha una versione vecchia di EION</li></ul><p><b>Cosa manca ancora:</b></p><ul><li>I codici di verifica: per ora non puoi controllare da solo che la chiave del tuo contatto non sia stata sostituita</li><li>Una verifica di sicurezza indipendente</li><li>La forward secrecy: con la chiave rubata di un dispositivo si può decifrare ciò che il server conserva ancora</li></ul><p><a href=\"/security/\">Come crittografiamo</a></p>"
     },
     {
       "q": "Che cosa sono le monete EION?",
@@ -187,11 +187,11 @@
   "w1_title": "Chiari sui limiti",
   "w1_desc": "Diciamo apertamente cosa vede il server e quale protezione manca ancora.",
   "w2_title": "Anche i gruppi sono crittografati",
-  "w2_desc": "Chi entra non legge i vecchi messaggi, chi viene rimosso non legge i nuovi.",
+  "w2_desc": "Chi entra non legge i vecchi messaggi, chi viene rimosso non legge i nuovi. Tranne i gruppi con più di 255 dispositivi o con una versione vecchia di EION.",
   "w3_title": "Chiamate senza limiti",
   "w3_desc": "Audio e video quanto vuoi, senza costi.",
   "w4_title": "Gli autori guadagnano",
-  "w4_desc": "Il 70% in monete per ogni pacchetto di adesivi venduto.",
+  "w4_desc": "Il 70% in monete per ogni pacchetto di adesivi venduto. Il prelievo in denaro è in programma.",
   "paid_label": "Cosa si paga",
   "paid_title": "Il messenger <span>è gratuito</span>",
   "paid_lead": "Chat, gruppi e chiamate non costano nulla. Si pagano solo Premium e piccoli extra.",
@@ -223,5 +223,6 @@
   "enc_msg": "Ci vediamo alle sette?",
   "enc_cipher": "Nessuna chiave",
   "ai_q": "Scrivi un breve augurio di compleanno per un’amica",
-  "ai_a": "Buon compleanno! Che quest’anno ti porti begli incontri, buone notizie e tante risate 🎉"
+  "ai_a": "Buon compleanno! Che quest’anno ti porti begli incontri, buone notizie e tante risate 🎉",
+  "enc_todo3": "La forward secrecy: con la chiave rubata di un dispositivo si può decifrare ciò che il server conserva ancora"
 }

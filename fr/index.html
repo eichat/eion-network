@@ -579,9 +579,9 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     <h2 class="section-title" data-i18n="diff_title">Ce qui rend EION <span>différent</span></h2>
     <div class="features-grid">
       <div class="feature-card reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.500v.5"/></svg><h3 data-i18n="w1_title">Francs sur les limites</h3><p data-i18n="w1_desc">Nous disons clairement ce que voit le serveur et ce qui manque encore à la protection.</p></div>
-      <div class="feature-card reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c.5-4 3-6 6.500-6s6 2 6.500 6M16 5a3.500 3.500 0 0 1 0 6.500M18 14.500c2 .8 3.200 2.700 3.500 5.500"/></svg><h3 data-i18n="w2_title">Les groupes aussi sont chiffrés</h3><p data-i18n="w2_desc">Un nouveau membre ne lit pas les anciens messages, un membre exclu ne lit pas les nouveaux.</p></div>
+      <div class="feature-card reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c.5-4 3-6 6.500-6s6 2 6.500 6M16 5a3.500 3.500 0 0 1 0 6.500M18 14.500c2 .8 3.200 2.700 3.500 5.500"/></svg><h3 data-i18n="w2_title">Les groupes aussi sont chiffrés</h3><p data-i18n="w2_desc">Un nouveau membre ne lit pas les anciens messages, un membre exclu ne lit pas les nouveaux. Sauf les groupes de plus de 255 appareils ou avec une version obsolète d’EION.</p></div>
       <div class="feature-card reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><h3 data-i18n="w3_title">Appels sans limite</h3><p data-i18n="w3_desc">Audio et vidéo aussi longtemps que vous voulez, sans frais.</p></div>
-      <div class="feature-card reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.700 5.600 6.100.8-4.500 4.200 1.100 6L12 16.700 6.600 19.600l1.100-6L3.200 9.400l6.100-.8z"/></svg><h3 data-i18n="w4_title">Les créateurs gagnent</h3><p data-i18n="w4_desc">70 % en pièces sur chaque pack de autocollants vendu.</p></div>
+      <div class="feature-card reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.700 5.600 6.100.8-4.500 4.200 1.100 6L12 16.700 6.600 19.600l1.100-6L3.200 9.400l6.100-.8z"/></svg><h3 data-i18n="w4_title">Les créateurs gagnent</h3><p data-i18n="w4_desc">70 % en pièces sur chaque pack de autocollants vendu. Le retrait en argent est prévu.</p></div>
     </div>
   </div>
 </section>
@@ -718,7 +718,7 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
       <div class="road-card now reveal"><div class="rm-phase" data-i18n="rm_ph3">Phase 3 — maintenant</div><h3 data-i18n="rm_h3">Confidentialité et plateformes</h3><ul><li data-i18n="rm_3_2">Codes de vérification pour discussions et appels</li><li data-i18n="rm_3_3">Discussions secrètes</li><li data-i18n="rm_3_4">Applications Windows et iOS</li></ul><div class="rm-phase later" data-i18n="rm_ph4">Phase 4 — long terme</div><ul><li data-i18n="rm_4_3">API ouverte</li></ul></div>
       <details class="road-card road-done reveal" id="roadDone" open>
         <summary data-i18n="rm_ready">Déjà fait</summary>
-        <ul><li data-i18n="rm_1_1">Applications Android et Linux</li><li data-i18n="rm_1_2">Discussions, groupes, canaux, directs</li><li data-i18n="rm_1_3">Appels chiffrés, assistant IA</li><li data-i18n="rm_3_1">Chiffrement des groupes</li><li data-i18n="rm_1_4">Pièces, premium, boutique d’autocollants</li><li data-i18n="rm_2_1">Publication sur Google Play</li><li data-i18n="rm_2_2">Mises à jour automatiques</li><li data-i18n="rm_2_4">Vérification du numéro de téléphone</li><li data-i18n="rm_2_5">Nos propres serveurs en Europe</li></ul>
+        <ul><li data-i18n="rm_1_1">Applications Android et Linux</li><li data-i18n="rm_1_2">Discussions, groupes, canaux, directs</li><li data-i18n="rm_1_3">Appels chiffrés, assistant IA</li><li data-i18n="rm_3_1">Chiffrement des groupes</li><li data-i18n="rm_1_4">Pièces, premium, boutique d’autocollants</li><li data-i18n="rm_2_1">Publication sur Google Play</li><li data-i18n="rm_2_2">Mises à jour automatiques</li><li data-i18n="rm_2_4">Vérification du numéro de téléphone</li><li data-i18n="rm_2_5">Serveurs en Europe</li></ul>
       </details>
     </div>
   </div>
@@ -740,7 +740,7 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     </details>
     <details class="faq-item">
       <summary class="faq-q">Mes messages sont-ils chiffrés ?<span class="arrow" aria-hidden="true">+</span></summary>
-      <div class="faq-a"><p>Oui, les discussions privées, les groupes et les appels sont chiffrés de bout en bout.</p><p><b>Chiffré :</b></p><ul><li>Discussions privées et groupes : texte, photos, vidéos, messages vocaux, documents</li><li>Appels</li></ul><p><b>Non chiffré :</b></p><ul><li>Les chaînes : elles sont publiques et tout le monde peut s’abonner</li><li>Les échanges avec l’assistant quand il répond depuis notre serveur</li><li>Les groupes de plus de 255 appareils ou dont un membre a une version obsolète d’EION</li></ul><p><b>Ce qui manque encore :</b></p><ul><li>Les codes de vérification : pour l’instant, vous ne pouvez pas vérifier vous-même que la clé de votre contact n’a pas été remplacée</li><li>Un audit de sécurité indépendant</li></ul><p><a href="/security/">Notre chiffrement</a></p></div>
+      <div class="faq-a"><p>Oui, les discussions privées, les groupes et les appels sont chiffrés de bout en bout.</p><p><b>Chiffré :</b></p><ul><li>Discussions privées et groupes : texte, photos, vidéos, messages vocaux, documents</li><li>Appels</li></ul><p><b>Non chiffré :</b></p><ul><li>Les chaînes : elles sont publiques et tout le monde peut s’abonner</li><li>Les échanges avec l’assistant quand il répond depuis notre serveur</li><li>Les groupes de plus de 255 appareils ou dont un membre a une version obsolète d’EION</li></ul><p><b>Ce qui manque encore :</b></p><ul><li>Les codes de vérification : pour l’instant, vous ne pouvez pas vérifier vous-même que la clé de votre contact n’a pas été remplacée</li><li>Un audit de sécurité indépendant</li><li>La confidentialité persistante : une clé d’appareil volée permet de déchiffrer ce que le serveur conserve encore</li></ul><p><a href="/security/">Notre chiffrement</a></p></div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Que sont les pièces EION ?<span class="arrow" aria-hidden="true">+</span></summary>
@@ -865,11 +865,11 @@ async function setLang(lang) {
   });
 
   // Onest не має цих писемностей; Noto вантажимо лише там, де він потрібен.
-  const noto = {ar:'Arabic', ja:'JP', ko:'KR', zh:'SC', hi:'Devanagari', bn:'Bengali', th:'Thai'}[lang];
+  const noto = ['ar','ja','ko','zh','hi','bn','th'].includes(lang);
   if (noto && !document.getElementById('noto-' + lang)) {
     const l = document.createElement('link');
     l.id = 'noto-' + lang; l.rel = 'stylesheet';
-    l.href = `https://fonts.googleapis.com/css2?family=Noto+Sans+${noto}:wght@400;600;700&display=swap`;
+    l.href = `/fonts/noto-${lang}.css`;
     document.head.appendChild(l);
   }
 
@@ -1122,8 +1122,7 @@ function cookieChoice(ok){
 <script>
 /* Лічильник завантажень. Посилання ведуть ПРЯМО на GitHub, тож завантаження
    починається одразу; сюди летить лише beacon — він переживає перехід на іншу
-   сторінку і не затримує користувача (наш сервер на безкоштовному тарифі
-   будиться 30–60 с, редирект через нього коштував би саме цього чекання).
+   сторінку і не затримує користувача.
    GitHub-лічильник тут не помічник: ми замінюємо файли в релізі при кожній
    збірці, і разом зі старим файлом зникає його число. */
 (function(){

@@ -64,7 +64,7 @@
   "rm_2_2": "Automatische updates",
   "rm_2_3": "Kleinere download",
   "rm_2_4": "Verificatie van telefoonnummer",
-  "rm_2_5": "Eigen servers in Europa",
+  "rm_2_5": "Servers in Europa",
   "rm_ph3": "Fase 3 — nu",
   "rm_h3": "Privacy en platforms",
   "rm_3_1": "Versleuteling voor groepen",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Zijn mijn berichten versleuteld?",
-      "a": "<p>Ja, privéchats, groepen en gesprekken zijn end-to-end versleuteld.</p><p><b>Versleuteld:</b></p><ul><li>Privéchats en groepen: tekst, foto’s, video’s, spraakberichten, documenten</li><li>Gesprekken</li></ul><p><b>Niet versleuteld:</b></p><ul><li>Kanalen: ze zijn openbaar en iedereen kan zich abonneren</li><li>Gesprekken met de assistent als die vanaf onze server antwoordt</li><li>Groepen met meer dan 255 apparaten of waar iemand een verouderde EION-versie heeft</li></ul><p><b>Wat er nog ontbreekt:</b></p><ul><li>Verificatiecodes: je kunt nu nog niet zelf controleren of de sleutel van je contact is verwisseld</li><li>Een onafhankelijke beveiligingsaudit</li></ul><p><a href=\"/security/\">Zo versleutelen we</a></p>"
+      "a": "<p>Ja, privéchats, groepen en gesprekken zijn end-to-end versleuteld.</p><p><b>Versleuteld:</b></p><ul><li>Privéchats en groepen: tekst, foto’s, video’s, spraakberichten, documenten</li><li>Gesprekken</li></ul><p><b>Niet versleuteld:</b></p><ul><li>Kanalen: ze zijn openbaar en iedereen kan zich abonneren</li><li>Gesprekken met de assistent als die vanaf onze server antwoordt</li><li>Groepen met meer dan 255 apparaten of waar iemand een verouderde EION-versie heeft</li></ul><p><b>Wat er nog ontbreekt:</b></p><ul><li>Verificatiecodes: je kunt nu nog niet zelf controleren of de sleutel van je contact is verwisseld</li><li>Een onafhankelijke beveiligingsaudit</li><li>Forward secrecy: met een gestolen apparaatsleutel is te ontsleutelen wat de server nog bewaart</li></ul><p><a href=\"/security/\">Zo versleutelen we</a></p>"
     },
     {
       "q": "Wat zijn munten?",
@@ -187,11 +187,11 @@
   "w1_title": "Open over de grenzen",
   "w1_desc": "We zeggen eerlijk wat de server ziet en welke bescherming nog ontbreekt.",
   "w2_title": "Groepen zijn ook versleuteld",
-  "w2_desc": "Nieuwe leden lezen geen oude berichten, verwijderde leden geen nieuwe.",
+  "w2_desc": "Nieuwe leden lezen geen oude berichten, verwijderde leden geen nieuwe. Behalve groepen met meer dan 255 apparaten of een verouderde EION-versie.",
   "w3_title": "Bellen zonder limiet",
   "w3_desc": "Audio en video zo lang je wilt, zonder kosten.",
   "w4_title": "Makers verdienen",
-  "w4_desc": "70% in munten voor elk verkocht stickerpakket.",
+  "w4_desc": "70% in munten voor elk verkocht stickerpakket. Uitbetaling in geld is gepland.",
   "paid_label": "Wat kost geld",
   "paid_title": "De messenger <span>is gratis</span>",
   "paid_lead": "Chats, groepen en bellen kosten niets. Alleen Premium en kleine extra’s zijn betaald.",
@@ -223,5 +223,6 @@
   "enc_msg": "Zien we elkaar om zeven uur?",
   "enc_cipher": "Geen sleutel",
   "ai_q": "Schrijf een korte verjaardagswens voor een vriendin",
-  "ai_a": "Gefeliciteerd! Dat dit jaar je mooie ontmoetingen, goed nieuws en veel plezier mag brengen 🎉"
+  "ai_a": "Gefeliciteerd! Dat dit jaar je mooie ontmoetingen, goed nieuws en veel plezier mag brengen 🎉",
+  "enc_todo3": "Forward secrecy: met een gestolen apparaatsleutel is te ontsleutelen wat de server nog bewaart"
 }

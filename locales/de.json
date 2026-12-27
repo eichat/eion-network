@@ -64,7 +64,7 @@
   "rm_2_2": "Automatische Updates",
   "rm_2_3": "Kleinere Downloadgröße",
   "rm_2_4": "Telefonnummer-Bestätigung",
-  "rm_2_5": "Eigene Server in Europa",
+  "rm_2_5": "Server in Europa",
   "rm_ph3": "Phase 3 — jetzt",
   "rm_h3": "Privatsphäre und Plattformen",
   "rm_3_1": "Verschlüsselung für Gruppen",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Sind meine Nachrichten verschlüsselt?",
-      "a": "<p>Ja, Einzelchats, Gruppen und Anrufe sind Ende-zu-Ende-verschlüsselt.</p><p><b>Verschlüsselt:</b></p><ul><li>Einzelchats und Gruppen: Text, Fotos, Videos, Sprachnachrichten, Dokumente</li><li>Anrufe</li></ul><p><b>Nicht verschlüsselt:</b></p><ul><li>Kanäle: Sie sind öffentlich, jeder kann sie abonnieren</li><li>Gespräche mit dem Assistenten, wenn er über unseren Server antwortet</li><li>Gruppen mit mehr als 255 Geräten oder mit einer veralteten EION-Version bei einem Mitglied</li></ul><p><b>Was noch fehlt:</b></p><ul><li>Prüfcodes: Du kannst derzeit nicht selbst prüfen, ob der Schlüssel deines Kontakts ausgetauscht wurde</li><li>Eine unabhängige Sicherheitsprüfung</li></ul><p><a href=\"/security/\">So verschlüsseln wir</a></p>"
+      "a": "<p>Ja, Einzelchats, Gruppen und Anrufe sind Ende-zu-Ende-verschlüsselt.</p><p><b>Verschlüsselt:</b></p><ul><li>Einzelchats und Gruppen: Text, Fotos, Videos, Sprachnachrichten, Dokumente</li><li>Anrufe</li></ul><p><b>Nicht verschlüsselt:</b></p><ul><li>Kanäle: Sie sind öffentlich, jeder kann sie abonnieren</li><li>Gespräche mit dem Assistenten, wenn er über unseren Server antwortet</li><li>Gruppen mit mehr als 255 Geräten oder mit einer veralteten EION-Version bei einem Mitglied</li></ul><p><b>Was noch fehlt:</b></p><ul><li>Prüfcodes: Du kannst derzeit nicht selbst prüfen, ob der Schlüssel deines Kontakts ausgetauscht wurde</li><li>Eine unabhängige Sicherheitsprüfung</li><li>Forward Secrecy: Mit einem gestohlenen Geräteschlüssel lässt sich entschlüsseln, was der Server noch speichert</li></ul><p><a href=\"/security/\">So verschlüsseln wir</a></p>"
     },
     {
       "q": "Was sind Coins?",
@@ -187,11 +187,11 @@
   "w1_title": "Offen über Grenzen",
   "w1_desc": "Wir sagen klar, was der Server sieht und welcher Schutz noch fehlt.",
   "w2_title": "Auch Gruppen sind verschlüsselt",
-  "w2_desc": "Neue Mitglieder lesen keine alten Nachrichten, entfernte keine neuen.",
+  "w2_desc": "Neue Mitglieder lesen keine alten Nachrichten, entfernte keine neuen. Außer Gruppen mit über 255 Geräten oder einer veralteten EION-Version.",
   "w3_title": "Anrufe ohne Limit",
   "w3_desc": "Audio und Video, so lange Sie möchten, ohne Kosten.",
   "w4_title": "Kreative verdienen mit",
-  "w4_desc": "70 % in Coins für jedes verkaufte Stickerpaket.",
+  "w4_desc": "70 % in Coins für jedes verkaufte Stickerpaket. Die Auszahlung in Geld ist geplant.",
   "paid_label": "Was kostet etwas",
   "paid_title": "Der Messenger <span>ist kostenlos</span>",
   "paid_lead": "Chats, Gruppen und Anrufe kosten nichts. Kostenpflichtig sind nur Premium und kleine Extras.",
@@ -223,5 +223,6 @@
   "enc_msg": "Treffen wir uns um sieben?",
   "enc_cipher": "Kein Schlüssel",
   "ai_q": "Schreib einen kurzen Geburtstagsgruß für eine Freundin",
-  "ai_a": "Alles Gute zum Geburtstag! Das neue Jahr bringe dir schöne Begegnungen, gute Nachrichten und viel Lachen 🎉"
+  "ai_a": "Alles Gute zum Geburtstag! Das neue Jahr bringe dir schöne Begegnungen, gute Nachrichten und viel Lachen 🎉",
+  "enc_todo3": "Forward Secrecy: Mit einem gestohlenen Geräteschlüssel lässt sich entschlüsseln, was der Server noch speichert"
 }

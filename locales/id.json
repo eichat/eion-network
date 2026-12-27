@@ -64,7 +64,7 @@
   "rm_2_2": "Pembaruan otomatis",
   "rm_2_3": "Ukuran unduhan lebih kecil",
   "rm_2_4": "Verifikasi nomor telepon",
-  "rm_2_5": "Server sendiri di Eropa",
+  "rm_2_5": "Server di Eropa",
   "rm_ph3": "Fase 3 — sekarang",
   "rm_h3": "Privasi dan platform",
   "rm_3_1": "Enkripsi grup",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Apakah pesan saya terenkripsi?",
-      "a": "<p>Ya, chat pribadi, grup, dan panggilan dienkripsi ujung ke ujung.</p><p><b>Terenkripsi:</b></p><ul><li>Chat pribadi dan grup: teks, foto, video, pesan suara, dokumen</li><li>Panggilan</li></ul><p><b>Tidak terenkripsi:</b></p><ul><li>Kanal: bersifat publik dan siapa pun bisa berlangganan</li><li>Percakapan dengan asisten saat ia menjawab dari server kami</li><li>Grup dengan lebih dari 255 perangkat atau yang anggotanya memakai versi EION lama</li></ul><p><b>Yang belum ada:</b></p><ul><li>Kode verifikasi: untuk saat ini Anda belum bisa memeriksa sendiri apakah kunci kontak Anda telah ditukar</li><li>Audit keamanan independen</li></ul><p><a href=\"/security/\">Cara kami mengenkripsi</a></p>"
+      "a": "<p>Ya, chat pribadi, grup, dan panggilan dienkripsi ujung ke ujung.</p><p><b>Terenkripsi:</b></p><ul><li>Chat pribadi dan grup: teks, foto, video, pesan suara, dokumen</li><li>Panggilan</li></ul><p><b>Tidak terenkripsi:</b></p><ul><li>Kanal: bersifat publik dan siapa pun bisa berlangganan</li><li>Percakapan dengan asisten saat ia menjawab dari server kami</li><li>Grup dengan lebih dari 255 perangkat atau yang anggotanya memakai versi EION lama</li></ul><p><b>Yang belum ada:</b></p><ul><li>Kode verifikasi: untuk saat ini Anda belum bisa memeriksa sendiri apakah kunci kontak Anda telah ditukar</li><li>Audit keamanan independen</li><li>Forward secrecy: kunci perangkat yang dicuri dapat mendekripsi apa yang masih disimpan server</li></ul><p><a href=\"/security/\">Cara kami mengenkripsi</a></p>"
     },
     {
       "q": "Apa itu koin EION?",
@@ -187,11 +187,11 @@
   "w1_title": "Terbuka soal batasan",
   "w1_desc": "Kami menulis dengan jelas apa yang dilihat server dan perlindungan apa yang belum ada.",
   "w2_title": "Grup juga terenkripsi",
-  "w2_desc": "Anggota baru tidak bisa membaca pesan lama, yang dikeluarkan tidak bisa membaca pesan baru.",
+  "w2_desc": "Anggota baru tidak bisa membaca pesan lama, yang dikeluarkan tidak bisa membaca pesan baru. Kecuali grup dengan lebih dari 255 perangkat atau versi EION lama.",
   "w3_title": "Panggilan tanpa batas",
   "w3_desc": "Audio dan video sepuasnya, tanpa biaya.",
   "w4_title": "Kreator mendapat hasil",
-  "w4_desc": "70% dalam koin dari setiap paket stiker yang terjual.",
+  "w4_desc": "70% dalam koin dari setiap paket stiker yang terjual. Pencairan ke uang masih direncanakan.",
   "paid_label": "Yang berbayar",
   "paid_title": "Aplikasi pesan ini <span>gratis</span>",
   "paid_lead": "Obrolan, grup, dan panggilan tidak dikenai biaya. Hanya Premium dan tambahan kecil yang berbayar.",
@@ -223,5 +223,6 @@
   "enc_msg": "Ketemu jam tujuh?",
   "enc_cipher": "Tidak ada kunci",
   "ai_q": "Tulis ucapan ulang tahun singkat untuk teman",
-  "ai_a": "Selamat ulang tahun! Semoga tahun ini membawa pertemuan hangat, kabar baik, dan banyak tawa 🎉"
+  "ai_a": "Selamat ulang tahun! Semoga tahun ini membawa pertemuan hangat, kabar baik, dan banyak tawa 🎉",
+  "enc_todo3": "Forward secrecy: kunci perangkat yang dicuri dapat mendekripsi apa yang masih disimpan server"
 }

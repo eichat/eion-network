@@ -1,6 +1,6 @@
 # «Що шифрується» для питань на головній і схеми на /security/. Рядок = ключ. Після правок: python3 tools/enc-texts.py && python3 tools/build-lang-pages.py
 import json, os, re
-K = 'lead yes yes1 yes2 no no1 no2 no3 srv srv1 srv2 todo todo1 todo2 you peer server key msg cipher'.split()
+K = 'lead yes yes1 yes2 no no1 no2 no3 srv srv1 srv2 todo todo1 todo2 todo3 you peer server key msg cipher'.split()
 RAW = {
 'uk': '''Так, особисті чати, групи й дзвінки зашифровані наскрізно.
 Зашифровано
@@ -16,6 +16,7 @@ RAW = {
 Чого ще немає
 Кодів звірки: поки що ви не можете самі переконатися, що ключ співрозмовника не підмінено
 Незалежного аудиту безпеки
+Прямої секретності: якщо викрадуть ключ пристрою, ним можна розшифрувати те, що сервер ще зберігає
 Ваш пристрій
 Пристрій співрозмовника
 Сервер EION
@@ -36,6 +37,7 @@ A file’s name and size, a voice message’s length
 What is still missing
 Verification codes: for now you cannot check for yourself that your contact’s key has not been swapped
 An independent security audit
+Forward secrecy: a stolen device key can decrypt what the server still stores
 Your device
 Your contact’s device
 EION server
@@ -56,6 +58,7 @@ No key''',
 Чего ещё нет
 Кодов сверки: пока вы не можете сами убедиться, что ключ собеседника не подменён
 Независимого аудита безопасности
+Прямой секретности: если украдут ключ устройства, им можно расшифровать то, что сервер ещё хранит
 Ваше устройство
 Устройство собеседника
 Сервер EION
@@ -76,6 +79,7 @@ Name und Größe einer Datei, Länge einer Sprachnachricht
 Was noch fehlt
 Prüfcodes: Du kannst derzeit nicht selbst prüfen, ob der Schlüssel deines Kontakts ausgetauscht wurde
 Eine unabhängige Sicherheitsprüfung
+Forward Secrecy: Mit einem gestohlenen Geräteschlüssel lässt sich entschlüsseln, was der Server noch speichert
 Dein Gerät
 Gerät deines Kontakts
 EION-Server
@@ -96,6 +100,7 @@ Le nom et la taille d’un fichier, la durée d’un message vocal
 Ce qui manque encore
 Les codes de vérification : pour l’instant, vous ne pouvez pas vérifier vous-même que la clé de votre contact n’a pas été remplacée
 Un audit de sécurité indépendant
+La confidentialité persistante : une clé d’appareil volée permet de déchiffrer ce que le serveur conserve encore
 Votre appareil
 L’appareil de votre contact
 Serveur EION
@@ -116,6 +121,7 @@ El nombre y el tamaño de un archivo, la duración de un mensaje de voz
 Lo que aún falta
 Códigos de verificación: por ahora no puedes comprobar por ti mismo que no han cambiado la clave de tu contacto
 Una auditoría de seguridad independiente
+Secreto hacia adelante: con una clave de dispositivo robada se puede descifrar lo que el servidor aún guarda
 Tu dispositivo
 El dispositivo de tu contacto
 Servidor de EION
@@ -136,6 +142,7 @@ Nome e dimensione di un file, durata di un messaggio vocale
 Cosa manca ancora
 I codici di verifica: per ora non puoi controllare da solo che la chiave del tuo contatto non sia stata sostituita
 Una verifica di sicurezza indipendente
+La forward secrecy: con la chiave rubata di un dispositivo si può decifrare ciò che il server conserva ancora
 Il tuo dispositivo
 Il dispositivo del tuo contatto
 Server EION
@@ -156,6 +163,7 @@ Nome e tamanho do arquivo, duração da mensagem de voz
 O que ainda falta
 Códigos de verificação: por enquanto você não consegue conferir por conta própria se a chave do seu contato foi trocada
 Uma auditoria de segurança independente
+Sigilo de encaminhamento: com uma chave de dispositivo roubada, dá para decifrar o que o servidor ainda guarda
 Seu dispositivo
 Dispositivo do seu contato
 Servidor do EION
@@ -176,6 +184,7 @@ Nazwę i rozmiar pliku, długość wiadomości głosowej
 Czego jeszcze nie ma
 Kodów weryfikacyjnych: na razie nie możesz samodzielnie sprawdzić, czy klucz rozmówcy nie został podmieniony
 Niezależnego audytu bezpieczeństwa
+Utajniania z wyprzedzeniem: skradzionym kluczem urządzenia można odszyfrować to, co serwer jeszcze przechowuje
 Twoje urządzenie
 Urządzenie rozmówcy
 Serwer EION
@@ -196,6 +205,7 @@ De naam en grootte van een bestand, de lengte van een spraakbericht
 Wat er nog ontbreekt
 Verificatiecodes: je kunt nu nog niet zelf controleren of de sleutel van je contact is verwisseld
 Een onafhankelijke beveiligingsaudit
+Forward secrecy: met een gestolen apparaatsleutel is te ontsleutelen wat de server nog bewaart
 Jouw apparaat
 Apparaat van je contact
 EION-server
@@ -216,6 +226,7 @@ Dosyanın adını ve boyutunu, sesli mesajın süresini
 Henüz olmayanlar
 Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendin kontrol edemezsin
 Bağımsız güvenlik denetimi
+İleri gizlilik: çalınan bir cihaz anahtarıyla sunucuda hâlâ duranların şifresi çözülebilir
 Senin cihazın
 Karşı tarafın cihazı
 EION sunucusu
@@ -236,6 +247,7 @@ Anahtar yok''',
 ما لا يتوفر بعد
 رموز التحقق: لا يمكنك حاليًا التأكد بنفسك من أن مفتاح جهة الاتصال لم يُستبدل
 تدقيق أمني مستقل
+السرية الأمامية: إذا سُرق مفتاح جهاز، يمكن به فك تشفير ما لا يزال الخادم يحتفظ به
 جهازك
 جهاز الطرف الآخر
 خادم EION
@@ -256,6 +268,7 @@ Anahtar yok''',
 जो अभी नहीं है
 सत्यापन कोड: अभी आप खुद जाँच नहीं सकते कि आपके संपर्क की कुंजी बदली तो नहीं गई
 स्वतंत्र सुरक्षा ऑडिट
+फ़ॉरवर्ड सीक्रेसी: चोरी हुई डिवाइस कुंजी से वह सब डिक्रिप्ट हो सकता है जो सर्वर पर अभी रखा है
 आपका डिवाइस
 सामने वाले का डिवाइस
 EION सर्वर
@@ -276,6 +289,7 @@ EION सर्वर
 যা এখনো নেই
 যাচাই কোড: আপনার পরিচিতের কী বদলে দেওয়া হয়েছে কি না, তা আপাতত নিজে যাচাই করতে পারবেন না
 স্বাধীন নিরাপত্তা নিরীক্ষা
+ফরওয়ার্ড সিক্রেসি: ডিভাইসের কী চুরি হলে সার্ভারে এখনও যা আছে তা ডিক্রিপ্ট করা যায়
 আপনার ডিভাইস
 অপর পক্ষের ডিভাইস
 EION সার্ভার
@@ -296,6 +310,7 @@ Nama dan ukuran file, durasi pesan suara
 Yang belum ada
 Kode verifikasi: untuk saat ini Anda belum bisa memeriksa sendiri apakah kunci kontak Anda telah ditukar
 Audit keamanan independen
+Forward secrecy: kunci perangkat yang dicuri dapat mendekripsi apa yang masih disimpan server
 Perangkat Anda
 Perangkat lawan bicara
 Server EION
@@ -316,6 +331,7 @@ Tên và dung lượng tệp, độ dài tin nhắn thoại
 Những gì chưa có
 Mã xác minh: hiện bạn chưa thể tự kiểm tra xem khóa của người kia có bị tráo hay không
 Kiểm toán bảo mật độc lập
+Bảo mật chuyển tiếp: khóa thiết bị bị đánh cắp có thể giải mã những gì máy chủ còn lưu
 Thiết bị của bạn
 Thiết bị của người kia
 Máy chủ EION
@@ -336,6 +352,7 @@ Pangalan at laki ng file, haba ng voice message
 Ano ang wala pa
 Mga verification code: sa ngayon, hindi mo pa masusuri nang mag-isa kung napalitan ang key ng kausap mo
 Independiyenteng security audit
+Forward secrecy: gamit ang nanakaw na key ng device, made-decrypt ang nakaimbak pa sa server
 Device mo
 Device ng kausap mo
 Server ng EION
@@ -356,6 +373,7 @@ Walang key''',
 สิ่งที่ยังไม่มี
 รหัสยืนยัน: ตอนนี้คุณยังตรวจสอบเองไม่ได้ว่ากุญแจของคู่สนทนาถูกสับเปลี่ยนหรือไม่
 การตรวจสอบความปลอดภัยโดยหน่วยงานอิสระ
+Forward secrecy: หากกุญแจอุปกรณ์ถูกขโมย จะใช้ถอดรหัสสิ่งที่เซิร์ฟเวอร์ยังเก็บอยู่ได้
 อุปกรณ์ของคุณ
 อุปกรณ์ของคู่สนทนา
 เซิร์ฟเวอร์ EION
@@ -376,6 +394,7 @@ Walang key''',
 まだないもの
 照合コード：相手の鍵がすり替えられていないことを、今はご自身で確かめられません
 第三者によるセキュリティ監査
+前方秘匿性：端末の鍵が盗まれると、サーバーにまだ残っている内容を復号できてしまいます
 あなたの端末
 相手の端末
 EION サーバー
@@ -396,6 +415,7 @@ EION サーバー
 아직 없는 것
 확인 코드: 상대의 키가 바뀌지 않았는지 지금은 직접 확인할 수 없습니다
 독립적인 보안 감사
+순방향 비밀성: 기기 키를 도난당하면 서버에 아직 남아 있는 내용을 복호화할 수 있습니다
 내 기기
 상대방 기기
 EION 서버
@@ -416,6 +436,7 @@ EION 서버
 目前还没有
 验证码：您暂时无法自行确认对方的密钥没有被调换
 独立安全审计
+前向保密：设备密钥一旦被盗，可用来解密服务器仍保存的内容
 您的设备
 对方的设备
 EION 服务器
@@ -436,7 +457,7 @@ if __name__ == '__main__':
         for k in K: d['enc_' + k] = t[k]
         c = '：' if l in ('ja', 'zh') else ' :' if l == 'fr' else ':'
         ul = lambda h, *i: f'<p><b>{t[h]}{c}</b></p><ul>' + ''.join(f'<li>{t[k]}</li>' for k in i) + '</ul>'
-        d['faq'][2]['a'] = f"<p>{t['lead']}</p>" + ul('yes', 'yes1', 'yes2') + ul('no', 'no1', 'no2', 'no3') + ul('todo', 'todo1', 'todo2') + f'<p><a href="/security/">{d["hero_how"]}</a></p>'
+        d['faq'][2]['a'] = f"<p>{t['lead']}</p>" + ul('yes', 'yes1', 'yes2') + ul('no', 'no1', 'no2', 'no3') + ul('todo', 'todo1', 'todo2', 'todo3') + f'<p><a href="/security/">{d["hero_how"]}</a></p>'
         a = d['faq'][1]['a']
         if '<a' not in a:   # «Так.» беремо з давнішої відповіді
             yes = re.match(r'[^.。!।]+[.。!।]', a).group(0) if l != 'th' else 'ฟรี'
@@ -460,6 +481,6 @@ if __name__ == '__main__':
         cipher = '<code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code>'
         card = lambda c, i, t, *li: f'<div class="enc-card {c}">{svg(i)}{e(t, "h2")}<ul>' + ''.join(e(k, 'li') for k in li) + '</ul></div>'
         h = ('<div class="enc"><div class="enc-flow">' + node(PHONE, 'you', e('msg'), 'key') + arrow + node(SRV, 'server', cipher, 'cipher', ' enc-mid') + arrow + node(PHONE, 'peer', e('msg'), 'key')
-             + '</div><div class="enc-cards">' + card('ok', LOCK, 'yes', 'yes1', 'yes2') + card('no', OPEN, 'no', 'no1', 'no2', 'no3') + card('', EYE, 'srv', 'srv1', 'srv2') + card('', TIME, 'todo', 'todo1', 'todo2') + '</div></div>')
+             + '</div><div class="enc-cards">' + card('ok', LOCK, 'yes', 'yes1', 'yes2') + card('no', OPEN, 'no', 'no1', 'no2', 'no3') + card('', EYE, 'srv', 'srv1', 'srv2') + card('', TIME, 'todo', 'todo1', 'todo2', 'todo3') + '</div></div>')
         s, n = re.subn(rf'<!--enc-{l}-->.*?<!--/enc-->', lambda m: f'<!--enc-{l}-->{h}<!--/enc-->', s, flags=re.S); assert n == 1, l
     open(F, 'w', encoding='utf-8').write(s)

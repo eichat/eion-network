@@ -64,7 +64,7 @@
   "rm_2_2": "Awtomatikong update",
   "rm_2_3": "Mas maliit na laki ng download",
   "rm_2_4": "Pagpapatunay ng numero ng telepono",
-  "rm_2_5": "Sariling mga server sa Europa",
+  "rm_2_5": "Mga server sa Europa",
   "rm_ph3": "Yugto 3 — ngayon",
   "rm_h3": "Pagkapribado at mga platform",
   "rm_3_1": "Encryption para sa mga grupo",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Naka-encrypt ba ang mga mensahe ko?",
-      "a": "<p>Oo, end-to-end encrypted ang mga pribadong chat, grupo at tawag.</p><p><b>Naka-encrypt:</b></p><ul><li>Mga pribadong chat at grupo: text, larawan, video, voice message, dokumento</li><li>Mga tawag</li></ul><p><b>Hindi naka-encrypt:</b></p><ul><li>Mga channel: pampubliko ang mga ito at puwedeng mag-subscribe ang kahit sino</li><li>Mga usapan sa assistant kapag sumasagot ito mula sa aming server</li><li>Mga grupong may higit sa 255 device o may miyembrong luma ang bersyon ng EION</li></ul><p><b>Ano ang wala pa:</b></p><ul><li>Mga verification code: sa ngayon, hindi mo pa masusuri nang mag-isa kung napalitan ang key ng kausap mo</li><li>Independiyenteng security audit</li></ul><p><a href=\"/security/\">Paano kami nag-e-encrypt</a></p>"
+      "a": "<p>Oo, end-to-end encrypted ang mga pribadong chat, grupo at tawag.</p><p><b>Naka-encrypt:</b></p><ul><li>Mga pribadong chat at grupo: text, larawan, video, voice message, dokumento</li><li>Mga tawag</li></ul><p><b>Hindi naka-encrypt:</b></p><ul><li>Mga channel: pampubliko ang mga ito at puwedeng mag-subscribe ang kahit sino</li><li>Mga usapan sa assistant kapag sumasagot ito mula sa aming server</li><li>Mga grupong may higit sa 255 device o may miyembrong luma ang bersyon ng EION</li></ul><p><b>Ano ang wala pa:</b></p><ul><li>Mga verification code: sa ngayon, hindi mo pa masusuri nang mag-isa kung napalitan ang key ng kausap mo</li><li>Independiyenteng security audit</li><li>Forward secrecy: gamit ang nanakaw na key ng device, made-decrypt ang nakaimbak pa sa server</li></ul><p><a href=\"/security/\">Paano kami nag-e-encrypt</a></p>"
     },
     {
       "q": "Ano ang coins?",
@@ -187,11 +187,11 @@
   "w1_title": "Tapat kami sa mga limitasyon",
   "w1_desc": "Malinaw naming sinasabi kung ano ang nakikita ng server at anong proteksyon ang wala pa.",
   "w2_title": "Encrypted din ang mga grupo",
-  "w2_desc": "Hindi mababasa ng bagong miyembro ang mga lumang mensahe, at ng inalis ang mga bago.",
+  "w2_desc": "Hindi mababasa ng bagong miyembro ang mga lumang mensahe, at ng inalis ang mga bago. Maliban sa mga grupong may higit sa 255 device o lumang bersyon ng EION.",
   "w3_title": "Tawag na walang limitasyon",
   "w3_desc": "Audio at video hangga’t gusto mo, walang bayad.",
   "w4_title": "Kumikita ang mga gumagawa",
-  "w4_desc": "70% sa coins mula sa bawat sticker pack na nabenta.",
+  "w4_desc": "70% sa coins mula sa bawat sticker pack na nabenta. Nasa plano ang pag-withdraw bilang pera.",
   "paid_label": "Ano ang may bayad",
   "paid_title": "Libre <span>ang messenger</span>",
   "paid_lead": "Walang bayad ang mga chat, grupo at tawag. Premium at maliliit na dagdag lang ang may bayad.",
@@ -223,5 +223,6 @@
   "enc_msg": "Kita tayo ng alas-siyete?",
   "enc_cipher": "Walang key",
   "ai_q": "Sumulat ng maikling pagbati sa kaarawan ng kaibigan",
-  "ai_a": "Maligayang kaarawan! Nawa’y maghatid ang taong ito ng masasayang pagkikita, magandang balita at maraming tawanan 🎉"
+  "ai_a": "Maligayang kaarawan! Nawa’y maghatid ang taong ito ng masasayang pagkikita, magandang balita at maraming tawanan 🎉",
+  "enc_todo3": "Forward secrecy: gamit ang nanakaw na key ng device, made-decrypt ang nakaimbak pa sa server"
 }

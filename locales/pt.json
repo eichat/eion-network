@@ -64,7 +64,7 @@
   "rm_2_2": "Atualizações automáticas",
   "rm_2_3": "Download menor",
   "rm_2_4": "Verificação do número de telefone",
-  "rm_2_5": "Servidores próprios na Europa",
+  "rm_2_5": "Servidores na Europa",
   "rm_ph3": "Fase 3 — agora",
   "rm_h3": "Privacidade e plataformas",
   "rm_3_1": "Criptografia de grupos",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Minhas mensagens são criptografadas?",
-      "a": "<p>Sim, as conversas privadas, os grupos e as chamadas têm criptografia de ponta a ponta.</p><p><b>Criptografado:</b></p><ul><li>Conversas privadas e grupos: texto, fotos, vídeos, mensagens de voz, documentos</li><li>Chamadas</li></ul><p><b>Sem criptografia:</b></p><ul><li>Canais: são públicos e qualquer pessoa pode se inscrever</li><li>Conversas com o assistente quando ele responde pelo nosso servidor</li><li>Grupos com mais de 255 dispositivos ou em que alguém usa uma versão antiga do EION</li></ul><p><b>O que ainda falta:</b></p><ul><li>Códigos de verificação: por enquanto você não consegue conferir por conta própria se a chave do seu contato foi trocada</li><li>Uma auditoria de segurança independente</li></ul><p><a href=\"/security/\">Como criptografamos</a></p>"
+      "a": "<p>Sim, as conversas privadas, os grupos e as chamadas têm criptografia de ponta a ponta.</p><p><b>Criptografado:</b></p><ul><li>Conversas privadas e grupos: texto, fotos, vídeos, mensagens de voz, documentos</li><li>Chamadas</li></ul><p><b>Sem criptografia:</b></p><ul><li>Canais: são públicos e qualquer pessoa pode se inscrever</li><li>Conversas com o assistente quando ele responde pelo nosso servidor</li><li>Grupos com mais de 255 dispositivos ou em que alguém usa uma versão antiga do EION</li></ul><p><b>O que ainda falta:</b></p><ul><li>Códigos de verificação: por enquanto você não consegue conferir por conta própria se a chave do seu contato foi trocada</li><li>Uma auditoria de segurança independente</li><li>Sigilo de encaminhamento: com uma chave de dispositivo roubada, dá para decifrar o que o servidor ainda guarda</li></ul><p><a href=\"/security/\">Como criptografamos</a></p>"
     },
     {
       "q": "O que são as moedas EION?",
@@ -187,11 +187,11 @@
   "w1_title": "Abertos sobre os limites",
   "w1_desc": "Dizemos com clareza o que o servidor vê e que proteção ainda falta.",
   "w2_title": "Grupos também são criptografados",
-  "w2_desc": "Quem entra não lê as mensagens antigas, quem é removido não lê as novas.",
+  "w2_desc": "Quem entra não lê as mensagens antigas, quem é removido não lê as novas. Exceto grupos com mais de 255 dispositivos ou com uma versão antiga do EION.",
   "w3_title": "Chamadas sem limites",
   "w3_desc": "Áudio e vídeo pelo tempo que quiser, sem custo.",
   "w4_title": "Autores ganham",
-  "w4_desc": "70% em moedas por cada pacote de figurinhas vendido.",
+  "w4_desc": "70% em moedas por cada pacote de figurinhas vendido. O saque em dinheiro está nos planos.",
   "paid_label": "O que é pago",
   "paid_title": "O mensageiro <span>é grátis</span>",
   "paid_lead": "Conversas, grupos e chamadas não custam nada. Só o Premium e pequenos extras são pagos.",
@@ -223,5 +223,6 @@
   "enc_msg": "Vamos nos ver às sete?",
   "enc_cipher": "Sem chave",
   "ai_q": "Escreva uma mensagem curta de aniversário para uma amiga",
-  "ai_a": "Feliz aniversário! Que este ano traga bons encontros, boas notícias e muitas risadas 🎉"
+  "ai_a": "Feliz aniversário! Que este ano traga bons encontros, boas notícias e muitas risadas 🎉",
+  "enc_todo3": "Sigilo de encaminhamento: com uma chave de dispositivo roubada, dá para decifrar o que o servidor ainda guarda"
 }

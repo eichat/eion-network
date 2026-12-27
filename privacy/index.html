@@ -89,7 +89,7 @@ footer a:hover{color:var(--neon)}
 <!-- ======================= УКРАЇНСЬКА ======================= -->
 <section id="uk" role="main">
 <h1>Політика конфіденційності</h1>
-<p class="meta">Чинна з 14 листопада 2026 року. Стосується застосунку EION для Android і Linux та сервісу eion.network.</p>
+<p class="meta">Чинна з 27 грудня 2026 року. Стосується застосунку EION для Android і Linux та сервісу eion.network.</p>
 
 <p>EION — месенджер. Ця політика описує, які дані ми отримуємо, навіщо, кому передаємо і як ви можете їх видалити. Ми намагались писати простою мовою і без обіцянок, яких не виконуємо.</p>
 
@@ -144,7 +144,7 @@ footer a:hover{color:var(--neon)}
 </ul>
 
 <h3>2.7. Сайт eion.network</h3>
-<p>На сайті працює Google Analytics — він збирає знеособлену статистику відвідувань (сторінки, приблизний регіон, тип пристрою) за допомогою файлів cookie. Ці дані не пов'язуються з вашим обліковим записом у застосунку. Вимкнути збір можна засобами браузера або <a href="https://tools.google.com/dlpage/gaoptout">офіційним доповненням Google</a>. У самому застосунку EION аналітики немає.</p>
+<p>Якщо ви погодились у віконці на сайті, вмикається Google Analytics; без згоди він не завантажується. Він збирає знеособлену статистику відвідувань (сторінки, приблизний регіон, тип пристрою) за допомогою файлів cookie. Ці дані не пов'язуються з вашим обліковим записом у застосунку. Вимкнути збір можна засобами браузера або <a href="https://tools.google.com/dlpage/gaoptout">офіційним доповненням Google</a>. У самому застосунку EION аналітики немає.</p>
 
 <h3>2.8. Реклама в каналах</h3>
 <p>Реклама показується лише в публічних безкоштовних каналах від 100 підписників, якщо власник із Premium не вимкнув її в налаштуваннях каналу. В особистих чатах, групах, приватних і платних каналах реклами немає. Користувачам Premium реклама не показується.</p>
@@ -172,8 +172,7 @@ footer a:hover{color:var(--neon)}
 <p>Ми користуємось послугами постачальників інфраструктури. Вони обробляють дані лише для роботи сервісу.</p>
 <table>
 <tr><th>Постачальник</th><th>Для чого</th><th>Що отримує</th></tr>
-<tr><td>Supabase</td><td>База даних і сховище файлів</td><td>Обліковий запис, повідомлення, файли</td></tr>
-<tr><td>Render</td><td>Хостинг сервера</td><td>Мережевий трафік, службові журнали</td></tr>
+<tr><td>Hetzner (Німеччина)</td><td>Оренда сервера, на якому працюють сервіс EION, база даних і сховище файлів</td><td>На цьому сервері зберігаються обліковий запис, повідомлення й файли, через нього проходить мережевий трафік, там же ведуться службові журнали</td></tr>
 <tr><td>Backblaze B2</td><td>Резервна копія бази даних</td><td>Копію бази, зашифровану нашим ключем ще до відправлення: Backblaze бачить лише шифротекст</td></tr>
 <tr><td>Google Firebase (FCM)</td><td>Push-сповіщення</td><td>Токен пристрою; нік відправника або назву групи; тип події (повідомлення, дзвінок). Текст повідомлення НЕ передається</td></tr>
 <tr><td>Sentry (регіон ЄС)</td><td>Звіти про збої</td><td>Технічний опис помилки, модель пристрою, версія застосунку й випадковий ідентифікатор пристрою (без ніка, номера чи пошти; за ним ми, але не Sentry, можемо зрозуміти, з якого акаунта звіт)</td></tr>
@@ -188,7 +187,7 @@ footer a:hover{color:var(--neon)}
 <tr><td>Платіжний сервіс для виплат</td><td>Виплата за заявкою на виведення монет</td><td>Реквізити рахунку отримувача й сума виплати</td></tr>
 <tr><td>YouTube</td><td>Перегляд трансляцій у каналах і відео з посилань YouTube</td><td>Вашу IP-адресу й стандартні дані відтворення відео</td></tr>
 <tr><td>Twitch</td><td>Перегляд трансляцій і записів Twitch у каналах і за посиланнями</td><td>Вашу IP-адресу й стандартні дані відтворення відео; назви трансляцій і кадри наш сервер отримує з Twitch сам, без ваших даних</td></tr>
-<tr><td>Google Analytics</td><td>Статистика відвідувань <b>сайту</b> (не застосунку)</td><td>Знеособлені дані відвідування</td></tr>
+<tr><td>Google Analytics</td><td>Статистика відвідувань <b>сайту</b> (не застосунку), лише за вашою згодою</td><td>Знеособлені дані відвідування</td></tr>
 </table>
 <p>Ми також можемо розкрити дані на законну вимогу компетентного органу — у межах, які вимагає закон.</p>
 
@@ -229,7 +228,7 @@ footer a:hover{color:var(--neon)}
 <!-- ======================= ENGLISH ======================= -->
 <section id="en" role="main" hidden>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective 14 November 2026. Applies to the EION app for Android and Linux and to the eion.network service.</p>
+<p class="meta">Effective 27 December 2026. Applies to the EION app for Android and Linux and to the eion.network service.</p>
 
 <p>EION is a messenger. This policy explains what data we receive, why, who we share it with, and how you can delete it. We have tried to write plainly and to avoid promises we do not keep.</p>
 
@@ -287,7 +286,7 @@ footer a:hover{color:var(--neon)}
 </ul>
 
 <h3>2.7. The eion.network website</h3>
-<p>The website uses Google Analytics, which collects de-identified visit statistics (pages, approximate region, device type) using cookies. This data is not linked to your app account. You can opt out through your browser settings or the <a href="https://tools.google.com/dlpage/gaoptout">official Google add-on</a>. The EION app itself contains no analytics.</p>
+<p>If you agree in the notice on the website, Google Analytics is turned on; without your consent it is not loaded. It collects de-identified visit statistics (pages, approximate region, device type) using cookies. This data is not linked to your app account. You can opt out through your browser settings or the <a href="https://tools.google.com/dlpage/gaoptout">official Google add-on</a>. The EION app itself contains no analytics.</p>
 
 <h3>2.8. Ads in channels</h3>
 <p>Ads appear only in public, free channels with at least 100 subscribers unless an owner with Premium has turned them off in the channel settings. There are no ads in private chats, groups, private or paid channels. Premium users see no ads.</p>
@@ -314,8 +313,7 @@ footer a:hover{color:var(--neon)}
 <h2>4. Who receives data</h2>
 <table>
 <tr><th>Provider</th><th>Purpose</th><th>What it receives</th></tr>
-<tr><td>Supabase</td><td>Database and file storage</td><td>Account, messages, files</td></tr>
-<tr><td>Render</td><td>Server hosting</td><td>Network traffic, service logs</td></tr>
+<tr><td>Hetzner (Germany)</td><td>Rental of the server that runs the EION service, its database and file storage</td><td>Accounts, messages and files are stored on this server; network traffic passes through it and service logs are kept there</td></tr>
 <tr><td>Backblaze B2</td><td>Database backup</td><td>A copy of the database encrypted with our key before it is sent: Backblaze sees only ciphertext</td></tr>
 <tr><td>Google Firebase (FCM)</td><td>Push notifications</td><td>Device token; sender's nickname or group name; event type (message, call). Message text is NOT transmitted</td></tr>
 <tr><td>Sentry (EU region)</td><td>Crash reports</td><td>Technical error description, device model, app version and a random device identifier (no nickname, phone or email; we, but not Sentry, can use it to tell which account a report came from)</td></tr>
@@ -330,7 +328,7 @@ footer a:hover{color:var(--neon)}
 <tr><td>Payment service for payouts</td><td>Paying out a coin withdrawal request</td><td>The recipient account details and the payout amount</td></tr>
 <tr><td>YouTube</td><td>Watching streams in channels and videos from YouTube links</td><td>Your IP address and standard video playback data</td></tr>
 <tr><td>Twitch</td><td>Watching Twitch streams and recordings in channels and from links</td><td>Your IP address and standard video playback data; our server fetches stream titles and frames from Twitch itself, without your data</td></tr>
-<tr><td>Google Analytics</td><td>Visit statistics for the <b>website</b> (not the app)</td><td>De-identified visit data</td></tr>
+<tr><td>Google Analytics</td><td>Visit statistics for the <b>website</b> (not the app), only with your consent</td><td>De-identified visit data</td></tr>
 </table>
 <p>We may also disclose data upon a lawful request from a competent authority, to the extent required by law.</p>
 

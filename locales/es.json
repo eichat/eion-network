@@ -64,7 +64,7 @@
   "rm_2_2": "Actualizaciones automáticas",
   "rm_2_3": "Descarga más ligera",
   "rm_2_4": "Verificación del número de teléfono",
-  "rm_2_5": "Servidores propios en Europa",
+  "rm_2_5": "Servidores en Europa",
   "rm_ph3": "Fase 3 — ahora",
   "rm_h3": "Privacidad y plataformas",
   "rm_3_1": "Cifrado de grupos",
@@ -90,7 +90,7 @@
     },
     {
       "q": "¿Están cifrados mis mensajes?",
-      "a": "<p>Sí, los chats privados, los grupos y las llamadas están cifrados de extremo a extremo.</p><p><b>Cifrado:</b></p><ul><li>Chats privados y grupos: texto, fotos, vídeos, mensajes de voz, documentos</li><li>Llamadas</li></ul><p><b>Sin cifrar:</b></p><ul><li>Los canales: son públicos y cualquiera puede suscribirse</li><li>Las conversaciones con el asistente cuando responde desde nuestro servidor</li><li>Los grupos con más de 255 dispositivos o donde alguien tiene una versión antigua de EION</li></ul><p><b>Lo que aún falta:</b></p><ul><li>Códigos de verificación: por ahora no puedes comprobar por ti mismo que no han cambiado la clave de tu contacto</li><li>Una auditoría de seguridad independiente</li></ul><p><a href=\"/security/\">Cómo ciframos</a></p>"
+      "a": "<p>Sí, los chats privados, los grupos y las llamadas están cifrados de extremo a extremo.</p><p><b>Cifrado:</b></p><ul><li>Chats privados y grupos: texto, fotos, vídeos, mensajes de voz, documentos</li><li>Llamadas</li></ul><p><b>Sin cifrar:</b></p><ul><li>Los canales: son públicos y cualquiera puede suscribirse</li><li>Las conversaciones con el asistente cuando responde desde nuestro servidor</li><li>Los grupos con más de 255 dispositivos o donde alguien tiene una versión antigua de EION</li></ul><p><b>Lo que aún falta:</b></p><ul><li>Códigos de verificación: por ahora no puedes comprobar por ti mismo que no han cambiado la clave de tu contacto</li><li>Una auditoría de seguridad independiente</li><li>Secreto hacia adelante: con una clave de dispositivo robada se puede descifrar lo que el servidor aún guarda</li></ul><p><a href=\"/security/\">Cómo ciframos</a></p>"
     },
     {
       "q": "¿Qué son las monedas EION?",
@@ -187,11 +187,11 @@
   "w1_title": "Claros sobre los límites",
   "w1_desc": "Decimos abiertamente qué ve el servidor y qué protección falta todavía.",
   "w2_title": "Los grupos también van cifrados",
-  "w2_desc": "Quien entra no lee lo anterior y quien sale no lee lo nuevo.",
+  "w2_desc": "Quien entra no lee lo anterior y quien sale no lee lo nuevo. Salvo los grupos con más de 255 dispositivos o con una versión antigua de EION.",
   "w3_title": "Llamadas sin límites",
   "w3_desc": "Audio y vídeo todo el tiempo que quieras, sin coste.",
   "w4_title": "Los autores ganan",
-  "w4_desc": "70 % en monedas por cada paquete de pegatinas vendido.",
+  "w4_desc": "70 % en monedas por cada paquete de pegatinas vendido. El retiro en dinero está previsto.",
   "paid_label": "Qué es de pago",
   "paid_title": "El mensajero <span>es gratis</span>",
   "paid_lead": "Los chats, grupos y llamadas no cuestan nada. Solo son de pago Premium y pequeños extras.",
@@ -223,5 +223,6 @@
   "enc_msg": "¿Quedamos a las siete?",
   "enc_cipher": "Sin clave",
   "ai_q": "Escribe una felicitación corta de cumpleaños para una amiga",
-  "ai_a": "¡Feliz cumpleaños! Que este año te traiga bonitos encuentros, buenas noticias y muchas risas 🎉"
+  "ai_a": "¡Feliz cumpleaños! Que este año te traiga bonitos encuentros, buenas noticias y muchas risas 🎉",
+  "enc_todo3": "Secreto hacia adelante: con una clave de dispositivo robada se puede descifrar lo que el servidor aún guarda"
 }

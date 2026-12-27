@@ -64,7 +64,7 @@
   "rm_2_2": "Otomatik güncellemeler",
   "rm_2_3": "Daha küçük indirme boyutu",
   "rm_2_4": "Telefon numarası doğrulama",
-  "rm_2_5": "Avrupa'da kendi sunucularımız",
+  "rm_2_5": "Avrupa'da sunucular",
   "rm_ph3": "Aşama 3 — şimdi",
   "rm_h3": "Gizlilik ve platformlar",
   "rm_3_1": "Grup şifrelemesi",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Mesajlarım şifreli mi?",
-      "a": "<p>Evet, özel sohbetler, gruplar ve aramalar uçtan uca şifrelidir.</p><p><b>Şifreli:</b></p><ul><li>Özel sohbetler ve gruplar: metin, fotoğraf, video, sesli mesaj, belge</li><li>Aramalar</li></ul><p><b>Şifreli değil:</b></p><ul><li>Kanallar: herkese açıktır, isteyen abone olabilir</li><li>Sunucumuzdan yanıt verdiğinde asistanla konuşmalar</li><li>255’ten fazla cihazın olduğu veya birinin eski EION sürümü kullandığı gruplar</li></ul><p><b>Henüz olmayanlar:</b></p><ul><li>Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendin kontrol edemezsin</li><li>Bağımsız güvenlik denetimi</li></ul><p><a href=\"/security/\">Nasıl şifreliyoruz</a></p>"
+      "a": "<p>Evet, özel sohbetler, gruplar ve aramalar uçtan uca şifrelidir.</p><p><b>Şifreli:</b></p><ul><li>Özel sohbetler ve gruplar: metin, fotoğraf, video, sesli mesaj, belge</li><li>Aramalar</li></ul><p><b>Şifreli değil:</b></p><ul><li>Kanallar: herkese açıktır, isteyen abone olabilir</li><li>Sunucumuzdan yanıt verdiğinde asistanla konuşmalar</li><li>255’ten fazla cihazın olduğu veya birinin eski EION sürümü kullandığı gruplar</li></ul><p><b>Henüz olmayanlar:</b></p><ul><li>Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendin kontrol edemezsin</li><li>Bağımsız güvenlik denetimi</li><li>İleri gizlilik: çalınan bir cihaz anahtarıyla sunucuda hâlâ duranların şifresi çözülebilir</li></ul><p><a href=\"/security/\">Nasıl şifreliyoruz</a></p>"
     },
     {
       "q": "Jeton nedir?",
@@ -187,11 +187,11 @@
   "w1_title": "Sınırları da söylüyoruz",
   "w1_desc": "Sunucunun neyi gördüğünü ve hangi korumanın henüz olmadığını açıkça yazıyoruz.",
   "w2_title": "Gruplar da şifreli",
-  "w2_desc": "Yeni üye eski mesajları, çıkarılan üye yenileri okuyamaz.",
+  "w2_desc": "Yeni üye eski mesajları, çıkarılan üye yenileri okuyamaz. 255'ten fazla cihazın veya eski EION sürümünün olduğu gruplar hariç.",
   "w3_title": "Sınırsız arama",
   "w3_desc": "İstediğiniz kadar sesli ve görüntülü arama, ücretsiz.",
   "w4_title": "Üreticiler kazanır",
-  "w4_desc": "Satılan her çıkartma paketinden jeton olarak %70.",
+  "w4_desc": "Satılan her çıkartma paketinden jeton olarak %70. Paraya çevirme planlanıyor.",
   "paid_label": "Ücretli olanlar",
   "paid_title": "Mesajlaşma <span>ücretsiz</span>",
   "paid_lead": "Sohbetler, gruplar ve aramalar ücretsizdir. Yalnızca Premium ve küçük ekler ücretlidir.",
@@ -223,5 +223,6 @@
   "enc_msg": "Yedide buluşalım mı?",
   "enc_cipher": "Anahtar yok",
   "ai_q": "Bir arkadaşım için kısa bir doğum günü mesajı yaz",
-  "ai_a": "Doğum günün kutlu olsun! Yeni yaşın sıcak buluşmalar, güzel haberler ve bol kahkaha getirsin 🎉"
+  "ai_a": "Doğum günün kutlu olsun! Yeni yaşın sıcak buluşmalar, güzel haberler ve bol kahkaha getirsin 🎉",
+  "enc_todo3": "İleri gizlilik: çalınan bir cihaz anahtarıyla sunucuda hâlâ duranların şifresi çözülebilir"
 }
