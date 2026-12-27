@@ -16,8 +16,8 @@ def url(l):
     return '/dome/' if l == 'en' else f'/{l}/dome/'
 
 
-def pair(name, w, h):
-    return ''.join(f'<img class="dn {t}" data-src="/img/dome/s-{name}-{t}.webp" width="{w}" height="{h}" loading="lazy" decoding="async" alt="">' for t in ('day', 'night'))
+def pair(name, w, h, alt=''):
+    return ''.join(f'<img class="dn {t}" data-src="/img/dome/s-{name}-{t}.webp" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{alt}">' for t in ('day', 'night'))
 
 
 def build(langs, loc):
@@ -33,6 +33,7 @@ def build(langs, loc):
         home = '/' if l == 'en' else f'/{l}/'
         e = lambda k: html.escape(t[k], quote=False)
         q = lambda k: html.escape(t[k])
+        game = html.escape(c['nav_dome'])
         btn = f'<a class="btn" data-dl="play" href="{PLAY}" rel="noopener">{icon}Google Play</a>'
         menu = ''.join(f'<li><a href="{home}#{a}">{c[k]}</a></li>' for a, k in (('features', 'nav_features'), ('download', 'nav_download'))) + \
             f'<li><a href="{url(l)}" aria-current="page">{c["nav_dome"]}</a></li>' + \
@@ -75,7 +76,7 @@ def build(langs, loc):
 <main>
 <section class="hero"><div class="in">
 <div><h1>{c['dome_title']}</h1><p class="lead">{c['dome_desc']}</p>{btn}<p class="how">{c['dome_how']}</p></div>
-<div class="view">{pair('city', 900, 1170)}<div class="sw"><button type="button" data-n="0" aria-pressed="true">{e('day')}</button><button type="button" data-n="1" aria-pressed="false">{e('night')}</button></div></div>
+<div class="view">{pair('city', 900, 1170, game + ': ' + q('n_zone1'))}<div class="sw"><button type="button" data-n="0" aria-pressed="true">{e('day')}</button><button type="button" data-n="1" aria-pressed="false">{e('night')}</button></div></div>
 </div></section>
 <section class="fight"><div class="in">
 <div class="stage" aria-hidden="true"><div class="ftr a"></div><div class="ftr b"></div></div>
@@ -87,7 +88,7 @@ def build(langs, loc):
 <section class="looks"><div class="in"><h2>{e('look_t')}</h2><p>{e('look_p')}</p></div><div class="row" tabindex="0" role="group" aria-label="{q('look_t')}">{looks}</div></section>
 <section class="path"><div class="in">
 <div><h2>{e('path_t')}</h2><ol><li><h3>{e('n_zone1')}</h3><p>{e('p1')}</p></li><li><h3>{e('gua')}</h3><p>{e('gua_p')}</p></li><li><h3>{e('n_zone2')}</h3><p>{e('p2')}</p></li></ol></div>
-<div class="view">{pair('zone', 640, 640)}</div>
+<div class="view">{pair('zone', 640, 640, game + ': ' + q('n_zone2'))}</div>
 </div></section>
 <section class="join"><div class="in qa"><div><h3>{e('q1')}</h3><p>{e('a1')}</p></div><div><h3>{e('q2')}</h3><p>{e('a2')}</p></div></div></section>
 <section class="end"><div class="in"><p>{c['dome_how']}</p>{btn}</div></section>

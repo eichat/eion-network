@@ -171,6 +171,7 @@ section { padding:100px 24px;position:relative;z-index:1; }
 .tile .phone { flex:0 0 auto;border-radius:26px;padding:6px;box-shadow:0 16px 40px rgba(0,0,0,0.5); }
 .tile .phone img { border-radius:20px; }
 .t-lock { grid-column:span 4;background:linear-gradient(160deg,rgba(0,212,255,0.16),rgba(0,212,255,0.03) 75%);border-color:rgba(0,212,255,0.25); }
+.enc-mini { display:none; }
 .t-lock h3 { font-size:1.6rem; } .t-lock p { font-size:1.05rem; }
 .t-call { grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column;gap:26px;padding-bottom:0; }
 .t-call .phone { width:min(230px,100%);height:380px;overflow:hidden;margin:auto auto 0;border-bottom:0;border-radius:26px 26px 0 0; }
@@ -373,13 +374,17 @@ section{scroll-margin-top:60px}
 /* FAQ */
 #faq { background:var(--bg); }
 .faq-list { max-width:800px; }
+@media(min-width:1000px){
+  #faq .section-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);grid-template-rows:auto 1fr;column-gap:56px}
+  #faq .faq-list{max-width:none;grid-column:2;grid-row:1/3}
+}
 .faq-item { border-bottom:1px solid rgba(0,212,255,0.1); }
 .faq-q { list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-size:1rem;font-weight:600;color:var(--text);transition:color 0.3s; }
 .faq-q::-webkit-details-marker { display:none; }
 .faq-q:hover { color:var(--neon); }
 .faq-q .arrow { font-family:var(--font-main);color:var(--neon);transition:transform 0.3s;font-size:1.2rem;line-height:1;flex-shrink:0;margin-left:16px; }
 .faq-item[open] .faq-q .arrow { transform:rotate(45deg); }
-.faq-a { font-size:0.95rem;color:var(--text2);line-height:1.8;font-weight:400;padding-bottom:20px; }
+.faq-a { font-size:0.95rem;color:var(--text2);line-height:1.8;font-weight:400;padding:4px 0 22px; }
 .faq-item[open] .faq-a { animation:faqin .3s ease; }
 .faq-a p+p,.faq-a ul+p { margin-top:12px; }
 .faq-a b { color:var(--text);font-weight:600; }
@@ -434,15 +439,15 @@ div.dl-card:hover .dl-go{background:transparent;color:var(--neon)}
 div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
 .dl-apk-btn{margin-top:8px;background:none;border:none;color:var(--text2);font:inherit;font-size:.88rem;text-decoration:underline;padding:11px 8px}
 .dl-apk-btn:hover{color:var(--neon)}
-#apkModal{position:fixed;inset:0;background:rgba(0,6,14,.78);z-index:9990;display:none;align-items:center;justify-content:center;padding:16px}
-#apkModal.open{display:flex}
+#apkModal{margin:auto;padding:0;border:0;background:none;color:inherit;width:min(420px,calc(100% - 32px));max-width:none}
+#apkModal::backdrop{background:rgba(0,6,14,.78)}
 #apkModal .apk-box{position:relative;max-width:420px;width:100%;background:#08131f;border:1px solid rgba(0,212,255,.3);border-radius:12px;padding:30px 26px;text-align:center;box-shadow:0 0 40px rgba(0,212,255,.15)}
 #apkModal .platform-icon{font-size:2.2rem;display:block;margin-bottom:8px}
 #apkModal h3{font-weight:600;font-family:var(--font-main);font-size:1.05rem;letter-spacing:0;color:var(--text);margin-bottom:14px}
 #apkModal p{color:var(--text2);font-size:.88rem;line-height:1.6;margin-bottom:12px}
 #apkModal p b{color:var(--text)}
 #apkModal .btn-primary{margin-top:8px}
-#apkModal .apk-x{position:absolute;top:10px;right:12px;background:none;border:none;color:var(--text2);font-size:1.1rem;padding:6px}
+#apkModal .apk-x{position:absolute;top:4px;right:4px;background:none;border:none;color:var(--text2);font-size:1.1rem;width:44px;height:44px;padding:0;cursor:pointer}
 #apkModal .apk-x:hover{color:var(--neon)}
 
 
@@ -465,8 +470,8 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
 /* вузький банер згоди */
 #cookieBar{left:auto;right:16px;max-width:400px;padding:12px 14px;gap:10px}
 #cookieBar p{flex:1 1 100%;font-size:.8rem;line-height:1.4}
-#cookieBar button{flex:1;min-height:38px}
-@media(max-width:600px){#cookieBar{left:0;right:0;bottom:0;max-width:none;border-radius:0;border-width:1px 0 0;padding:8px 12px calc(8px + env(safe-area-inset-bottom));gap:6px 8px}#cookieBar p{font-size:.75rem;line-height:1.3}#cookieBar button{min-height:34px;padding:4px 12px}}
+#cookieBar button{flex:1;min-height:44px}
+@media(max-width:600px){#cookieBar{left:0;right:0;bottom:0;max-width:none;border-radius:0;border-width:1px 0 0;padding:8px 12px calc(8px + env(safe-area-inset-bottom));gap:6px 8px}#cookieBar p{font-size:.75rem;line-height:1.3}#cookieBar button{padding:4px 12px}}
 @media(max-width:900px){
   .dl-card .dl-go{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
   .dl-apk-btn,.plan-switch button,.footer-links a{min-height:44px} .footer-links a{display:inline-flex;align-items:center}
@@ -488,6 +493,12 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
   .bento .reveal,#dome .features-grid .reveal,.coin-cols .reveal{opacity:1;transform:none}
   .t-ai{flex-direction:column;align-items:stretch;gap:18px} .t-ai .ai-talk{flex:0 0 auto} .t-ai .tile-text{flex:0 0 auto}
   .t-lock h3{font-size:1.35rem} .t-lock p{font-size:1rem}
+  .t-lock{display:flex;flex-direction:column}
+  .enc-mini{display:grid;gap:8px;margin-top:auto;padding-top:20px}
+  .enc-mini div{display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(2,10,18,.45)}
+  .enc-mini .ok{border-color:rgba(52,211,153,.4)} .enc-mini .ok svg{color:#6ee7b7}
+  .enc-mini svg{flex:0 0 24px;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;color:var(--text2)}
+  .enc-mini b{display:block;font-size:.8rem;font-weight:500;color:var(--text2)} .enc-mini code{color:var(--text2)}
   .t-chat .phone,.t-half .phone,.t-call .phone{margin-top:auto}
   #why .features-grid{gap:10px} #why .feature-card{display:grid;grid-template-columns:44px 1fr;column-gap:16px;padding:16px} #why .ico{grid-row:span 2;margin:0} #why h3{font-size:1.05rem;margin-bottom:4px} #why p{font-size:.95rem;line-height:1.5}
   .plan-switch{margin-bottom:20px} .plan ul{gap:10px}
@@ -591,7 +602,7 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
     <div class="section-label" data-i18n="feat_label">Ứng dụng</div>
     <h2 class="section-title" data-i18n="feat_title">Tất cả những gì bạn cần <span>trong một ứng dụng</span></h2>
     <div class="bento">
-      <div class="tile t-lock reveal"><div class="tile-text"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.500" y="10.500" width="15" height="10" rx="2.500"/><path d="M8 10.500V7a4 4 0 0 1 8 0v3.500M12 14.500v2"/></svg><h3 data-i18n="f5_title">Mã hoá đầu cuối</h3><p data-i18n="f5_desc">Chỉ bạn và người bạn trò chuyện cùng mới đọc được trò chuyện riêng, nhóm và nghe được cuộc gọi. Khóa ở lại trên thiết bị của bạn, máy chủ chỉ thấy bản mã. Kênh để mở vì chúng công khai.</p></div></div>
+      <div class="tile t-lock reveal"><div class="tile-text"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.500" y="10.500" width="15" height="10" rx="2.500"/><path d="M8 10.500V7a4 4 0 0 1 8 0v3.500M12 14.500v2"/></svg><h3 data-i18n="f5_title">Mã hoá đầu cuối</h3><p data-i18n="f5_desc">Chỉ bạn và người bạn trò chuyện cùng mới đọc được trò chuyện riêng, nhóm và nghe được cuộc gọi. Khóa ở lại trên thiết bị của bạn, máy chủ chỉ thấy bản mã. Kênh để mở vì chúng công khai.</p></div><div class="enc-mini"><div class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span><b data-i18n="enc_you">Thiết bị của bạn</b><span data-i18n="enc_msg">Bảy giờ gặp nhau nhé?</span></span></div><div class=""><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.500"/><rect x="3" y="13" width="18" height="7" rx="1.500"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><span><b data-i18n="enc_server">Máy chủ EION</b><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4</code></span></div><div class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span><b data-i18n="enc_peer">Thiết bị của người kia</b><span data-i18n="enc_msg">Bảy giờ gặp nhau nhé?</span></span></div></div></div>
       <div class="tile t-call reveal"><div class="tile-text"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.500l1.500 4.500-2 1.500a12 12 0 0 0 6 6l1.500-2 4.500 1.500V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><h3 data-i18n="f3_title">Cuộc gọi video HD</h3><p data-i18n="f3_desc">Gọi thoại và video không giới hạn, không mất phí.</p></div><div class="phone "><img src="/img/app/en-call.webp" data-shot="call" width="540" height="1200" alt="EION: Cuộc gọi video HD" data-alt="f3_title" decoding="async" loading="lazy"></div></div>
       <div class="tile t-chat reveal"><div class="tile-text"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.500a8 7.500 0 0 1-11.500 6.700L4 19.500l1.300-4A7.500 7.500 0 1 1 20 11.500z"/></svg><h3 data-i18n="f1_title">Trò chuyện trực tiếp</h3><p data-i18n="f1_desc">Văn bản, ảnh, video, tệp và tin nhắn thoại. Trả lời, biểu cảm, chuyển tiếp và tìm kiếm nhanh.</p></div><div class="phone "><img src="/img/app/en-chat.webp" data-shot="chat" width="540" height="1200" alt="EION: Trò chuyện trực tiếp" data-alt="f1_title" decoding="async" loading="lazy"></div></div>
       <div class="tile t-half reveal"><div class="tile-text"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l6 4V6l-6 4zM17 9a4 4 0 0 1 0 6M8 14.500V19"/></svg><h3 data-i18n="f4_title">Nhóm</h3><p data-i18n="f4_desc">Vai trò, bình luận, biểu cảm, đăng ký trả phí và phát trực tiếp từ YouTube và Twitch.</p></div><div class="phone "><img src="/img/app/en-channel.webp" data-shot="channel" width="540" height="1200" alt="EION: Nhóm" data-alt="f4_title" decoding="async" loading="lazy"></div></div>
@@ -620,13 +631,13 @@ div.dl-card:hover a.dl-go:hover{background:var(--neon);color:var(--bg)}
       <p class="dl-ver" dir="ltr"><b>EION <span data-rel="ver">1.0.0 (466)</span></b> · <time data-rel="date">2026-12-26</time></p>
       <dl dir="ltr"><dt>EION.apk · <span data-rel="apk-size">115 MB</span></dt><dd><code data-rel="apk-sha">a5b51c4d71ff7d0435cbb43d08e66f854d7164ef06117aeb48e56af87731e1dd</code></dd><dt>EION-x86_64.AppImage · <span data-rel="img-size">33 MB</span></dt><dd><code data-rel="img-sha">f47fee7c7d6bb1bdd57b40b545554dcb024e875ebcb1fb0b7d6bce841cf8a499</code></dd></dl>
     </details>
-    <div id="apkModal" role="dialog" aria-modal="true" aria-labelledby="apkTitle"><div class="apk-box">
+    <dialog id="apkModal" aria-labelledby="apkTitle"><div class="apk-box">
       <button type="button" class="apk-x" id="apkClose" aria-label="×">✕</button>
       <svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/></svg><h3 id="apkTitle">Android APK</h3>
       <p><b data-i18n="dl_apk_q">Điện thoại của bạn không có Google Play?</b></p>
       <p data-i18n="dl_note">Android sẽ xin quyền cài ứng dụng từ nguồn không xác định — ngoài Google Play thì điều này là bình thường.</p>
       <a class="btn-primary" data-dl="apk" href="https://github.com/eichat/eion-network/releases/latest/download/EION.apk" rel="noopener" data-i18n="dl_get">Tải APK</a>
-    </div></div>
+    </div></dialog>
   </div>
 </section>
 
@@ -1129,12 +1140,10 @@ function cookieChoice(ok){
   var EP='https://api.eion.network/download-ping?kind=';
   /* Віконце APK: пояснення + кнопка завантаження. */
   var m=document.getElementById('apkModal');
-  /* Поза секцією: її transform/overflow ламали position:fixed — віконце з'їжджало вниз. */
-  document.body.appendChild(m);
-  document.getElementById('apkOpen').addEventListener('click',function(){ m.classList.add('open'); document.getElementById('apkClose').focus(); });
-  document.getElementById('apkClose').addEventListener('click',function(){ m.classList.remove('open'); });
-  m.addEventListener('click',function(e){ if(e.target===m || (e.target.closest && e.target.closest('a[data-dl]'))) setTimeout(function(){ m.classList.remove('open'); },0); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape') m.classList.remove('open'); });
+  /* Рідний dialog сам тримає Tab усередині, закривається Escape і повертає фокус на кнопку. */
+  document.getElementById('apkOpen').addEventListener('click',function(){ m.showModal(); });
+  document.getElementById('apkClose').addEventListener('click',function(){ m.close(); });
+  m.addEventListener('click',function(e){ if(e.target===m || (e.target.closest && e.target.closest('a[data-dl]'))) setTimeout(function(){ m.close(); },0); });
   /* Делегування: переклад перезаписує innerHTML, і власні слухачі посилань губились би. */
   document.addEventListener('click', function(ev){
     var a=ev.target.closest && ev.target.closest('a[data-dl]'); if(!a) return;
@@ -1165,10 +1174,11 @@ function cookieChoice(ok){
     if(ls.classList.contains('open')){ ls.classList.remove('open'); lt.focus(); } });
   new MutationObserver(()=>lt.setAttribute('aria-expanded',ls.classList.contains('open'))).observe(ls,{attributes:true,attributeFilter:['class']});
   // Кнопка встановлення: після першого екрана, але не поверх розділу завантаження й банера згоди.
-  const bar=document.getElementById('getBar'), ck=document.getElementById('cookieBar'), seen={hero:true,download:false,get:false};
-  const upd=()=>bar.classList.toggle('on',!seen.hero&&!seen.download&&!seen.get&&!ck.classList.contains('show'));
-  const io=new IntersectionObserver(es=>{ es.forEach(e=>seen[e.target.id]=e.isIntersecting); upd(); });
-  io.observe(document.getElementById('hero')); io.observe(document.getElementById('download')); io.observe(document.getElementById('get'));
+  const bar=document.getElementById('getBar'), ck=document.getElementById('cookieBar'), seen=new Map(), hero=document.getElementById('hero');
+  const upd=()=>bar.classList.toggle('on',![...seen.values()].some(Boolean)&&!ck.classList.contains('show'));
+  const io=new IntersectionObserver(es=>{ es.forEach(e=>seen.set(e.target,e.isIntersecting)); upd(); });
+  seen.set(hero,true);
+  [hero,document.getElementById('download'),document.getElementById('get'),...document.querySelectorAll('a[data-dl="play"]')].forEach(e=>{ if(!bar.contains(e)) io.observe(e); });
   new MutationObserver(upd).observe(ck,{attributes:true,attributeFilter:['class']});
 })();
 (function(){
@@ -1194,7 +1204,8 @@ function cookieChoice(ok){
     }
   }
   play(); new MutationObserver(play).observe(img,{attributes:true,attributeFilter:['src']});
-  const HI=['Привіт! 👋','Hello!','Hola 😊','こんにちは','Bonjour','مرحبا','Cześć!','नमस्ते','Olá!','안녕하세요','Merhaba','你好','Ciao!','สวัสดี','Hallo!','Xin chào','হ্যালো','Halo!','Kumusta?'];
+  const HI=['Привіт! 👋','Привет!','Hello!','Hola 😊','こんにちは','Bonjour','مرحبا','Cześć!','नमस्ते','Olá!','안녕하세요','Merhaba','你好','Ciao!','สวัสดี','Hallo!','Xin chào','হ্যালো','Halo!','Kumusta?','Hoi!'], HL='uk ru en es ja fr ar pl hi pt ko tr zh it th de vi bn id tl nl'.split(' ');
+  HI.unshift(...HI.splice(Math.max(0,HL.indexOf(document.documentElement.lang)),1));
   const AT=[[2,10],[74,3],[80,40],[0,58],[76,74],[8,86]], box=document.getElementById('hello'); let n=0;
   function hey(){ if(document.hidden) return; const e=document.createElement('span'), [x,y]=AT[n%AT.length]; e.textContent=HI[n%HI.length]; n++; e.style.left=x+'%'; e.style.top=y+'%'; box.append(e); setTimeout(()=>e.remove(),5600); }
   hey(); setInterval(hey,1500);
