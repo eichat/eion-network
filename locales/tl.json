@@ -98,7 +98,7 @@
     },
     {
       "q": "Anong mga platform ang suportado?",
-      "a": "Android - sa Google Play, o APK mula sa site na ito para sa mga phone na walang Google Play. Linux - AppImage. Nakaplano ang iOS at Windows."
+      "a": "Android - sa Google Play, o APK mula sa site na ito para sa mga phone na walang Google Play. Linux - AppImage / .deb. Nakaplano ang iOS at Windows."
     }
   ],
   "footer_tagline": "Mag-usap. Magbahagi. Sa iyo ang datos mo.",
@@ -107,6 +107,7 @@
   "intro_skip": "laktawan ↓",
   "dl_ready": "✓ Available na",
   "dl_get": "I-download ang APK",
+  "dl_get_deb": "I-download ang .deb",
   "dl_get_linux": "I-download ang AppImage",
   "dl_linux_req": "Gumagana sa Ubuntu 22.04, Linux Mint 21 at mas bago, at sa ibang distribution na may glibc 2.34 o mas bago",
   "dl_apk_q": "Walang Google Play sa phone mo?",

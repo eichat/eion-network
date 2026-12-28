@@ -98,7 +98,7 @@
     },
     {
       "q": "Hỗ trợ những nền tảng nào?",
-      "a": "Android - trên Google Play, hoặc APK từ trang này cho điện thoại không có Google Play. Linux - AppImage. iOS và Windows đang được lên kế hoạch."
+      "a": "Android - trên Google Play, hoặc APK từ trang này cho điện thoại không có Google Play. Linux - AppImage / .deb. iOS và Windows đang được lên kế hoạch."
     }
   ],
   "footer_tagline": "Trò chuyện. Chia sẻ. Dữ liệu là của bạn.",
@@ -107,6 +107,7 @@
   "intro_skip": "bỏ qua ↓",
   "dl_ready": "✓ Đã có",
   "dl_get": "Tải APK",
+  "dl_get_deb": "Tải .deb",
   "dl_get_linux": "Tải AppImage",
   "dl_linux_req": "Chạy trên Ubuntu 22.04, Linux Mint 21 trở lên và các bản phân phối khác có glibc 2.34 trở lên",
   "dl_apk_q": "Điện thoại của bạn không có Google Play?",

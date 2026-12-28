@@ -98,7 +98,7 @@
     },
     {
       "q": "支持哪些平台？",
-      "a": "Android - 在 Google Play 上架；没有 Google Play 的手机可从本站下载 APK。Linux - AppImage。iOS 和 Windows 在计划中。"
+      "a": "Android - 在 Google Play 上架；没有 Google Play 的手机可从本站下载 APK。Linux - AppImage / .deb。iOS 和 Windows 在计划中。"
     }
   ],
   "footer_tagline": "交流。分享。数据属于你自己。",
@@ -107,6 +107,7 @@
   "intro_skip": "跳过 ↓",
   "dl_ready": "✓ 已上线",
   "dl_get": "下载 APK",
+  "dl_get_deb": "下载 .deb",
   "dl_get_linux": "下载 AppImage",
   "dl_linux_req": "适用于 Ubuntu 22.04、Linux Mint 21 及更新版本，以及使用 glibc 2.34 或更新版本的其他发行版",
   "dl_apk_q": "手机上没有 Google Play？",

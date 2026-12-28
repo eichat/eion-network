@@ -98,7 +98,7 @@
     },
     {
       "q": "Hangi platformlar destekleniyor?",
-      "a": "Android - Google Play’de ya da Google Play olmayan telefonlar için bu siteden APK olarak. Linux - AppImage. iOS ve Windows planlanıyor."
+      "a": "Android - Google Play’de ya da Google Play olmayan telefonlar için bu siteden APK olarak. Linux - AppImage / .deb. iOS ve Windows planlanıyor."
     }
   ],
   "footer_tagline": "Konuşun. Paylaşın. Verileriniz sizin.",
@@ -107,6 +107,7 @@
   "intro_skip": "atla ↓",
   "dl_ready": "✓ Mevcut",
   "dl_get": "APK indir",
+  "dl_get_deb": ".deb indir",
   "dl_get_linux": "AppImage indir",
   "dl_linux_req": "Ubuntu 22.04, Linux Mint 21 ve sonrasında, ayrıca glibc 2.34 veya üstünü içeren diğer dağıtımlarda çalışır",
   "dl_apk_q": "Telefonunuzda Google Play yok mu?",

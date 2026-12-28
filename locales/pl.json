@@ -98,7 +98,7 @@
     },
     {
       "q": "Jakie platformy są wspierane?",
-      "a": "Android - w Google Play lub jako APK z tej strony dla telefonów bez Google Play. Linux - AppImage. iOS i Windows - w planach."
+      "a": "Android - w Google Play lub jako APK z tej strony dla telefonów bez Google Play. Linux - AppImage / .deb. iOS i Windows - w planach."
     }
   ],
   "footer_tagline": "Rozmawiaj. Dziel się. Twoje dane należą do ciebie.",
@@ -107,6 +107,7 @@
   "intro_skip": "pomiń ↓",
   "dl_ready": "✓ Dostępne",
   "dl_get": "Pobierz APK",
+  "dl_get_deb": "Pobierz .deb",
   "dl_get_linux": "Pobierz AppImage",
   "dl_linux_req": "Działa na Ubuntu 22.04, Linux Mint 21 i nowszych, a także na innych dystrybucjach z glibc 2.34 lub nowszą",
   "dl_apk_q": "Nie masz Google Play w telefonie?",

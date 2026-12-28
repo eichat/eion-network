@@ -98,7 +98,7 @@
     },
     {
       "q": "Quais plataformas são suportadas?",
-      "a": "Android - no Google Play, ou como APK deste site para celulares sem Google Play. Linux - AppImage. iOS e Windows estão nos planos."
+      "a": "Android - no Google Play, ou como APK deste site para celulares sem Google Play. Linux - AppImage / .deb. iOS e Windows estão nos planos."
     }
   ],
   "footer_tagline": "Converse. Compartilhe. Seus dados são seus.",
@@ -107,6 +107,7 @@
   "intro_skip": "pular ↓",
   "dl_ready": "✓ Disponível",
   "dl_get": "Baixar APK",
+  "dl_get_deb": "Baixar .deb",
   "dl_get_linux": "Baixar AppImage",
   "dl_linux_req": "Funciona no Ubuntu 22.04, Linux Mint 21 e versões mais recentes, e em outras distribuições com glibc 2.34 ou mais recente",
   "dl_apk_q": "Não tem Google Play no celular?",

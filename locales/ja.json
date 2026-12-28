@@ -98,7 +98,7 @@
     },
     {
       "q": "対応プラットフォームは？",
-      "a": "Android - Google Play で。Google Play のないスマートフォン向けに、このサイトから APK も。Linux - AppImage。iOS と Windows は予定しています。"
+      "a": "Android - Google Play で。Google Play のないスマートフォン向けに、このサイトから APK も。Linux - AppImage / .deb。iOS と Windows は予定しています。"
     }
   ],
   "footer_tagline": "話す。共有する。データはあなたのもの。",
@@ -107,6 +107,7 @@
   "intro_skip": "スキップ ↓",
   "dl_ready": "✓ 配信中",
   "dl_get": "APK をダウンロード",
+  "dl_get_deb": ".deb をダウンロード",
   "dl_get_linux": "AppImage をダウンロード",
   "dl_linux_req": "Ubuntu 22.04、Linux Mint 21 以降と、glibc 2.34 以降を搭載したその他のディストリビューションで動作します",
   "dl_apk_q": "スマートフォンに Google Play がありませんか？",

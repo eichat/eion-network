@@ -98,7 +98,7 @@
     },
     {
       "q": "কোন প্ল্যাটফর্ম সমর্থিত?",
-      "a": "Android - Google Play থেকে, অথবা Google Play ছাড়া ফোনের জন্য এই সাইট থেকে APK। Linux - AppImage। iOS ও Windows পরিকল্পনায় আছে।"
+      "a": "Android - Google Play থেকে, অথবা Google Play ছাড়া ফোনের জন্য এই সাইট থেকে APK। Linux - AppImage / .deb। iOS ও Windows পরিকল্পনায় আছে।"
     }
   ],
   "footer_tagline": "কথা বলুন। ভাগ করুন। তথ্য আপনারই।",
@@ -107,6 +107,7 @@
   "intro_skip": "এড়িয়ে যান ↓",
   "dl_ready": "✓ উপলব্ধ",
   "dl_get": "APK ডাউনলোড",
+  "dl_get_deb": ".deb ডাউনলোড",
   "dl_get_linux": "AppImage ডাউনলোড",
   "dl_linux_req": "Ubuntu 22.04, Linux Mint 21 ও নতুন সংস্করণে এবং glibc 2.34 বা নতুন সংস্করণসহ অন্যান্য ডিস্ট্রিবিউশনে চলে",
   "dl_apk_q": "আপনার ফোনে Google Play নেই?",

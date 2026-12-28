@@ -98,7 +98,7 @@
     },
     {
       "q": "Welche Plattformen werden unterstützt?",
-      "a": "Android - über Google Play oder als APK von dieser Seite für Handys ohne Google Play. Linux - AppImage. iOS und Windows sind geplant."
+      "a": "Android - über Google Play oder als APK von dieser Seite für Handys ohne Google Play. Linux - AppImage / .deb. iOS und Windows sind geplant."
     }
   ],
   "footer_tagline": "Reden. Teilen. Ihre Daten gehören Ihnen.",
@@ -107,6 +107,7 @@
   "intro_skip": "überspringen ↓",
   "dl_ready": "✓ Verfügbar",
   "dl_get": "APK herunterladen",
+  "dl_get_deb": ".deb herunterladen",
   "dl_get_linux": "AppImage herunterladen",
   "dl_linux_req": "Läuft auf Ubuntu 22.04, Linux Mint 21 und neuer sowie auf anderen Distributionen ab glibc 2.34",
   "dl_apk_q": "Kein Google Play auf dem Handy?",

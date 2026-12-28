@@ -112,7 +112,7 @@
     },
     {
       "q": "Which platforms are supported?",
-      "a": "Android - on Google Play, or as an APK from this site for phones without Google Play. Linux - AppImage. iOS and Windows are planned."
+      "a": "Android - on Google Play, or as an APK from this site for phones without Google Play. Linux - AppImage / .deb. iOS and Windows are planned."
     }
   ],
   "footer_tagline": "Talk. Share. Own your data.",
@@ -121,6 +121,7 @@
   "intro_skip": "skip ↓",
   "dl_ready": "✓ Available",
   "dl_get": "Download APK",
+  "dl_get_deb": "Download .deb",
   "dl_get_linux": "Download AppImage",
   "dl_linux_req": "Works on Ubuntu 22.04, Linux Mint 21 and newer, and on other distributions with glibc 2.34 or newer",
   "dl_apk_q": "No Google Play on your phone?",

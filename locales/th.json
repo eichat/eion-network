@@ -98,7 +98,7 @@
     },
     {
       "q": "รองรับแพลตฟอร์มใดบ้าง?",
-      "a": "Android - บน Google Play หรือ APK จากเว็บไซต์นี้สำหรับโทรศัพท์ที่ไม่มี Google Play Linux - AppImage ส่วน iOS และ Windows อยู่ในแผน"
+      "a": "Android - บน Google Play หรือ APK จากเว็บไซต์นี้สำหรับโทรศัพท์ที่ไม่มี Google Play Linux - AppImage / .deb ส่วน iOS และ Windows อยู่ในแผน"
     }
   ],
   "footer_tagline": "พูดคุย แบ่งปัน ข้อมูลเป็นของคุณ",
@@ -107,6 +107,7 @@
   "intro_skip": "ข้าม ↓",
   "dl_ready": "✓ พร้อมใช้งาน",
   "dl_get": "ดาวน์โหลด APK",
+  "dl_get_deb": "ดาวน์โหลด .deb",
   "dl_get_linux": "ดาวน์โหลด AppImage",
   "dl_linux_req": "ใช้ได้กับ Ubuntu 22.04, Linux Mint 21 ขึ้นไป และดิสทริบิวชันอื่นที่มี glibc 2.34 ขึ้นไป",
   "dl_apk_q": "โทรศัพท์ของคุณไม่มี Google Play ใช่ไหม?",

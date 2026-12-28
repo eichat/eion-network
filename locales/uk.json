@@ -112,7 +112,7 @@
     },
     {
       "q": "Які платформи підтримуються?",
-      "a": "Android - у Google Play або APK із цього сайту для телефонів без Google Play. Linux - AppImage. iOS та Windows - у планах."
+      "a": "Android - у Google Play або APK із цього сайту для телефонів без Google Play. Linux - AppImage / .deb. iOS та Windows - у планах."
     }
   ],
   "footer_tagline": "Спілкуйтесь. Діліться. Володійте своїми даними.",
@@ -121,6 +121,7 @@
   "intro_skip": "пропустити ↓",
   "dl_ready": "✓ Доступно",
   "dl_get": "Завантажити APK",
+  "dl_get_deb": "Завантажити .deb",
   "dl_get_linux": "Завантажити AppImage",
   "dl_linux_req": "Працює на Ubuntu 22.04, Linux Mint 21 і новіших, а також на інших дистрибутивах із glibc 2.34 або новішою",
   "dl_apk_q": "Немає Google Play на телефоні?",

@@ -98,7 +98,7 @@
     },
     {
       "q": "ما المنصّات المدعومة؟",
-      "a": "Android - من Google Play، أو ملف APK من هذا الموقع للهواتف التي لا تحتوي على Google Play. ‏Linux - ‏AppImage. ‏iOS وWindows ضمن الخطط."
+      "a": "Android - من Google Play، أو ملف APK من هذا الموقع للهواتف التي لا تحتوي على Google Play. ‏Linux - ‏AppImage / .deb. ‏iOS وWindows ضمن الخطط."
     }
   ],
   "footer_tagline": "تحدّث. شارك. بياناتك ملكك.",
@@ -107,6 +107,7 @@
   "intro_skip": "تخطٍّ ↓",
   "dl_ready": "✓ متاح",
   "dl_get": "تنزيل APK",
+  "dl_get_deb": "تنزيل .deb",
   "dl_get_linux": "تنزيل AppImage",
   "dl_linux_req": "يعمل على Ubuntu 22.04 وLinux Mint 21 والإصدارات الأحدث، وعلى التوزيعات الأخرى التي تتضمن glibc 2.34 أو أحدث",
   "dl_apk_q": "لا يوجد Google Play على هاتفك؟",

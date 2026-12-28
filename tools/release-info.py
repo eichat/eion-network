@@ -3,7 +3,7 @@
 
 Запускати ПІСЛЯ заливки нових APK/AppImage (суми бере GitHub, номер - з аргументу):
     python3 tools/release-info.py "1.0.0 (466)" && python3 tools/build-lang-pages.py
-Якщо оновлено лише один файл: другим аргументом apk або img - версія іншого лишається.
+Якщо оновлено лише один файл: другим аргументом apk або img (Linux: AppImage і .deb) - версія іншого лишається.
 """
 import json, os, re, sys, urllib.request
 
@@ -22,10 +22,10 @@ def put(key, val):
 
 if len(sys.argv) not in (2, 3) or sys.argv[2:] not in ([], ['apk'], ['img']) or not re.fullmatch(r'\d+\.\d+\.\d+ \(\d+\)', sys.argv[1]):
     raise SystemExit('вкажіть версію: "1.0.0 (466)" [apk|img]')
-for key in sys.argv[2:] or ('apk', 'img'):
+for key in {'apk': ['apk'], 'img': ['img', 'deb']}.get(''.join(sys.argv[2:]), ['apk', 'img', 'deb']):
     put(key + '-ver', sys.argv[1])
 put('date', max(a['updated_at'] for a in A.values())[:10])
-for key, name in (('apk', 'EION.apk'), ('img', 'EION-x86_64.AppImage')):
+for key, name in (('apk', 'EION.apk'), ('img', 'EION-x86_64.AppImage'), ('deb', 'EION_amd64.deb')):
     a = A[name]; algo, h = a['digest'].split(':')
     assert algo == 'sha256' and re.fullmatch(r'[0-9a-f]{64}', h)
     put(key + '-size', f"{a['size'] / 1e6:.0f} MB"); put(key + '-sha', h)

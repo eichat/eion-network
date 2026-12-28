@@ -98,7 +98,7 @@
     },
     {
       "q": "Welke platforms worden ondersteund?",
-      "a": "Android - via Google Play, of als APK van deze site voor telefoons zonder Google Play. Linux - AppImage. iOS en Windows zijn gepland."
+      "a": "Android - via Google Play, of als APK van deze site voor telefoons zonder Google Play. Linux - AppImage / .deb. iOS en Windows zijn gepland."
     }
   ],
   "footer_tagline": "Praat. Deel. Jouw data blijft van jou.",
@@ -107,6 +107,7 @@
   "intro_skip": "overslaan ↓",
   "dl_ready": "✓ Beschikbaar",
   "dl_get": "APK downloaden",
+  "dl_get_deb": ".deb downloaden",
   "dl_get_linux": "AppImage downloaden",
   "dl_linux_req": "Werkt op Ubuntu 22.04, Linux Mint 21 en nieuwer, en op andere distributies met glibc 2.34 of nieuwer",
   "dl_apk_q": "Geen Google Play op je telefoon?",

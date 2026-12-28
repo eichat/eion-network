@@ -98,7 +98,7 @@
     },
     {
       "q": "어떤 플랫폼을 지원하나요?",
-      "a": "Android - Google Play에서, 또는 Google Play가 없는 휴대폰은 이 사이트에서 APK로. Linux - AppImage. iOS와 Windows는 계획 중입니다."
+      "a": "Android - Google Play에서, 또는 Google Play가 없는 휴대폰은 이 사이트에서 APK로. Linux - AppImage / .deb. iOS와 Windows는 계획 중입니다."
     }
   ],
   "footer_tagline": "이야기하세요. 나누세요. 데이터는 당신의 것입니다.",
@@ -107,6 +107,7 @@
   "intro_skip": "건너뛰기 ↓",
   "dl_ready": "✓ 이용 가능",
   "dl_get": "APK 내려받기",
+  "dl_get_deb": ".deb 내려받기",
   "dl_get_linux": "AppImage 내려받기",
   "dl_linux_req": "Ubuntu 22.04, Linux Mint 21 이상과 glibc 2.34 이상을 사용하는 다른 배포판에서 작동합니다",
   "dl_apk_q": "휴대폰에 Google Play가 없나요?",

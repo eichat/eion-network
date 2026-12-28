@@ -98,7 +98,7 @@
     },
     {
       "q": "Platform apa saja yang didukung?",
-      "a": "Android - di Google Play, atau APK dari situs ini untuk ponsel tanpa Google Play. Linux - AppImage. iOS dan Windows direncanakan."
+      "a": "Android - di Google Play, atau APK dari situs ini untuk ponsel tanpa Google Play. Linux - AppImage / .deb. iOS dan Windows direncanakan."
     }
   ],
   "footer_tagline": "Bicara. Berbagi. Datamu milikmu.",
@@ -107,6 +107,7 @@
   "intro_skip": "lewati ↓",
   "dl_ready": "✓ Tersedia",
   "dl_get": "Unduh APK",
+  "dl_get_deb": "Unduh .deb",
   "dl_get_linux": "Unduh AppImage",
   "dl_linux_req": "Berjalan di Ubuntu 22.04, Linux Mint 21 dan yang lebih baru, serta distribusi lain dengan glibc 2.34 atau lebih baru",
   "dl_apk_q": "Tidak ada Google Play di ponsel Anda?",
