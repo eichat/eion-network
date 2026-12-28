@@ -21,7 +21,7 @@ def url(l):
 
 
 def replace_inner(s, attr, t):
-    """Вміст елементів з attr="ключ" — на t[ключ] (з урахуванням вкладених тегів)."""
+    """Вміст елементів з attr="ключ" - на t[ключ] (з урахуванням вкладених тегів)."""
     out, pos = [], 0
     for m in re.finditer(r'<([a-zA-Z0-9]+)\b[^>]*\b' + attr + r'="([^"]+)"[^>]*>', s):
         if m.start() < pos:
@@ -87,7 +87,7 @@ def main():
         s = s.replace('<body>', f'<body class="lang-{l}">', 1)
         os.makedirs(os.path.join(ROOT, l), exist_ok=True)
         open(os.path.join(ROOT, l, 'index.html'), 'w', encoding='utf-8').write(
-            f'<!-- Згенеровано tools/build-lang-pages.py з index.html — не правити вручну. -->\n' + s)
+            f'<!-- Згенеровано tools/build-lang-pages.py з index.html - не правити вручну. -->\n' + s)
 
     alts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{url(l)}"/>' for l in LANGS) + \
         f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/"/>'
