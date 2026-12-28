@@ -3,6 +3,7 @@
 
 Запускати ПІСЛЯ заливки нових APK/AppImage (суми бере GitHub, номер - з аргументу):
     python3 tools/release-info.py "1.0.0 (466)" && python3 tools/build-lang-pages.py
+Якщо оновлено лише один файл: другим аргументом apk або img - версія іншого лишається.
 """
 import json, os, re, sys, urllib.request
 
@@ -19,9 +20,10 @@ def put(key, val):
         raise SystemExit(f'data-rel="{key}": знайдено {n}')
 
 
-if len(sys.argv) != 2 or not re.fullmatch(r'\d+\.\d+\.\d+ \(\d+\)', sys.argv[1]):
-    raise SystemExit('вкажіть версію: "1.0.0 (466)"')
-put('ver', sys.argv[1])
+if len(sys.argv) not in (2, 3) or sys.argv[2:] not in ([], ['apk'], ['img']) or not re.fullmatch(r'\d+\.\d+\.\d+ \(\d+\)', sys.argv[1]):
+    raise SystemExit('вкажіть версію: "1.0.0 (466)" [apk|img]')
+for key in sys.argv[2:] or ('apk', 'img'):
+    put(key + '-ver', sys.argv[1])
 put('date', max(a['updated_at'] for a in A.values())[:10])
 for key, name in (('apk', 'EION.apk'), ('img', 'EION-x86_64.AppImage')):
     a = A[name]; algo, h = a['digest'].split(':')
