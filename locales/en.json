@@ -122,6 +122,7 @@
   "dl_ready": "✓ Available",
   "dl_get": "Download APK",
   "dl_get_linux": "Download AppImage",
+  "dl_linux_req": "Works on Ubuntu 22.04, Linux Mint 21 and newer, and on other distributions with glibc 2.34 or newer",
   "dl_apk_q": "No Google Play on your phone?",
   "dl_note": "Android will ask for permission to install an app from an unknown source — that is normal outside Google Play.",
   "tok_today": "Today, inside the app",

@@ -108,6 +108,7 @@
   "dl_ready": "✓ Mevcut",
   "dl_get": "APK indir",
   "dl_get_linux": "AppImage indir",
+  "dl_linux_req": "Ubuntu 22.04, Linux Mint 21 ve sonrasında, ayrıca glibc 2.34 veya üstünü içeren diğer dağıtımlarda çalışır",
   "dl_apk_q": "Telefonunuzda Google Play yok mu?",
   "dl_note": "Android, bilinmeyen kaynaktan uygulama yüklemek için izin isteyecek — Google Play dışında bu normaldir.",
   "tok_today": "Bugün, uygulama içinde",

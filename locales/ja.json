@@ -108,6 +108,7 @@
   "dl_ready": "✓ 配信中",
   "dl_get": "APK をダウンロード",
   "dl_get_linux": "AppImage をダウンロード",
+  "dl_linux_req": "Ubuntu 22.04、Linux Mint 21 以降と、glibc 2.34 以降を搭載したその他のディストリビューションで動作します",
   "dl_apk_q": "スマートフォンに Google Play がありませんか？",
   "dl_note": "Android は提供元不明のアプリのインストール許可を求めます — Google Play 以外では通常のことです。",
   "tok_today": "現在、アプリの中で",

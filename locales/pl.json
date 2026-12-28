@@ -108,6 +108,7 @@
   "dl_ready": "✓ Dostępne",
   "dl_get": "Pobierz APK",
   "dl_get_linux": "Pobierz AppImage",
+  "dl_linux_req": "Działa na Ubuntu 22.04, Linux Mint 21 i nowszych, a także na innych dystrybucjach z glibc 2.34 lub nowszą",
   "dl_apk_q": "Nie masz Google Play w telefonie?",
   "dl_note": "Android poprosi o zgodę na instalację aplikacji z nieznanego źródła — poza Google Play to normalne.",
   "tok_today": "Dziś, w aplikacji",

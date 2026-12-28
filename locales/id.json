@@ -108,6 +108,7 @@
   "dl_ready": "✓ Tersedia",
   "dl_get": "Unduh APK",
   "dl_get_linux": "Unduh AppImage",
+  "dl_linux_req": "Berjalan di Ubuntu 22.04, Linux Mint 21 dan yang lebih baru, serta distribusi lain dengan glibc 2.34 atau lebih baru",
   "dl_apk_q": "Tidak ada Google Play di ponsel Anda?",
   "dl_note": "Android akan meminta izin memasang aplikasi dari sumber tak dikenal — di luar Google Play itu wajar.",
   "tok_today": "Hari ini, di dalam aplikasi",

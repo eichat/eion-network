@@ -108,6 +108,7 @@
   "dl_ready": "✓ متاح",
   "dl_get": "تنزيل APK",
   "dl_get_linux": "تنزيل AppImage",
+  "dl_linux_req": "يعمل على Ubuntu 22.04 وLinux Mint 21 والإصدارات الأحدث، وعلى التوزيعات الأخرى التي تتضمن glibc 2.34 أو أحدث",
   "dl_apk_q": "لا يوجد Google Play على هاتفك؟",
   "dl_note": "سيطلب Android إذنًا لتثبيت تطبيق من مصدر غير معروف — هذا طبيعي خارج Google Play.",
   "tok_today": "اليوم، داخل التطبيق",

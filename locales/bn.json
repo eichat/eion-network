@@ -108,6 +108,7 @@
   "dl_ready": "✓ উপলব্ধ",
   "dl_get": "APK ডাউনলোড",
   "dl_get_linux": "AppImage ডাউনলোড",
+  "dl_linux_req": "Ubuntu 22.04, Linux Mint 21 ও নতুন সংস্করণে এবং glibc 2.34 বা নতুন সংস্করণসহ অন্যান্য ডিস্ট্রিবিউশনে চলে",
   "dl_apk_q": "আপনার ফোনে Google Play নেই?",
   "dl_note": "অজানা উৎস থেকে অ্যাপ ইনস্টল করতে Android অনুমতি চাইবে — Google Play-এর বাইরে এটা স্বাভাবিক।",
   "tok_today": "আজ, অ্যাপের ভেতরে",
