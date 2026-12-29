@@ -8,7 +8,7 @@ Opción 2 - por solicitud
 Si no puede acceder a la app, escriba a <a href="mailto:support@eion.network">support@eion.network</a> desde la dirección vinculada a la cuenta e indique su apodo. Eliminaremos la cuenta en un plazo de 30 días y se lo confirmaremos.
 Qué se elimina
 Perfil: apodo, correo electrónico, número de teléfono, avatar, estado.
-Sus mensajes directos con sus archivos y sus reacciones.
+Sus mensajes privados con sus archivos, así como sus reacciones.
 El saldo de monedas EION y el estado Premium, <b>sin compensación</b>.
 Los tokens de sesión y de notificaciones push, las suscripciones a canales y la pertenencia a grupos.
 Qué puede conservarse

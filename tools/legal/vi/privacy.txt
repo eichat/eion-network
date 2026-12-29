@@ -31,7 +31,7 @@ Các báo cáo bạn gửi về người dùng khác.
 2.4. Danh bạ
 Nếu bạn cấp quyền truy cập danh bạ, ứng dụng gửi các số điện thoại đã chuẩn hóa lên máy chủ để kiểm tra ai trong danh bạ của bạn đã dùng EION. <b>Chúng tôi không lưu danh bạ của bạn</b> - các số chỉ được dùng cho việc so sánh đó, còn tên liên hệ không bao giờ được gửi đi.
 2.5. Vị trí
-Chỉ khi chính bạn chọn "Gửi vị trí". Chúng tôi không thu thập tọa độ trong nền và không theo dõi việc di chuyển.
+Chỉ khi chính bạn chọn “Gửi vị trí”. Chúng tôi không thu thập tọa độ trong nền và không theo dõi việc di chuyển.
 2.6. Những gì chúng tôi KHÔNG làm
 Không chia sẻ tin nhắn, danh bạ hoặc dữ liệu hồ sơ của bạn với các mạng quảng cáo.
 Không bán dữ liệu cho bên thứ ba.

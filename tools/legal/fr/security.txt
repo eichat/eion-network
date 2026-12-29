@@ -6,7 +6,7 @@ Cette page explique comment EION protège vos conversations : ce qui est chiffr
 Chaque appareil possède sa propre paire de clés <b>X25519</b>, générée sur l’appareil la première fois qu’elle est nécessaire.
 La clé privée est conservée dans le stockage sécurisé du système d’exploitation (Android Keystore ; Secret Service sous Linux) et, en secours si le stockage système perd des entrées, dans les paramètres privés de l’application. La clé privée n’est jamais envoyée au serveur.
 La sauvegarde des données de l’application dans le cloud est désactivée sur Android, de sorte que la clé ne se retrouve pas non plus dans les sauvegardes Google.
-Seule la clé publique de l’appareil est envoyée au serveur, afin que les autres puissent chiffrer pour elle.
+Seule la clé publique de l’appareil est envoyée au serveur, afin que les autres puissent chiffrer des messages pour cet appareil.
 La clé ne peut pas être récupérée : si vous désinstallez l’application, les messages chiffrés pour l’ancienne clé et pas encore distribués ne pourront pas être lus. Il n’existe aucune copie de la clé ailleurs que sur l’appareil - c’est voulu.
 2. Comment un message est chiffré
 Pour chaque message, l’application crée une nouvelle paire de clés X25519 aléatoire.

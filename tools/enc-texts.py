@@ -56,7 +56,7 @@ No key''',
 Кто кому пишет и когда, кто в какой группе
 Имя и размер файла, длительность голосового
 Чего ещё нет
-Кодов сверки: пока вы не можете сами убедиться, что ключ собеседника не подменён
+Кодов проверки: пока вы не можете сами убедиться, что ключ собеседника не подменён
 Независимого аудита безопасности
 Прямой секретности: если украдут ключ устройства, им можно расшифровать то, что сервер ещё хранит
 Ваше устройство
@@ -77,11 +77,11 @@ Was der Server sieht
 Wer wem wann schreibt und wer in welcher Gruppe ist
 Name und Größe einer Datei, Länge einer Sprachnachricht
 Was noch fehlt
-Prüfcodes: Du kannst derzeit nicht selbst prüfen, ob der Schlüssel deines Kontakts ausgetauscht wurde
+Prüfcodes: Derzeit lässt sich nicht selbst prüfen, ob der Schlüssel eines Kontakts ausgetauscht wurde
 Eine unabhängige Sicherheitsprüfung
 Forward Secrecy: Mit einem gestohlenen Geräteschlüssel lässt sich entschlüsseln, was der Server noch speichert
-Dein Gerät
-Gerät deines Kontakts
+Gerät des Absenders
+Gerät des Empfängers
 EION-Server
 Der Schlüssel ist hier
 Treffen wir uns um sieben?
@@ -119,11 +119,11 @@ Lo que ve el servidor
 Quién escribe a quién y cuándo, quién está en cada grupo
 El nombre y el tamaño de un archivo, la duración de un mensaje de voz
 Lo que aún falta
-Códigos de verificación: por ahora no puedes comprobar por ti mismo que no han cambiado la clave de tu contacto
+Códigos de verificación: por ahora no se puede comprobar que no han cambiado la clave de un contacto
 Una auditoría de seguridad independiente
 Secreto hacia adelante: con una clave de dispositivo robada se puede descifrar lo que el servidor aún guarda
-Tu dispositivo
-El dispositivo de tu contacto
+Dispositivo del remitente
+Dispositivo del destinatario
 Servidor de EION
 La clave está aquí
 ¿Quedamos a las siete?
@@ -140,11 +140,11 @@ Cosa vede il server
 Chi scrive a chi e quando, chi è in quale gruppo
 Nome e dimensione di un file, durata di un messaggio vocale
 Cosa manca ancora
-I codici di verifica: per ora non puoi controllare da solo che la chiave del tuo contatto non sia stata sostituita
+I codici di verifica: per ora non è possibile controllare da sé che la chiave di un contatto non sia stata sostituita
 Una verifica di sicurezza indipendente
 La forward secrecy: con la chiave rubata di un dispositivo si può decifrare ciò che il server conserva ancora
-Il tuo dispositivo
-Il dispositivo del tuo contatto
+Dispositivo del mittente
+Dispositivo del destinatario
 Server EION
 La chiave è qui
 Ci vediamo alle sette?
@@ -203,11 +203,11 @@ Wat de server ziet
 Wie wanneer aan wie schrijft en wie in welke groep zit
 De naam en grootte van een bestand, de lengte van een spraakbericht
 Wat er nog ontbreekt
-Verificatiecodes: je kunt nu nog niet zelf controleren of de sleutel van je contact is verwisseld
+Verificatiecodes: het is nu nog niet mogelijk om zelf te controleren of de sleutel van een contact is verwisseld
 Een onafhankelijke beveiligingsaudit
 Forward secrecy: met een gestolen apparaatsleutel is te ontsleutelen wat de server nog bewaart
-Jouw apparaat
-Apparaat van je contact
+Apparaat van de afzender
+Apparaat van de ontvanger
 EION-server
 De sleutel is hier
 Zien we elkaar om zeven uur?
@@ -224,10 +224,10 @@ Sunucu ne görür
 Kimin kime ne zaman yazdığını, kimin hangi grupta olduğunu
 Dosyanın adını ve boyutunu, sesli mesajın süresini
 Henüz olmayanlar
-Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendin kontrol edemezsin
+Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendiniz kontrol edemezsiniz
 Bağımsız güvenlik denetimi
 İleri gizlilik: çalınan bir cihaz anahtarıyla sunucuda hâlâ duranların şifresi çözülebilir
-Senin cihazın
+Sizin cihazınız
 Karşı tarafın cihazı
 EION sunucusu
 Anahtar burada
@@ -260,7 +260,7 @@ Anahtar yok''',
 कॉल
 एन्क्रिप्टेड नहीं
 चैनल: ये सार्वजनिक हैं, कोई भी सदस्य बन सकता है
-असिस्टेंट से बातचीत, जब वह हमारे सर्वर से जवाब देता है
+सहायक से बातचीत, जब वह हमारे सर्वर से जवाब देता है
 ऐसे समूह जिनमें 255 से ज़्यादा डिवाइस हों या किसी के पास EION का पुराना संस्करण हो
 सर्वर क्या देखता है
 कौन किसे और कब लिखता है, कौन किस समूह में है
@@ -281,24 +281,24 @@ EION सर्वर
 কল
 এনক্রিপ্টেড নয়
 চ্যানেল: এগুলো সবার জন্য উন্মুক্ত, যে কেউ সাবস্ক্রাইব করতে পারে
-অ্যাসিস্ট্যান্টের সঙ্গে কথোপকথন, যখন সে আমাদের সার্ভার থেকে উত্তর দেয়
+সহকারীর সঙ্গে কথোপকথন, যখন সে আমাদের সার্ভার থেকে উত্তর দেয়
 যেসব গ্রুপে ২৫৫টির বেশি ডিভাইস আছে বা কারও EION সংস্করণ পুরোনো
 সার্ভার কী দেখে
 কে কাকে কখন লেখে, কে কোন গ্রুপে আছে
 ফাইলের নাম ও আকার, ভয়েস মেসেজের দৈর্ঘ্য
 যা এখনো নেই
-যাচাই কোড: আপনার পরিচিতের কী বদলে দেওয়া হয়েছে কি না, তা আপাতত নিজে যাচাই করতে পারবেন না
+যাচাই কোড: আপনার পরিচিতের চাবি বদলে দেওয়া হয়েছে কি না, তা আপাতত নিজে যাচাই করতে পারবেন না
 স্বাধীন নিরাপত্তা নিরীক্ষা
-ফরওয়ার্ড সিক্রেসি: ডিভাইসের কী চুরি হলে সার্ভারে এখনও যা আছে তা ডিক্রিপ্ট করা যায়
+ফরওয়ার্ড সিক্রেসি: ডিভাইসের চাবি চুরি হলে সার্ভারে এখনও যা আছে তা ডিক্রিপ্ট করা যায়
 আপনার ডিভাইস
 অপর পক্ষের ডিভাইস
 EION সার্ভার
 কী এখানে
 সাতটায় দেখা হবে?
 কী নেই''',
-'id': '''Ya, chat pribadi, grup, dan panggilan dienkripsi ujung ke ujung.
+'id': '''Ya, obrolan pribadi, grup, dan panggilan dienkripsi ujung ke ujung.
 Terenkripsi
-Chat pribadi dan grup: teks, foto, video, pesan suara, dokumen
+Obrolan pribadi dan grup: teks, foto, video, pesan suara, dokumen
 Panggilan
 Tidak terenkripsi
 Kanal: bersifat publik dan siapa pun bisa berlangganan
@@ -317,9 +317,9 @@ Server EION
 Kunci ada di sini
 Ketemu jam tujuh?
 Tidak ada kunci''',
-'vi': '''Có, chat riêng, nhóm và cuộc gọi đều được mã hóa đầu cuối.
+'vi': '''Có, trò chuyện riêng, nhóm và cuộc gọi đều được mã hóa đầu cuối.
 Được mã hóa
-Chat riêng và nhóm: văn bản, ảnh, video, tin nhắn thoại, tài liệu
+Trò chuyện riêng và nhóm: văn bản, ảnh, video, tin nhắn thoại, tài liệu
 Cuộc gọi
 Không mã hóa
 Kênh: công khai, ai cũng có thể đăng ký
@@ -387,7 +387,7 @@ Forward secrecy: หากกุญแจอุปกรณ์ถูกขโม
 暗号化されないもの
 チャンネル：公開されており、誰でも登録できます
 サーバーから回答するときのアシスタントとの会話
-255 台を超える端末があるグループや、古い EION を使う人がいるグループ
+端末が 255 台を超えるグループや、古い EION を使う人がいるグループ
 サーバーに見えるもの
 誰が誰にいつ送ったか、誰がどのグループにいるか
 ファイルの名前とサイズ、音声メッセージの長さ
@@ -434,7 +434,7 @@ EION 서버
 谁在何时给谁发消息，谁在哪个群组
 文件名和大小，语音消息时长
 目前还没有
-验证码：您暂时无法自行确认对方的密钥没有被调换
+密钥验证码：您暂时无法自行确认对方的密钥没有被调换
 独立安全审计
 前向保密：设备密钥一旦被盗，可用来解密服务器仍保存的内容
 您的设备

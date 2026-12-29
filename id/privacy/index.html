@@ -99,7 +99,7 @@ footer a:hover{color:var(--neon)}
   <li><b>Saldo koin dan status Premium</b>, beserta log operasi koin.</li>
   <li><b>Undangan</b> - siapa yang mengundang Anda (jika Anda memasukkannya saat mendaftar) dan siapa yang Anda undang. Agar hadiah undangan tidak dibayarkan untuk akun palsu, kami menghitung hari aktif orang yang diundang selama 14 hari pertamanya dan membandingkan pengenal perangkat orang yang diundang dan pengundangnya. Pengenal itu adalah angka acak yang dibuat oleh aplikasi itu sendiri; kami tidak mengumpulkan IMEI, nomor seri, atau ID iklan.</li>
   <li><b>Permintaan penarikan koin</b> - jumlahnya, layanan pembayaran, rincian rekening yang Anda minta sebagai tujuan pembayaran, dan status permintaan. Rincian tersebut hanya digunakan untuk pembayaran itu.</li>
-  <li><b>Tanggal pembuatan akun dan waktu masuk terakhir</b> - kolom layanan.</li>
+  <li><b>Tanggal pembuatan akun dan waktu masuk terakhir</b> - kolom teknis.</li>
   <li><b>Chat layanan “EION”.</b> Notifikasi tentang pembayaran, Premium, undangan, dan penarikan Anda (jenis peristiwa, jumlah, tanggal, status dibaca). Disimpan selama akun Anda ada, disertakan dalam ekspor data Anda, dan dihapus bersama akun Anda. Pesan ini tidak dienkripsi ujung ke ujung: pesan ini dibuat oleh server kami.</li>
 </ul>
 
@@ -126,7 +126,7 @@ footer a:hover{color:var(--neon)}
 <p>Jika Anda memberikan izin kontak, aplikasi mengirim nomor telepon yang telah dinormalisasi ke server untuk memeriksa kontak Anda yang mana yang sudah menggunakan EION. <b>Kami tidak menyimpan buku alamat Anda</b> - nomor hanya digunakan untuk pencocokan tersebut, dan nama kontak tidak pernah dikirim.</p>
 
 <h3>2.5. Lokasi</h3>
-<p>Hanya ketika Anda sendiri memilih "Kirim lokasi". Kami tidak mengumpulkan koordinat di latar belakang dan tidak melacak pergerakan.</p>
+<p>Hanya ketika Anda sendiri memilih “Kirim lokasi”. Kami tidak mengumpulkan koordinat di latar belakang dan tidak melacak pergerakan.</p>
 
 <h3>2.6. Apa yang TIDAK kami lakukan</h3>
 <ul>
@@ -187,7 +187,7 @@ footer a:hover{color:var(--neon)}
   <li><b>Ke mana percakapan dikirim.</b> Aplikasi mengirimkannya langsung ke layanan yang Anda pilih, tanpa melewati server EION. Bagaimana layanan itu menyimpan dan menggunakan data, termasuk apakah layanan itu melatih modelnya dengan data tersebut, ditentukan oleh ketentuan dan kebijakan privasinya sendiri serta oleh pengaturan Anda di sana. Paket gratis sering kali memiliki aturan yang berbeda dari paket berbayar.</li>
   <li><b>Kunci</b> hanya disimpan di perangkat Anda, di penyimpanan aman. Kunci tidak pernah sampai ke server EION dan tidak dipindahkan ke perangkat Anda yang lain. Untuk menghapusnya dari perangkat, putuskan sambungan model di menu asisten; kuncinya sendiri dihapus di situs web layanan tersebut.</li>
   <li><b>Cuaca, nilai tukar, pencarian web, bantuan EION.</b> Ketika model membutuhkan data semacam itu, aplikasi memintanya dari server EION, yang hanya menerima permintaan itu sendiri (misalnya, nama kota), bukan seluruh percakapan.</li>
-  <li><b>Data dari EION.</b> Jika Anda bertanya kepada asisten tentang saldo koin, premium, jatah harian yang terpakai, atau paket stiker Anda, atau memintanya mencari pengguna berdasarkan nama panggilan, jawaban server EION diteruskan ke model yang terhubung agar model itu dapat menjawab Anda.</li>
+  <li><b>Data dari EION.</b> Jika Anda bertanya kepada asisten tentang saldo koin, Premium, jatah harian yang terpakai, atau paket stiker Anda, atau memintanya mencari pengguna berdasarkan nama panggilan, jawaban server EION diteruskan ke model yang terhubung agar model itu dapat menjawab Anda.</li>
   <li><b>Pembayaran dan akun</b> adalah urusan antara Anda dan layanan tersebut, sesuai tarifnya. EION tidak menerima sedikit pun dari uang itu.</li>
 </ul>
 <p>Agar percakapan kembali melalui EION, pilih EIM di menu asisten. Model yang terhubung tidak melihat pesan di chat, grup, dan kanal Anda kecuali Anda sendiri menempelkannya ke dalam percakapan dengan asisten.</p>
@@ -218,7 +218,7 @@ footer a:hover{color:var(--neon)}
 <p>EION tidak ditujukan untuk orang di bawah 13 tahun (di bawah 16 di Uni Eropa, kecuali hukum nasional menetapkan usia yang lebih rendah). Kami tidak dengan sengaja mengumpulkan data mereka. Jika Anda yakin seorang anak telah membuat akun, hubungi kami dan kami akan menghapusnya.</p>
 
 <h2>8. Keamanan</h2>
-<p>Akses ke basis data dibatasi hanya untuk server kami dan memerlukan token sesi. File disimpan di penyimpanan privat dan diberikan melalui tautan dengan masa berlaku terbatas. Kata sandi di-hash dengan bcrypt. Tindakan yang memindahkan koin - transfer, langganan berbayar - juga memerlukan kata sandi akun; kata sandi itu tidak pernah disimpan di perangkat, sehingga ponsel yang hilang atau dicuri tidak dapat membelanjakan saldo. Meski demikian, tidak ada sistem yang sepenuhnya aman.</p>
+<p>Akses ke basis data dibatasi hanya untuk server kami dan memerlukan token sesi. File disimpan di penyimpanan privat dan diberikan melalui tautan dengan masa berlaku terbatas. Kata sandi di-hash dengan bcrypt. Tindakan yang memindahkan koin - transfer, langganan berbayar - juga memerlukan kata sandi akun; kata sandi itu tidak pernah disimpan di perangkat, sehingga saldo tidak dapat dibelanjakan dengan ponsel yang hilang atau dicuri. Meski demikian, tidak ada sistem yang sepenuhnya aman.</p>
 
 <h2>9. Perubahan</h2>
 <p>Kami dapat memperbarui kebijakan ini. Tanggal di atas menunjukkan versi yang berlaku; kami akan mengumumkan perubahan penting di aplikasi.</p>

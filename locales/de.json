@@ -90,7 +90,7 @@
     },
     {
       "q": "Sind meine Nachrichten verschlüsselt?",
-      "a": "<p>Ja, Einzelchats, Gruppen und Anrufe sind Ende-zu-Ende-verschlüsselt.</p><p><b>Verschlüsselt:</b></p><ul><li>Einzelchats und Gruppen: Text, Fotos, Videos, Sprachnachrichten, Dokumente</li><li>Anrufe</li></ul><p><b>Nicht verschlüsselt:</b></p><ul><li>Kanäle: Sie sind öffentlich, jeder kann sie abonnieren</li><li>Gespräche mit dem Assistenten, wenn er über unseren Server antwortet</li><li>Gruppen mit mehr als 255 Geräten oder mit einer veralteten EION-Version bei einem Mitglied</li></ul><p><b>Was noch fehlt:</b></p><ul><li>Prüfcodes: Du kannst derzeit nicht selbst prüfen, ob der Schlüssel deines Kontakts ausgetauscht wurde</li><li>Eine unabhängige Sicherheitsprüfung</li><li>Forward Secrecy: Mit einem gestohlenen Geräteschlüssel lässt sich entschlüsseln, was der Server noch speichert</li></ul><p><a href=\"/security/\">So verschlüsseln wir</a></p>"
+      "a": "<p>Ja, Einzelchats, Gruppen und Anrufe sind Ende-zu-Ende-verschlüsselt.</p><p><b>Verschlüsselt:</b></p><ul><li>Einzelchats und Gruppen: Text, Fotos, Videos, Sprachnachrichten, Dokumente</li><li>Anrufe</li></ul><p><b>Nicht verschlüsselt:</b></p><ul><li>Kanäle: Sie sind öffentlich, jeder kann sie abonnieren</li><li>Gespräche mit dem Assistenten, wenn er über unseren Server antwortet</li><li>Gruppen mit mehr als 255 Geräten oder mit einer veralteten EION-Version bei einem Mitglied</li></ul><p><b>Was noch fehlt:</b></p><ul><li>Prüfcodes: Derzeit lässt sich nicht selbst prüfen, ob der Schlüssel eines Kontakts ausgetauscht wurde</li><li>Eine unabhängige Sicherheitsprüfung</li><li>Forward Secrecy: Mit einem gestohlenen Geräteschlüssel lässt sich entschlüsseln, was der Server noch speichert</li></ul><p><a href=\"/security/\">So verschlüsseln wir</a></p>"
     },
     {
       "q": "Was sind Coins?",
@@ -216,10 +216,10 @@
   "enc_srv1": "Wer wem wann schreibt und wer in welcher Gruppe ist",
   "enc_srv2": "Name und Größe einer Datei, Länge einer Sprachnachricht",
   "enc_todo": "Was noch fehlt",
-  "enc_todo1": "Prüfcodes: Du kannst derzeit nicht selbst prüfen, ob der Schlüssel deines Kontakts ausgetauscht wurde",
+  "enc_todo1": "Prüfcodes: Derzeit lässt sich nicht selbst prüfen, ob der Schlüssel eines Kontakts ausgetauscht wurde",
   "enc_todo2": "Eine unabhängige Sicherheitsprüfung",
-  "enc_you": "Dein Gerät",
-  "enc_peer": "Gerät deines Kontakts",
+  "enc_you": "Gerät des Absenders",
+  "enc_peer": "Gerät des Empfängers",
   "enc_server": "EION-Server",
   "enc_key": "Der Schlüssel ist hier",
   "enc_msg": "Treffen wir uns um sieben?",

@@ -10,7 +10,7 @@ Ce qui est supprimé
 Profil : pseudo, adresse e-mail, numéro de téléphone, avatar, statut.
 Vos messages privés avec leurs fichiers, ainsi que vos réactions.
 Le solde de pièces EION et le statut Premium - <b>sans compensation</b>.
-Les jetons de session et de notification, les abonnements aux chaînes, les appartenances aux groupes.
+Les jetons de session et de notification push, les abonnements aux chaînes, les appartenances aux groupes.
 Ce qui peut subsister
 Vos messages dans les groupes ainsi que vos publications et commentaires dans les chaînes - les autres participants les voient toujours.
 Les copies de messages stockées sur les appareils d’autres utilisateurs - nous n’y avons pas accès.

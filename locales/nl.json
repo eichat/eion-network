@@ -90,7 +90,7 @@
     },
     {
       "q": "Zijn mijn berichten versleuteld?",
-      "a": "<p>Ja, privéchats, groepen en gesprekken zijn end-to-end versleuteld.</p><p><b>Versleuteld:</b></p><ul><li>Privéchats en groepen: tekst, foto’s, video’s, spraakberichten, documenten</li><li>Gesprekken</li></ul><p><b>Niet versleuteld:</b></p><ul><li>Kanalen: ze zijn openbaar en iedereen kan zich abonneren</li><li>Gesprekken met de assistent als die vanaf onze server antwoordt</li><li>Groepen met meer dan 255 apparaten of waar iemand een verouderde EION-versie heeft</li></ul><p><b>Wat er nog ontbreekt:</b></p><ul><li>Verificatiecodes: je kunt nu nog niet zelf controleren of de sleutel van je contact is verwisseld</li><li>Een onafhankelijke beveiligingsaudit</li><li>Forward secrecy: met een gestolen apparaatsleutel is te ontsleutelen wat de server nog bewaart</li></ul><p><a href=\"/security/\">Zo versleutelen we</a></p>"
+      "a": "<p>Ja, privéchats, groepen en gesprekken zijn end-to-end versleuteld.</p><p><b>Versleuteld:</b></p><ul><li>Privéchats en groepen: tekst, foto’s, video’s, spraakberichten, documenten</li><li>Gesprekken</li></ul><p><b>Niet versleuteld:</b></p><ul><li>Kanalen: ze zijn openbaar en iedereen kan zich abonneren</li><li>Gesprekken met de assistent als die vanaf onze server antwoordt</li><li>Groepen met meer dan 255 apparaten of waar iemand een verouderde EION-versie heeft</li></ul><p><b>Wat er nog ontbreekt:</b></p><ul><li>Verificatiecodes: het is nu nog niet mogelijk om zelf te controleren of de sleutel van een contact is verwisseld</li><li>Een onafhankelijke beveiligingsaudit</li><li>Forward secrecy: met een gestolen apparaatsleutel is te ontsleutelen wat de server nog bewaart</li></ul><p><a href=\"/security/\">Zo versleutelen we</a></p>"
     },
     {
       "q": "Wat zijn munten?",
@@ -216,10 +216,10 @@
   "enc_srv1": "Wie wanneer aan wie schrijft en wie in welke groep zit",
   "enc_srv2": "De naam en grootte van een bestand, de lengte van een spraakbericht",
   "enc_todo": "Wat er nog ontbreekt",
-  "enc_todo1": "Verificatiecodes: je kunt nu nog niet zelf controleren of de sleutel van je contact is verwisseld",
+  "enc_todo1": "Verificatiecodes: het is nu nog niet mogelijk om zelf te controleren of de sleutel van een contact is verwisseld",
   "enc_todo2": "Een onafhankelijke beveiligingsaudit",
-  "enc_you": "Jouw apparaat",
-  "enc_peer": "Apparaat van je contact",
+  "enc_you": "Apparaat van de afzender",
+  "enc_peer": "Apparaat van de ontvanger",
   "enc_server": "EION-server",
   "enc_key": "De sleutel is hier",
   "enc_msg": "Zien we elkaar om zeven uur?",

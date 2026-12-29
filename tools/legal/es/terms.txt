@@ -2,7 +2,7 @@ Términos del servicio
 Vigentes desde el 29 de diciembre de 2026.
 Al crear una cuenta de EION, usted acepta estos términos. Si no está de acuerdo, le pedimos que no use el servicio.
 1. Qué es EION
-EION es una mensajería para texto, archivos, mensajes de voz y llamadas, con grupos y canales. El servicio se ofrece gratuitamente y «tal cual». Algunas funciones (Premium, paquetes de stickers, suscripciones de pago a canales) se pagan con las monedas internas de la app.
+EION es una app de mensajería para texto, archivos, mensajes de voz y llamadas, con grupos y canales. El servicio se ofrece gratuitamente y «tal cual». Algunas funciones (Premium, paquetes de stickers, suscripciones de pago a canales) se pagan con las monedas internas de la app.
 2. Su cuenta
 Debe tener al menos 13 años (16 en la Unión Europea, salvo que la ley de su país fije una edad inferior).
 Usted es responsable de mantener segura su contraseña. No podemos recuperar una contraseña: solo podemos enviar un código de restablecimiento a una dirección de correo electrónico verificada.

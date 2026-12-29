@@ -82,7 +82,7 @@
   "faq": [
     {
       "q": "¿Qué es EION?",
-      "a": "Una mensajería: chats, grupos, canales con comentarios y transmisiones, llamadas cifradas, un asistente de IA integrado y monedas internas."
+      "a": "Una app de mensajería: chats, grupos, canales con comentarios y transmisiones, llamadas cifradas, un asistente de IA integrado y monedas internas."
     },
     {
       "q": "¿EION es gratis?",
@@ -90,7 +90,7 @@
     },
     {
       "q": "¿Están cifrados mis mensajes?",
-      "a": "<p>Sí, los chats privados, los grupos y las llamadas están cifrados de extremo a extremo.</p><p><b>Cifrado:</b></p><ul><li>Chats privados y grupos: texto, fotos, vídeos, mensajes de voz, documentos</li><li>Llamadas</li></ul><p><b>Sin cifrar:</b></p><ul><li>Los canales: son públicos y cualquiera puede suscribirse</li><li>Las conversaciones con el asistente cuando responde desde nuestro servidor</li><li>Los grupos con más de 255 dispositivos o donde alguien tiene una versión antigua de EION</li></ul><p><b>Lo que aún falta:</b></p><ul><li>Códigos de verificación: por ahora no puedes comprobar por ti mismo que no han cambiado la clave de tu contacto</li><li>Una auditoría de seguridad independiente</li><li>Secreto hacia adelante: con una clave de dispositivo robada se puede descifrar lo que el servidor aún guarda</li></ul><p><a href=\"/security/\">Cómo ciframos</a></p>"
+      "a": "<p>Sí, los chats privados, los grupos y las llamadas están cifrados de extremo a extremo.</p><p><b>Cifrado:</b></p><ul><li>Chats privados y grupos: texto, fotos, vídeos, mensajes de voz, documentos</li><li>Llamadas</li></ul><p><b>Sin cifrar:</b></p><ul><li>Los canales: son públicos y cualquiera puede suscribirse</li><li>Las conversaciones con el asistente cuando responde desde nuestro servidor</li><li>Los grupos con más de 255 dispositivos o donde alguien tiene una versión antigua de EION</li></ul><p><b>Lo que aún falta:</b></p><ul><li>Códigos de verificación: por ahora no se puede comprobar que no han cambiado la clave de un contacto</li><li>Una auditoría de seguridad independiente</li><li>Secreto hacia adelante: con una clave de dispositivo robada se puede descifrar lo que el servidor aún guarda</li></ul><p><a href=\"/security/\">Cómo ciframos</a></p>"
     },
     {
       "q": "¿Qué son las monedas EION?",
@@ -216,10 +216,10 @@
   "enc_srv1": "Quién escribe a quién y cuándo, quién está en cada grupo",
   "enc_srv2": "El nombre y el tamaño de un archivo, la duración de un mensaje de voz",
   "enc_todo": "Lo que aún falta",
-  "enc_todo1": "Códigos de verificación: por ahora no puedes comprobar por ti mismo que no han cambiado la clave de tu contacto",
+  "enc_todo1": "Códigos de verificación: por ahora no se puede comprobar que no han cambiado la clave de un contacto",
   "enc_todo2": "Una auditoría de seguridad independiente",
-  "enc_you": "Tu dispositivo",
-  "enc_peer": "El dispositivo de tu contacto",
+  "enc_you": "Dispositivo del remitente",
+  "enc_peer": "Dispositivo del destinatario",
   "enc_server": "Servidor de EION",
   "enc_key": "La clave está aquí",
   "enc_msg": "¿Quedamos a las siete?",

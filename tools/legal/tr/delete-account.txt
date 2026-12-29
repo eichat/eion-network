@@ -8,7 +8,7 @@ EION'u açın ve hesabınıza giriş yapın.
 Uygulamaya erişemiyorsanız, hesapta kayıtlı adresten <a href="mailto:support@eion.network">support@eion.network</a> adresine takma adınızı belirterek yazın. Hesabı 30 gün içinde siler ve size onay göndeririz.
 Neler silinir
 Profil: takma ad, e-posta, telefon numarası, avatar, durum.
-Dosyalarıyla birlikte doğrudan mesajlarınız ve tepkileriniz.
+Dosyalarıyla birlikte birebir mesajlarınız ve tepkileriniz.
 EION jeton bakiyesi ve Premium durumu - <b>tazminat ödenmeksizin</b>.
 Oturum ve anlık bildirim belirteçleri, kanal abonelikleri, grup üyelikleri.
 Neler kalabilir

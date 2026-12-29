@@ -90,7 +90,7 @@
     },
     {
       "q": "I miei messaggi sono cifrati?",
-      "a": "<p>Sì, le chat private, i gruppi e le chiamate sono crittografati end-to-end.</p><p><b>Crittografato:</b></p><ul><li>Chat private e gruppi: testo, foto, video, messaggi vocali, documenti</li><li>Chiamate</li></ul><p><b>Non crittografato:</b></p><ul><li>I canali: sono pubblici e chiunque può iscriversi</li><li>Le conversazioni con l’assistente quando risponde dal nostro server</li><li>I gruppi con più di 255 dispositivi o in cui qualcuno ha una versione vecchia di EION</li></ul><p><b>Cosa manca ancora:</b></p><ul><li>I codici di verifica: per ora non puoi controllare da solo che la chiave del tuo contatto non sia stata sostituita</li><li>Una verifica di sicurezza indipendente</li><li>La forward secrecy: con la chiave rubata di un dispositivo si può decifrare ciò che il server conserva ancora</li></ul><p><a href=\"/security/\">Come crittografiamo</a></p>"
+      "a": "<p>Sì, le chat private, i gruppi e le chiamate sono crittografati end-to-end.</p><p><b>Crittografato:</b></p><ul><li>Chat private e gruppi: testo, foto, video, messaggi vocali, documenti</li><li>Chiamate</li></ul><p><b>Non crittografato:</b></p><ul><li>I canali: sono pubblici e chiunque può iscriversi</li><li>Le conversazioni con l’assistente quando risponde dal nostro server</li><li>I gruppi con più di 255 dispositivi o in cui qualcuno ha una versione vecchia di EION</li></ul><p><b>Cosa manca ancora:</b></p><ul><li>I codici di verifica: per ora non è possibile controllare da sé che la chiave di un contatto non sia stata sostituita</li><li>Una verifica di sicurezza indipendente</li><li>La forward secrecy: con la chiave rubata di un dispositivo si può decifrare ciò che il server conserva ancora</li></ul><p><a href=\"/security/\">Come crittografiamo</a></p>"
     },
     {
       "q": "Che cosa sono le monete EION?",
@@ -216,10 +216,10 @@
   "enc_srv1": "Chi scrive a chi e quando, chi è in quale gruppo",
   "enc_srv2": "Nome e dimensione di un file, durata di un messaggio vocale",
   "enc_todo": "Cosa manca ancora",
-  "enc_todo1": "I codici di verifica: per ora non puoi controllare da solo che la chiave del tuo contatto non sia stata sostituita",
+  "enc_todo1": "I codici di verifica: per ora non è possibile controllare da sé che la chiave di un contatto non sia stata sostituita",
   "enc_todo2": "Una verifica di sicurezza indipendente",
-  "enc_you": "Il tuo dispositivo",
-  "enc_peer": "Il dispositivo del tuo contatto",
+  "enc_you": "Dispositivo del mittente",
+  "enc_peer": "Dispositivo del destinatario",
   "enc_server": "Server EION",
   "enc_key": "La chiave è qui",
   "enc_msg": "Ci vediamo alle sette?",

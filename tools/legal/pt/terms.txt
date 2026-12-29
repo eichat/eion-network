@@ -2,7 +2,7 @@ Termos de Uso
 Em vigor desde 29 de dezembro de 2026.
 Ao criar uma conta no EION, você concorda com estes termos. Se não concorda, por favor, não use o serviço.
 1. O que é o EION
-O EION é um mensageiro para texto, arquivos, mensagens de voz e chamadas, com grupos e canais. O serviço é fornecido gratuitamente, "no estado em que se encontra". Alguns recursos (Premium, pacotes de stickers, assinaturas pagas de canais) são pagos com as moedas internas do aplicativo.
+O EION é um mensageiro para texto, arquivos, mensagens de voz e chamadas, com grupos e canais. O serviço é fornecido gratuitamente, “no estado em que se encontra”. Alguns recursos (Premium, pacotes de stickers, assinaturas pagas de canais) são pagos com as moedas internas do aplicativo.
 2. A sua conta
 Você deve ter pelo menos 13 anos (16 na União Europeia, a menos que a lei do seu país estabeleça uma idade menor).
 Você é responsável por manter a sua senha em segurança. Não podemos recuperar uma senha - apenas enviar um código de redefinição para um endereço de e-mail confirmado.
@@ -14,7 +14,7 @@ distribuir conteúdo ilegal ou violento: material de abuso sexual infantil, cena
 assediar, ameaçar ou intimidar outros usuários;
 enviar spam, esquemas fraudulentos, phishing ou programas maliciosos;
 violar direitos autorais ou outros direitos de terceiros;
-tentar quebrar o serviço, contornar limites ou coletar automaticamente dados de outros usuários;
+tentar comprometer o serviço, contornar limites ou coletar automaticamente dados de outros usuários;
 inflar artificialmente moedas, visualizações ou inscritos.
 As violações podem levar à remoção de conteúdo, à restrição de recursos ou à suspensão da conta - sem devolução das moedas gastas.
 4. O seu conteúdo
@@ -53,7 +53,7 @@ O Premium é pessoal: vale para a sua conta em todos os dispositivos dela e não
 O dono de um canal é responsável pelo conteúdo do canal e pelo que promete aos assinantes pagantes. O serviço não garante a qualidade nem a continuidade do conteúdo publicado por outros usuários e não é parte na relação entre o dono de um canal e os seus inscritos.
 8. Publicidade
 <b>Quem pode anunciar.</b> Qualquer usuário do EION. Um anúncio é composto por um texto de até 160 caracteres e um link opcional (https), além dos temas e idiomas dos canais em que deve aparecer.
-<b>Pagamento.</b> Os anúncios são pagos em moedas por mil visualizações. O preço mínimo por 1000 visualizações e o orçamento mínimo são mostrados no aplicativo ao criar um anúncio; podemos alterá-los, assim como a parte do dono do canal, avisando no aplicativo. A alteração não afeta os anúncios já criados: eles mantêm o preço e as condições que valiam quando foram criados. Todo o orçamento é reservado antecipadamente e cobrado à medida que as visualizações se acumulam. Uma visualização é contada no máximo uma vez por dia por pessoa para um anúncio em um canal. Metade das moedas cobradas vai para o dono do canal em que o anúncio foi exibido e metade para o serviço. A criação de um anúncio exige a senha da conta. Não garantimos o número de visualizações nem qualquer resultado da publicidade.
+<b>Pagamento.</b> Os anúncios são pagos em moedas por mil visualizações. O preço mínimo por 1.000 visualizações e o orçamento mínimo são mostrados no aplicativo ao criar um anúncio; podemos alterá-los, assim como a parte do dono do canal, avisando no aplicativo. A alteração não afeta os anúncios já criados: eles mantêm o preço e as condições que valiam quando foram criados. Todo o orçamento é reservado antecipadamente e cobrado à medida que as visualizações se acumulam. Uma visualização é contada no máximo uma vez por dia por pessoa para um anúncio em um canal. Metade das moedas cobradas vai para o dono do canal em que o anúncio foi exibido e metade para o serviço. A criação de um anúncio exige a senha da conta. Não garantimos o número de visualizações nem qualquer resultado da publicidade.
 <b>Análise.</b> O EION analisa cada anúncio antes da primeira exibição. Podemos recusar ou remover um anúncio sem apresentar motivos; nesse caso, o orçamento não gasto é devolvido. O anunciante pode pausar ou interromper um anúncio a qualquer momento, e o orçamento restante é devolvido. Se a conta do anunciante for excluída, os seus anúncios são interrompidos e o orçamento não gasto não é devolvido, assim como o restante do saldo.
 <b>É proibido anunciar:</b> golpes e phishing; jogos de azar e apostas; pirâmides financeiras, promessas de lucro e ofertas de investimento (inclusive criptomoedas e tokens); conteúdo adulto; violência e discurso de ódio; armas, drogas, tabaco, álcool e medicamentos; propaganda política; produtos ou serviços que violem a lei ou os direitos de outras pessoas. Os links não podem levar a sites que distribuem programas maliciosos ou coletam senhas.
 <b>Responsabilidade do anunciante.</b> O anunciante é inteiramente responsável pelo conteúdo do anúncio, pelo link e pelos produtos ou serviços anunciados, inclusive pela sua veracidade e pela conformidade com a legislação de publicidade e de defesa do consumidor, e indeniza o EION por perdas decorrentes de reivindicações de terceiros ou de autoridades públicas relacionadas ao anúncio. A análise feita pelo EION não isenta o anunciante dessa responsabilidade.
@@ -63,7 +63,7 @@ O dono de um canal é responsável pelo conteúdo do canal e pelo que promete ao
 9. Disponibilidade
 Procuramos fazer com que o EION funcione sem interrupções, mas não garantimos isso. O serviço pode ficar temporariamente indisponível por manutenção, falhas dos provedores de infraestrutura ou circunstâncias fora do nosso controle. Podemos alterar ou descontinuar recursos específicos.
 10. Ausência de garantias
-O serviço é fornecido "no estado em que se encontra" e "conforme a disponibilidade", sem garantias de qualquer tipo, expressas ou implícitas, inclusive de adequação a uma finalidade específica, funcionamento ininterrupto ou ausência de erros.
+O serviço é fornecido “no estado em que se encontra” e “conforme a disponibilidade”, sem garantias de qualquer tipo, expressas ou implícitas, inclusive de adequação a uma finalidade específica, funcionamento ininterrupto ou ausência de erros.
 11. Limitação de responsabilidade
 Na medida permitida por lei, não respondemos por danos indiretos, lucros cessantes ou perda de dados ou conteúdo, nem pelas ações de outros usuários. Como o serviço é gratuito, a nossa responsabilidade total é limitada ao valor que você efetivamente nos pagou nos últimos 12 meses (zero, se não houve nenhum pagamento).
 12. Encerramento

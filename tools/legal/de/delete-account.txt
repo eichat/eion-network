@@ -14,7 +14,7 @@ Sitzungs- und Push-Token, Kanalabos, Gruppenmitgliedschaften.
 Was bleiben kann
 Ihre Nachrichten in Gruppen sowie Ihre Beiträge und Kommentare in Kanälen - andere Teilnehmer sehen sie weiterhin.
 Kopien von Nachrichten auf den Geräten anderer Nutzer - darauf haben wir keinen Zugriff.
-Anonymisierte technische Protokolle und Absturzberichte - für begrenzte Zeit, ohne Ihren Namen.
+Technische Protokolle und Absturzberichte ohne identifizierende Angaben - sie werden für begrenzte Zeit und ohne Ihren Namen aufbewahrt.
 Aufzeichnungen, zu deren Aufbewahrung wir gesetzlich verpflichtet sind.
 <b>Die Löschung ist unwiderruflich.</b> Konten, Nachrichtenverläufe und Coins können danach nicht wiederhergestellt werden.
 <a href="/privacy/">Datenschutzerklärung</a> · <a href="/terms/">Nutzungsbedingungen</a>
