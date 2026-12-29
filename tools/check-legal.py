@@ -27,7 +27,7 @@ for l in sys.argv[1:]:
             if sorted(re.findall(r'<[^>]+>', a)) != sorted(re.findall(r'<[^>]+>', b)): e.append('теги')
             if nums(a) != nums(b): e.append(f'числа {nums(a)} / {nums(b)}')
             if '—' in b or '–' in b: e.append('довге тире')
-            if len(a) > 60 and a == b: e.append('не перекладено')
+            if len(re.sub(r'<[^>]+>', '', a)) > 40 and a == b: e.append('не перекладено')
             if len(a) > 200 and len(b) < len(a) * (.25 if l in ('ja', 'zh', 'ko') else .6): e.append(f'закоротко {len(b)}/{len(a)}')
             for w in ('EION', 'Premium', 'EIM', 'Google Play', 'App Store', 'X25519', 'HKDF-SHA256', 'AES-256-GCM', 'DTLS-SRTP', 'support@eion.network'):
                 if w in a and w not in b and not (w == 'Premium' and l in ('ar', 'hi', 'bn', 'ja', 'th', 'ko', 'zh')): e.append('нема ' + w)
