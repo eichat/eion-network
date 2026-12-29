@@ -1,0 +1,141 @@
+Datenschutzerklärung
+Gültig ab 27. Dezember 2026. Gilt für die EION-App für Android und Linux und für den Dienst eion.network.
+EION ist ein Messenger. Diese Erklärung beschreibt, welche Daten wir erhalten, warum, an wen wir sie weitergeben und wie Sie sie löschen können. Wir haben uns bemüht, verständlich zu schreiben und nichts zu versprechen, was wir nicht halten.
+1. Wer verantwortlich ist
+EION wird von Oleksandr Chemerys, Einzelunternehmer (FOP, Ukraine), entwickelt und betrieben; er ist der Verantwortliche für Ihre Daten. Kontakt: <a href="mailto:support@eion.network">support@eion.network</a>.
+2. Was wir verarbeiten
+2.1. Konto
+<b>Nickname</b> - erforderlich, öffentlich.
+<b>Passwort</b> - nur als nicht umkehrbarer Hash (bcrypt) gespeichert. Wir können es weder sehen noch wiederherstellen.
+<b>E-Mail-Adresse</b> - freiwillig, nur zur Wiederherstellung des Kontos.
+<b>Telefonnummer</b> - wird mit einem per SMS gesendeten Code bestätigt, was EION vor gefälschten Konten schützt. Kann an Ihre Nummer keine SMS zugestellt werden, können Sie sich ohne Nummer registrieren. Ihre Nummer wird anderen nie angezeigt; nur Kontakte, die sie bereits im Adressbuch haben, können Sie darüber finden. Wir speichern sie im internationalen Format (mit Landesvorwahl).
+<b>Avatar, Farbe, Status</b> - wenn Sie sie festlegen; für andere sichtbar.
+<b>Coin-Guthaben und Premium-Status</b> sowie ein Protokoll der Coin-Vorgänge.
+<b>Einladungen</b> - wer Sie eingeladen hat (wenn Sie es bei der Registrierung angegeben haben) und wen Sie eingeladen haben. Damit die Einladungsprämie nicht für gefälschte Konten gezahlt wird, zählen wir die aktiven Tage der eingeladenen Person in ihren ersten 14 Tagen und vergleichen die Gerätekennungen der eingeladenen und der einladenden Person. Die Kennung ist eine von der App selbst erzeugte Zufallszahl; IMEI, Seriennummern oder Werbe-IDs erheben wir nicht.
+<b>Anträge auf Auszahlung von Coins</b> - Betrag, Zahlungsdienst, Angaben zum Konto, auf das ausgezahlt werden soll, und Status des Antrags. Diese Angaben werden nur für die Auszahlung verwendet.
+<b>Erstellungsdatum des Kontos und Zeitpunkt der letzten Anmeldung</b> - Dienstfelder.
+<b>Service-Chat „EION“.</b> Benachrichtigungen über Ihre Zahlungen, Premium, Einladungen und Auszahlungen (Art des Ereignisses, Beträge, Datum, Lesestatus). Sie werden gespeichert, solange Ihr Konto besteht, sind in der Kopie Ihrer Daten enthalten und werden mit dem Konto gelöscht. Diese Nachrichten sind nicht Ende-zu-Ende-verschlüsselt: Unser Server erzeugt sie.
+2.2. Inhalte, die Sie erstellen
+Nachrichten in Direktchats, Gruppen und Kanälen; Kommentare, Reaktionen, Sticker.
+Dateien, Fotos, Videos und Sprachnachrichten, die Sie senden.
+Anrufdaten: wer wen wann angerufen hat, Dauer, ob abgenommen wurde. <b>Der Inhalt von Anrufen wird nie aufgezeichnet.</b>
+Meldungen, die Sie über andere Nutzer einreichen.
+2.3. Technische Daten
+<b>Sitzungstoken</b> - damit Sie Ihr Passwort nicht jedes Mal neu eingeben müssen.
+<b>Token für Push-Benachrichtigungen</b> und Gerätekennung - um Benachrichtigungen zuzustellen.
+<b>Absturzberichte</b> - wenn die App abstürzt, wird eine technische Beschreibung gesendet. Aus dem Fehlertext werden Token, E-Mail-Adressen und Abfrageparameter automatisch entfernt.
+<b>Die IP-Adresse</b> erscheint in den Dienstprotokollen des Hosting-Anbieters und wird für begrenzte Zeit gespeichert.
+<b>Zähler der Tageskontingente</b> - wie viele KI-Anfragen, Uploads, über Relay geführte Anrufe und Übersetzungen Sie an einem Tag gemacht haben; nötig, um das kostenlose Kontingent zu zählen.
+<b>Antwortspeicher des Assistenten.</b> Damit das Modell nicht zweimal dasselbe gefragt wird, speichern wir allgemeine Fragen zu EION zusammen mit ihren Antworten; dieser Speicher wird von allen Nutzern gemeinsam genutzt. Aufgenommen wird nur die erste Frage eines Gesprächs - ohne Zahlen, Adressen oder Links, beantwortet ohne Zugriff auf Ihre Daten und ohne Ihren Nickname. Einträge bleiben bis zu 30 Tage bestehen.
+<b>Bewertungen der Antworten des Assistenten (👍/👎).</b> Nur wenn Sie bei Ihrer ersten Bewertung zustimmen (im Assistentenmenü jederzeit abschaltbar). Wir speichern die Bewertung, Ihre Frage und die Antwort des Assistenten, einen optionalen Kommentar, welches Modell geantwortet hat und die Sprache der App - ohne Ihren Nickname und ohne Gerät. Wir verwenden sie, um die nächsten Versionen des EIM-Modells zu trainieren und zu testen. Bitte bewerten Sie keine Antworten, die personenbezogene Daten enthalten. Bewertungen von Witzen des Assistenten beeinflussen auch, wie oft der jeweilige Witz erzählt wird; einige Witze der Sammlung stammen aus <a href="https://github.com/Sv443/JokeAPI">JokeAPI</a> von Sv443 (MIT-Lizenz).
+2.4. Adressbuch
+Wenn Sie den Zugriff auf Kontakte erlauben, sendet die App normalisierte Telefonnummern an den Server, um zu prüfen, welche Ihrer Kontakte EION bereits nutzen. <b>Ihr Adressbuch speichern wir nicht</b> - die Nummern werden nur für diesen Abgleich verwendet, die Namen der Kontakte werden nie gesendet.
+2.5. Standort
+Nur wenn Sie selbst wählen, Ihren Standort zu senden. Wir erheben keine Koordinaten im Hintergrund und verfolgen keine Bewegungen.
+2.6. Was wir NICHT tun
+Keine Weitergabe Ihrer Nachrichten, Kontakte oder Profildaten an Werbenetzwerke.
+Kein Verkauf von Daten an Dritte.
+Kein Lesen Ihrer Nachrichten zur Auswahl von Werbung und keine Werbeprofile.
+Ihre App wird nicht dazu gebracht, etwas von fremden Websites zu laden. Anhänge, Avatare und Bilder der Linkvorschau werden nur aus unserem eigenen Speicher geladen, und die Vorschau selbst erstellt unser Server. Wer Ihnen einen Link geschickt oder seinen Avatar gesetzt hat, erfährt also weder Ihre IP-Adresse noch den Moment, in dem Sie den Chat geöffnet haben. Ausnahmen sind YouTube und Twitch: Vorschaubilder von Streams und deren Links können von YouTube oder Twitch geladen werden, und wenn Sie die Wiedergabe starten, spielt der offizielle Player von YouTube oder Twitch das Video in der App ab. YouTube oder Twitch sieht dann Ihre IP-Adresse, genau wie beim Ansehen auf deren Website; die Person, die den Link gesendet hat, sieht sie nicht.
+2.7. Die Website eion.network
+Wenn Sie im Hinweis auf der Website zustimmen, wird Google Analytics eingeschaltet; ohne Ihre Einwilligung wird es nicht geladen. Es erfasst mithilfe von Cookies anonymisierte Besuchsstatistiken (Seiten, ungefähre Region, Gerätetyp). Diese Daten sind nicht mit Ihrem App-Konto verknüpft. Sie können in den Browsereinstellungen oder über das <a href="https://tools.google.com/dlpage/gaoptout">offizielle Google-Add-on</a> widersprechen. Die EION-App selbst enthält keine Analysedienste.
+2.8. Werbung in Kanälen
+Werbung erscheint nur in öffentlichen, kostenlosen Kanälen mit mindestens 100 Abonnenten, sofern ein Inhaber mit Premium sie nicht in den Kanaleinstellungen abgeschaltet hat. In privaten Chats, Gruppen, privaten oder kostenpflichtigen Kanälen gibt es keine Werbung. Premium-Nutzer sehen keine Werbung.
+<b>Wie eine Anzeige ausgewählt wird.</b> Nur nach Thema und Sprache des Kanals, wie vom Inhaber festgelegt. Für Werbung verwenden wir weder Ihre Nachrichten, Kontakte, Ihr Profil, Ihren Standort oder Ihren Verlauf noch andere Informationen über Sie, wir erstellen keine Werbeprofile und geben Werbenden keine Daten darüber weiter, wer eine Anzeige gesehen hat.
+<b>Zählung der Aufrufe.</b> Um einen Aufruf einer Anzeige in einem Kanal höchstens einmal pro Tag und Person zu zählen, hält der Server kurzzeitig den Vermerk im Arbeitsspeicher, dass „dieses Konto diese Anzeige heute hier bereits gesehen hat“. Er wird nie in die Datenbank geschrieben und verschwindet innerhalb eines Tages oder beim Neustart des Servers. Die Datenbank enthält nur Gesamtzahlen der Aufrufe und Klicks pro Anzeige und Kanal, ohne personenbezogene Kennungen. Aufrufe durch Inhaber und Administratoren des Kanals sowie durch den Werbenden werden nicht gezählt.
+<b>Beworbene Kanäle.</b> Ein Kanalinhaber kann dafür bezahlen, dass sein Kanal in Suche und Empfehlungen zuerst erscheint. Er wird nur nach Thema und Sprache ausgewählt (in der Suche auch nach Übereinstimmung mit Ihrer Anfrage); Einblendungen werden ebenso gezählt: Vermerk nur im Arbeitsspeicher, Summen in der Datenbank.
+<b>Ein Tippen auf eine Anzeige</b> öffnet die Website des Werbenden in Ihrem Browser; ab dann gelten die Datenschutzregeln dieser Website. Wir erfassen nur, dass getippt wurde (ein Zähler).
+<b>Zu Werbenden</b> speichern wir Text und Link der Anzeige, gewählte Themen und Sprachen, Preis und Budget, Statistiken zu Aufrufen und Klicks sowie den Nickname des Autors. Wird ein Konto gelöscht, werden seine Anzeigen gestoppt und der Nickname in den Aufzeichnungen anonymisiert.
+3. Verschlüsselung - ehrlich gesagt
+<b>Anrufe sind Ende-zu-Ende-verschlüsselt.</b> Audio und Video nutzen WebRTC mit verpflichtender DTLS-SRTP-Verschlüsselung. Weder wir noch ein Relay-Server haben Zugriff auf den Inhalt eines Anrufs.
+<b>Der Text von Direktchats ebenso.</b> Der Schlüssel wird auf Ihrem Gerät erzeugt und verlässt es nie; der Server speichert nur Geheimtext. Wir können diese Nachrichten nicht lesen und nicht wiederherstellen - weder auf Ihre eigene Bitte noch auf behördliches Verlangen. Der Schlüssel wird nicht gesichert: Wenn Sie die App neu installieren, werden nicht zugestellte Nachrichten, die für den vorherigen Schlüssel verschlüsselt wurden, unlesbar. Das ist der bewusst in Kauf genommene Preis dafür, dass es nirgends außer auf Ihrem Gerät eine Kopie des Schlüssels gibt.
+<b>Auch Anhänge in Direktchats.</b> Fotos, Videos, Sprachnachrichten und Dokumente werden vor dem Hochladen zusammen mit ihren Beschriftungen auf Ihrem Gerät verschlüsselt. In den Speicher gelangt nur Geheimtext: Weder wir noch der Speicheranbieter können den Inhalt sehen, selbst mit dem Link nicht. Jede Datei wird für die Schlüssel aller Empfänger verschlüsselt - im Direktchat sind das Sie und Ihr Gegenüber, in einer Gruppe jedes Mitglied -, sodass Sie Gesendetes auch auf einem anderen Gerät öffnen können.
+<b>Was der Server auch in verschlüsselten Chats sieht.</b> Dateiname, Dateigröße, Länge einer Sprachnachricht und ihre Wellenform werden offen übertragen - Zustellung, Vorschau in der Chatliste und automatische Dateibereinigung sind darauf angewiesen. Wir wissen also nicht, was auf einem Foto ist, aber wir wissen, dass Sie eine Datei mit diesem Namen und dieser Größe gesendet haben. Wir sehen auch, wer wann mit wem kommuniziert: Das sind die Metadaten, die ein Messenger zum Funktionieren braucht. Ein eigener Hinweis zu <b>Push-Benachrichtigungen</b>: Wenn Sie offline sind, weckt Google (Firebase) Ihr Gerät, und diese Anfrage enthält den Nickname des Absenders oder den Gruppennamen - damit die Benachrichtigung nicht anonym ist. Der Nachrichtentext ist nicht enthalten, aber Google sieht, dass Ihnen genau diese Person schreibt und wann. Solange Sie online sind, wird gar kein Push gesendet.
+<b>Gruppen ebenfalls.</b> Texte, Antworten, angeheftete Nachrichten und Anhänge in Gruppen werden auf dieselbe Weise verschlüsselt: jede Nachricht für jedes Gerät jedes Mitglieds, das zum Zeitpunkt des Sendens in der Gruppe ist. Ein neues Mitglied sieht daher nur Nachrichten, die nach seinem Beitritt gesendet wurden, und ein entferntes kann neue nicht lesen. Nutzt ein Mitglied eine App-Version ohne Verschlüsselungsschlüssel oder hat die Gruppe mehr als 255 Geräte, werden Nachrichten in dieser Gruppe unverschlüsselt gesendet. Sticker werden nicht verschlüsselt: Sie sind nur ein Sticker-Code aus dem Shop.
+<b>Kanäle bewusst nicht.</b> Kanäle sind öffentlich: Jeder kann sie abonnieren, Verschlüsselung würde den Inhalt also vor niemandem verbergen, aber Suche, Vorschau und Benachrichtigungen unbrauchbar machen. Kanalbeiträge und Kommentare werden unverschlüsselt gespeichert (Dateien im privaten Speicher, ausgeliefert über zeitlich begrenzte Links). Technisch haben wir Zugriff darauf; im normalen Betrieb lesen wir sie nicht, behaupten aber nicht, dass es unmöglich wäre.
+<b>Zwei Grenzen, die Sie kennen sollten.</b> Erstens verteilt unser Server die öffentlichen Schlüssel. Solange die App keine Prüfcodes hat, schützt die Verschlüsselung daher vor Datenbankdiebstahl, Innentätern und Zugriff von außen - formal aber nicht vor uns. Zweitens ist der Schlüssel statisch: Gelangt er je in fremde Hände, lässt sich damit entschlüsseln, was der Server noch speichert (bis zu 7 Tage bei Direktchats und bis zu 30 bei Gruppen).
+Ehrlichkeit ist uns wichtiger als Marketing, deshalb sagen wir genau, wo es bereits Verschlüsselung gibt und wo nicht. Wenn Sie garantierte Vertraulichkeit auch gegenüber dem Dienstanbieter brauchen, warten Sie auf die Prüfcodes oder nutzen Sie einen Messenger, der sie bereits hat.
+4. Wer Daten erhält
+Anbieter
+Zweck
+Was er erhält
+Hetzner (Deutschland)
+Miete des Servers, auf dem der EION-Dienst, seine Datenbank und der Dateispeicher laufen
+Konten, Nachrichten und Dateien werden auf diesem Server gespeichert; der Netzwerkverkehr läuft darüber, und dort werden Dienstprotokolle geführt
+Backblaze B2
+Datenbanksicherung
+Eine Kopie der Datenbank, vor dem Senden mit unserem Schlüssel verschlüsselt: Backblaze sieht nur Geheimtext
+Google Firebase (FCM)
+Push-Benachrichtigungen
+Gerätetoken; Nickname des Absenders oder Gruppenname; Art des Ereignisses (Nachricht, Anruf). Der Nachrichtentext wird NICHT übertragen
+Sentry (Region EU)
+Absturzberichte
+Technische Fehlerbeschreibung, Gerätemodell, App-Version und eine zufällige Gerätekennung (kein Nickname, keine Telefonnummer oder E-Mail; wir, aber nicht Sentry, können daran erkennen, von welchem Konto ein Bericht stammt)
+Brevo
+Service-E-Mails (Passwort-Wiederherstellung)
+E-Mail-Adresse und Text der Nachricht
+SMS-Anbieter
+Zustellung des Codes zur Bestätigung der Telefonnummer per SMS
+Telefonnummer und Einmalcode
+Groq
+Integrierter KI-Assistent und automatische Übersetzung
+Ihre Anfragen an den Assistenten (einschließlich angehängter Textdateien) und, wenn Sie die automatische Übersetzung eingeschaltet haben, den Text der übersetzten Nachrichten (auch der an Sie gesendeten)
+Google (Gemini)
+Ersatz-KI-Anbieter, wenn der Hauptanbieter nicht verfügbar ist; Ansehen von Fotos, die Sie dem Assistenten senden; Suche in der Wissensbasis des Assistenten
+Dasselbe wie Groq, zusätzlich Fotos, die Anfragen an den Assistenten beigefügt sind
+Der Dienst eines Modells, das Sie selbst verbunden haben (zum Beispiel Claude, ChatGPT, Gemini, OpenRouter)
+Antworten des Assistenten anstelle des EIM-Modells, nur wenn Sie Ihren eigenen API-Schlüssel eingegeben und dieses Modell ausgewählt haben
+Die letzten Nachrichten Ihres Gesprächs mit dem Assistenten einschließlich angehängter Fotos und Textdateien, Ihren Namen in EION, für die Antwort benötigte Daten aus EION (Abschnitt 4.1), Ihren Schlüssel und die IP-Adresse Ihres Geräts
+DuckDuckGo, Brave Search, Tavily
+Websuche, wenn der Assistent aktuelle Fakten braucht
+Eine Suchanfrage, die der Assistent aus Ihrer Frage bildet. Unser Server sendet sie, daher gelangen Ihr Nickname und die IP-Adresse Ihres Geräts nicht dorthin
+Open-Meteo
+Wetter, wenn Sie den Assistenten danach fragen
+Den Namen des Ortes
+Google Play
+Käufe in der aus Google Play installierten App; Google ist der Verkäufer und nimmt die Zahlung entgegen
+Von uns einen Hash Ihres Nicknames (der Nickname lässt sich daraus nicht wiederherstellen), damit der Kauf geprüft werden kann; Karten- und Google-Kontodaten erreichen uns nie, wir erhalten nur Bestellnummer und Produkt
+Zahlungsdienst für Auszahlungen
+Auszahlung auf Antrag zur Auszahlung von Coins
+Kontodaten des Empfängers und Auszahlungsbetrag
+YouTube
+Ansehen von Streams in Kanälen und von Videos über YouTube-Links
+Ihre IP-Adresse und übliche Daten der Videowiedergabe
+Twitch
+Ansehen von Twitch-Streams und -Aufzeichnungen in Kanälen und über Links
+Ihre IP-Adresse und übliche Daten der Videowiedergabe; Titel und Standbilder der Streams ruft unser Server selbst bei Twitch ab, ohne Ihre Daten
+Google Analytics
+Besuchsstatistik der <b>Website</b> (nicht der App), nur mit Ihrer Einwilligung
+Anonymisierte Besuchsdaten
+4.1. Ihr eigenes Modell im Assistenten
+Sie können mit Ihrem eigenen API-Schlüssel ein Modell eines anderen Dienstes mit dem Assistenten verbinden. Das ist freiwillig: Solange Sie es nicht tun, geschieht nichts von dem hier Beschriebenen.
+<b>Wohin das Gespräch geht.</b> Die App sendet es direkt an den von Ihnen gewählten Dienst, am EION-Server vorbei. Wie dieser Dienst die Daten speichert und nutzt, auch ob er seine Modelle damit trainiert, bestimmen seine eigenen Bedingungen und Datenschutzregeln sowie Ihre Einstellungen dort. Für kostenlose Tarife gelten oft andere Regeln als für bezahlte.
+<b>Der Schlüssel</b> wird nur auf Ihrem Gerät im sicheren Speicher aufbewahrt. Er gelangt nie auf den EION-Server und wird nicht auf Ihre anderen Geräte übertragen. Um ihn vom Gerät zu entfernen, trennen Sie das Modell im Assistentenmenü; der Schlüssel selbst wird auf der Website des Dienstes gelöscht.
+<b>Wetter, Wechselkurse, Websuche, EION-Hilfe.</b> Braucht das Modell solche Daten, fragt die App sie beim EION-Server ab. Dieser erhält nur die Anfrage selbst (zum Beispiel den Namen einer Stadt), nicht das ganze Gespräch.
+<b>Daten aus EION.</b> Wenn Sie den Assistenten nach Ihrem Coin-Guthaben, Premium, verbrauchten Tageskontingent oder Sticker-Paketen fragen oder ihn bitten, einen Nutzer nach Nickname zu suchen, wird die Antwort des EION-Servers an das verbundene Modell weitergegeben, damit es Ihnen antworten kann.
+<b>Zahlung und Konto</b> sind eine Sache zwischen Ihnen und dem Dienst, zu dessen Preisen. EION erhält davon nichts.
+Damit Gespräche wieder über EION laufen, wählen Sie EIM im Assistentenmenü. Das verbundene Modell sieht keine Nachrichten in Ihren Chats, Gruppen und Kanälen, es sei denn, Sie fügen sie selbst in ein Gespräch mit dem Assistenten ein.
+Wir können Daten außerdem auf rechtmäßiges Verlangen einer zuständigen Behörde offenlegen, soweit das Gesetz es verlangt.
+5. Speicherdauer
+<b>Konto</b> - bis Sie es löschen.
+<b>Nachrichten auf dem Server</b> - zugestellte Direktnachrichten werden nach 7 Tagen entfernt, Gruppennachrichten nach 30; nicht zugestellte warten auf den Empfänger. Eine Kopie Ihrer Nachrichten bleibt auf Ihren Geräten und hängt nicht von uns ab. Kanalbeiträge und Kommentare bleiben, bis der Autor oder der Kanalinhaber sie löscht.
+<b>Dateien und Medien</b> - werden aus dem Speicher entfernt, sobald keine Nachricht mehr auf sie verweist, frühestens jedoch 7 Tage nach dem Hochladen (in Gruppen 30 Tage, so lange wie die Nachricht selbst).
+<b>Auszahlungsanträge und das Protokoll der Coin-Vorgänge</b> - werden für Buchhaltung und Steuern aufbewahrt. Nach der Löschung Ihres Kontos wird Ihr Nickname daraus entfernt.
+<b>Einladungen</b> - nach der Löschung Ihres Kontos wird Ihr Nickname daraus entfernt.
+<b>Bestätigungscodes</b> - 15 Minuten bei E-Mail, 5 Minuten bei Telefon.
+<b>Absturzberichte</b> - gemäß der Aufbewahrung bei Sentry, in der Regel bis zu 90 Tage.
+6. Ihre Rechte
+Sie können eine Kopie Ihrer Daten erhalten, sie berichtigen, Ihr Konto löschen, die Einwilligung zum Zugriff auf Kontakte oder Standort widerrufen (in den Systemeinstellungen) und sich bei einer Datenschutzbehörde beschweren.
+So erhalten Sie eine Kopie Ihrer Daten
+In der App: <b>Profileinstellungen → Kopie meiner Daten</b>. Wir erstellen eine JSON-Datei, die Sie selbst lesen oder zu einem anderen Dienst mitnehmen können. Sie enthält Ihr Profil, das Protokoll der Coin-Vorgänge, Ihre Direktchats, Ihre eigenen Gruppennachrichten, Ihre Kanalbeiträge und Kommentare, Abos und Mitgliedschaften, gekaufte und erstellte Sticker-Pakete, Ihre Sperrliste, den Anrufverlauf und die Zähler der Tageskontingente. Ihr Kontopasswort ist erforderlich: Ohne es kann niemand Ihre Daten exportieren, auch nicht jemand, der Ihr entsperrtes Gerät in der Hand hält.
+Zwei Einschränkungen, die wir klar benennen. Erstens ist <b>der Text von Direktnachrichten Ende-zu-Ende-verschlüsselt</b> und der Schlüssel liegt nur auf Ihrem Gerät, daher fügt die App selbst den Klartext aus ihrer lokalen Kopie in das Archiv ein. Eine Nachricht, die auf einem anderen Ihrer Geräte angekommen ist, bleibt im Archiv verschlüsselt und ist mit <code>encrypted: true</code> markiert; wir können sie weder für Sie noch auf Verlangen anderer lesen. Zweitens <b>sind Dateien nicht eingebettet</b> - das Archiv enthält Links, die funktionieren, solange die Datei im Speicher liegt. Nachrichten anderer Personen in Gruppen und Kanälen sind nicht enthalten: Das sind deren Daten.
+So löschen Sie Ihr Konto
+In der App: <b>Profileinstellungen → Konto löschen</b>. Entfernt werden Profil und Avatar, Coin-Guthaben, Direktnachrichten, Kanalabos und Gruppenmitgliedschaften, Reaktionen, Lesemarkierungen, Zähler der Tageskontingente, Bestätigungscodes und alle Sitzungen; Push-Benachrichtigungen enden. Dateien aus Ihren Direktchats werden sofort aus dem Speicher entfernt - außer solchen, auf die noch ein Chat einer anderen Person verweist. Einträge im Coin-Protokoll werden nicht gelöscht, sondern <b>anonymisiert</b>: Der Nickname wird entfernt, nur die Beträge bleiben - sie werden für die Coin-Buchführung gebraucht und damit dieselbe Überweisung nicht zweimal gutgeschrieben wird. Ihre Nachrichten in Gruppen sowie Kanalbeiträge und Kommentare bleiben für deren Teilnehmer sichtbar - wie in anderen Messengern. Eine Plattformsperre bleibt, falls es sie gab, bestehen: Sonst wäre das Löschen des Kontos ein Weg, sie aufzuheben. Der Vorgang ist unwiderruflich. Wenn Sie keinen Zugriff auf die App haben, schreiben Sie von der mit dem Konto verknüpften Adresse an <a href="mailto:support@eion.network">support@eion.network</a>.
+7. Kinder
+EION ist nicht für Personen unter 13 Jahren bestimmt (in der Europäischen Union unter 16, sofern das nationale Recht kein niedrigeres Alter festlegt). Wir erheben ihre Daten nicht wissentlich. Wenn Sie glauben, dass ein Kind ein Konto erstellt hat, kontaktieren Sie uns und wir löschen es.
+8. Sicherheit
+Auf die Datenbank hat nur unser Server Zugriff; Anfragen erfordern ein Sitzungstoken. Dateien liegen in einem privaten Speicher und werden über zeitlich begrenzte Links ausgeliefert. Passwörter werden mit bcrypt gehasht. Aktionen, die Coins bewegen - eine Überweisung, ein bezahltes Abo -, erfordern zusätzlich das Kontopasswort; es wird nie auf dem Gerät gespeichert, sodass mit einem verlorenen oder gestohlenen Telefon das Guthaben nicht ausgegeben werden kann. Dennoch ist kein System vollkommen sicher.
+9. Änderungen
+Wir können diese Erklärung aktualisieren. Das Datum oben zeigt die aktuelle Fassung; über wesentliche Änderungen informieren wir in der App.
+10. Kontakt
+<a href="mailto:support@eion.network">support@eion.network</a>

@@ -32,7 +32,7 @@ Nur unser Server hat Zugriff auf die Datenbank; Anfragen der App nach Ihren Date
 Passwörter werden nur als bcrypt-Hashes gespeichert.
 Dateien liegen in einem privaten Speicher und werden über zeitlich begrenzte Links ausgeliefert.
 Die tägliche Datenbanksicherung wird mit unserem Schlüssel verschlüsselt, bevor sie an den Backup-Speicher geht.
-Aktionen mit Münzen (Überweisungen, bezahlte Abos usw.) erfordern zusätzlich Ihr Kontopasswort, das nicht auf dem Gerät gespeichert wird.
+Aktionen mit Coins (Überweisungen, bezahlte Abos usw.) erfordern zusätzlich Ihr Kontopasswort, das nicht auf dem Gerät gespeichert wird.
 6. Unabhängige Prüfung
 EION wurde noch nicht unabhängig auf Sicherheit geprüft. Wir bereiten uns darauf vor und werden die Ergebnisse hier veröffentlichen. Bis dahin ist diese Beschreibung unsere eigene, und wir stehen für ihre Richtigkeit ein.
 7. Eine Schwachstelle melden
