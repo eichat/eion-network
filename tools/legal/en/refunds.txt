@@ -1,0 +1,25 @@
+Refund Policy
+Effective 8 November 2026. App: EION. Developer: Oleksandr Chemerys, individual entrepreneur (FOP), support@eion.network
+1. Who sells
+Purchases in EION are made in the app: on Android through <b>Google Play</b>, on iPhone through the <b>App Store</b> once the iOS app is released (it is not available yet). Buying on a computer is not available yet: coins and Premium bought on your phone work on all your devices. Refunds are processed by whoever took the payment; we can help in every case.
+2. Coins
+You can request a <b>full refund within 14 days</b> of purchase if the coins from that purchase have not been spent.
+If part of them has been spent, we refund the unspent part.
+After a refund, the purchased coins are <b>removed from your balance</b> automatically.
+Refunds cover only the amounts you paid. Bonus and earned coins cannot be exchanged for money.
+3. Premium subscription
+You can cancel at any time: <b>Wallet → Premium → Cancel subscription</b>. Premium stays active until the end of the paid period, and you won't be charged again.
+You can request a refund of the <b>first payment</b> of a subscription within 14 days. Partial periods are not refunded pro rata, except where the law requires it.
+After a refund, Premium is turned off.
+Premium paid with coins (including auto-renewal) is not refunded in money; we return coins spent on Premium to your balance only if the charge was our mistake.
+4. Google Play and App Store purchases
+Refunds for purchases on Android and iPhone follow the store's rules: in Google Play, from the order page in Google Play; in the App Store (once the iOS app is released), at reportaproblem.apple.com. We can help too - just write to us. Purchases refunded by a store are removed from your balance automatically.
+5. How to request a refund
+Email <a href="mailto:support@eion.network">support@eion.network</a> with your EION nickname and the order number from your receipt email (or the date and amount). We reply within 3 business days.
+6. Mistaken charges
+If you were charged twice or by mistake, we refund that payment in full.
+7. Chargebacks and store refunds
+If a payment is disputed with your bank or refunded through Google Play or the App Store, the purchased coins are removed from your balance, Premium is turned off and the subscription is cancelled. If you have already paid other people with those coins, the amount is recovered from the recipients, your ads are stopped and your account is blocked pending review. Please write to us first - refunds are faster that way and without a block.
+8. Your rights
+This policy does not limit your rights under the consumer protection law of your country. If you are in the EU or the UK: for digital content, the right of withdrawal ends once coins or Premium are provided with your consent - this does not limit the refunds described above.
+<a href="/terms/">Terms of Service</a> · <a href="/privacy/">Privacy Policy</a>

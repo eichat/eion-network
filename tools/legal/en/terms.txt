@@ -1,0 +1,76 @@
+Terms of Service
+Effective 27 December 2026.
+By creating an EION account you agree to these terms. If you do not agree, please do not use the service.
+1. What EION is
+EION is a messenger for text, files, voice messages and calls, with groups and channels. The service is provided free of charge, "as is". Certain features (premium, sticker packs, paid channel subscriptions) are paid for with in-app coins.
+2. Your account
+You must be at least 13 years old (16 in the European Union, unless your national law sets a lower age).
+You are responsible for keeping your password safe. We cannot recover a password - only send a reset code to a verified email address.
+One account, one person. Do not impersonate another person or organisation.
+You are responsible for everything that happens under your account.
+3. Rules of conduct
+You may not use EION to:
+distribute unlawful or violent content: child sexual abuse material, depictions of real violence or torture of people, cruelty to animals, intimate images published without the consent of the person shown, and incitement to violence, terrorism or hatred;
+harass, threaten or bully other users;
+send spam, fraudulent schemes, phishing or malware;
+infringe copyright or other rights of third parties;
+attempt to break the service, circumvent limits, or harvest other users' data automatically;
+artificially inflate coins, views or subscribers.
+Violations may lead to removal of content, feature restrictions, or account suspension - without refund of spent coins.
+4. Your content
+Everything you create in EION remains yours. To make the service work, you grant us a non-exclusive, royalty-free right to store, reproduce and transmit your content, solely to deliver it to its recipients and operate the service. This right ends when you delete the content or your account.
+You are responsible for the lawfulness of what you send. We do not review content in advance, but we may remove it following a report or a legal requirement.
+5. Coins
+<b>Coins are an internal accounting unit of the service.</b> They are not money, electronic money, securities or cryptocurrency. They have no value outside EION and cannot be exchanged for money, except for cashing out earned coins (below). Refunds for purchased coins and Premium follow our <a href="/refunds/">Refund Policy</a>.
+Coins are used for premium, sticker packs, paid channel subscriptions, transfers between users, and for everything beyond the free daily allowances - AI assistant requests, uploads and auto-translation - as well as repeat SMS codes (🪙 5 per SMS; the first one is free) and undoing a move in games (🪙 5). Coins also pay for ads in channels (section 8).
+<b>Buying with money.</b> Coins and the Premium subscription (prices - section 6) are sold in the app: on Android by Google Play and on iPhone by the App Store once the iOS app is released (it is not available yet). Buying on a computer is not available yet. The subscription renews automatically until cancelled. Refunds follow our <a href="/refunds/">Refund Policy</a>.
+<b>There are three kinds of coins.</b> <b>Bonus</b> coins are those we granted (the sign-up bonus, compensation, promotions). <b>Purchased</b> coins are bought with money. <b>Earned</b> coins are your income as an author: your share when someone buys your sticker pack, subscribes to your paid channel, pays to contact you, donates in your stream or views ads in your channel.
+<b>Purchased coins</b> can be spent on anything, including paying other people, but cannot be cashed out - even after someone transfers them to you. A plain transfer keeps the kind of coins.
+<b>Bonus coins can be spent only on EION's own features</b> - Premium, games, boosts, gifts, official sticker packs, channel promotion. They cannot be transferred to another person, withdrawn, or spent where part of the payment goes to another person (a user-made sticker pack, a paid subscription, paid contact with a channel owner, a donation, ads in channels) - those require earned coins.
+<b>Cash-out.</b> Only earned coins can be cashed out - through a payment service, from 2,000 coins per request (100 coins = $0.75). Cash-out is enabled separately; until then coins cannot be exchanged for money or for a token.
+<b>33 days.</b> Earned coins can be spent in EION right away and cashed out 33 days after they arrive. This period covers refunds and payment disputes. The cash-out window shows how many coins are still on hold and when the first of them become available.
+<b>Verification before payout.</b> The payment service may verify your identity before paying out. The recipient must be the account owner. We may hold a payout for review - for up to 180 days - if there are signs of fraud, artificial activity or a breach of these terms.
+<b>Cancelled earnings.</b> We may cancel earnings obtained through artificial activity, payments to yourself (including from your other accounts), stolen payment methods or another breach of these terms - both before cash-out and from your balance.
+<b>Taxes.</b> Earned coins are your income. You are responsible for paying any taxes on it under the law of your country.
+Within an account, bonus coins are spent first on EION features, so your earned part stays with you.
+<b>If a payment is reversed.</b> If the money for purchased coins is refunded (by a bank, Google Play or the App Store), those coins are removed from the buyer's balance. If the buyer has already paid other people with them, we recover that amount from the recipients - from coins they received from the buyer after that purchase - and notify them in the “EION” service chat. The buyer's ads are stopped and the account is blocked pending review.
+<b>Invites.</b> When someone signs up with your link, for 12 months you receive 10% of their purchases (coins and Premium bought with money) as earned coins. Sign-up bonuses, promo codes and free trials do not count. Inviting yourself (your own accounts or devices, or other people to get around the rules) is not allowed. If a purchase is refunded, your share is removed too. We may change or end the programme by announcing it in the app; what has already been credited stays yours.
+Transfers between users are free of charge.
+For paid subscriptions and paid contact with a channel owner, the owner receives 70% and the service 30%.
+For sales of an author's sticker pack, the author receives 70% and the service 30%.
+For donations in a live stream, the streamer receives 70% and the service 30%.
+We may change prices and rules, announcing this in the app.
+If an account is suspended for breaching these terms, coins are not refunded.
+6. Premium
+<b>Price.</b> Premium costs 300 coins per month or 2,520 coins per year. For money: $2.99 per month or $24.99 per year - via Google Play on Android or the App Store on iPhone (once the iOS app is released). Stores show the price in your currency; depending on your country, VAT or another tax may be added. You see the final amount including taxes in the payment window before you confirm.
+<b>A paid subscription</b> renews automatically at the end of each period until cancelled. You can cancel at any time: Wallet → Premium → Cancel subscription (on Android - also in Google Play). Premium stays active until the end of the paid period.
+<b>A free trial month</b> (in Google Play, where offered) is available once per person. If you don't cancel before the trial ends, the paid subscription begins.
+<b>Auto-renewal with coins.</b> If you turn it on in the Premium window, about an hour before Premium ends we take the price of the next period from your coins. If you don't have enough coins, auto-renewal is turned off and we let you know in the “EION” service chat. You can turn auto-renewal off at any time with the same switch. While a paid subscription is active, no coins are taken.
+<b>What Premium includes</b> is shown in the Premium window. The set of features may change; we never shorten a period that is already paid for.
+Premium is personal: it applies to your account on all its devices and cannot be transferred.
+<b>Refunds</b> - under the <a href="/refunds/">Refund Policy</a>.
+7. Channels and groups
+A channel owner is responsible for its content and for what they promise paying subscribers. The service does not guarantee the quality or continuity of content published by other users and is not a party to the relationship between a channel owner and their subscribers.
+8. Advertising
+<b>Who can advertise.</b> Any EION user. An ad consists of text up to 160 characters and an optional link (https), plus the channel topics and languages it should appear in.
+<b>Payment.</b> Ads are paid for in coins per thousand views. The minimum price per 1000 views and the minimum budget are shown in the app when you create an ad; we may change them, as well as the channel owner’s share, announcing it in the app. A change does not affect ads already created: they keep the price and terms that applied when they were created. The whole budget is held up front and charged as views accrue. A view is counted at most once a day per person for one ad in one channel. Half of the coins charged go to the owner of the channel where the ad was shown and half to the service. Creating an ad requires the account password. We guarantee neither the number of views nor any result of the advertising.
+<b>Review.</b> EION reviews every ad before it is first shown. We may reject or remove an ad without giving reasons; any unspent budget is then returned. The advertiser may pause or stop an ad at any time and the remaining budget is returned. If the advertiser’s account is deleted, its ads are stopped and the unspent budget is not returned, like the rest of the balance.
+<b>You may not advertise:</b> scams and phishing; gambling and betting; pyramid schemes, promises of profit and investment offers (including crypto and tokens); adult content; violence and hate speech; weapons, drugs, tobacco, alcohol and medicines; political advertising; goods or services that break the law or others’ rights. Links must not lead to sites that spread malware or collect passwords.
+<b>Advertiser responsibility.</b> The advertiser is fully responsible for the ad’s content, link and the goods or services advertised, including their accuracy and compliance with advertising and consumer protection law, and indemnifies EION against losses from claims by third parties or public authorities related to the ad. Review by EION does not relieve the advertiser of this responsibility.
+<b>For channel owners.</b> Ads are available to public, free channels with at least 100 subscribers (the threshold may change), are shown there automatically; an owner with Premium can turn them off in the channel settings, and when Premium ends, ads resume. Premium users see no ads, and their visits are not counted as views. You do not choose specific ads - EION picks them by the channel’s topic and language. Your share is paid in coins; artificially inflating views leads to removal of ads and blocking.
+<b>Channel promotion.</b> The owner of a public channel may pay for the channel to appear first in channel search and recommendations, at the same minimum price and budget as ads. Such a channel is marked “Sponsored”; people already subscribed to it and Premium users do not see it. The whole payment goes to the service. An impression is counted at most once a day per person. The other rules of this section apply in the same way, including review, refunds of unspent budget and responsibility for the channel’s description. If the channel is deleted, the promotion stops and the unspent budget is returned.
+<b>Labelling.</b> Every ad is marked “Sponsored” together with the advertiser’s nick and is kept separate from the channel’s content; the “What’s this?” button explains why it was shown.
+9. Availability
+We aim for EION to run without interruption but do not guarantee it. The service may be temporarily unavailable due to maintenance, infrastructure provider failures, or circumstances beyond our control. We may change or discontinue individual features.
+10. No warranties
+The service is provided "as is" and "as available", without warranties of any kind, express or implied, including fitness for a particular purpose, uninterrupted operation or freedom from errors.
+11. Limitation of liability
+To the extent permitted by law, we are not liable for indirect damages, lost profits, or loss of data or content, nor for the actions of other users. As the service is free of charge, our aggregate liability is limited to the amount you actually paid us in the last 12 months (zero where no such payment was made).
+12. Termination
+You may delete your account at any time in profile settings. We may suspend or restrict access in case of a breach of these terms, a legal requirement, or discontinuation of the service.
+13. Changes
+We may, at our discretion, update these terms and change prices, rates, the shares of authors and channel owners, limits and the set of paid features. The date above shows the current version; we will announce material changes in the app. Changes do not shorten an already paid Premium period. Continued use after changes means acceptance; if you do not agree, you can stop using EION and delete your account.
+14. Governing law
+These terms are governed by the law of Ukraine. This does not deprive consumers of the protection afforded by mandatory rules of the country of their habitual residence.
+15. Contact
+<a href="mailto:support@eion.network">support@eion.network</a>

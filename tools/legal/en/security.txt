@@ -1,0 +1,61 @@
+Security and encryption
+Updated 27 December 2026.
+This page explains how EION protects your conversations: what is encrypted, with which algorithms, what our server can see and where the protection ends. We also list what is not there yet, so you can judge for yourself.
+<span data-enc="msg">Shall we meet at seven?</span>
+<code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code>
+<span data-enc="msg">Shall we meet at seven?</span>
+Encrypted
+Direct chats and groups: text, photos, videos, voice messages, documents
+Calls
+Not encrypted
+Channels: they are public and anyone can subscribe
+Conversations with the assistant when it answers from our server
+Groups with more than 255 devices or where someone has an outdated EION version
+What the server sees
+Who writes to whom and when, who is in which group
+A file’s name and size, a voice message’s length
+What is still missing
+Verification codes: for now you cannot check for yourself that your contact’s key has not been swapped
+An independent security audit
+Forward secrecy: a stolen device key can decrypt what the server still stores
+1. Keys
+Every device has its own <b>X25519</b> key pair, generated on the device the first time it is needed.
+The private key is kept in the operating system's secure storage (Android Keystore; Secret Service on Linux) and, as a fallback for when system storage loses entries, in the app's private settings. The private key is never sent to the server.
+Cloud backup of app data is disabled on Android, so the key does not end up in Google backups either.
+Only the device's public key is uploaded, so that others can encrypt for it.
+The key cannot be recovered: if you uninstall the app, messages encrypted for the old key that were not yet delivered cannot be read. No copy of the key exists anywhere but on the device - by design.
+2. How a message is encrypted
+For every message the app creates a fresh random X25519 key pair.
+A shared secret with each recipient device's key is computed with X25519 (ECDH) and turned into an encryption key with <b>HKDF-SHA256</b> (salted with the one-time public key, so every message has its own key).
+The content is encrypted with <b>AES-256-GCM</b>, which also checks integrity: ciphertext altered in transit will not decrypt.
+If the recipient has several devices (and for your own other devices), the message key is wrapped separately for each of them - up to 255 devices.
+<b>Attachments</b> (photos, videos, voice messages, documents) are encrypted on the device before upload: the file with one random AES-256-GCM key, and that key for each recipient device as above. Only ciphertext reaches storage.
+<b>Groups</b> have no shared key: every message is encrypted for all devices of everyone in the group at the moment of sending. A removed member cannot read new messages, and a new member sees only what was sent after joining (the server enforces this as well). If a group has more than 255 devices, or someone uses an app version without an encryption key, messages in that group are sent unencrypted.
+<b>Calls</b> use WebRTC with mandatory <b>DTLS-SRTP</b> encryption. Relay servers that help connect a call only pass the encrypted stream.
+3. What our server can see
+Even in encrypted chats the server needs some data to deliver messages:
+who writes to whom and when (metadata);
+group membership;
+a file's name, size, a voice message's length and waveform;
+the sender's nickname or group name in the push notification Google (Firebase) delivers while you are offline. The message text is not in the notification.
+Stored unencrypted are <b>channels</b> (they are public - encryption would hide nothing but would break search and previews), <b>stickers</b> (only the sticker's store code is sent) and <b>conversations with the assistant</b> when it runs on our server. An assistant downloaded to your phone runs on the phone itself; only lookups such as weather or exchange rates go to our server.
+4. Limits you should know about
+<b>No key verification codes yet.</b> Public keys are distributed by our server. Encryption protects against database theft and outside access, but for now you cannot check for yourself that your contact's key has not been swapped.
+<b>No forward secrecy.</b> A device key is long-term: if it is stolen, it can decrypt what the server still stores (up to 7 days for direct chats and 30 for groups).
+<b>The device is the weakest point.</b> Messages are stored decrypted on the device. Anyone with access to your unlocked phone or computer account can read them.
+5. Server and data
+Only our server has access to the database; app requests for your data require a session token.
+Passwords are stored only as bcrypt hashes.
+Files are kept in private storage and served via links that expire.
+The daily database backup is encrypted with our key before it is sent to backup storage.
+Coin actions (transfers, paid subscriptions and so on) also require your account password, which is not stored on the device.
+6. Independent audit
+EION has not had an independent security audit yet. We are preparing for one and will publish the findings here. Until then this description is our own, and we stand behind its accuracy.
+7. Reporting a vulnerability
+If you have found a security issue in the app, the server or this website, write to <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> with the subject “Security”. English or Ukrainian is fine.
+Describe what is vulnerable, how to reproduce it and what it could lead to. The app version and device help.
+We will acknowledge your report within 7 days and let you know when it is fixed.
+Please do not publish details until the fix is out and users have had time to update.
+While testing, do not access or change other people's data, do not overload the service and do not send spam. Use your own accounts.
+We will not take legal action against anyone who researches in good faith and follows these rules. There is no paid bounty programme yet, but with your permission we will thank you publicly.
+Contact for security researchers in the standard format: <a href="/.well-known/security.txt">security.txt</a>.

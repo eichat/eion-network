@@ -1,0 +1,27 @@
+Pricing
+App: EION - a messenger for Android and Linux. Seller: Oleksandr Chemerys, individual entrepreneur (FOP), support@eion.network
+EION is free: messages, calls, groups and channels cost nothing. Only extra features are paid, with <b>coins</b> - the app's internal units.
+Coins
+Pack
+Price
+100 coins
+500 coins
+2,500 coins
+10,000 coins
+Coins pay for: Premium, sticker packs, game themes, channel promotion and ads in channels, paid channel subscriptions, donations in live streams, transfers to other people, and anything beyond the free daily limits (assistant requests, file uploads, auto-translation), repeat SMS codes (🪙 5, the first one is free) and undoing a move in games (🪙 5).
+<b>Free every day:</b> 15 AI requests, 200 MB of uploads and 200 translations on Linux; on Android translation has no limit. A new account without a confirmed phone number gets 5 AI requests a day for the first 3 days.
+Premium
+Period
+With money
+With coins
+Month
+300 coins
+Year
+2,520 coins
+Premium includes: a stronger assistant model, files up to 20 MB instead of 5, a custom nickname colour, a status under your nickname, an avatar frame, auto-translation of groups and channels, 2 free channel boosts, no ads in channels, and the option to turn off ads in your own channel. The full, current list is in the Premium window in the app.
+A paid subscription renews automatically until cancelled; you can cancel at any time. Google Play may offer a free trial month - once per person.
+Currency and taxes
+Prices in US dollars are base prices (in the US, before tax). In other countries the store sets a local price in your currency including taxes (VAT or another tax) - it may be higher or lower than the exchange-rate conversion. The app shows that local price, and you see the final amount before you confirm.
+Who takes the payment
+Purchases are made in the app: on Android through <b>Google Play</b>, on iPhone through the <b>App Store</b> once the iOS app is released (it is not available yet). Buying on a computer is not available yet: coins and Premium bought on your phone work on all your devices.
+Refunds - under the <a href="/refunds/">Refund Policy</a>. Rules for coins and Premium - in the <a href="/terms/">Terms of Service</a>.

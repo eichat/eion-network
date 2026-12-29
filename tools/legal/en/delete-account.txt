@@ -1,0 +1,19 @@
+Account and Data Deletion
+App: EION. Developer: Oleksandr Chemerys, individual entrepreneur (FOP), support@eion.network
+Option 1 - in the app
+Open EION and sign in to your account.
+Go to <b>profile settings</b> (profile icon).
+Choose <b>"Delete account"</b> and confirm with your password.
+Option 2 - by request
+If you cannot access the app, email <a href="mailto:support@eion.network">support@eion.network</a> from the address on the account, stating your nickname. We will delete the account within 30 days and confirm to you.
+What is deleted
+Profile: nickname, email, phone number, avatar, status.
+Your messages, comments, reactions and uploaded files.
+EION coin balance and premium status - <b>without compensation</b>.
+Session and push tokens, channel subscriptions, group memberships.
+What may remain
+Copies of messages stored on other users' devices - we have no access to those.
+De-identified technical logs and crash reports - kept for a limited time, without your name.
+Records we are required by law to retain.
+<b>Deletion is irreversible.</b> Accounts, correspondence and coins cannot be restored afterwards.
+<a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a>
