@@ -33,11 +33,6 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0
   letter-spacing:.14em;color:var(--text);text-decoration:none}
 .brand img{width:30px;height:30px;border-radius:7px}
 .brand:hover{color:var(--neon)}
-.lang{display:flex;gap:8px}
-.lang button{font:inherit;font-size:13px;padding:7px 15px;border:1px solid var(--line);background:var(--card);
-  color:var(--text2);border-radius:9px;cursor:pointer;transition:.2s}
-.lang button:hover{color:var(--neon);border-color:var(--neon)}
-.lang button[aria-pressed="true"]{background:var(--neon);border-color:var(--neon);color:#02121c;font-weight:600}
 h1{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.01em;
   margin:26px 0 6px;line-height:1.25}
 h2{font-size:clamp(15px,2.4vw,18px);font-weight:700;letter-spacing:-.01em;
@@ -64,7 +59,8 @@ footer a:hover{color:var(--neon)}
 [hidden]{display:none!important}
 @media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
 </style>
-<link rel="stylesheet" href="/service.css">
+<link rel="stylesheet" href="/service.css?v=d84319cc">
+<link rel="stylesheet" href="/lang.css?v=204b5e23">
 </head>
 <body class="lang-pt">
 <nav id="nav"><a class="brand" href="/pt/">EION</a>
@@ -77,7 +73,7 @@ footer a:hover{color:var(--neon)}
     <li><a href="/pt/#faq">FAQ</a></li>
   </ul>
   <div class="nav-right">
-    <div class="lang"><select id="langSel" aria-label="Language"><option value="/terms/" lang="en">English</option><option value="/fr/terms/" lang="fr">Français</option><option value="/de/terms/" lang="de">Deutsch</option><option value="/ja/terms/" lang="ja">日本語</option><option value="/ko/terms/" lang="ko">한국어</option><option value="/zh/terms/" lang="zh">中文</option><option value="/es/terms/" lang="es">Español</option><option value="/ar/terms/" lang="ar">العربية</option><option value="/pt/terms/" lang="pt" selected>Português</option><option value="/ru/terms/" lang="ru">Русский</option><option value="/tr/terms/" lang="tr">Türkçe</option><option value="/hi/terms/" lang="hi">हिन्दी</option><option value="/vi/terms/" lang="vi">Tiếng Việt</option><option value="/uk/terms/" lang="uk">Українська</option><option value="/id/terms/" lang="id">Indonesia</option><option value="/th/terms/" lang="th">ไทย</option><option value="/tl/terms/" lang="tl">Filipino</option><option value="/nl/terms/" lang="nl">Nederlands</option><option value="/pl/terms/" lang="pl">Polski</option><option value="/it/terms/" lang="it">Italiano</option><option value="/bn/terms/" lang="bn">বাংলা</option></select></div>
+    <!--lang--><div class="lang-switcher" id="langSwitcher"><button class="lang-toggle" type="button" aria-expanded="false" aria-controls="langDropdown" aria-label="Language">🌐 <span>PT</span> <i class="arrow-icon">▼</i></button><div class="lang-dropdown" id="langDropdown"><a class="lang-opt" href="/terms/" hreflang="en" lang="en" data-lang="en">English</a><a class="lang-opt" href="/uk/terms/" hreflang="uk" lang="uk" data-lang="uk">Українська</a><a class="lang-opt" href="/de/terms/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a class="lang-opt" href="/fr/terms/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a class="lang-opt" href="/es/terms/" hreflang="es" lang="es" data-lang="es">Español</a><a class="lang-opt" href="/it/terms/" hreflang="it" lang="it" data-lang="it">Italiano</a><a class="lang-opt active" href="/pt/terms/" hreflang="pt" lang="pt" data-lang="pt" aria-current=true>Português</a><a class="lang-opt" href="/pl/terms/" hreflang="pl" lang="pl" data-lang="pl">Polski</a><a class="lang-opt" href="/nl/terms/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a><a class="lang-opt" href="/tr/terms/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a><a class="lang-opt" href="/ru/terms/" hreflang="ru" lang="ru" data-lang="ru">Русский</a><a class="lang-opt" href="/ar/terms/" hreflang="ar" lang="ar" data-lang="ar">العربية</a><a class="lang-opt" href="/hi/terms/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a><a class="lang-opt" href="/bn/terms/" hreflang="bn" lang="bn" data-lang="bn">বাংলা</a><a class="lang-opt" href="/id/terms/" hreflang="id" lang="id" data-lang="id">Indonesia</a><a class="lang-opt" href="/vi/terms/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a class="lang-opt" href="/tl/terms/" hreflang="tl" lang="tl" data-lang="tl">Tagalog</a><a class="lang-opt" href="/th/terms/" hreflang="th" lang="th" data-lang="th">ไทย</a><a class="lang-opt" href="/ja/terms/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a class="lang-opt" href="/ko/terms/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a class="lang-opt" href="/zh/terms/" hreflang="zh" lang="zh" data-lang="zh">中文</a></div></div><!--/lang-->
     <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
   </div>
 </nav>
@@ -195,6 +191,7 @@ footer a:hover{color:var(--neon)}
   <p style="margin-top:14px">© 2026 EION</p>
 </footer>
 </div>
-<script src="/service.js"></script>
+<script src="/service.js?v=90785c8c"></script>
+<script src="/lang.js?v=d6aa9ed4"></script>
 </body>
 </html>

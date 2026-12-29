@@ -1,10 +1,9 @@
 (function(){
   var R=document.documentElement,$=function(q){return document.querySelector(q)},P='/img/dome/';
-  document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('eion_lang',a.lang)}catch(e){}})});
-  var nav=$('nav'),bg=$('.burger'),lg=$('.lang'),set=function(o){nav.classList.toggle('open',o);bg.setAttribute('aria-expanded',o)};
-  bg.onclick=function(){lg.open=false;set(!nav.classList.contains('open'))};
-  document.addEventListener('click',function(e){if(!lg.contains(e.target))lg.open=false;if(!nav.contains(e.target)||lg.contains(e.target))set(false)});
-  document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;if(lg.open){lg.open=false;lg.querySelector('summary').focus()}if(nav.classList.contains('open')){set(false);bg.focus()}});
+  var nav=$('nav'),bg=$('.burger'),lg=$('.lang-switcher'),set=function(o){nav.classList.toggle('open',o);bg.setAttribute('aria-expanded',o)};
+  bg.onclick=function(){set(!nav.classList.contains('open'))};
+  document.addEventListener('click',function(e){if(!nav.contains(e.target)||lg.contains(e.target))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;if(nav.classList.contains('open')){set(false);bg.focus()}});
   // День і ніч, як у грі: за годинником, а кнопкою можна подивитись інакше. Нічні картинки качаються лише вночі або за кнопкою.
   var bs=document.querySelectorAll('.sw button');
   function night(on){

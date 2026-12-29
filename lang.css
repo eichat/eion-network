@@ -1,0 +1,13 @@
+/* Перемикач мови: однаковий на службових сторінках і на сторінці КУПОЛУ, як на головній */
+.lang-switcher{position:relative}
+.lang-toggle{cursor:pointer;display:flex;align-items:center;gap:8px;background:rgba(0,212,255,.06);border:1px solid rgba(0,212,255,.25);color:#00d4ff;font-family:inherit;font-size:.875rem;letter-spacing:1px;line-height:1.5;padding:7px 14px;border-radius:4px;transition:all .25s;white-space:nowrap}
+.lang-toggle:hover{background:rgba(0,212,255,.12);box-shadow:0 0 14px rgba(0,212,255,.25)}
+.lang-toggle .arrow-icon{display:inline-block;transition:transform .3s;font-style:normal;font-size:.6rem}
+.lang-switcher.open .arrow-icon{transform:rotate(180deg)}
+.lang-dropdown{position:absolute;top:calc(100% + 8px);inset-inline-end:0;background:rgba(6,18,32,.97);border:1px solid rgba(0,212,255,.2);border-radius:6px;padding:6px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;min-width:200px;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s;z-index:200;box-shadow:0 8px 32px rgba(0,0,0,.6),0 0 24px rgba(0,212,255,.08)}
+.lang-switcher.open .lang-dropdown{opacity:1;visibility:visible;transform:none}
+nav .lang-opt{border:1px solid transparent;color:#7eb8d4;font-size:.9rem;line-height:1.5;text-decoration:none;padding:9px 12px;border-radius:6px;transition:all .2s;text-align:start;white-space:nowrap}
+nav .lang-opt:hover{border-color:rgba(0,212,255,.3);color:#00d4ff;background:rgba(0,212,255,.08)}
+nav .lang-opt.active{border-color:#00d4ff;color:#00d4ff;background:rgba(0,212,255,.1);box-shadow:0 0 8px rgba(0,212,255,.15)}
+@media(max-width:900px){.lang-toggle{min-height:44px}}
+@media(max-width:768px){.lang-dropdown{grid-template-columns:1fr 1fr;max-height:calc(100vh - 90px);overflow:auto}nav .lang-opt{padding:11px 12px}}

@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Сторінка гри КУПОЛ: /dome/ (англійська) і /<мова>/dome/. Тексти - tools/dome-texts.py і locales/*.json.
 Окремо запускати не треба: викликає tools/build-lang-pages.py."""
-import json, os, re, html, runpy
+import json, os, re, html, runpy, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lang_menu import menu as lang_menu, v
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://eion.network'
@@ -44,7 +47,7 @@ def build(langs, loc):
         menu = ''.join(f'<li><a href="{home}#{a}">{c[k]}</a></li>' for a, k in (('features', 'nav_features'), ('download', 'nav_download'))) + \
             f'<li><a href="{url(l)}" aria-current="page">{c["nav_dome"]}</a></li>' + \
             ''.join(f'<li><a href="{home}#{a}">{c[k]}</a></li>' for a, k in (('token', 'nav_token'), ('roadmap', 'nav_roadmap'), ('faq', 'nav_faq')))
-        langm = ''.join(f'<a href="{url(x)}" hreflang="{x}" lang="{x}"{" aria-current=true" if x == l else ""}>{n}</a>' for x, n in names)
+        menu_html = lang_menu(l, url)
         redirect = '' if l != 'en' else "<script>(function(){var l;try{l=localStorage.getItem('eion_lang')}catch(e){return}l=l||(navigator.language||'en').slice(0,2).toLowerCase();if('" + others + "'.split(' ').indexOf(l)<0)return;location.replace('/'+l+'/dome/'+location.search+location.hash)})();</script>\n"
         noto = f'<link rel="stylesheet" href="/fonts/noto-{l}.css">\n' if l in NOTO else ''
         places = ''.join(f'<div class="place">{pair(img, 480, 640)}<div><h3>{e("n_" + n)}</h3><p>{e(n)}</p></div></div>\n' for n, img in CITY)
@@ -73,11 +76,12 @@ def build(langs, loc):
 <meta property="og:site_name" content="EION">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/fonts/fonts.css">
-{noto}<link rel="stylesheet" href="/dome.css">
+{noto}<link rel="stylesheet" href="{v("dome.css")}">
+<link rel="stylesheet" href="{v("lang.css")}">
 </head>
 <body>
 <nav aria-label="EION"><a class="brand" href="{home}">EION</a><ul class="nav-links" id="navLinks">{menu}</ul>
-<div class="nav-right"><details class="lang"><summary>{dict(names)[l]}</summary><div>{langm}</div></details>
+<div class="nav-right">{menu_html}
 <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button></div></nav>
 <main>
 <section class="hero"><div class="in">
@@ -100,7 +104,8 @@ def build(langs, loc):
 <section class="end"><div class="in"><p>{c['dome_how']}</p>{btn}</div></section>
 </main>
 <footer><a href="{home}">eion.network</a><a href="{legal(l)}privacy/">{c['footer_privacy']}</a><a href="{legal(l)}terms/">{c['footer_terms']}</a><a href="mailto:support@eion.network">{c['footer_support']}</a><div>© 2026 EION</div></footer>
-<script src="/dome.js"></script>
+<script src="{v("dome.js")}"></script>
+<script src="{v("lang.js")}"></script>
 </body>
 </html>
 '''

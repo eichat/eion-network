@@ -9,15 +9,13 @@
 """
 import html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lang_menu import menu, v
 from legal_parts import PAGES, section, split
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://eion.network'
 LANGS = ['en','fr','de','ja','ko','zh','es','ar','pt','ru','tr','hi','vi','uk','id','th','tl','nl','pl','it','bn']
 RTL = {'ar'}
-NAMES = {'en':'English','fr':'Français','de':'Deutsch','ja':'日本語','ko':'한국어','zh':'中文','es':'Español','ar':'العربية',
-  'pt':'Português','ru':'Русский','tr':'Türkçe','hi':'हिन्दी','vi':'Tiếng Việt','uk':'Українська','id':'Indonesia','th':'ไทย',
-  'tl':'Filipino','nl':'Nederlands','pl':'Polski','it':'Italiano','bn':'বাংলা'}
 FOOT = {'privacy':'footer_privacy','terms':'footer_terms','pricing':'footer_pricing','refunds':'footer_refunds',
   'security':'footer_security','delete-account':'footer_delete'}
 
@@ -66,16 +64,19 @@ def ready():
 
 
 def picker(l, page):
-    o = ''.join(f'<option value="{href(x, page)}" lang="{x}"{" selected" if x == l else ""}>{NAMES[x]}</option>' for x in ready())
-    return f'<div class="lang"><select id="langSel" aria-label="Language">{o}</select></div>'
+    return menu(l, lambda x: href(x, page), ready())
 
 
 def build():
     n = 0
     langs = ready()
+    scripts = f'<script src="{v("service.js")}"></script>\n<script src="{v("lang.js")}"></script>'
     for page in PAGES:
         src = rd(page, 'index.html')
-        src = re.sub(r'<div class="lang">.*?</div>', lambda _: picker('en', page), src, count=1, flags=re.S)
+        src = re.sub(r'<!--lang-->.*?<!--/lang-->', lambda _: picker('en', page), src, count=1, flags=re.S)
+        src = re.sub(r'<link rel="stylesheet" href="/lang\.css[^>]*>\n', '', src)
+        src = re.sub(r'<link rel="stylesheet" href="/service\.css[^>]*>', f'<link rel="stylesheet" href="{v("service.css")}">\n<link rel="stylesheet" href="{v("lang.css")}">', src)
+        src = re.sub(r'<script src="/service\.js[^>]*></script>(\n<script src="/lang\.js[^>]*></script>)?', scripts, src)
         open(os.path.join(ROOT, page, 'index.html'), 'w', encoding='utf-8').write(src)
         en_sec = section(src)
         uk_sec = re.search(r'<section id="uk" role="main" hidden>\n(.*?)\n</section>', src, re.S).group(1)
@@ -126,7 +127,7 @@ def build():
   <p style="margin-top:14px">© 2026 EION</p>
 </footer>
 </div>
-<script src="/service.js"></script>
+{scripts}
 </body>
 </html>
 ''')
