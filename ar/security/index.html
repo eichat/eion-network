@@ -1,0 +1,161 @@
+<!-- Згенеровано tools/build-legal.py - не правити вручну. -->
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الأمان والتشفير - EION</title>
+<meta name="description" content="توضح هذه الصفحة كيف يحمي EION محادثاتك: ما الذي يُشفَّر، وبأي خوارزميات، وما الذي يمكن لخادمنا رؤيته، وأين تنتهي الحماية. ونذكر أيضًا ما لم يتوفر بعد، لتحك">
+<link rel="canonical" href="https://eion.network/ar/security/">
+<meta property="og:title" content="الأمان والتشفير - EION">
+<meta property="og:description" content="توضح هذه الصفحة كيف يحمي EION محادثاتك: ما الذي يُشفَّر، وبأي خوارزميات، وما الذي يمكن لخادمنا رؤيته، وأين تنتهي الحماية. ونذكر أيضًا ما لم يتوفر بعد، لتحك">
+<meta property="og:url" content="https://eion.network/ar/security/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EION">
+<meta property="og:image" content="https://eion.network/img/og/ar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{--neon:#00d4ff;--bg:#020c14;--bg2:#0a1628;--text:#e8f4f8;--text2:#7ab8cc;--line:rgba(0,212,255,.16);--card:rgba(10,22,40,.5)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Onest',system-ui,-apple-system,sans-serif;line-height:1.72;font-size:16px}
+.glow{position:fixed;top:-40vh;left:50%;transform:translateX(-50%);width:120vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at center,rgba(0,212,255,.08),transparent 62%)}
+.wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 22px 90px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;
+  letter-spacing:.14em;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.brand:hover{color:var(--neon)}
+.lang{display:flex;gap:8px}
+.lang button{font:inherit;font-size:13px;padding:7px 15px;border:1px solid var(--line);background:var(--card);
+  color:var(--text2);border-radius:9px;cursor:pointer;transition:.2s}
+.lang button:hover{color:var(--neon);border-color:var(--neon)}
+.lang button[aria-pressed="true"]{background:var(--neon);border-color:var(--neon);color:#02121c;font-weight:600}
+h1{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.01em;
+  margin:26px 0 6px;line-height:1.25}
+h2{font-size:clamp(15px,2.4vw,18px);font-weight:700;letter-spacing:-.01em;
+  margin:40px 0 12px;color:var(--neon)}
+h3{font-size:16px;font-weight:600;margin:26px 0 7px;color:var(--text)}
+p,li{color:var(--text2)}
+p{margin-bottom:12px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin:5px 0}
+b,strong{color:var(--text);font-weight:600}
+.meta{color:var(--text2);font-size:14px;opacity:.75;margin-bottom:30px}
+.testnote{border:1px solid #d99a2b;border-radius:10px;padding:14px 16px;margin:0 0 28px;background:rgba(217,154,43,.08);font-size:15px;line-height:1.55}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--neon);
+  border-radius:12px;padding:18px 22px;margin:22px 0}
+.box p:last-child{margin-bottom:0}
+a{color:var(--neon);text-decoration:none;border-bottom:1px solid rgba(0,212,255,.3)}
+a:hover{border-bottom-color:var(--neon)}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:14.5px;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:10px 13px;text-align:left;vertical-align:top;white-space:normal}
+th{background:var(--card);color:var(--text);font-weight:600;font-size:13px;letter-spacing:.03em}
+footer{border-top:1px solid var(--line);margin-top:52px;padding-top:24px;color:var(--text2);font-size:14px;text-align:center}
+footer a{margin:0 9px;border-bottom:none;color:var(--text2)}
+footer a:hover{color:var(--neon)}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
+</style>
+<link rel="stylesheet" href="/service.css">
+<link rel="stylesheet" href="/fonts/noto-ar.css">
+</head>
+<body class="lang-ar">
+<nav id="nav"><a class="brand" href="/ar/">EION</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/ar/#features">المميزات</a></li>
+    <li><a href="/ar/#download">تحميل</a></li>
+    <li><a href="/ar/dome/">القبة</a></li>
+    <li><a href="/ar/pricing/">الأسعار</a></li>
+    <li><a href="/ar/#roadmap">خارطة الطريق</a></li>
+    <li><a href="/ar/#faq">الأسئلة الشائعة</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang"><select id="langSel" aria-label="Language"><option value="/security/" lang="en">English</option><option value="/fr/security/" lang="fr">Français</option><option value="/de/security/" lang="de">Deutsch</option><option value="/ja/security/" lang="ja">日本語</option><option value="/ko/security/" lang="ko">한국어</option><option value="/zh/security/" lang="zh">中文</option><option value="/es/security/" lang="es">Español</option><option value="/ar/security/" lang="ar" selected>العربية</option><option value="/pt/security/" lang="pt">Português</option><option value="/ru/security/" lang="ru">Русский</option><option value="/tr/security/" lang="tr">Türkçe</option><option value="/hi/security/" lang="hi">हिन्दी</option><option value="/vi/security/" lang="vi">Tiếng Việt</option><option value="/uk/security/" lang="uk">Українська</option><option value="/id/security/" lang="id">Indonesia</option><option value="/th/security/" lang="th">ไทย</option><option value="/tl/security/" lang="tl">Filipino</option><option value="/nl/security/" lang="nl">Nederlands</option><option value="/pl/security/" lang="pl">Polski</option><option value="/it/security/" lang="it">Italiano</option><option value="/bn/security/" lang="bn">বাংলা</option></select></div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+<div class="wrap">
+<div class="glow"></div>
+<section role="main">
+<h1>الأمان والتشفير</h1>
+<p class="meta">آخر تحديث: 27 ديسمبر 2026.</p>
+<p>توضح هذه الصفحة كيف يحمي EION محادثاتك: ما الذي يُشفَّر، وبأي خوارزميات، وما الذي يمكن لخادمنا رؤيته، وأين تنتهي الحماية. ونذكر أيضًا ما لم يتوفر بعد، لتحكم بنفسك.</p>
+
+<!--enc-en--><div class="enc"><div class="enc-flow"><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="you">جهازك</b><div class="enc-msg"><span data-enc="msg">نلتقي في السابعة؟</span></div><small data-enc="key">المفتاح هنا</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node enc-mid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><b data-enc="server">خادم EION</b><div class="enc-msg"><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code></div><small data-enc="cipher">لا يوجد مفتاح</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="peer">جهاز الطرف الآخر</b><div class="enc-msg"><span data-enc="msg">نلتقي في السابعة؟</span></div><small data-enc="key">المفتاح هنا</small></div></div><div class="enc-cards"><div class="enc-card ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg><h2 data-enc="yes">مشفّر</h2><ul><li data-enc="yes1">المحادثات الخاصة والمجموعات: النصوص والصور والفيديو والرسائل الصوتية والمستندات</li><li data-enc="yes2">المكالمات</li></ul></div><div class="enc-card no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 9.6-2M5 11h14v10H5z"/></svg><h2 data-enc="no">غير مشفّر</h2><ul><li data-enc="no1">القنوات: فهي عامة ويمكن لأي شخص الاشتراك فيها</li><li data-enc="no2">المحادثات مع المساعد عندما يجيب من خادمنا</li><li data-enc="no3">المجموعات التي تضم أكثر من 255 جهازًا أو يستخدم أحد أعضائها إصدارًا قديمًا من EION</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h2 data-enc="srv">ما يراه الخادم</h2><ul><li data-enc="srv1">من يكتب لمن ومتى، ومن في أي مجموعة</li><li data-enc="srv2">اسم الملف وحجمه ومدة الرسالة الصوتية</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 data-enc="todo">ما لا يتوفر بعد</h2><ul><li data-enc="todo1">رموز التحقق: لا يمكنك حاليًا التأكد بنفسك من أن مفتاح جهة الاتصال لم يُستبدل</li><li data-enc="todo2">تدقيق أمني مستقل</li><li data-enc="todo3">السرية الأمامية: إذا سُرق مفتاح جهاز، يمكن به فك تشفير ما لا يزال الخادم يحتفظ به</li></ul></div></div></div><!--/enc-->
+
+<h2>1. المفاتيح</h2>
+<ul>
+  <li>لكل جهاز زوج مفاتيح <b>X25519</b> خاص به، يُنشأ على الجهاز عند الحاجة إليه لأول مرة.</li>
+  <li>يُحفظ المفتاح الخاص في التخزين الآمن لنظام التشغيل (Android Keystore؛ وSecret Service على Linux)، وكذلك في الإعدادات الخاصة بالتطبيق كنسخة احتياطية تحسّبًا لفقدان تخزين النظام للسجلات. ولا يُرسل المفتاح الخاص إلى الخادم أبدًا.</li>
+  <li>النسخ الاحتياطي السحابي لبيانات التطبيق معطّل على Android، ولذلك لا يصل المفتاح إلى نسخ Google الاحتياطية أيضًا.</li>
+  <li>لا يُرفع إلا المفتاح العام للجهاز، ليتمكن الآخرون من التشفير له.</li>
+  <li>لا يمكن استعادة المفتاح: إذا أزلت التطبيق، فلن تمكن قراءة الرسائل المشفّرة للمفتاح القديم التي لم تُسلَّم بعد. ولا توجد أي نسخة من المفتاح خارج الجهاز - وهذا مقصود في التصميم.</li>
+</ul>
+
+<h2>2. كيف تُشفَّر الرسالة</h2>
+<ol>
+  <li>ينشئ التطبيق لكل رسالة زوج مفاتيح X25519 عشوائيًا جديدًا.</li>
+  <li>يُحسب سر مشترك مع مفتاح كل جهاز من أجهزة المستلم باستخدام X25519 (ECDH)، ثم يُحوَّل إلى مفتاح تشفير باستخدام <b>HKDF-SHA256</b> (مع استخدام المفتاح العام المؤقت كقيمة تمليح (salt)، فيكون لكل رسالة مفتاحها الخاص).</li>
+  <li>يُشفَّر المحتوى باستخدام <b>AES-256-GCM</b> الذي يتحقق أيضًا من سلامة البيانات: النص المشفّر الذي يُعدَّل أثناء النقل لن يُفك تشفيره.</li>
+  <li>إذا كان لدى المستلم عدة أجهزة (وكذلك لأجهزتك الأخرى)، يُغلَّف مفتاح الرسالة لكل جهاز منها على حدة - حتى 255 جهازًا.</li>
+</ol>
+<p>تُشفَّر <b>المرفقات</b> (الصور ومقاطع الفيديو والرسائل الصوتية والمستندات) على الجهاز قبل رفعها: الملف بمفتاح AES-256-GCM عشوائي واحد، وهذا المفتاح لكل جهاز من أجهزة المستلم كما ورد أعلاه. ولا يصل إلى التخزين سوى النص المشفّر.</p>
+<p><b>المجموعات</b> ليس لها مفتاح مشترك: تُشفَّر كل رسالة لجميع أجهزة كل من هو في المجموعة لحظة الإرسال. ولا يستطيع العضو المُزال قراءة الرسائل الجديدة، ولا يرى العضو الجديد إلا ما أُرسل بعد انضمامه (والخادم يفرض ذلك أيضًا). وإذا كان في المجموعة أكثر من 255 جهازًا، أو كان أحد أعضائها يستخدم إصدارًا من التطبيق بلا مفتاح تشفير، تُرسل الرسائل في تلك المجموعة دون تشفير.</p>
+<p>تستخدم <b>المكالمات</b> تقنية WebRTC مع تشفير <b>DTLS-SRTP</b> الإلزامي. وخوادم الترحيل التي تساعد على إتمام المكالمة لا تفعل سوى تمرير التدفق المشفّر.</p>
+
+<h2>3. ما الذي يمكن لخادمنا رؤيته</h2>
+<p>حتى في المحادثات المشفّرة يحتاج الخادم إلى بعض البيانات لتسليم الرسائل:</p>
+<ul>
+  <li>من يراسل من ومتى (البيانات الوصفية)؛</li>
+  <li>أعضاء المجموعات؛</li>
+  <li>اسم الملف وحجمه، ومدة الرسالة الصوتية وشكلها الموجي؛</li>
+  <li>الاسم المستعار للمرسل أو اسم المجموعة في الإشعار الذي توصله Google (Firebase) حين تكون غير متصل. نص الرسالة غير موجود في الإشعار.</li>
+</ul>
+<p>تُخزَّن دون تشفير: <b>القنوات</b> (فهي عامة - ولن يُخفي التشفير شيئًا، لكنه سيعطّل البحث والمعاينات)، و<b>الملصقات</b> (لا يُرسل إلا رمز الملصق في المتجر)، و<b>المحادثات مع المساعد</b> عندما يعمل على خادمنا. أما المساعد الذي تنزّله على هاتفك فيعمل على الهاتف نفسه؛ ولا تُرسل إلى خادمنا إلا طلبات الاستعلام مثل الطقس أو أسعار الصرف.</p>
+
+<h2>4. حدود ينبغي أن تعرفها</h2>
+<ul>
+  <li><b>لا توجد رموز للتحقق من المفاتيح بعد.</b> يوزّع خادمنا المفاتيح العامة. يحمي التشفير من سرقة قاعدة البيانات ومن الوصول الخارجي، لكنك لا تستطيع حاليًا التحقق بنفسك من أن مفتاح جهة اتصالك لم يُستبدل.</li>
+  <li><b>لا توجد سرية أمامية (forward secrecy).</b> مفتاح الجهاز طويل الأمد: إذا سُرق، أمكن به فك تشفير ما لا يزال الخادم يخزّنه (حتى 7 أيام للمحادثات الخاصة و30 للمجموعات).</li>
+  <li><b>الجهاز هو الحلقة الأضعف.</b> تُخزَّن الرسائل على الجهاز بعد فك تشفيرها. ويمكن لأي شخص يصل إلى هاتفك غير المقفل أو إلى حسابك على الحاسوب أن يقرأها.</li>
+</ul>
+
+<h2>5. الخادم والبيانات</h2>
+<ul>
+  <li>خادمنا وحده لديه وصول إلى قاعدة البيانات؛ وتتطلب طلبات التطبيق لبياناتك رمز جلسة.</li>
+  <li>تُخزَّن كلمات المرور على شكل بصمات bcrypt فقط.</li>
+  <li>تُحفظ الملفات في تخزين خاص وتُقدَّم عبر روابط تنتهي صلاحيتها.</li>
+  <li>تُشفَّر النسخة الاحتياطية اليومية لقاعدة البيانات بمفتاحنا قبل إرسالها إلى تخزين النسخ الاحتياطية.</li>
+  <li>تتطلب العمليات على العملات (التحويلات والاشتراكات المدفوعة وغيرها) أيضًا كلمة مرور حسابك، وهي لا تُخزَّن على الجهاز.</li>
+</ul>
+
+<h2>6. التدقيق المستقل</h2>
+<p>لم يخضع EION بعد لتدقيق أمني مستقل. نحن نستعد له وسننشر نتائجه هنا. وحتى ذلك الحين، هذا الوصف صادر عنا، ونحن مسؤولون عن دقته.</p>
+
+<h2>7. الإبلاغ عن ثغرة أمنية</h2>
+<p>إذا وجدت مشكلة أمنية في التطبيق أو الخادم أو هذا الموقع، فاكتب إلى <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> بعنوان الموضوع «Security». يمكنك الكتابة بالإنجليزية أو الأوكرانية.</p>
+<ul>
+  <li>صِف موضع الثغرة وكيفية إعادة إنتاجها وما قد تؤدي إليه. ويفيدنا ذكر إصدار التطبيق والجهاز.</li>
+  <li>سنؤكد استلام بلاغك خلال 7 أيام ونُعلمك عند إصلاح المشكلة.</li>
+  <li>يُرجى عدم نشر التفاصيل إلى أن يصدر الإصلاح ويتاح للمستخدمين وقت للتحديث.</li>
+  <li>أثناء الاختبار، لا تصل إلى بيانات الآخرين ولا تغيّرها، ولا تُثقل على الخدمة، ولا ترسل رسائل مزعجة. استخدم حساباتك الخاصة.</li>
+</ul>
+<p>لن نتخذ إجراءات قانونية ضد من يُجري أبحاثه بحسن نية ويلتزم بهذه القواعد. لا يوجد برنامج مكافآت مالية بعد، لكننا سنشكرك علنًا بإذنك.</p>
+<p>جهة الاتصال للباحثين الأمنيين بالصيغة القياسية: <a href="/.well-known/security.txt">security.txt</a>.</p>
+</section>
+<footer>
+  <a href="/ar/">eion.network</a>·<a href="/ar/privacy/">سياسة الخصوصية</a>·<a href="/ar/terms/">شروط الاستخدام</a>·<a href="/ar/pricing/">الأسعار</a>·<a href="/ar/refunds/">سياسة الاسترداد</a>·<a href="/ar/security/">الأمان</a>·<a href="/ar/delete-account/">حذف الحساب</a>
+  <p style="margin-top:14px">© 2026 EION</p>
+</footer>
+</div>
+<script src="/service.js"></script>
+</body>
+</html>

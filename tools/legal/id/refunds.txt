@@ -1,0 +1,25 @@
+Kebijakan Pengembalian Dana
+Berlaku sejak 8 November 2026. Aplikasi: EION. Pengembang: Oleksandr Chemerys, pengusaha perorangan (FOP), support@eion.network
+1. Siapa penjualnya
+Pembelian di EION dilakukan di aplikasi: di Android melalui <b>Google Play</b>, di iPhone melalui <b>App Store</b> setelah aplikasi iOS dirilis (saat ini belum tersedia). Pembelian di komputer belum tersedia: koin dan Premium yang dibeli di ponsel berlaku di semua perangkat Anda. Pengembalian dana diproses oleh pihak yang menerima pembayaran; kami dapat membantu dalam setiap kasus.
+2. Koin
+Anda dapat meminta <b>pengembalian dana penuh dalam 14 hari</b> sejak pembelian jika koin dari pembelian tersebut belum dipakai.
+Jika sebagian sudah dipakai, kami mengembalikan dana untuk bagian yang belum dipakai.
+Setelah pengembalian dana, koin yang dibeli <b>dihapus dari saldo Anda</b> secara otomatis.
+Pengembalian dana hanya mencakup jumlah yang Anda bayarkan. Koin bonus dan koin yang diperoleh tidak dapat dikembalikan dananya.
+3. Langganan Premium
+Anda dapat membatalkan kapan saja: <b>Dompet → Premium → Batalkan langganan</b>. Premium tetap aktif sampai akhir periode yang sudah dibayar, dan Anda tidak akan ditagih lagi.
+Anda dapat meminta pengembalian dana untuk <b>pembayaran pertama</b> langganan dalam 14 hari. Periode yang baru terpakai sebagian tidak dikembalikan secara prorata, kecuali jika hukum mewajibkannya.
+Setelah pengembalian dana, Premium dinonaktifkan.
+Premium yang dibayar dengan koin (termasuk perpanjangan otomatis) tidak dikembalikan dalam bentuk uang; kami mengembalikan koin yang dipakai untuk Premium ke saldo Anda hanya jika penagihan itu merupakan kesalahan kami.
+4. Pembelian di Google Play dan App Store
+Pengembalian dana untuk pembelian di Android dan iPhone mengikuti aturan toko: di Google Play, dari halaman pesanan di Google Play; di App Store (setelah aplikasi iOS dirilis), di reportaproblem.apple.com. Kami juga dapat membantu - cukup tulis kepada kami. Pembelian yang dananya dikembalikan oleh toko dihapus dari saldo Anda secara otomatis.
+5. Cara meminta pengembalian dana
+Kirim email ke <a href="mailto:support@eion.network">support@eion.network</a> dengan nama panggilan EION Anda dan nomor pesanan dari email tanda terima (atau tanggal dan jumlahnya). Kami membalas dalam 3 hari kerja.
+6. Penagihan yang keliru
+Jika Anda ditagih dua kali atau secara keliru, kami mengembalikan pembayaran tersebut sepenuhnya.
+7. Sengketa pembayaran dan pengembalian dana melalui toko
+Jika suatu pembayaran disengketakan melalui bank Anda atau dananya dikembalikan melalui Google Play atau App Store, koin yang dibeli dihapus dari saldo Anda, Premium dinonaktifkan, dan langganan dibatalkan. Jika Anda sudah membayar orang lain dengan koin tersebut, jumlahnya ditarik kembali dari para penerima, iklan Anda dihentikan, dan akun Anda diblokir sampai peninjauan selesai. Harap tulis kepada kami terlebih dahulu - dengan begitu pengembalian dana lebih cepat dan tanpa pemblokiran.
+8. Hak Anda
+Kebijakan ini tidak membatasi hak Anda menurut hukum perlindungan konsumen di negara Anda. Jika Anda berada di Uni Eropa atau Inggris Raya: untuk konten digital, hak untuk menarik diri dari pembelian berakhir setelah koin atau Premium diberikan dengan persetujuan Anda - hal ini tidak membatasi pengembalian dana yang dijelaskan di atas.
+<a href="/terms/">Ketentuan Penggunaan</a> · <a href="/privacy/">Kebijakan Privasi</a>

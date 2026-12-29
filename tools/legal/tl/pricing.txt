@@ -1,0 +1,27 @@
+Mga Presyo
+App: EION - messenger para sa Android at Linux. Nagbebenta: Oleksandr Chemerys, indibidwal na negosyante (FOP), support@eion.network
+Libre ang EION: walang bayad ang mga mensahe, tawag, grupo at channel. Mga dagdag na feature lang ang may bayad, gamit ang <b>coins</b> - ang internal na yunit ng app.
+Coins
+Pack
+Presyo
+100 coins
+500 coins
+2,500 coins
+10,000 coins
+Ginagamit ang coins na pambayad sa: Premium, mga sticker pack, tema ng laro, pag-promote ng channel at ads sa mga channel, bayad na subscription sa channel, donasyon sa mga live stream, paglilipat sa ibang tao, at anumang lampas sa libreng limitasyon bawat araw (mga request sa assistant, pag-upload ng file, awtomatikong pagsasalin), mga inulit na SMS code (🪙 5, libre ang una) at pagbawi ng tira sa mga laro (🪙 5).
+<b>Libre araw-araw:</b> 15 AI request, 200 MB na upload at 200 pagsasalin sa Linux; sa Android, walang limitasyon ang pagsasalin. Ang bagong account na walang kumpirmadong numero ng telepono ay may 5 AI request bawat araw sa unang 3 araw.
+Premium
+Panahon
+Gamit ang pera
+Gamit ang coins
+Buwan
+300 coins
+Taon
+2,520 coins
+Kasama sa Premium: mas malakas na model ng assistant, mga file na hanggang 20 MB sa halip na 5, sariling kulay ng palayaw, status sa ilalim ng palayaw mo, frame ng avatar, awtomatikong pagsasalin ng mga grupo at channel, 2 libreng boost ng channel, walang ads sa mga channel, at opsyong i-off ang ads sa sarili mong channel. Nasa window ng Premium sa app ang kumpleto at kasalukuyang listahan.
+Awtomatikong nagre-renew ang bayad na subscription hanggang sa kanselahin ito; puwede mo itong kanselahin anumang oras. Maaaring mag-alok ang Google Play ng libreng buwan ng pagsubok - isang beses bawat tao.
+Pera at buwis
+Ang mga presyo sa US dollar ay mga batayang presyo (sa US, bago ang buwis). Sa ibang bansa, nagtatakda ang store ng lokal na presyo sa pera ng bansa mo na kasama na ang mga buwis (VAT o iba pang buwis) - maaari itong mas mataas o mas mababa kaysa sa katumbas ayon sa palitan. Ipinapakita ng app ang lokal na presyong iyon, at makikita mo ang panghuling halaga bago ka magkumpirma.
+Sino ang tumatanggap ng bayad
+Sa app ginagawa ang mga pagbili: sa Android sa pamamagitan ng <b>Google Play</b>, sa iPhone sa pamamagitan ng <b>App Store</b> kapag nailabas na ang iOS app (hindi pa ito available). Hindi pa puwedeng bumili sa computer: gumagana sa lahat ng device mo ang coins at Premium na binili sa phone mo.
+Mga refund - ayon sa <a href="/refunds/">Patakaran sa Refund</a>. Mga patakaran para sa coins at Premium - nasa <a href="/terms/">Mga Tuntunin ng Serbisyo</a>.

@@ -1,0 +1,25 @@
+Política de reembolso
+Vigente desde el 8 de noviembre de 2026. App: EION. Desarrollador: Oleksandr Chemerys, empresario individual (FOP), support@eion.network
+1. Quién vende
+Las compras en EION se hacen en la app: en Android a través de <b>Google Play</b> y en iPhone a través del <b>App Store</b> cuando se publique la app para iOS (aún no está disponible). La compra desde un PC aún no está disponible: las monedas y Premium comprados en el teléfono funcionan en todos sus dispositivos. El reembolso lo tramita quien recibió el pago; nosotros podemos ayudar en todos los casos.
+2. Monedas
+Puede solicitar un <b>reembolso completo en un plazo de 14 días</b> desde la compra si las monedas de esa compra no se han gastado.
+Si se ha gastado una parte, reembolsamos la parte no gastada.
+Tras el reembolso, las monedas compradas se <b>retiran de su saldo</b> automáticamente.
+Los reembolsos cubren únicamente los importes que usted pagó. Las monedas de bono y las ganadas no son reembolsables.
+3. Suscripción Premium
+Puede cancelarla en cualquier momento: <b>Cartera → Premium → Cancelar suscripción</b>. Premium seguirá activo hasta el final del periodo pagado y no se le volverá a cobrar.
+Puede solicitar el reembolso del <b>primer pago</b> de una suscripción en un plazo de 14 días. Los periodos parciales no se reembolsan de forma proporcional, salvo cuando la ley lo exija.
+Tras el reembolso, Premium se desactiva.
+Premium pagado con monedas (incluida la renovación automática) no se reembolsa en dinero; devolvemos a su saldo las monedas gastadas en Premium solo si el cobro fue un error nuestro.
+4. Compras en Google Play y App Store
+Los reembolsos de las compras en Android y iPhone siguen las reglas de la tienda: en Google Play, desde la página del pedido en Google Play; en el App Store (cuando se publique la app para iOS), en reportaproblem.apple.com. También podemos ayudarle nosotros: solo tiene que escribirnos. Las compras reembolsadas por una tienda se retiran de su saldo automáticamente.
+5. Cómo solicitar un reembolso
+Escriba a <a href="mailto:support@eion.network">support@eion.network</a> indicando su apodo en EION y el número de pedido que figura en el correo del recibo (o la fecha y el importe). Respondemos en un plazo de 3 días hábiles.
+6. Cobros por error
+Si se le cobró dos veces o por error, reembolsamos ese pago íntegramente.
+7. Contracargos y reembolsos de las tiendas
+Si un pago se disputa ante su banco o se reembolsa a través de Google Play o App Store, las monedas compradas se retiran de su saldo, Premium se desactiva y la suscripción se cancela. Si ya pagó a otras personas con esas monedas, el importe se recupera de quienes las recibieron, sus anuncios se detienen y su cuenta queda bloqueada hasta que se revise el caso. Le pedimos que nos escriba primero: así el reembolso es más rápido y sin bloqueo.
+8. Sus derechos
+Esta política no limita los derechos que le concede la legislación de protección del consumidor de su país. Si se encuentra en la UE o en el Reino Unido: en el caso de los contenidos digitales, el derecho de desistimiento termina una vez que las monedas o Premium se han suministrado con su consentimiento; esto no limita los reembolsos descritos más arriba.
+<a href="/terms/">Términos del servicio</a> · <a href="/privacy/">Política de privacidad</a>

@@ -1,0 +1,141 @@
+Polityka prywatności
+Obowiązuje od 27 grudnia 2026 r. Dotyczy aplikacji EION na Androida i Linuksa oraz serwisu eion.network.
+EION to komunikator. Niniejsza polityka wyjaśnia, jakie dane otrzymujemy, w jakim celu, komu je przekazujemy i jak możesz je usunąć. Staraliśmy się pisać prosto i nie składać obietnic, których nie dotrzymujemy.
+1. Kto odpowiada za dane
+EION tworzy i prowadzi Oleksandr Chemerys, indywidualny przedsiębiorca (FOP, Ukraina), który jest administratorem Twoich danych. Kontakt: <a href="mailto:support@eion.network">support@eion.network</a>.
+2. Co przetwarzamy
+2.1. Konto
+<b>Nick</b> - wymagany, publiczny.
+<b>Hasło</b> - przechowywane wyłącznie jako nieodwracalny skrót (bcrypt). Nie możemy go zobaczyć ani odzyskać.
+<b>Adres e-mail</b> - opcjonalny, używany tylko do odzyskiwania konta.
+<b>Numer telefonu</b> - potwierdzany kodem wysłanym SMS-em, co chroni EION przed fałszywymi kontami. Jeśli na Twój numer nie da się dostarczyć SMS-a, możesz zarejestrować się bez numeru. Twój numer nigdy nie jest pokazywany innym osobom; mogą Cię po nim znaleźć tylko kontakty, które już mają go w swojej książce adresowej. Przechowujemy go w formacie międzynarodowym (z kodem kraju).
+<b>Awatar, kolor, status</b> - jeśli je ustawisz; widoczne dla innych.
+<b>Saldo monet i status Premium</b> wraz z dziennikiem operacji na monetach.
+<b>Zaproszenia</b> - kto zaprosił Ciebie (jeśli podano to przy rejestracji) i kogo Ty zapraszasz. Aby nagroda za zaproszenie nie była wypłacana za fałszywe konta, liczymy dni aktywności zaproszonej osoby w ciągu jej pierwszych 14 dni i porównujemy identyfikatory urządzeń osoby zaproszonej i zapraszającej. Identyfikator to losowa liczba wygenerowana przez samą aplikację; nie zbieramy numerów IMEI, numerów seryjnych ani identyfikatorów reklamowych.
+<b>Wnioski o wypłatę monet</b> - kwota, serwis płatniczy, dane konta, na które prosisz o wypłatę, oraz status wniosku. Dane te są używane wyłącznie do realizacji wypłaty.
+<b>Data utworzenia konta i czas ostatniego logowania</b> - pola techniczne.
+<b>Czat serwisowy „EION”.</b> Powiadomienia o Twoich płatnościach, Premium, zaproszeniach i wypłatach (rodzaj zdarzenia, kwoty, data, status przeczytania). Przechowywane, dopóki istnieje Twoje konto, dołączane do eksportu Twoich danych i usuwane razem z kontem. Te wiadomości nie są szyfrowane end-to-end: tworzy je nasz serwer.
+2.2. Treści, które tworzysz
+Wiadomości w czatach prywatnych, grupach i kanałach; komentarze, reakcje, naklejki.
+Wysyłane przez Ciebie pliki, zdjęcia, filmy i wiadomości głosowe.
+Zapisy o połączeniach: kto do kogo dzwonił, kiedy, jak długo, czy odebrano. <b>Treść połączeń nigdy nie jest nagrywana.</b>
+Twoje zgłoszenia dotyczące innych użytkowników.
+2.3. Dane techniczne
+<b>Token sesji</b> - aby nie trzeba było ponownie wpisywać hasła.
+<b>Token powiadomień push</b> i identyfikator urządzenia - do dostarczania powiadomień.
+<b>Raporty o awariach</b> - gdy aplikacja zawiedzie, wysyłany jest opis techniczny. Z tekstu błędu automatycznie usuwane są tokeny, adresy e-mail i parametry zapytań.
+<b>Adres IP</b> pojawia się w dziennikach serwisowych dostawcy hostingu i jest przechowywany przez ograniczony czas.
+<b>Liczniki limitów dziennych</b> - liczba Twoich zapytań do AI, przesłanych plików, połączeń przez przekaźnik i tłumaczeń w ciągu dnia; potrzebne do rozliczania bezpłatnego limitu.
+<b>Pamięć odpowiedzi asystenta.</b> Aby nie zadawać modelowi dwa razy tego samego pytania, przechowujemy ogólne pytania o EION wraz z odpowiedziami, a pamięć ta jest wspólna dla wszystkich użytkowników. Trafia do niej tylko pierwsze pytanie w rozmowie - bez liczb, adresów i linków, na które odpowiedziano bez sięgania do Twoich danych i które nie zawiera Twojego nicku. Wpisy są przechowywane do 30 dni.
+<b>Oceny odpowiedzi asystenta (👍/👎).</b> Tylko jeśli wyrazisz zgodę przy pierwszej ocenie odpowiedzi (w każdej chwili możesz to wyłączyć w menu asystenta). Przechowujemy ocenę, Twoje pytanie i odpowiedź asystenta, opcjonalny komentarz, informację, który model odpowiedział, oraz język aplikacji - bez Twojego nicku i urządzenia. Używamy ich do trenowania i testowania kolejnych wersji modelu EIM. Prosimy nie oceniać odpowiedzi zawierających dane osobowe. Oceny żartów opowiedzianych przez asystenta wpływają też na to, jak często dany żart jest opowiadany; część żartów w zbiorze pochodzi z <a href="https://github.com/Sv443/JokeAPI">JokeAPI</a> autorstwa Sv443 (licencja MIT).
+2.4. Książka adresowa
+Jeśli zezwolisz na dostęp do kontaktów, aplikacja wysyła na serwer znormalizowane numery telefonów, aby sprawdzić, które z Twoich kontaktów już korzystają z EION. <b>Nie przechowujemy Twojej książki adresowej</b> - numery służą tylko do tego porównania, a nazwy kontaktów nigdy nie są wysyłane.
+2.5. Lokalizacja
+Tylko wtedy, gdy samodzielnie wybierzesz „Wyślij lokalizację”. Nie zbieramy współrzędnych w tle i nie śledzimy przemieszczania się.
+2.6. Czego NIE robimy
+Nie przekazujemy Twoich wiadomości, kontaktów ani danych profilu sieciom reklamowym.
+Nie sprzedajemy danych osobom trzecim.
+Nie czytamy Twoich wiadomości w celu doboru reklam i nie tworzymy profili reklamowych.
+Nie sprawiamy, by Twoja aplikacja pobierała cokolwiek z cudzych stron. Załączniki, awatary i obrazy podglądu linków są wczytywane tylko z naszego magazynu, a sam podgląd składa nasz serwer. Dlatego osoba, która wysłała Ci link lub ustawiła sobie awatar, nie pozna ani Twojego adresu IP, ani chwili otwarcia czatu. Wyjątkiem są YouTube i Twitch: miniatury transmisji i linków do nich mogą być wczytywane z YouTube lub Twitcha, a gdy włączysz odtwarzanie, film odtwarza oficjalny odtwarzacz YouTube lub Twitcha wewnątrz aplikacji. YouTube lub Twitch widzi wtedy Twój adres IP, tak samo jak przy oglądaniu na ich stronie; osoba, która wysłała link, go nie widzi.
+2.7. Strona eion.network
+Jeśli wyrazisz zgodę w komunikacie na stronie, włączana jest usługa Google Analytics; bez Twojej zgody nie jest ona wczytywana. Zbiera ona za pomocą plików cookie statystyki odwiedzin pozbawione danych identyfikujących (strony, przybliżony region, typ urządzenia). Dane te nie są powiązane z Twoim kontem w aplikacji. Możesz z tego zrezygnować w ustawieniach przeglądarki lub za pomocą <a href="https://tools.google.com/dlpage/gaoptout">oficjalnego dodatku Google</a>. Sama aplikacja EION nie zawiera żadnej analityki.
+2.8. Reklamy w kanałach
+Reklamy pojawiają się tylko w publicznych, bezpłatnych kanałach mających co najmniej 100 subskrybentów, chyba że właściciel z Premium wyłączył je w ustawieniach kanału. W czatach prywatnych, grupach oraz kanałach prywatnych i płatnych reklam nie ma. Użytkownicy Premium nie widzą reklam.
+<b>Jak dobierana jest reklama.</b> Wyłącznie według tematu i języka kanału ustawionych przez jego właściciela. Nie używamy do reklamy Twoich wiadomości, kontaktów, profilu, lokalizacji, historii przeglądania ani żadnych innych informacji o Tobie, nie tworzymy profili reklamowych i nie przekazujemy reklamodawcom żadnych danych o tym, kto widział reklamę.
+<b>Liczenie wyświetleń.</b> Aby wyświetlenie reklamy w kanale liczyło się najwyżej raz dziennie na osobę, serwer krótko przechowuje w pamięci adnotację „to konto widziało już dziś tutaj tę reklamę”. Nigdy nie jest ona zapisywana w bazie danych i znika w ciągu doby lub po ponownym uruchomieniu serwera. W bazie danych przechowywane są tylko łączne liczby wyświetleń i kliknięć dla danej reklamy i kanału, bez identyfikatorów osobowych. Wyświetlenia przez właściciela i administratorów kanału oraz przez reklamodawcę nie są liczone.
+<b>Promowane kanały.</b> Właściciel kanału może zapłacić za to, by jego kanał pojawiał się na początku w wyszukiwarce i rekomendacjach. Jest on dobierany tylko według tematu i języka (a w wyszukiwarce - według zgodności z Twoim zapytaniem); wyświetlenia liczone są tak samo: adnotacja tylko w pamięci, a w bazie danych sumy.
+<b>Kliknięcie reklamy</b> otwiera stronę reklamodawcy w Twojej przeglądarce; od tej chwili obowiązują zasady prywatności tamtej strony. My zapisujemy tylko sam fakt kliknięcia (licznik).
+<b>W przypadku reklamodawców</b> przechowujemy tekst i link reklamy, wybrane tematy i języki, cenę i budżet, statystyki wyświetleń i kliknięć oraz nick autora. Po usunięciu konta jego reklamy są zatrzymywane, a nick w zapisach jest anonimizowany.
+3. Szyfrowanie - uczciwie
+<b>Połączenia są szyfrowane end-to-end.</b> Dźwięk i obraz korzystają z WebRTC z obowiązkowym szyfrowaniem DTLS-SRTP. Ani my, ani żaden serwer przekaźnikowy nie mamy dostępu do treści połączenia.
+<b>Tekst czatów prywatnych również.</b> Klucz powstaje na Twoim urządzeniu i nigdy go nie opuszcza; serwer przechowuje tylko szyfrogram. Nie możemy przeczytać tych wiadomości ani ich przywrócić - nawet na Twoją własną prośbę i nawet na prawne żądanie organów. Nie tworzymy kopii zapasowej klucza: jeśli zainstalujesz aplikację ponownie, niedostarczone wiadomości zaszyfrowane dla poprzedniego klucza staną się nieczytelne. To świadoma cena tego, że kopia klucza nie istnieje nigdzie poza Twoim urządzeniem.
+<b>Załączniki w czatach prywatnych także.</b> Zdjęcia, filmy, wiadomości głosowe i dokumenty są szyfrowane na Twoim urządzeniu przed przesłaniem, razem z podpisami. Do magazynu trafia tylko szyfrogram: ani my, ani dostawca magazynu nie możemy zobaczyć zawartości, nawet mając link. Każdy plik jest szyfrowany dla kluczy wszystkich odbiorców - w czacie prywatnym to Ty i Twój rozmówca, w grupie każdy jej członek - dzięki temu to, co wysyłasz, możesz otworzyć także na innym swoim urządzeniu.
+<b>Co serwer widzi nawet w szyfrowanych czatach.</b> Nazwa pliku, jego rozmiar, długość wiadomości głosowej i jej wykres dźwięku są przesyłane otwarcie - opierają się na nich dostarczanie, podgląd na liście czatów i automatyczne usuwanie plików. Nie wiemy więc, co jest na zdjęciu, ale wiemy, że wysłano z Twojego konta plik o takiej nazwie i takim rozmiarze. Widzimy też, kto z kim rozmawia i kiedy: to metadane, bez których komunikator nie może działać. Osobna uwaga o <b>powiadomieniach push</b>: gdy jesteś offline, Twoje urządzenie wybudza Google (Firebase), a żądanie to zawiera nick nadawcy lub nazwę grupy - aby powiadomienie nie było anonimowe. Treści wiadomości w nim nie ma, ale Google widzi, że pisze do Ciebie właśnie ta osoba i kiedy. Gdy jesteś online, powiadomienia push w ogóle nie są wysyłane.
+<b>Grupy również.</b> Tekst, odpowiedzi, przypięte wiadomości i załączniki w grupach są szyfrowane tak samo: każda wiadomość jest szyfrowana dla każdego urządzenia każdego członka, który jest w grupie w chwili jej wysłania. Dlatego nowy członek widzi tylko wiadomości wysłane po jego dołączeniu, a usunięty nie może czytać nowych. Jeśli którykolwiek członek używa wersji aplikacji bez klucza szyfrującego albo w grupie jest ponad 255 urządzeń, wiadomości w tej grupie są wysyłane bez szyfrowania. Naklejki nie są szyfrowane: to tylko kod naklejki ze sklepu.
+<b>Kanały - celowo nie.</b> Kanały są publiczne: każdy może je subskrybować, więc szyfrowanie przed nikim nie ukryłoby treści, a uniemożliwiłoby wyszukiwanie, podgląd i powiadomienia. Posty i komentarze w kanałach są przechowywane bez szyfrowania (pliki - w prywatnym magazynie, udostępniane przez linki ograniczone czasowo). Technicznie mamy do nich dostęp; w zwykłej działalności ich nie czytamy, ale nie twierdzimy, że jest to niemożliwe.
+<b>Dwa ograniczenia, o których warto wiedzieć.</b> Po pierwsze, klucze publiczne rozsyła nasz serwer, więc dopóki w aplikacji nie ma kodów weryfikacyjnych, szyfrowanie chroni przed kradzieżą bazy danych, osobą z wewnątrz i dostępem z zewnątrz - ale formalnie nie przed nami. Po drugie, klucz jest stały: jeśli kiedykolwiek wycieknie, można nim odszyfrować to, co serwer jeszcze przechowuje (do 7 dni w czatach prywatnych i do 30 w grupach).
+Uczciwość uważamy za ważniejszą od marketingu, dlatego dokładnie podajemy, gdzie szyfrowanie już jest, a gdzie go nie ma. Jeśli potrzebujesz gwarantowanej poufności nawet wobec dostawcy usługi, poczekaj na kody weryfikacyjne lub użyj komunikatora, który już je ma.
+4. Kto otrzymuje dane
+Dostawca
+Cel
+Co otrzymuje
+Hetzner (Niemcy)
+Wynajem serwera, na którym działają serwis EION, jego baza danych i magazyn plików
+Na tym serwerze są przechowywane konta, wiadomości i pliki; przechodzi przez niego ruch sieciowy i prowadzone są na nim dzienniki serwisowe
+Backblaze B2
+Kopia zapasowa bazy danych
+Kopia bazy danych zaszyfrowana naszym kluczem przed wysłaniem: Backblaze widzi tylko szyfrogram
+Google Firebase (FCM)
+Powiadomienia push
+Token urządzenia; nick nadawcy lub nazwa grupy; rodzaj zdarzenia (wiadomość, połączenie). Treść wiadomości NIE jest przekazywana
+Sentry (region UE)
+Raporty o awariach
+Techniczny opis błędu, model urządzenia, wersja aplikacji i losowy identyfikator urządzenia (bez nicku, telefonu i adresu e-mail; na jego podstawie my, ale nie Sentry, możemy ustalić, z którego konta pochodzi raport)
+Brevo
+E-maile serwisowe (odzyskiwanie hasła)
+Adres e-mail i treść wiadomości
+Dostawca usług SMS
+Dostarczanie SMS-em kodu weryfikacyjnego numeru telefonu
+Numer telefonu i jednorazowy kod
+Groq
+Wbudowany asystent AI i automatyczne tłumaczenie
+Twoje zapytania do asystenta (w tym załączone pliki tekstowe) oraz, jeśli włączysz automatyczne tłumaczenie, tekst tłumaczonych wiadomości (także tych wysłanych do Ciebie)
+Google (Gemini)
+Zapasowy dostawca AI, gdy główny jest niedostępny; oglądanie zdjęć wysyłanych do asystenta; wyszukiwanie w bazie wiedzy asystenta
+To samo, co Groq, oraz zdjęcia załączone do zapytań do asystenta
+Usługa modelu podłączonego przez Ciebie (na przykład Claude, ChatGPT, Gemini, OpenRouter)
+Odpowiedzi asystenta zamiast modelu EIM, tylko jeśli wpiszesz własny klucz API i wybierzesz ten model
+Ostatnie wiadomości z Twojej rozmowy z asystentem, w tym załączone zdjęcia i pliki tekstowe, Twoja nazwa w EION, dane z EION potrzebne do odpowiedzi (punkt 4.1), Twój klucz i adres IP Twojego urządzenia
+DuckDuckGo, Brave Search, Tavily
+Wyszukiwanie w internecie, gdy asystent potrzebuje aktualnych informacji
+Zapytanie, które asystent układa na podstawie Twojego pytania. Wysyła je nasz serwer, więc Twój nick i adres IP Twojego urządzenia do nich nie docierają
+Open-Meteo
+Pogoda, gdy pytasz o nią asystenta
+Nazwa miejscowości
+Google Play
+Zakupy w aplikacji zainstalowanej z Google Play; sprzedawcą jest Google i to Google pobiera płatność
+Od nas - skrót Twojego nicku (nicku nie da się z niego odtworzyć), aby można było zweryfikować zakup; dane karty i konta Google nigdy do nas nie trafiają, otrzymujemy tylko numer zamówienia i informację o produkcie
+Serwis płatniczy do wypłat
+Realizacja wniosku o wypłatę monet
+Dane konta odbiorcy i kwota wypłaty
+YouTube
+Oglądanie transmisji w kanałach i filmów z linków YouTube
+Twój adres IP i standardowe dane o odtwarzaniu wideo
+Twitch
+Oglądanie transmisji i nagrań z Twitcha w kanałach i z linków
+Twój adres IP i standardowe dane o odtwarzaniu wideo; tytuły i kadry transmisji nasz serwer pobiera z Twitcha sam, bez Twoich danych
+Google Analytics
+Statystyki odwiedzin <b>strony internetowej</b> (nie aplikacji), tylko za Twoją zgodą
+Dane o odwiedzinach pozbawione danych identyfikujących
+4.1. Własny model w asystencie
+Możesz podłączyć do asystenta model z innej usługi za pomocą własnego klucza API. Jest to opcjonalne: dopóki tego nie zrobisz, nic z opisanych tu rzeczy się nie dzieje.
+<b>Dokąd trafia rozmowa.</b> Aplikacja wysyła ją bezpośrednio do wybranej przez Ciebie usługi, z pominięciem serwera EION. To, jak ta usługa przechowuje i wykorzystuje dane, w tym czy trenuje na nich swoje modele, określają jej własny regulamin i polityka prywatności oraz Twoje ustawienia w tej usłudze. W planach bezpłatnych zasady często różnią się od tych w płatnych.
+<b>Klucz</b> jest przechowywany tylko na Twoim urządzeniu, w bezpiecznym magazynie. Nigdy nie trafia na serwer EION i nie jest przenoszony na Twoje inne urządzenia. Aby usunąć go z urządzenia, odłącz model w menu asystenta; sam klucz usuwa się na stronie internetowej usługi.
+<b>Pogoda, kursy walut, wyszukiwanie w internecie, pomoc EION.</b> Gdy model potrzebuje takich danych, aplikacja pobiera je z serwera EION, który otrzymuje tylko samo zapytanie (na przykład nazwę miasta), a nie całą rozmowę.
+<b>Dane z EION.</b> Jeśli zapytasz asystenta o swoje saldo monet, Premium, wykorzystany limit dzienny lub zestawy naklejek albo poprosisz go o znalezienie użytkownika po nicku, odpowiedź serwera EION jest przekazywana podłączonemu modelowi, aby mógł Ci odpowiedzieć.
+<b>Płatność i konto</b> to sprawa między Tobą a usługą, według jej stawek. EION nie otrzymuje z tych pieniędzy nic.
+Aby rozmowy znów przechodziły przez EION, wybierz EIM w menu asystenta. Podłączony model nie widzi wiadomości w Twoich czatach, grupach i kanałach, chyba że samodzielnie wkleisz je do rozmowy z asystentem.
+Możemy również ujawnić dane na zgodne z prawem żądanie właściwego organu, w zakresie wymaganym przez prawo.
+5. Okres przechowywania
+<b>Konto</b> - do czasu, aż je usuniesz.
+<b>Korespondencja na serwerze</b> - dostarczone wiadomości prywatne są usuwane po 7 dniach, wiadomości grupowe po 30; niedostarczone czekają na odbiorcę. Kopia Twojej korespondencji pozostaje na Twoich urządzeniach i nie zależy od nas. Posty i komentarze w kanałach są przechowywane, dopóki nie usunie ich autor lub właściciel kanału.
+<b>Pliki i multimedia</b> - usuwane z magazynu, gdy nie odwołuje się już do nich żadna wiadomość, ale nie wcześniej niż 7 dni po przesłaniu (30 dni w grupach, tyle, ile istnieje sama wiadomość).
+<b>Wnioski o wypłatę i dziennik operacji na monetach</b> - przechowywane na potrzeby księgowości i podatków. Po usunięciu konta Twój nick jest z nich usuwany.
+<b>Zaproszenia</b> - po usunięciu konta Twój nick jest z nich usuwany.
+<b>Kody weryfikacyjne</b> - 15 minut dla e-maila, 5 minut dla telefonu.
+<b>Raporty o awariach</b> - zgodnie z okresem przechowywania w Sentry, zwykle do 90 dni.
+6. Twoje prawa
+Możesz otrzymać kopię swoich danych, poprawić je, usunąć konto, wycofać zgodę na dostęp do kontaktów lub lokalizacji (w ustawieniach systemu) oraz złożyć skargę do organu ochrony danych.
+Jak otrzymać kopię swoich danych
+W aplikacji: <b>Ustawienia profilu → Kopia moich danych</b>. Tworzymy plik JSON, który możesz samodzielnie przeczytać lub przenieść do innej usługi. Zawiera on Twój profil, dziennik operacji na monetach, Twoje rozmowy prywatne, Twoje własne wiadomości w grupach, Twoje posty i komentarze w kanałach, subskrypcje i członkostwa, kupione lub utworzone przez Ciebie zestawy naklejek, listę zablokowanych, historię połączeń i liczniki limitów dziennych. Wymagane jest hasło konta: bez niego nikt nie może wyeksportować Twoich danych, nawet osoba trzymająca w ręku Twoje odblokowane urządzenie.
+Dwa ograniczenia, o których warto powiedzieć wprost. Po pierwsze, <b>tekst wiadomości prywatnych jest szyfrowany end-to-end</b>, a klucz istnieje tylko na Twoim urządzeniu, dlatego tekst jawny dodaje do archiwum sama aplikacja, ze swojej lokalnej kopii. Wiadomość, która dotarła na inne Twoje urządzenie, pozostaje w archiwum zaszyfrowana i jest oznaczona <code>encrypted: true</code>; nie możemy jej odczytać ani dla Ciebie, ani na czyjekolwiek żądanie. Po drugie, <b>pliki nie są dołączane</b> - archiwum zawiera linki, które działają, dopóki plik pozostaje w magazynie. Wiadomości napisane przez inne osoby w grupach i kanałach nie są uwzględniane: to ich dane.
+Jak usunąć konto
+W aplikacji: <b>Ustawienia profilu → Usuń konto</b>. Spowoduje to usunięcie Twojego profilu i awatara, salda monet, wiadomości prywatnych, subskrypcji kanałów i członkostwa w grupach, reakcji, znaczników przeczytania, liczników limitów dziennych, kodów weryfikacyjnych i wszystkich sesji oraz zatrzyma powiadomienia push. Pliki z Twoich rozmów prywatnych są usuwane z magazynu od razu - z wyjątkiem tych, do których wciąż odwołuje się cudza rozmowa. Wpisy w dzienniku monet nie są usuwane, lecz <b>anonimizowane</b>: nick jest usuwany i pozostają tylko kwoty - są potrzebne do rozliczania monet i do tego, by ten sam przelew nie został zaksięgowany dwa razy. Twoje wiadomości w grupach oraz posty i komentarze w kanałach pozostają widoczne dla ich uczestników - tak jak w innych komunikatorach. Blokada na platformie, jeśli została nałożona, jest zachowywana: w przeciwnym razie usunięcie konta byłoby sposobem na jej zdjęcie. Tej operacji nie można cofnąć. Jeśli nie masz dostępu do aplikacji, napisz na <a href="mailto:support@eion.network">support@eion.network</a> z adresu przypisanego do konta.
+7. Dzieci
+EION nie jest przeznaczony dla osób poniżej 13 lat (poniżej 16 lat w Unii Europejskiej, chyba że prawo krajowe ustala niższy wiek). Nie zbieramy świadomie ich danych. Jeśli uważasz, że konto założyło dziecko, skontaktuj się z nami, a je usuniemy.
+8. Bezpieczeństwo
+Dostęp do bazy danych ma tylko nasz serwer i wymaga on tokena sesji. Pliki są przechowywane w prywatnym magazynie i udostępniane przez linki ograniczone czasowo. Hasła są haszowane za pomocą bcrypt. Operacje przenoszące monety - przelew, płatna subskrypcja - wymagają dodatkowo hasła konta; nigdy nie jest ono przechowywane na urządzeniu, więc zgubiony lub skradziony telefon nie pozwoli wydać środków z salda. Mimo to żaden system nie jest całkowicie bezpieczny.
+9. Zmiany
+Możemy aktualizować niniejszą politykę. Data powyżej wskazuje aktualną wersję; o istotnych zmianach poinformujemy w aplikacji.
+10. Kontakt
+<a href="mailto:support@eion.network">support@eion.network</a>

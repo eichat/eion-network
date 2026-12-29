@@ -1,0 +1,27 @@
+Prijzen
+App: EION - een messenger voor Android en Linux. Verkoper: Oleksandr Chemerys, individueel ondernemer (FOP), support@eion.network
+EION is gratis: berichten, gesprekken, groepen en kanalen kosten niets. Alleen extra functies zijn betaald, met <b>munten</b> - de interne eenheden van de app.
+Munten
+Pakket
+Prijs
+100 munten
+500 munten
+2.500 munten
+10.000 munten
+Met munten betaalt u voor: Premium, stickerpakketten, spelthema’s, kanaalpromotie en advertenties in kanalen, betaalde kanaalabonnementen, donaties in livestreams, overdrachten aan andere mensen en alles boven de gratis daglimieten (verzoeken aan de assistent, bestandsuploads, automatische vertaling), herhaalde sms-codes (🪙 5, de eerste is gratis) en het terugnemen van een zet in spellen (🪙 5).
+<b>Elke dag gratis:</b> 15 AI-verzoeken, 200 MB aan uploads en 200 vertalingen op Linux; op Android is er geen limiet voor vertalingen. Een nieuw account zonder bevestigd telefoonnummer krijgt de eerste 3 dagen 5 AI-verzoeken per dag.
+Premium
+Periode
+Met geld
+Met munten
+Maand
+300 munten
+Jaar
+2.520 munten
+Premium omvat: een sterker model voor de assistent, bestanden tot 20 MB in plaats van 5, een eigen kleur voor uw bijnaam, een status onder uw bijnaam, een avatarkader, automatische vertaling van groepen en kanalen, 2 gratis kanaalboosts, geen advertenties in kanalen en de mogelijkheid om advertenties in uw eigen kanaal uit te zetten. De volledige, actuele lijst staat in het Premium-venster in de app.
+Een betaald abonnement wordt automatisch verlengd totdat het wordt opgezegd; u kunt op elk moment opzeggen. Google Play kan een gratis proefmaand aanbieden - eenmaal per persoon.
+Valuta en belastingen
+Prijzen in Amerikaanse dollars zijn basisprijzen (in de VS, vóór belasting). In andere landen stelt de store een lokale prijs in uw valuta vast, inclusief belastingen (btw of een andere belasting) - die kan hoger of lager zijn dan de omrekening tegen de wisselkoers. De app toont die lokale prijs en u ziet het eindbedrag voordat u bevestigt.
+Wie de betaling ontvangt
+Aankopen worden in de app gedaan: op Android via <b>Google Play</b>, op iPhone via de <b>App Store</b> zodra de iOS-app is uitgebracht (die is nog niet beschikbaar). Kopen op een computer is nog niet mogelijk: munten en Premium die u op uw telefoon koopt, werken op al uw apparaten.
+Terugbetalingen - volgens het <a href="/refunds/">Terugbetalingsbeleid</a>. Regels voor munten en Premium - in de <a href="/terms/">Gebruiksvoorwaarden</a>.

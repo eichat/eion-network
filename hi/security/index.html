@@ -1,0 +1,161 @@
+<!-- Згенеровано tools/build-legal.py - не правити вручну. -->
+<!doctype html>
+<html lang="hi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>सुरक्षा और एन्क्रिप्शन - EION</title>
+<meta name="description" content="यह पेज बताता है कि EION आपकी बातचीत की सुरक्षा कैसे करता है: क्या एन्क्रिप्ट होता है, किन एल्गोरिदम से, हमारा सर्वर क्या देख सकता है और सुरक्षा कहां समाप्त">
+<link rel="canonical" href="https://eion.network/hi/security/">
+<meta property="og:title" content="सुरक्षा और एन्क्रिप्शन - EION">
+<meta property="og:description" content="यह पेज बताता है कि EION आपकी बातचीत की सुरक्षा कैसे करता है: क्या एन्क्रिप्ट होता है, किन एल्गोरिदम से, हमारा सर्वर क्या देख सकता है और सुरक्षा कहां समाप्त">
+<meta property="og:url" content="https://eion.network/hi/security/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EION">
+<meta property="og:image" content="https://eion.network/img/og/hi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{--neon:#00d4ff;--bg:#020c14;--bg2:#0a1628;--text:#e8f4f8;--text2:#7ab8cc;--line:rgba(0,212,255,.16);--card:rgba(10,22,40,.5)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Onest',system-ui,-apple-system,sans-serif;line-height:1.72;font-size:16px}
+.glow{position:fixed;top:-40vh;left:50%;transform:translateX(-50%);width:120vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at center,rgba(0,212,255,.08),transparent 62%)}
+.wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 22px 90px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;
+  letter-spacing:.14em;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.brand:hover{color:var(--neon)}
+.lang{display:flex;gap:8px}
+.lang button{font:inherit;font-size:13px;padding:7px 15px;border:1px solid var(--line);background:var(--card);
+  color:var(--text2);border-radius:9px;cursor:pointer;transition:.2s}
+.lang button:hover{color:var(--neon);border-color:var(--neon)}
+.lang button[aria-pressed="true"]{background:var(--neon);border-color:var(--neon);color:#02121c;font-weight:600}
+h1{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.01em;
+  margin:26px 0 6px;line-height:1.25}
+h2{font-size:clamp(15px,2.4vw,18px);font-weight:700;letter-spacing:-.01em;
+  margin:40px 0 12px;color:var(--neon)}
+h3{font-size:16px;font-weight:600;margin:26px 0 7px;color:var(--text)}
+p,li{color:var(--text2)}
+p{margin-bottom:12px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin:5px 0}
+b,strong{color:var(--text);font-weight:600}
+.meta{color:var(--text2);font-size:14px;opacity:.75;margin-bottom:30px}
+.testnote{border:1px solid #d99a2b;border-radius:10px;padding:14px 16px;margin:0 0 28px;background:rgba(217,154,43,.08);font-size:15px;line-height:1.55}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--neon);
+  border-radius:12px;padding:18px 22px;margin:22px 0}
+.box p:last-child{margin-bottom:0}
+a{color:var(--neon);text-decoration:none;border-bottom:1px solid rgba(0,212,255,.3)}
+a:hover{border-bottom-color:var(--neon)}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:14.5px;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:10px 13px;text-align:left;vertical-align:top;white-space:normal}
+th{background:var(--card);color:var(--text);font-weight:600;font-size:13px;letter-spacing:.03em}
+footer{border-top:1px solid var(--line);margin-top:52px;padding-top:24px;color:var(--text2);font-size:14px;text-align:center}
+footer a{margin:0 9px;border-bottom:none;color:var(--text2)}
+footer a:hover{color:var(--neon)}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
+</style>
+<link rel="stylesheet" href="/service.css">
+<link rel="stylesheet" href="/fonts/noto-hi.css">
+</head>
+<body class="lang-hi">
+<nav id="nav"><a class="brand" href="/hi/">EION</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/hi/#features">विशेषताएं</a></li>
+    <li><a href="/hi/#download">डाउनलोड</a></li>
+    <li><a href="/hi/dome/">गुंबद</a></li>
+    <li><a href="/hi/pricing/">कीमतें</a></li>
+    <li><a href="/hi/#roadmap">रोडमैप</a></li>
+    <li><a href="/hi/#faq">सामान्य प्रश्न</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang"><select id="langSel" aria-label="Language"><option value="/security/" lang="en">English</option><option value="/fr/security/" lang="fr">Français</option><option value="/de/security/" lang="de">Deutsch</option><option value="/ja/security/" lang="ja">日本語</option><option value="/ko/security/" lang="ko">한국어</option><option value="/zh/security/" lang="zh">中文</option><option value="/es/security/" lang="es">Español</option><option value="/ar/security/" lang="ar">العربية</option><option value="/pt/security/" lang="pt">Português</option><option value="/ru/security/" lang="ru">Русский</option><option value="/tr/security/" lang="tr">Türkçe</option><option value="/hi/security/" lang="hi" selected>हिन्दी</option><option value="/vi/security/" lang="vi">Tiếng Việt</option><option value="/uk/security/" lang="uk">Українська</option><option value="/id/security/" lang="id">Indonesia</option><option value="/th/security/" lang="th">ไทย</option><option value="/tl/security/" lang="tl">Filipino</option><option value="/nl/security/" lang="nl">Nederlands</option><option value="/pl/security/" lang="pl">Polski</option><option value="/it/security/" lang="it">Italiano</option><option value="/bn/security/" lang="bn">বাংলা</option></select></div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+<div class="wrap">
+<div class="glow"></div>
+<section role="main">
+<h1>सुरक्षा और एन्क्रिप्शन</h1>
+<p class="meta">27 दिसंबर 2026 को अपडेट किया गया।</p>
+<p>यह पेज बताता है कि EION आपकी बातचीत की सुरक्षा कैसे करता है: क्या एन्क्रिप्ट होता है, किन एल्गोरिदम से, हमारा सर्वर क्या देख सकता है और सुरक्षा कहां समाप्त होती है। हम यह भी बताते हैं कि अभी क्या नहीं है, ताकि आप खुद निर्णय कर सकें।</p>
+
+<!--enc-en--><div class="enc"><div class="enc-flow"><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="you">आपका डिवाइस</b><div class="enc-msg"><span data-enc="msg">सात बजे मिलें?</span></div><small data-enc="key">कुंजी यहाँ है</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node enc-mid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><b data-enc="server">EION सर्वर</b><div class="enc-msg"><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code></div><small data-enc="cipher">कुंजी नहीं है</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="peer">सामने वाले का डिवाइस</b><div class="enc-msg"><span data-enc="msg">सात बजे मिलें?</span></div><small data-enc="key">कुंजी यहाँ है</small></div></div><div class="enc-cards"><div class="enc-card ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg><h2 data-enc="yes">एन्क्रिप्टेड</h2><ul><li data-enc="yes1">निजी चैट और समूह: टेक्स्ट, फ़ोटो, वीडियो, वॉइस मैसेज, दस्तावेज़</li><li data-enc="yes2">कॉल</li></ul></div><div class="enc-card no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 9.6-2M5 11h14v10H5z"/></svg><h2 data-enc="no">एन्क्रिप्टेड नहीं</h2><ul><li data-enc="no1">चैनल: ये सार्वजनिक हैं, कोई भी सदस्य बन सकता है</li><li data-enc="no2">असिस्टेंट से बातचीत, जब वह हमारे सर्वर से जवाब देता है</li><li data-enc="no3">ऐसे समूह जिनमें 255 से ज़्यादा डिवाइस हों या किसी के पास EION का पुराना संस्करण हो</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h2 data-enc="srv">सर्वर क्या देखता है</h2><ul><li data-enc="srv1">कौन किसे और कब लिखता है, कौन किस समूह में है</li><li data-enc="srv2">फ़ाइल का नाम और आकार, वॉइस मैसेज की अवधि</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 data-enc="todo">जो अभी नहीं है</h2><ul><li data-enc="todo1">सत्यापन कोड: अभी आप खुद जाँच नहीं सकते कि आपके संपर्क की कुंजी बदली तो नहीं गई</li><li data-enc="todo2">स्वतंत्र सुरक्षा ऑडिट</li><li data-enc="todo3">फ़ॉरवर्ड सीक्रेसी: चोरी हुई डिवाइस कुंजी से वह सब डिक्रिप्ट हो सकता है जो सर्वर पर अभी रखा है</li></ul></div></div></div><!--/enc-->
+
+<h2>1. कुंजियां</h2>
+<ul>
+  <li>हर डिवाइस की अपनी <b>X25519</b> कुंजी जोड़ी होती है, जो पहली बार ज़रूरत पड़ने पर डिवाइस पर ही बनाई जाती है।</li>
+  <li>निजी कुंजी ऑपरेटिंग सिस्टम के सुरक्षित भंडार (Android Keystore; Linux पर Secret Service) में रखी जाती है और, यदि सिस्टम का भंडार प्रविष्टियां खो दे तो उस स्थिति के लिए, ऐप की निजी सेटिंग्स में भी। निजी कुंजी कभी सर्वर पर नहीं भेजी जाती।</li>
+  <li>Android पर ऐप डेटा का क्लाउड बैकअप बंद है, इसलिए कुंजी Google के बैकअप में भी नहीं पहुंचती।</li>
+  <li>केवल डिवाइस की सार्वजनिक कुंजी अपलोड की जाती है, ताकि दूसरे लोग उसके लिए एन्क्रिप्ट कर सकें।</li>
+  <li>कुंजी को वापस नहीं पाया जा सकता: यदि आप ऐप अनइंस्टॉल करते हैं, तो पुरानी कुंजी के लिए एन्क्रिप्ट किए गए वे संदेश नहीं पढ़े जा सकते जो तब तक पहुंचे नहीं थे। डिवाइस के अलावा कुंजी की कोई प्रति कहीं नहीं है - ऐसा जानबूझकर किया गया है।</li>
+</ul>
+
+<h2>2. संदेश कैसे एन्क्रिप्ट होता है</h2>
+<ol>
+  <li>हर संदेश के लिए ऐप एक नई, यादृच्छिक X25519 कुंजी जोड़ी बनाता है।</li>
+  <li>हर प्राप्तकर्ता डिवाइस की कुंजी के साथ X25519 (ECDH) से एक साझा रहस्य निकाला जाता है और उसे <b>HKDF-SHA256</b> से एन्क्रिप्शन कुंजी में बदला जाता है (सॉल्ट के रूप में एक बार की सार्वजनिक कुंजी ली जाती है, इसलिए हर संदेश की अपनी कुंजी होती है)।</li>
+  <li>सामग्री <b>AES-256-GCM</b> से एन्क्रिप्ट होती है, जो अखंडता भी जांचता है: रास्ते में बदला गया सिफ़रटेक्स्ट डिक्रिप्ट नहीं होगा।</li>
+  <li>यदि प्राप्तकर्ता के कई डिवाइस हैं (और आपके अपने दूसरे डिवाइसों के लिए भी), तो संदेश की कुंजी उनमें से हर एक के लिए अलग से एन्क्रिप्ट की जाती है - अधिकतम 255 डिवाइसों तक।</li>
+</ol>
+<p><b>अटैचमेंट</b> (फ़ोटो, वीडियो, वॉइस संदेश, दस्तावेज़) अपलोड से पहले डिवाइस पर एन्क्रिप्ट होते हैं: फ़ाइल एक यादृच्छिक AES-256-GCM कुंजी से, और वह कुंजी ऊपर बताए तरीके से हर प्राप्तकर्ता डिवाइस के लिए। भंडार तक केवल सिफ़रटेक्स्ट पहुंचता है।</p>
+<p><b>समूहों</b> की कोई साझा कुंजी नहीं होती: हर संदेश भेजते समय समूह में मौजूद सभी लोगों के सभी डिवाइसों के लिए एन्क्रिप्ट किया जाता है। हटाया गया सदस्य नए संदेश नहीं पढ़ सकता, और नया सदस्य केवल वही देखता है जो उसके शामिल होने के बाद भेजा गया (सर्वर भी इसे सुनिश्चित करता है)। यदि समूह में 255 से अधिक डिवाइस हैं, या कोई बिना एन्क्रिप्शन कुंजी वाला ऐप संस्करण इस्तेमाल करता है, तो उस समूह में संदेश बिना एन्क्रिप्शन के भेजे जाते हैं।</p>
+<p><b>कॉल</b> अनिवार्य <b>DTLS-SRTP</b> एन्क्रिप्शन के साथ WebRTC का उपयोग करते हैं। कॉल जोड़ने में मदद करने वाले रिले सर्वर केवल एन्क्रिप्ट की हुई स्ट्रीम आगे भेजते हैं।</p>
+
+<h2>3. हमारा सर्वर क्या देख सकता है</h2>
+<p>एन्क्रिप्टेड चैट में भी संदेश पहुंचाने के लिए सर्वर को कुछ डेटा चाहिए:</p>
+<ul>
+  <li>कौन किसे और कब लिखता है (मेटाडेटा);</li>
+  <li>समूह के सदस्य;</li>
+  <li>फ़ाइल का नाम, आकार, वॉइस संदेश की अवधि और तरंगरूप;</li>
+  <li>उस पुश सूचना में भेजने वाले का उपनाम या समूह का नाम, जिसे Google (Firebase) आपके ऑफ़लाइन रहने पर पहुंचाता है। संदेश का टेक्स्ट सूचना में नहीं होता।</li>
+</ul>
+<p>बिना एन्क्रिप्शन के ये संग्रहीत होते हैं: <b>चैनल</b> (वे सार्वजनिक हैं - एन्क्रिप्शन कुछ नहीं छिपाता, पर खोज और पूर्वावलोकन को बिगाड़ देता), <b>स्टिकर</b> (केवल स्टोर में स्टिकर का कोड भेजा जाता है) और <b>सहायक के साथ बातचीत</b>, जब वह हमारे सर्वर पर चलता है। फ़ोन पर डाउनलोड किया गया सहायक फ़ोन पर ही चलता है; केवल मौसम या विनिमय दर जैसी जानकारी के अनुरोध हमारे सर्वर पर जाते हैं।</p>
+
+<h2>4. सीमाएं जो आपको पता होनी चाहिए</h2>
+<ul>
+  <li><b>कुंजी सत्यापन कोड अभी नहीं हैं।</b> सार्वजनिक कुंजियां हमारा सर्वर बांटता है। एन्क्रिप्शन डेटाबेस की चोरी और बाहरी पहुंच से बचाता है, लेकिन फ़िलहाल आप खुद यह नहीं जांच सकते कि आपके संपर्क की कुंजी बदल तो नहीं दी गई।</li>
+  <li><b>फ़ॉरवर्ड सीक्रेसी नहीं है।</b> डिवाइस की कुंजी लंबे समय के लिए होती है: यदि वह चोरी हो जाए, तो उससे वह सब डिक्रिप्ट किया जा सकता है जो सर्वर पर अभी संग्रहीत है (सीधी चैट के लिए 7 दिनों तक और समूहों के लिए 30 दिनों तक)।</li>
+  <li><b>डिवाइस सबसे कमज़ोर कड़ी है।</b> डिवाइस पर संदेश डिक्रिप्ट किए हुए रूप में रखे जाते हैं। जिसकी भी आपके अनलॉक किए हुए फ़ोन या कंप्यूटर खाते तक पहुंच है, वह उन्हें पढ़ सकता है।</li>
+</ul>
+
+<h2>5. सर्वर और डेटा</h2>
+<ul>
+  <li>डेटाबेस तक केवल हमारे सर्वर की पहुंच है; आपके डेटा के लिए ऐप के अनुरोधों को सत्र टोकन चाहिए।</li>
+  <li>पासवर्ड केवल bcrypt हैश के रूप में रखे जाते हैं।</li>
+  <li>फ़ाइलें निजी भंडार में रखी जाती हैं और ऐसे लिंक से दी जाती हैं जिनकी समय-सीमा समाप्त हो जाती है।</li>
+  <li>डेटाबेस का दैनिक बैकअप, बैकअप भंडार में भेजे जाने से पहले हमारी कुंजी से एन्क्रिप्ट किया जाता है।</li>
+  <li>सिक्कों से जुड़ी कार्रवाइयों (हस्तांतरण, सशुल्क सदस्यता आदि) के लिए आपके खाते का पासवर्ड भी चाहिए, जो डिवाइस पर नहीं रखा जाता।</li>
+</ul>
+
+<h2>6. स्वतंत्र ऑडिट</h2>
+<p>EION का अभी तक कोई स्वतंत्र सुरक्षा ऑडिट नहीं हुआ है। हम इसकी तैयारी कर रहे हैं और निष्कर्ष यहां प्रकाशित करेंगे। तब तक यह विवरण हमारा अपना है, और इसकी सत्यता की ज़िम्मेदारी हम लेते हैं।</p>
+
+<h2>7. कमज़ोरी की सूचना देना</h2>
+<p>यदि आपको ऐप, सर्वर या इस वेबसाइट में सुरक्षा से जुड़ी कोई समस्या मिली है, तो “Security” विषय के साथ <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> पर लिखें। अंग्रेज़ी या यूक्रेनी में लिख सकते हैं।</p>
+<ul>
+  <li>बताएं कि कमज़ोरी कहां है, उसे कैसे दोहराया जाए और उसका क्या परिणाम हो सकता है। ऐप का संस्करण और डिवाइस बताने से मदद मिलती है।</li>
+  <li>हम 7 दिनों के भीतर पुष्टि करेंगे कि आपकी सूचना मिल गई है, और समस्या ठीक होने पर आपको बताएंगे।</li>
+  <li>कृपया तब तक विवरण प्रकाशित न करें जब तक सुधार जारी न हो जाए और उपयोगकर्ताओं को अपडेट करने का समय न मिल जाए।</li>
+  <li>परीक्षण करते समय दूसरे लोगों का डेटा न देखें और न बदलें, सेवा पर अत्यधिक भार न डालें और स्पैम न भेजें। अपने ही खातों का उपयोग करें।</li>
+</ul>
+<p>जो भी सद्भावना से शोध करता है और इन नियमों का पालन करता है, उसके विरुद्ध हम कानूनी कार्रवाई नहीं करेंगे। अभी इनाम का कोई सशुल्क कार्यक्रम नहीं है, लेकिन आपकी अनुमति से हम सार्वजनिक रूप से आपका धन्यवाद करेंगे।</p>
+<p>सुरक्षा शोधकर्ताओं के लिए मानक प्रारूप में संपर्क: <a href="/.well-known/security.txt">security.txt</a>।</p>
+</section>
+<footer>
+  <a href="/hi/">eion.network</a>·<a href="/hi/privacy/">गोपनीयता नीति</a>·<a href="/hi/terms/">उपयोग की शर्तें</a>·<a href="/hi/pricing/">कीमतें</a>·<a href="/hi/refunds/">रिफ़ंड नीति</a>·<a href="/hi/security/">सुरक्षा</a>·<a href="/hi/delete-account/">खाता हटाएँ</a>
+  <p style="margin-top:14px">© 2026 EION</p>
+</footer>
+</div>
+<script src="/service.js"></script>
+</body>
+</html>

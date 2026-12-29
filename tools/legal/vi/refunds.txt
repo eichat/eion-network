@@ -1,0 +1,25 @@
+Chính sách hoàn tiền
+Có hiệu lực từ ngày 8 tháng Mười Một năm 2026. Ứng dụng: EION. Nhà phát triển: Oleksandr Chemerys, cá nhân kinh doanh (FOP), support@eion.network
+1. Ai là người bán
+Việc mua trong EION được thực hiện trong ứng dụng: trên Android qua <b>Google Play</b>, trên iPhone qua <b>App Store</b> khi ứng dụng iOS được phát hành (hiện chưa có). Hiện chưa thể mua trên máy tính: xu và Premium mua trên điện thoại dùng được trên mọi thiết bị của bạn. Bên nào nhận thanh toán thì bên đó xử lý việc hoàn tiền; chúng tôi có thể hỗ trợ trong mọi trường hợp.
+2. Xu
+Bạn có thể yêu cầu <b>hoàn tiền toàn bộ trong vòng 14 ngày</b> kể từ khi mua nếu số xu của lần mua đó chưa được tiêu.
+Nếu đã tiêu một phần, chúng tôi hoàn tiền cho phần chưa tiêu.
+Sau khi hoàn tiền, số xu đã mua tự động <b>bị trừ khỏi số dư của bạn</b>.
+Chỉ hoàn lại số tiền bạn đã thanh toán. Xu thưởng và xu kiếm được không được hoàn tiền.
+3. Gói đăng ký Premium
+Bạn có thể hủy bất cứ lúc nào: <b>Ví → Premium → Huỷ gói đăng ký</b>. Premium vẫn hoạt động đến hết thời hạn đã thanh toán và bạn sẽ không bị tính phí thêm.
+Bạn có thể yêu cầu hoàn lại <b>khoản thanh toán đầu tiên</b> của gói đăng ký trong vòng 14 ngày. Thời hạn dùng dở không được hoàn tiền theo tỷ lệ, trừ khi pháp luật yêu cầu.
+Sau khi hoàn tiền, Premium bị tắt.
+Premium trả bằng xu (kể cả tự động gia hạn) không được hoàn lại bằng tiền; chúng tôi chỉ trả lại số xu đã tiêu cho Premium vào số dư của bạn nếu việc trừ xu là do lỗi của chúng tôi.
+4. Mua qua Google Play và App Store
+Việc hoàn tiền cho các giao dịch mua trên Android và iPhone tuân theo quy định của cửa hàng: với Google Play, từ trang đơn hàng trong Google Play; với App Store (khi ứng dụng iOS được phát hành), tại reportaproblem.apple.com. Chúng tôi cũng có thể hỗ trợ - chỉ cần viết cho chúng tôi. Những gì đã mua và được cửa hàng hoàn tiền sẽ tự động bị trừ khỏi số dư của bạn.
+5. Cách yêu cầu hoàn tiền
+Gửi email tới <a href="mailto:support@eion.network">support@eion.network</a>, ghi biệt danh EION của bạn và mã đơn hàng trong email biên nhận (hoặc ngày và số tiền). Chúng tôi trả lời trong vòng 3 ngày làm việc.
+6. Tính phí nhầm
+Nếu bạn bị tính phí hai lần hoặc bị tính phí nhầm, chúng tôi hoàn lại toàn bộ khoản thanh toán đó.
+7. Bồi hoàn qua ngân hàng và hoàn tiền qua cửa hàng
+Nếu một khoản thanh toán bị khiếu nại với ngân hàng của bạn hoặc được hoàn lại qua Google Play hay App Store, số xu đã mua bị trừ khỏi số dư của bạn, Premium bị tắt và gói đăng ký bị hủy. Nếu bạn đã dùng số xu đó trả cho người khác, số xu tương ứng sẽ được thu hồi từ người nhận, quảng cáo của bạn bị dừng và tài khoản của bạn bị khóa để chờ xem xét. Vui lòng viết cho chúng tôi trước - như vậy hoàn tiền nhanh hơn và không bị khóa.
+8. Quyền của bạn
+Chính sách này không hạn chế các quyền của bạn theo luật bảo vệ người tiêu dùng của quốc gia bạn. Nếu bạn ở EU hoặc Vương quốc Anh: đối với nội dung số, quyền rút khỏi hợp đồng chấm dứt khi xu hoặc Premium được cung cấp với sự đồng ý của bạn - điều này không hạn chế các khoản hoàn tiền nêu trên.
+<a href="/terms/">Điều khoản sử dụng</a> · <a href="/privacy/">Chính sách quyền riêng tư</a>

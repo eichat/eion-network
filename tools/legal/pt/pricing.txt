@@ -1,0 +1,27 @@
+Preços
+Aplicativo: EION - um mensageiro para Android e Linux. Vendedor: Oleksandr Chemerys, empresário individual (FOP), support@eion.network
+O EION é gratuito: mensagens, chamadas, grupos e canais não custam nada. Só os recursos extras são pagos, com <b>moedas</b> - as unidades internas do aplicativo.
+Moedas
+Pacote
+Preço
+100 moedas
+500 moedas
+2.500 moedas
+10.000 moedas
+As moedas pagam: Premium, pacotes de stickers, temas de jogos, promoção de canais e anúncios em canais, assinaturas pagas de canais, doações em transmissões ao vivo, transferências para outras pessoas e tudo o que passar dos limites diários gratuitos (pedidos ao assistente, envio de arquivos, tradução automática), códigos SMS repetidos (🪙 5, o primeiro é gratuito) e desfazer uma jogada nos jogos (🪙 5).
+<b>Grátis todos os dias:</b> 15 pedidos à IA, 200 MB de envio de arquivos e 200 traduções no Linux; no Android a tradução não tem limite. Uma conta nova sem número de telefone confirmado recebe 5 pedidos à IA por dia nos primeiros 3 dias.
+Premium
+Período
+Com dinheiro
+Com moedas
+Mês
+300 moedas
+Ano
+2.520 moedas
+O Premium inclui: um modelo mais potente do assistente, arquivos de até 20 MB em vez de 5, cor personalizada do apelido, um status abaixo do apelido, uma moldura para o avatar, tradução automática de grupos e canais, 2 impulsos de canal grátis, nenhum anúncio nos canais e a opção de desativar os anúncios no seu próprio canal. A lista completa e atual está na janela do Premium no aplicativo.
+A assinatura paga é renovada automaticamente até ser cancelada; você pode cancelar a qualquer momento. O Google Play pode oferecer um mês de teste gratuito - uma vez por pessoa.
+Moeda local e impostos
+Os preços em dólares americanos são preços de base (nos EUA, sem impostos). Em outros países, a loja define um preço local na sua moeda com os impostos incluídos (IVA ou outro imposto) - ele pode ser maior ou menor do que a conversão pelo câmbio. O aplicativo mostra esse preço local, e você vê o valor final antes de confirmar.
+Quem recebe o pagamento
+As compras são feitas no aplicativo: no Android pelo <b>Google Play</b>, no iPhone pela <b>App Store</b> assim que o aplicativo para iOS for lançado (ele ainda não está disponível). Ainda não é possível comprar no computador: as moedas e o Premium comprados no celular funcionam em todos os seus dispositivos.
+Reembolsos - conforme a <a href="/refunds/">Política de Reembolso</a>. Regras das moedas e do Premium - nos <a href="/terms/">Termos de Uso</a>.

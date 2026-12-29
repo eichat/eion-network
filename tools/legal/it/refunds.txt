@@ -1,0 +1,25 @@
+Politica di rimborso
+In vigore dall’8 novembre 2026. App: EION. Sviluppatore: Oleksandr Chemerys, imprenditore individuale (FOP), support@eion.network
+1. Chi vende
+Gli acquisti in EION si effettuano nell’app: su Android tramite <b>Google Play</b>, su iPhone tramite l’<b>App Store</b> una volta pubblicata l’app per iOS (non è ancora disponibile). L’acquisto dal computer non è ancora disponibile: le monete e Premium acquistati sul telefono funzionano su tutti i Suoi dispositivi. I rimborsi sono gestiti da chi ha ricevuto il pagamento; noi possiamo aiutarLa in ogni caso.
+2. Monete
+Può chiedere un <b>rimborso completo entro 14 giorni</b> dall’acquisto se le monete di quell’acquisto non sono state spese.
+Se una parte è stata spesa, rimborsiamo la parte non spesa.
+Dopo il rimborso, le monete acquistate vengono <b>rimosse dal Suo saldo</b> automaticamente.
+I rimborsi riguardano solo gli importi da Lei pagati. Le monete bonus e quelle guadagnate non sono rimborsabili.
+3. Abbonamento Premium
+Può annullare in qualsiasi momento: <b>Portafoglio → Premium → Annulla abbonamento</b>. Premium resta attivo fino alla fine del periodo pagato e non Le verranno addebitati altri importi.
+Può chiedere il rimborso del <b>primo pagamento</b> di un abbonamento entro 14 giorni. I periodi parziali non vengono rimborsati in proporzione, salvo i casi in cui la legge lo richieda.
+Dopo il rimborso, Premium viene disattivato.
+Premium pagato in monete (compreso il rinnovo automatico) non viene rimborsato in denaro; restituiamo sul Suo saldo le monete spese per Premium solo se l’addebito è stato un nostro errore.
+4. Acquisti su Google Play e App Store
+I rimborsi per gli acquisti su Android e iPhone seguono le regole dello store: in Google Play, dalla pagina dell’ordine in Google Play; nell’App Store (una volta pubblicata l’app per iOS), su reportaproblem.apple.com. Possiamo aiutarLa anche noi - ci scriva. Gli acquisti rimborsati da uno store vengono rimossi automaticamente dal Suo saldo.
+5. Come chiedere un rimborso
+Scriva a <a href="mailto:support@eion.network">support@eion.network</a> indicando il Suo nickname EION e il numero d’ordine riportato nell’email di ricevuta (oppure la data e l’importo). Rispondiamo entro 3 giorni lavorativi.
+6. Addebiti errati
+Se Le è stato addebitato un importo due volte o per errore, rimborsiamo quel pagamento per intero.
+7. Contestazioni di pagamento e rimborsi dello store
+Se un pagamento viene contestato presso la Sua banca o rimborsato tramite Google Play o l’App Store, le monete acquistate vengono rimosse dal Suo saldo, Premium viene disattivato e l’abbonamento viene annullato. Se con quelle monete ha già pagato altre persone, l’importo viene recuperato dai destinatari, i Suoi annunci vengono interrotti e il Suo account viene bloccato in attesa di verifica. La preghiamo di scrivere prima a noi - così il rimborso è più rapido e senza blocco.
+8. I Suoi diritti
+Questa politica non limita i diritti che Le spettano in base alla legge sulla tutela dei consumatori del Suo Paese. Se si trova nell’UE o nel Regno Unito: per i contenuti digitali, il diritto di recesso cessa una volta che le monete o Premium sono stati forniti con il Suo consenso - ciò non limita i rimborsi descritti sopra.
+<a href="/terms/">Termini di servizio</a> · <a href="/privacy/">Informativa sulla privacy</a>

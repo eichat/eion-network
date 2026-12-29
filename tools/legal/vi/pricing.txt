@@ -1,0 +1,27 @@
+Bảng giá
+Ứng dụng: EION - ứng dụng nhắn tin cho Android và Linux. Người bán: Oleksandr Chemerys, cá nhân kinh doanh (FOP), support@eion.network
+EION miễn phí: tin nhắn, cuộc gọi, nhóm và kênh không mất tiền. Chỉ các tính năng bổ sung là có phí, trả bằng <b>xu</b> - đơn vị nội bộ của ứng dụng.
+Xu
+Gói
+Giá
+100 xu
+500 xu
+2.500 xu
+10.000 xu
+Xu dùng để trả cho: Premium, bộ nhãn dán, giao diện trò chơi, quảng bá kênh và quảng cáo trong kênh, đăng ký kênh trả phí, ủng hộ trong buổi phát trực tiếp, chuyển cho người khác và mọi thứ vượt hạn mức miễn phí hằng ngày (yêu cầu tới trợ lý, tải tệp lên, dịch tự động), mã SMS gửi lại (🪙 5, mã đầu tiên miễn phí) và đi lại nước cờ trong trò chơi (🪙 5).
+<b>Miễn phí mỗi ngày:</b> 15 yêu cầu AI, 200 MB tải lên và 200 lượt dịch trên Linux; trên Android, dịch không giới hạn. Tài khoản mới chưa xác nhận số điện thoại có 5 yêu cầu AI mỗi ngày trong 3 ngày đầu.
+Premium
+Thời hạn
+Bằng tiền
+Bằng xu
+Tháng
+300 xu
+Năm
+2.520 xu
+Premium bao gồm: mô hình trợ lý mạnh hơn, tệp tới 20 MB thay vì 5, màu biệt danh tùy chỉnh, trạng thái dưới biệt danh, khung ảnh đại diện, tự động dịch nhóm và kênh, 2 lượt tăng kênh miễn phí, không có quảng cáo trong kênh và tùy chọn tắt quảng cáo trong kênh của chính bạn. Danh sách đầy đủ và mới nhất có trong cửa sổ Premium của ứng dụng.
+Gói đăng ký trả phí tự động gia hạn cho đến khi bị hủy; bạn có thể hủy bất cứ lúc nào. Google Play có thể cung cấp một tháng dùng thử miễn phí - mỗi người một lần.
+Tiền tệ và thuế
+Giá bằng đô la Mỹ là giá cơ sở (tại Hoa Kỳ, chưa gồm thuế). Ở các quốc gia khác, cửa hàng đặt giá địa phương bằng tiền tệ của bạn, đã gồm thuế (VAT hoặc thuế khác) - giá này có thể cao hơn hoặc thấp hơn mức quy đổi theo tỷ giá. Ứng dụng hiển thị giá địa phương đó và bạn thấy số tiền cuối cùng trước khi xác nhận.
+Ai nhận thanh toán
+Việc mua được thực hiện trong ứng dụng: trên Android qua <b>Google Play</b>, trên iPhone qua <b>App Store</b> khi ứng dụng iOS được phát hành (hiện chưa có). Hiện chưa thể mua trên máy tính: xu và Premium mua trên điện thoại dùng được trên mọi thiết bị của bạn.
+Hoàn tiền - theo <a href="/refunds/">Chính sách hoàn tiền</a>. Quy định về xu và Premium - trong <a href="/terms/">Điều khoản sử dụng</a>.

@@ -1,0 +1,45 @@
+Seguridad at encryption
+Na-update noong Disyembre 27, 2026.
+Ipinapaliwanag ng page na ito kung paano pinoprotektahan ng EION ang mga usapan mo: ano ang naka-encrypt, sa anong mga algorithm, ano ang nakikita ng server namin at hanggang saan ang proteksyon. Inililista rin namin kung ano ang wala pa, para ikaw mismo ang makapagpasya.
+@4-20
+1. Mga susi
+May sariling pares ng <b>X25519</b> na susi ang bawat device, na ginagawa sa mismong device sa unang pagkakataong kailanganin ito.
+Nakatago ang private key sa secure storage ng operating system (Android Keystore; Secret Service sa Linux) at, bilang reserba kapag nawalan ng mga entry ang storage ng system, sa mga pribadong setting ng app. Hindi kailanman ipinapadala sa server ang private key.
+Naka-disable sa Android ang cloud backup ng data ng app, kaya hindi rin napupunta ang susi sa mga backup ng Google.
+Public key lang ng device ang ina-upload, para makapag-encrypt ang iba para dito.
+Hindi na mababawi ang susi: kung i-uninstall mo ang app, hindi na mababasa ang mga mensaheng naka-encrypt para sa lumang susi na hindi pa naihahatid. Walang kopya ng susi saanman maliban sa device - sadya itong ganito.
+2. Paano ini-encrypt ang isang mensahe
+Para sa bawat mensahe, gumagawa ang app ng bago at random na pares ng X25519 na susi.
+Kinakalkula ang isang shared secret sa susi ng bawat device ng tatanggap gamit ang X25519 (ECDH) at ginagawa itong encryption key gamit ang <b>HKDF-SHA256</b> (ang pang-isang-gamit na public key ang salt, kaya may sariling susi ang bawat mensahe).
+Ini-encrypt ang nilalaman gamit ang <b>AES-256-GCM</b>, na sumusuri rin sa integridad: hindi made-decrypt ang ciphertext na binago habang ipinapadala.
+Kung may ilang device ang tatanggap (at para sa iba mo pang sariling device), hiwalay na ini-encrypt ang susi ng mensahe para sa bawat isa sa mga ito - hanggang 255 device.
+Ang mga <b>attachment</b> (larawan, video, voice message, dokumento) ay ini-encrypt sa device bago i-upload: ang file gamit ang isang random na AES-256-GCM na susi, at ang susing iyon para sa bawat device ng tatanggap gaya ng nasa itaas. Ciphertext lang ang nakakarating sa storage.
+Walang shared na susi ang mga <b>grupo</b>: ini-encrypt ang bawat mensahe para sa lahat ng device ng lahat ng nasa grupo sa sandali ng pagpapadala. Hindi mababasa ng inalis na miyembro ang mga bagong mensahe, at ang nakikita lang ng bagong miyembro ay ang ipinadala pagkatapos niyang sumali (ipinapatupad din ito ng server). Kung may higit sa 255 device ang isang grupo, o may gumagamit ng bersyon ng app na walang encryption key, ipinapadala nang hindi naka-encrypt ang mga mensahe sa grupong iyon.
+Gumagamit ang mga <b>tawag</b> ng WebRTC na may mandatoryong <b>DTLS-SRTP</b> encryption. Ang mga relay server na tumutulong ikonekta ang tawag ay nagpapasa lang ng naka-encrypt na stream.
+3. Ano ang nakikita ng server namin
+Kahit sa mga naka-encrypt na chat, kailangan ng server ang ilang data para maihatid ang mga mensahe:
+kung sino ang sumusulat kanino at kailan (metadata);
+kung sino ang mga miyembro ng grupo;
+ang pangalan at laki ng file, ang haba at waveform ng voice message;
+ang palayaw ng nagpadala o pangalan ng grupo sa push notification na inihahatid ng Google (Firebase) habang offline ka. Wala sa notification ang text ng mensahe.
+Naka-store nang hindi naka-encrypt ang mga <b>channel</b> (pampubliko ang mga ito - walang maitatago ang encryption pero masisira nito ang paghahanap at mga preview), mga <b>sticker</b> (code lang ng sticker sa tindahan ang ipinapadala) at mga <b>usapan sa assistant</b> kapag tumatakbo ito sa server namin. Ang assistant na na-download sa phone mo ay sa mismong phone tumatakbo; mga paghahanap lang gaya ng panahon o palitan ng pera ang napupunta sa server namin.
+4. Mga limitasyong dapat mong malaman
+<b>Wala pang mga verification code para sa susi.</b> Ang server namin ang namamahagi ng mga public key. Pinoprotektahan ka ng encryption laban sa pagnanakaw ng database at pag-access mula sa labas, pero sa ngayon ay hindi mo pa masusuri nang mag-isa kung hindi napalitan ang susi ng contact mo.
+<b>Walang forward secrecy.</b> Pangmatagalan ang susi ng device: kung manakaw ito, made-decrypt nito ang naka-store pa sa server (hanggang 7 araw para sa mga pribadong chat at 30 para sa mga grupo).
+<b>Ang device ang pinakamahinang punto.</b> Naka-store sa device ang mga mensahe nang naka-decrypt. Mababasa ang mga ito ng sinumang may access sa naka-unlock mong phone o sa account mo sa computer.
+5. Server at data
+Server lang namin ang may access sa database; kailangan ng session token ang mga request ng app para sa data mo.
+Naka-store lang ang mga password bilang mga bcrypt hash.
+Nakatago ang mga file sa pribadong storage at ibinibigay sa pamamagitan ng mga link na nag-e-expire.
+Ini-encrypt gamit ang susi namin ang araw-araw na backup ng database bago ito ipadala sa backup storage.
+Ang mga aksyon gamit ang coins (paglilipat, bayad na subscription at iba pa) ay nangangailangan din ng password ng account mo, na hindi naka-store sa device.
+6. Independiyenteng audit
+Hindi pa dumaan ang EION sa independiyenteng audit sa seguridad. Pinaghahandaan namin ito at ilalathala namin dito ang mga resulta. Hanggang sa panahong iyon, sarili naming paglalarawan ito, at pinaninindigan namin ang katumpakan nito.
+7. Pag-uulat ng kahinaan sa seguridad
+Kung may nakita kang problema sa seguridad sa app, sa server o sa website na ito, sumulat sa <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> na may paksang “Security”. Puwede sa Ingles o Ukrainian.
+Ilarawan kung ano ang mahina, paano ito mauulit at ano ang maaaring idulot nito. Makakatulong ang bersyon ng app at ang device.
+Kukumpirmahin namin ang pagtanggap ng ulat mo sa loob ng 7 araw at ipapaalam namin sa iyo kapag naayos na ito.
+Pakiusap, huwag maglathala ng mga detalye hangga't hindi pa nailalabas ang ayos at hindi pa nagkakaroon ng panahon ang mga user na mag-update.
+Habang sumusubok, huwag i-access o baguhin ang data ng ibang tao, huwag i-overload ang serbisyo at huwag magpadala ng spam. Gamitin ang sarili mong mga account.
+Hindi kami magsasagawa ng legal na aksyon laban sa sinumang nagsasaliksik nang may mabuting loob at sumusunod sa mga patakarang ito. Wala pang programang may bayad na gantimpala, pero kung papayag ka, pasasalamatan ka namin sa publiko.
+Contact para sa mga mananaliksik ng seguridad sa karaniwang format: <a href="/.well-known/security.txt">security.txt</a>.

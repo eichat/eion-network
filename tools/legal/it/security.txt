@@ -1,0 +1,45 @@
+Sicurezza e crittografia
+Aggiornato il 27 dicembre 2026.
+Questa pagina spiega come EION protegge le Sue conversazioni: che cosa è crittografato, con quali algoritmi, che cosa può vedere il nostro server e dove finisce la protezione. Elenchiamo anche ciò che ancora manca, così può giudicare da sé.
+@4-20
+1. Chiavi
+Ogni dispositivo ha la propria coppia di chiavi <b>X25519</b>, generata sul dispositivo la prima volta che serve.
+La chiave privata è conservata nell’archivio protetto del sistema operativo (Android Keystore; Secret Service su Linux) e, come riserva per i casi in cui l’archivio di sistema perde dei dati, nelle impostazioni private dell’app. La chiave privata non viene mai inviata al server.
+Il backup nel cloud dei dati dell’app è disattivato su Android, quindi la chiave non finisce nemmeno nei backup di Google.
+Viene caricata solo la chiave pubblica del dispositivo, affinché gli altri possano crittografare per esso.
+La chiave non può essere recuperata: se disinstalla l’app, i messaggi crittografati per la vecchia chiave e non ancora consegnati non potranno essere letti. Non esiste alcuna copia della chiave se non sul dispositivo - è una scelta voluta.
+2. Come viene crittografato un messaggio
+Per ogni messaggio l’app crea una nuova coppia casuale di chiavi X25519.
+Con X25519 (ECDH) si calcola un segreto condiviso con la chiave di ciascun dispositivo destinatario, che viene trasformato in chiave di crittografia con <b>HKDF-SHA256</b> (usando come salt la chiave pubblica monouso, quindi ogni messaggio ha la propria chiave).
+Il contenuto è crittografato con <b>AES-256-GCM</b>, che verifica anche l’integrità: un testo cifrato alterato durante il transito non verrà decifrato.
+Se il destinatario ha più dispositivi (e per gli altri dispositivi che possiede Lei), la chiave del messaggio viene crittografata separatamente per ciascuno di essi - fino a 255 dispositivi.
+<b>Gli allegati</b> (foto, video, messaggi vocali, documenti) vengono crittografati sul dispositivo prima del caricamento: il file con un’unica chiave casuale AES-256-GCM, e quella chiave per ciascun dispositivo destinatario come sopra. Nell’archivio arriva solo testo cifrato.
+<b>I gruppi</b> non hanno una chiave condivisa: ogni messaggio viene crittografato per tutti i dispositivi di chi fa parte del gruppo al momento dell’invio. Un membro rimosso non può leggere i nuovi messaggi e un nuovo membro vede solo ciò che è stato inviato dopo il suo ingresso (anche il server fa rispettare questa regola). Se un gruppo ha più di 255 dispositivi, o se qualcuno usa una versione dell’app senza chiave di crittografia, i messaggi in quel gruppo vengono inviati non crittografati.
+<b>Le chiamate</b> usano WebRTC con crittografia <b>DTLS-SRTP</b> obbligatoria. I server relay che aiutano a stabilire la chiamata si limitano a trasmettere il flusso crittografato.
+3. Che cosa può vedere il nostro server
+Anche nelle chat crittografate il server ha bisogno di alcuni dati per consegnare i messaggi:
+chi scrive a chi e quando (metadati);
+la composizione dei gruppi;
+nome e dimensione di un file, durata e forma d’onda di un messaggio vocale;
+il nickname del mittente o il nome del gruppo nella notifica push che Google (Firebase) recapita quando Lei è offline. Il testo del messaggio non è nella notifica.
+Sono conservati non crittografati i <b>canali</b> (sono pubblici - la crittografia non nasconderebbe nulla, ma comprometterebbe la ricerca e le anteprime), gli <b>sticker</b> (viene inviato solo il codice dello sticker nel negozio) e le <b>conversazioni con l’assistente</b> quando funziona sul nostro server. Un assistente scaricato sul telefono funziona sul telefono stesso; al nostro server arrivano solo le richieste di informazioni come il meteo o i tassi di cambio.
+4. Limiti da conoscere
+<b>Non ci sono ancora codici di verifica delle chiavi.</b> Le chiavi pubbliche sono distribuite dal nostro server. La crittografia protegge dal furto del database e dall’accesso esterno, ma per ora non può controllare da sé che la chiave del Suo contatto non sia stata sostituita.
+<b>Non c’è forward secrecy.</b> La chiave di un dispositivo è a lungo termine: se viene rubata, può decifrare ciò che il server conserva ancora (fino a 7 giorni per le chat private e 30 per i gruppi).
+<b>Il dispositivo è il punto più debole.</b> Sul dispositivo i messaggi sono conservati decifrati. Chiunque abbia accesso al Suo telefono sbloccato o al Suo account sul computer può leggerli.
+5. Server e dati
+Solo il nostro server ha accesso al database; le richieste dell’app relative ai Suoi dati richiedono un token di sessione.
+Le password sono conservate solo come hash bcrypt.
+I file sono conservati in un archivio privato e forniti tramite link con scadenza.
+Il backup giornaliero del database viene crittografato con la nostra chiave prima di essere inviato all’archivio dei backup.
+Le operazioni con le monete (trasferimenti, abbonamenti a pagamento e così via) richiedono anche la password dell’account, che non è conservata sul dispositivo.
+6. Verifica indipendente
+EION non è ancora stato sottoposto a una verifica di sicurezza indipendente. Ci stiamo preparando e ne pubblicheremo qui i risultati. Fino ad allora questa descrizione è nostra e rispondiamo della sua accuratezza.
+7. Segnalare una vulnerabilità
+Se ha trovato un problema di sicurezza nell’app, nel server o in questo sito, scriva a <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> con oggetto «Security». Vanno bene l’inglese o l’ucraino.
+Descriva che cosa è vulnerabile, come riprodurre il problema e a che cosa potrebbe portare. Sono utili la versione dell’app e il dispositivo.
+Confermeremo la ricezione della Sua segnalazione entro 7 giorni e La informeremo quando il problema sarà risolto.
+La preghiamo di non pubblicare i dettagli finché la correzione non è stata pubblicata e gli utenti non hanno avuto il tempo di aggiornare.
+Durante i test non acceda ai dati di altre persone e non li modifichi, non sovraccarichi il servizio e non invii spam. Usi i Suoi account.
+Non intraprenderemo azioni legali contro chi fa ricerca in buona fede e rispetta queste regole. Non esiste ancora un programma di ricompense in denaro, ma con il Suo permesso La ringrazieremo pubblicamente.
+Contatto per i ricercatori di sicurezza nel formato standard: <a href="/.well-known/security.txt">security.txt</a>.

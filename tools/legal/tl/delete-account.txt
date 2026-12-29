@@ -1,0 +1,20 @@
+Pagtanggal ng Account at Data
+App: EION. Developer: Oleksandr Chemerys, indibidwal na negosyante (FOP), support@eion.network
+Opsyon 1 - sa app
+Buksan ang EION at mag-sign in sa account mo.
+Pumunta sa <b>Mga setting ng profile</b> (icon ng profile).
+Piliin ang <b>"Tanggalin ang account"</b> at kumpirmahin gamit ang password mo.
+Opsyon 2 - sa pamamagitan ng kahilingan
+Kung hindi mo ma-access ang app, mag-email sa <a href="mailto:support@eion.network">support@eion.network</a> mula sa email address na nasa account at isulat ang palayaw mo. Tatanggalin namin ang account sa loob ng 30 araw at magpapadala kami sa iyo ng kumpirmasyon.
+Ano ang tinatanggal
+Profile: palayaw, email, numero ng telepono, avatar, status.
+Ang iyong mga direktang mensahe kasama ang mga file nito, at ang iyong mga reaction.
+Balanse ng EION coins at Premium status - <b>nang walang kabayaran</b>.
+Mga session token at push token, mga subscription sa channel, pagiging miyembro sa mga grupo.
+Ano ang maaaring manatili
+Ang iyong mga mensahe sa mga group at ang iyong mga post at komento sa mga channel - nakikita pa rin ito ng ibang kalahok.
+Mga kopya ng mensahe na naka-store sa mga device ng ibang user - wala kaming access sa mga iyon.
+Mga teknikal na log at crash report na inalisan ng pagkakakilanlan - itinatago sa limitadong panahon, nang wala ang pangalan mo.
+Mga record na iniaatas ng batas na itago namin.
+<b>Hindi na mababawi ang pagtanggal.</b> Pagkatapos nito, hindi na maibabalik ang mga account, usapan at coins.
+<a href="/privacy/">Patakaran sa Privacy</a> · <a href="/terms/">Mga Tuntunin ng Serbisyo</a>

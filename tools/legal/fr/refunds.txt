@@ -1,0 +1,25 @@
+Politique de remboursement
+En vigueur depuis le 8 novembre 2026. Application : EION. Développeur : Oleksandr Chemerys, entrepreneur individuel (FOP), support@eion.network
+1. Qui vend
+Les achats dans EION se font dans l’application : sur Android via <b>Google Play</b>, sur iPhone via l’<b>App Store</b> une fois l’application iOS publiée (elle n’est pas encore disponible). L’achat sur ordinateur n’est pas encore disponible : les pièces et Premium achetés sur votre téléphone fonctionnent sur tous vos appareils. Les remboursements sont traités par celui qui a encaissé le paiement ; nous pouvons vous aider dans tous les cas.
+2. Pièces
+Vous pouvez demander un <b>remboursement intégral dans les 14 jours</b> suivant l’achat si les pièces de cet achat n’ont pas été dépensées.
+Si une partie a été dépensée, nous remboursons la partie non dépensée.
+Après un remboursement, les pièces achetées sont <b>retirées de votre solde</b> automatiquement.
+Les remboursements ne portent que sur les montants que vous avez payés. Les pièces bonus et les pièces gagnées ne sont pas remboursables.
+3. Abonnement Premium
+Vous pouvez résilier à tout moment : <b>Portefeuille → Premium → Résilier l’abonnement</b>. Premium reste actif jusqu’à la fin de la période payée, et vous ne serez plus débité.
+Vous pouvez demander le remboursement du <b>premier paiement</b> d’un abonnement dans un délai de 14 jours. Les périodes partielles ne sont pas remboursées au prorata, sauf lorsque la loi l’exige.
+Après un remboursement, Premium est désactivé.
+Premium payé en pièces (y compris par renouvellement automatique) n’est pas remboursé en argent ; nous ne recréditons sur votre solde les pièces dépensées pour Premium que si le débit résulte d’une erreur de notre part.
+4. Achats sur Google Play et l’App Store
+Les remboursements des achats effectués sur Android et iPhone suivent les règles de la boutique : pour Google Play, depuis la page de la commande dans Google Play ; pour l’App Store (une fois l’application iOS publiée), sur reportaproblem.apple.com. Nous pouvons aussi vous aider - il suffit de nous écrire. Les achats remboursés par une boutique sont retirés automatiquement de votre solde.
+5. Comment demander un remboursement
+Écrivez à <a href="mailto:support@eion.network">support@eion.network</a> en indiquant votre pseudo EION et le numéro de commande figurant dans l’e-mail de reçu (ou la date et le montant). Nous répondons sous 3 jours ouvrés.
+6. Débits par erreur
+Si vous avez été débité deux fois ou par erreur, nous remboursons ce paiement intégralement.
+7. Contestations de paiement et remboursements par les boutiques
+Si un paiement est contesté auprès de votre banque ou remboursé via Google Play ou l’App Store, les pièces achetées sont retirées de votre solde, Premium est désactivé et l’abonnement est résilié. Si vous avez déjà payé d’autres personnes avec ces pièces, le montant est récupéré auprès des destinataires, vos publicités sont arrêtées et votre compte est bloqué dans l’attente d’un examen. Merci de nous écrire d’abord - le remboursement est ainsi plus rapide et sans blocage.
+8. Vos droits
+Cette politique ne limite pas les droits que vous confère la législation de votre pays sur la protection des consommateurs. Si vous êtes dans l’UE ou au Royaume-Uni : pour les contenus numériques, le droit de rétractation prend fin dès que les pièces ou Premium sont fournis avec votre consentement - cela ne limite pas les remboursements décrits ci-dessus.
+<a href="/terms/">Conditions d’utilisation</a> · <a href="/privacy/">Politique de confidentialité</a>

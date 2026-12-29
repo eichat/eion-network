@@ -1,0 +1,45 @@
+Bezpieczeństwo i szyfrowanie
+Zaktualizowano 27 grudnia 2026 r.
+Ta strona wyjaśnia, jak EION chroni Twoje rozmowy: co jest szyfrowane, jakimi algorytmami, co może zobaczyć nasz serwer i gdzie kończy się ochrona. Wymieniamy też to, czego jeszcze nie ma, aby każdy mógł ocenić to samodzielnie.
+@4-20
+1. Klucze
+Każde urządzenie ma własną parę kluczy <b>X25519</b>, generowaną na urządzeniu, gdy jest potrzebna po raz pierwszy.
+Klucz prywatny jest przechowywany w bezpiecznym magazynie systemu operacyjnego (Android Keystore; Secret Service w Linuksie), a także - na wypadek, gdyby magazyn systemowy utracił wpisy - w prywatnych ustawieniach aplikacji. Klucz prywatny nigdy nie jest wysyłany na serwer.
+Na Androidzie kopia zapasowa danych aplikacji w chmurze jest wyłączona, więc klucz nie trafia też do kopii zapasowych Google.
+Na serwer przesyłany jest tylko klucz publiczny urządzenia, aby inni mogli szyfrować dla niego wiadomości.
+Klucza nie można odzyskać: jeśli odinstalujesz aplikację, wiadomości zaszyfrowanych dla starego klucza, które nie zostały jeszcze dostarczone, nie da się odczytać. Kopia klucza nie istnieje nigdzie poza urządzeniem - takie jest założenie.
+2. Jak szyfrowana jest wiadomość
+Dla każdej wiadomości aplikacja tworzy nową losową parę kluczy X25519.
+Wspólny sekret z kluczem każdego urządzenia odbiorcy jest obliczany za pomocą X25519 (ECDH) i przekształcany w klucz szyfrujący za pomocą <b>HKDF-SHA256</b> (z jednorazowym kluczem publicznym jako solą, więc każda wiadomość ma własny klucz).
+Treść jest szyfrowana algorytmem <b>AES-256-GCM</b>, który sprawdza również integralność: szyfrogramu zmienionego po drodze nie da się odszyfrować.
+Jeśli odbiorca ma kilka urządzeń (a także dla Twoich pozostałych urządzeń), klucz wiadomości jest szyfrowany osobno dla każdego z nich - do 255 urządzeń.
+<b>Załączniki</b> (zdjęcia, filmy, wiadomości głosowe, dokumenty) są szyfrowane na urządzeniu przed przesłaniem: plik - jednym losowym kluczem AES-256-GCM, a ten klucz - dla każdego urządzenia odbiorcy, jak opisano wyżej. Do magazynu trafia tylko szyfrogram.
+<b>Grupy</b> nie mają wspólnego klucza: każda wiadomość jest szyfrowana dla wszystkich urządzeń wszystkich osób, które są w grupie w chwili wysłania. Usunięty członek nie może czytać nowych wiadomości, a nowy widzi tylko to, co wysłano po jego dołączeniu (pilnuje tego także serwer). Jeśli w grupie jest ponad 255 urządzeń albo ktoś używa wersji aplikacji bez klucza szyfrującego, wiadomości w tej grupie są wysyłane bez szyfrowania.
+<b>Połączenia</b> korzystają z WebRTC z obowiązkowym szyfrowaniem <b>DTLS-SRTP</b>. Serwery przekaźnikowe, które pomagają nawiązać połączenie, przekazują tylko zaszyfrowany strumień.
+3. Co może zobaczyć nasz serwer
+Nawet w szyfrowanych czatach serwer potrzebuje pewnych danych, aby dostarczać wiadomości:
+kto do kogo pisze i kiedy (metadane);
+skład grup;
+nazwa i rozmiar pliku, długość wiadomości głosowej i jej wykres dźwięku;
+nick nadawcy lub nazwa grupy w powiadomieniu push, które Google (Firebase) dostarcza, gdy jesteś offline. Treści wiadomości nie ma w powiadomieniu.
+Bez szyfrowania przechowywane są <b>kanały</b> (są publiczne - szyfrowanie niczego by nie ukryło, a uniemożliwiłoby wyszukiwanie i podgląd), <b>naklejki</b> (wysyłany jest tylko kod naklejki ze sklepu) oraz <b>rozmowy z asystentem</b>, gdy działa on na naszym serwerze. Asystent pobrany na telefon działa na samym telefonie; na nasz serwer trafiają tylko zapytania, na przykład o pogodę lub kursy walut.
+4. Ograniczenia, o których warto wiedzieć
+<b>Nie ma jeszcze kodów weryfikacyjnych kluczy.</b> Klucze publiczne rozsyła nasz serwer. Szyfrowanie chroni przed kradzieżą bazy danych i dostępem z zewnątrz, ale na razie nie możesz samodzielnie sprawdzić, czy klucz rozmówcy nie został podmieniony.
+<b>Nie ma utajniania z wyprzedzeniem.</b> Klucz urządzenia jest długoterminowy: jeśli zostanie skradziony, można nim odszyfrować to, co serwer jeszcze przechowuje (do 7 dni w czatach prywatnych i 30 w grupach).
+<b>Najsłabszym punktem jest urządzenie.</b> Na urządzeniu wiadomości są przechowywane w postaci odszyfrowanej. Może je przeczytać każdy, kto ma dostęp do Twojego odblokowanego telefonu lub konta na komputerze.
+5. Serwer i dane
+Dostęp do bazy danych ma tylko nasz serwer; żądania aplikacji dotyczące Twoich danych wymagają tokena sesji.
+Hasła są przechowywane wyłącznie jako skróty bcrypt.
+Pliki są przechowywane w prywatnym magazynie i udostępniane przez linki, które wygasają.
+Codzienna kopia zapasowa bazy danych jest szyfrowana naszym kluczem przed wysłaniem do magazynu kopii.
+Operacje na monetach (przelewy, płatne subskrypcje i tym podobne) wymagają dodatkowo hasła konta, które nie jest przechowywane na urządzeniu.
+6. Niezależny audyt
+EION nie przeszedł jeszcze niezależnego audytu bezpieczeństwa. Przygotowujemy się do niego i opublikujemy tutaj jego wyniki. Do tego czasu ten opis jest naszym własnym i ręczymy za jego rzetelność.
+7. Zgłaszanie luk w zabezpieczeniach
+Jeśli znajdziesz problem z bezpieczeństwem w aplikacji, na serwerze lub na tej stronie, napisz na <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> z tematem „Security”. Możesz pisać po angielsku lub ukraińsku.
+Opisz, co jest podatne, jak to odtworzyć i do czego może to doprowadzić. Pomocne będą wersja aplikacji i informacja o urządzeniu.
+Potwierdzimy otrzymanie zgłoszenia w ciągu 7 dni i damy Ci znać, gdy problem zostanie naprawiony.
+Prosimy nie publikować szczegółów, dopóki poprawka nie zostanie wydana, a użytkownicy nie będą mieli czasu na aktualizację.
+Podczas testów nie uzyskuj dostępu do danych innych osób ani ich nie zmieniaj, nie przeciążaj serwisu i nie wysyłaj spamu. Korzystaj z własnych kont.
+Nie podejmiemy kroków prawnych przeciwko nikomu, kto prowadzi badania w dobrej wierze i przestrzega tych zasad. Nie mamy jeszcze programu płatnych nagród, ale za Twoją zgodą podziękujemy Ci publicznie.
+Kontakt dla badaczy bezpieczeństwa w standardowym formacie: <a href="/.well-known/security.txt">security.txt</a>.

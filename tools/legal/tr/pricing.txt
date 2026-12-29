@@ -1,0 +1,27 @@
+Fiyatlar
+Uygulama: EION - Android ve Linux için mesajlaşma uygulaması. Satıcı: Oleksandr Chemerys, şahıs işletmesi sahibi (FOP), support@eion.network
+EION ücretsizdir: mesajlar, aramalar, gruplar ve kanallar için ücret alınmaz. Yalnızca ek özellikler ücretlidir ve uygulamanın iç birimi olan <b>jetonlarla</b> ödenir.
+Jeton
+Paket
+Fiyat
+100 jeton
+500 jeton
+2.500 jeton
+10.000 jeton
+Jetonlarla şunlar ödenir: Premium, çıkartma paketleri, oyun temaları, kanal tanıtımı ve kanallardaki reklamlar, ücretli kanal abonelikleri, canlı yayınlardaki bağışlar, başka kişilere transferler, günlük ücretsiz limitleri aşan her şey (asistan istekleri, dosya yüklemeleri, otomatik çeviri), tekrar gönderilen SMS kodları (🪙 5, ilki ücretsizdir) ve oyunlarda hamleyi geri alma (🪙 5).
+<b>Her gün ücretsiz:</b> 15 yapay zekâ isteği, 200 MB yükleme ve Linux'ta 200 çeviri; Android'de çeviri sınırsızdır. Telefon numarası onaylanmamış yeni bir hesap ilk 3 gün boyunca günde 5 yapay zekâ isteği alır.
+Premium
+Dönem
+Parayla
+Jetonla
+Ay
+300 jeton
+Yıl
+2.520 jeton
+Premium şunları içerir: daha güçlü bir asistan modeli, 5 yerine 20 MB'a kadar dosyalar, özel takma ad rengi, takma adın altında durum, avatar çerçevesi, grup ve kanalların otomatik çevirisi, 2 ücretsiz kanal takviyesi, kanallarda reklam görmeme ve kendi kanalınızda reklamları kapatma seçeneği. Güncel listenin tamamı uygulamadaki Premium penceresindedir.
+Ücretli abonelik, iptal edilene kadar otomatik olarak yenilenir; istediğiniz zaman iptal edebilirsiniz. Google Play ücretsiz bir deneme ayı sunabilir - kişi başına bir kez.
+Para birimi ve vergiler
+ABD doları cinsinden fiyatlar temel fiyatlardır (ABD'de, vergi hariç). Diğer ülkelerde mağaza, vergiler (KDV veya başka bir vergi) dahil olmak üzere kendi para biriminizde yerel bir fiyat belirler - bu fiyat, döviz kuruna göre hesaplanan tutardan yüksek veya düşük olabilir. Uygulama bu yerel fiyatı gösterir ve nihai tutarı onaylamadan önce görürsünüz.
+Ödemeyi kim alır
+Satın alma işlemleri uygulamada yapılır: Android'de <b>Google Play</b> üzerinden, iPhone'da ise iOS uygulaması yayınlandığında <b>App Store</b> üzerinden (henüz mevcut değildir). Bilgisayarda satın alma henüz mümkün değildir: telefonunuzda satın aldığınız jetonlar ve Premium tüm cihazlarınızda geçerlidir.
+İadeler <a href="/refunds/">İade Politikası</a> uyarınca yapılır. Jeton ve Premium kuralları <a href="/terms/">Hizmet Şartları</a> içindedir.

@@ -1,0 +1,20 @@
+Account en gegevens verwijderen
+App: EION. Ontwikkelaar: Oleksandr Chemerys, individueel ondernemer (FOP), support@eion.network
+Optie 1 - in de app
+Open EION en log in op uw account.
+Ga naar <b>Profielinstellingen</b> (profielpictogram).
+Kies <b>“Account verwijderen”</b> en bevestig met uw wachtwoord.
+Optie 2 - op verzoek
+Als u geen toegang tot de app hebt, mail dan naar <a href="mailto:support@eion.network">support@eion.network</a> vanaf het e-mailadres dat aan het account is gekoppeld en vermeld uw bijnaam. Wij verwijderen het account binnen 30 dagen en sturen u een bevestiging.
+Wat wordt verwijderd
+Profiel: bijnaam, e-mailadres, telefoonnummer, avatar, status.
+Uw privéberichten met de bijbehorende bestanden en uw emoji-reacties.
+Saldo van EION-munten en Premium-status - <b>zonder vergoeding</b>.
+Sessie- en pushtokens, kanaalabonnementen, groepslidmaatschappen.
+Wat kan achterblijven
+Uw berichten in groepen en uw berichten en reacties in kanalen - andere deelnemers zien die nog steeds.
+Kopieën van berichten die op apparaten van andere gebruikers zijn opgeslagen - daar hebben wij geen toegang toe.
+Gede-identificeerde technische logboeken en crashrapporten - die worden beperkte tijd bewaard, zonder uw naam.
+Gegevens die wij wettelijk verplicht zijn te bewaren.
+<b>Verwijderen kan niet ongedaan worden gemaakt.</b> Accounts, correspondentie en munten kunnen daarna niet worden hersteld.
+<a href="/privacy/">Privacybeleid</a> · <a href="/terms/">Gebruiksvoorwaarden</a>

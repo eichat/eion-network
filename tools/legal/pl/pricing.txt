@@ -1,0 +1,27 @@
+Cennik
+Aplikacja: EION - komunikator na Androida i Linuksa. Sprzedawca: Oleksandr Chemerys, indywidualny przedsiębiorca (FOP), support@eion.network
+EION jest bezpłatny: wiadomości, połączenia, grupy i kanały nic nie kosztują. Płatne są tylko funkcje dodatkowe, za które płaci się <b>monetami</b> - wewnętrznymi jednostkami aplikacji.
+Monety
+Pakiet
+Cena
+100 monet
+500 monet
+2500 monet
+10 000 monet
+Monetami płaci się za: Premium, zestawy naklejek, motywy gier, promocję kanału i reklamy w kanałach, płatne subskrypcje kanałów, darowizny podczas transmisji na żywo, przelewy do innych osób oraz wszystko powyżej bezpłatnych limitów dziennych (zapytania do asystenta, przesyłanie plików, automatyczne tłumaczenie), ponowne kody SMS (🪙 5, pierwszy jest bezpłatny) i cofnięcie ruchu w grach (🪙 5).
+<b>Bezpłatnie każdego dnia:</b> 15 zapytań do AI, 200 MB przesyłanych plików i 200 tłumaczeń na Linuksie; na Androidzie tłumaczenie nie ma limitu. Nowe konto bez potwierdzonego numeru telefonu otrzymuje przez pierwsze 3 dni 5 zapytań do AI dziennie.
+Premium
+Okres
+Za pieniądze
+Za monety
+Miesiąc
+300 monet
+Rok
+2520 monet
+Premium obejmuje: mocniejszy model asystenta, pliki do 20 MB zamiast 5, własny kolor nicku, status pod nickiem, ramkę awatara, automatyczne tłumaczenie grup i kanałów, 2 bezpłatne wzmocnienia kanałów, brak reklam w kanałach oraz możliwość wyłączenia reklam we własnym kanale. Pełna, aktualna lista znajduje się w oknie Premium w aplikacji.
+Płatna subskrypcja odnawia się automatycznie do czasu anulowania; możesz ją anulować w dowolnym momencie. Google Play może zaoferować bezpłatny miesiąc próbny - raz na osobę.
+Waluta i podatki
+Ceny w dolarach amerykańskich są cenami bazowymi (w USA, przed opodatkowaniem). W innych krajach sklep ustala cenę lokalną w Twojej walucie, zawierającą podatki (VAT lub inny podatek) - może być ona wyższa lub niższa niż wynikałoby to z przeliczenia po kursie. Aplikacja pokazuje tę cenę lokalną, a ostateczną kwotę widzisz przed potwierdzeniem.
+Kto pobiera płatność
+Zakupów dokonuje się w aplikacji: na Androidzie przez <b>Google Play</b>, na iPhonie przez <b>App Store</b>, gdy aplikacja na iOS zostanie wydana (na razie nie jest dostępna). Zakup na komputerze nie jest jeszcze dostępny: monety i Premium kupione na telefonie działają na wszystkich Twoich urządzeniach.
+Zwroty - zgodnie z <a href="/refunds/">Polityką zwrotów</a>. Zasady dotyczące monet i Premium zawiera <a href="/terms/">Regulamin</a>.

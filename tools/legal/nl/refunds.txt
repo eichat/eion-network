@@ -1,0 +1,25 @@
+Terugbetalingsbeleid
+Van kracht vanaf 8 november 2026. App: EION. Ontwikkelaar: Oleksandr Chemerys, individueel ondernemer (FOP), support@eion.network
+1. Wie verkoopt
+Aankopen in EION worden in de app gedaan: op Android via <b>Google Play</b>, op iPhone via de <b>App Store</b> zodra de iOS-app is uitgebracht (die is nog niet beschikbaar). Kopen op een computer is nog niet mogelijk: munten en Premium die u op uw telefoon koopt, werken op al uw apparaten. Terugbetalingen worden verwerkt door de partij die de betaling heeft ontvangen; wij kunnen in alle gevallen helpen.
+2. Munten
+U kunt een <b>volledige terugbetaling binnen 14 dagen</b> na aankoop aanvragen als de munten uit die aankoop niet zijn uitgegeven.
+Als een deel ervan is uitgegeven, betalen wij het niet-uitgegeven deel terug.
+Na een terugbetaling worden de gekochte munten automatisch <b>van uw saldo afgeschreven</b>.
+Terugbetalingen gelden alleen voor de bedragen die u hebt betaald. Bonusmunten en verdiende munten worden niet terugbetaald.
+3. Premium-abonnement
+U kunt op elk moment opzeggen: <b>Portemonnee → Premium → Abonnement opzeggen</b>. Premium blijft actief tot het einde van de betaalde periode en er wordt niets meer in rekening gebracht.
+U kunt binnen 14 dagen terugbetaling aanvragen van de <b>eerste betaling</b> van een abonnement. Gedeeltelijke periodes worden niet naar rato terugbetaald, behalve waar de wet dat vereist.
+Na een terugbetaling wordt Premium uitgeschakeld.
+Premium dat met munten is betaald (ook via automatische verlenging) wordt niet in geld terugbetaald; wij zetten aan Premium uitgegeven munten alleen terug op uw saldo als de afschrijving onze fout was.
+4. Aankopen via Google Play en de App Store
+Voor terugbetaling van aankopen op Android en iPhone gelden de regels van de store: in Google Play via de bestelpagina in Google Play; in de App Store (zodra de iOS-app is uitgebracht) via reportaproblem.apple.com. Wij kunnen ook helpen - schrijf ons gewoon. Aankopen die door een store zijn terugbetaald, worden automatisch van uw saldo afgeschreven.
+5. Hoe u een terugbetaling aanvraagt
+Mail naar <a href="mailto:support@eion.network">support@eion.network</a> met uw EION-bijnaam en het bestelnummer uit de e-mail met uw aankoopbewijs (of de datum en het bedrag). Wij antwoorden binnen 3 werkdagen.
+6. Onterechte afschrijvingen
+Als er twee keer of per vergissing een bedrag bij u is afgeschreven, betalen wij die betaling volledig terug.
+7. Terugboekingen en terugbetalingen door de store
+Als een betaling bij uw bank wordt betwist of via Google Play of de App Store wordt terugbetaald, worden de gekochte munten van uw saldo afgeschreven, wordt Premium uitgeschakeld en wordt het abonnement beëindigd. Als u met die munten al andere mensen hebt betaald, wordt het bedrag teruggevorderd van de ontvangers, worden uw advertenties stopgezet en wordt uw account geblokkeerd in afwachting van controle. Schrijf ons daarom eerst - dan verloopt de terugbetaling sneller en zonder blokkering.
+8. Uw rechten
+Dit beleid beperkt uw rechten op grond van het consumentenrecht van uw land niet. Als u zich in de EU of het VK bevindt: voor digitale inhoud eindigt het herroepingsrecht zodra munten of Premium met uw toestemming zijn geleverd - dit beperkt de hierboven beschreven terugbetalingen niet.
+<a href="/terms/">Gebruiksvoorwaarden</a> · <a href="/privacy/">Privacybeleid</a>

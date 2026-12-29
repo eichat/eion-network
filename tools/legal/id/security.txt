@@ -1,0 +1,45 @@
+Keamanan dan enkripsi
+Diperbarui 27 Desember 2026.
+Halaman ini menjelaskan bagaimana EION melindungi percakapan Anda: apa yang dienkripsi, dengan algoritma apa, apa yang dapat dilihat server kami, dan di mana batas perlindungannya. Kami juga mencantumkan apa yang belum ada, agar Anda dapat menilainya sendiri.
+@4-20
+1. Kunci
+Setiap perangkat memiliki pasangan kunci <b>X25519</b> sendiri, yang dibuat di perangkat saat pertama kali diperlukan.
+Kunci privat disimpan di penyimpanan aman sistem operasi (Android Keystore; Secret Service di Linux) dan, sebagai cadangan jika penyimpanan sistem kehilangan entri, di pengaturan privat aplikasi. Kunci privat tidak pernah dikirim ke server.
+Pencadangan data aplikasi ke cloud dinonaktifkan di Android, sehingga kunci juga tidak masuk ke cadangan Google.
+Hanya kunci publik perangkat yang diunggah, agar orang lain dapat mengenkripsi untuk perangkat itu.
+Kunci tidak dapat dipulihkan: jika Anda menghapus instalan aplikasi, pesan yang dienkripsi untuk kunci lama dan belum tersampaikan tidak dapat dibaca. Tidak ada salinan kunci di mana pun selain di perangkat - memang dirancang demikian.
+2. Bagaimana pesan dienkripsi
+Untuk setiap pesan, aplikasi membuat pasangan kunci X25519 acak yang baru.
+Rahasia bersama dengan kunci setiap perangkat penerima dihitung dengan X25519 (ECDH) dan diubah menjadi kunci enkripsi dengan <b>HKDF-SHA256</b> (dengan kunci publik sekali pakai sebagai salt, sehingga setiap pesan memiliki kuncinya sendiri).
+Isinya dienkripsi dengan <b>AES-256-GCM</b>, yang juga memeriksa integritas: teks terenkripsi yang diubah di perjalanan tidak akan dapat didekripsi.
+Jika penerima memiliki beberapa perangkat (dan untuk perangkat Anda yang lain), kunci pesan dibungkus secara terpisah untuk masing-masing perangkat - hingga 255 perangkat.
+<b>Lampiran</b> (foto, video, pesan suara, dokumen) dienkripsi di perangkat sebelum diunggah: file dengan satu kunci AES-256-GCM acak, dan kunci itu untuk setiap perangkat penerima seperti di atas. Hanya teks terenkripsi yang sampai ke penyimpanan.
+<b>Grup</b> tidak memiliki kunci bersama: setiap pesan dienkripsi untuk semua perangkat milik semua orang yang ada di grup pada saat pengiriman. Anggota yang dikeluarkan tidak dapat membaca pesan baru, dan anggota baru hanya melihat apa yang dikirim setelah ia bergabung (server juga menegakkan hal ini). Jika grup memiliki lebih dari 255 perangkat, atau ada yang memakai versi aplikasi tanpa kunci enkripsi, pesan di grup itu dikirim tanpa enkripsi.
+<b>Panggilan</b> menggunakan WebRTC dengan enkripsi <b>DTLS-SRTP</b> yang wajib. Server perantara yang membantu menghubungkan panggilan hanya meneruskan aliran data terenkripsi.
+3. Apa yang dapat dilihat server kami
+Bahkan di chat terenkripsi, server memerlukan sejumlah data untuk mengirimkan pesan:
+siapa menulis kepada siapa dan kapan (metadata);
+keanggotaan grup;
+nama file, ukurannya, durasi pesan suara dan bentuk gelombangnya;
+nama panggilan pengirim atau nama grup dalam notifikasi push yang dikirimkan Google (Firebase) saat Anda offline. Teks pesan tidak ada dalam notifikasi.
+Yang disimpan tanpa enkripsi adalah <b>kanal</b> (kanal bersifat publik - enkripsi tidak akan menyembunyikan apa pun, tetapi akan merusak pencarian dan pratinjau), <b>stiker</b> (hanya kode stiker di toko yang dikirim), dan <b>percakapan dengan asisten</b> saat asisten berjalan di server kami. Asisten yang diunduh ke ponsel Anda berjalan di ponsel itu sendiri; hanya pencarian data seperti cuaca atau nilai tukar yang dikirim ke server kami.
+4. Batasan yang perlu Anda ketahui
+<b>Belum ada kode verifikasi kunci.</b> Kunci publik didistribusikan oleh server kami. Enkripsi melindungi dari pencurian basis data dan akses dari luar, tetapi untuk saat ini Anda tidak dapat memeriksa sendiri bahwa kunci kontak Anda tidak ditukar.
+<b>Tidak ada forward secrecy.</b> Kunci perangkat bersifat jangka panjang: jika dicuri, kunci itu dapat mendekripsi apa yang masih disimpan server (hingga 7 hari untuk chat pribadi dan 30 untuk grup).
+<b>Perangkat adalah titik terlemah.</b> Pesan disimpan di perangkat dalam keadaan terdekripsi. Siapa pun yang memiliki akses ke ponsel Anda yang tidak terkunci atau ke akun komputer Anda dapat membacanya.
+5. Server dan data
+Hanya server kami yang memiliki akses ke basis data; permintaan aplikasi atas data Anda memerlukan token sesi.
+Kata sandi hanya disimpan sebagai hash bcrypt.
+File disimpan di penyimpanan privat dan diberikan melalui tautan yang memiliki masa berlaku.
+Cadangan basis data harian dienkripsi dengan kunci kami sebelum dikirim ke penyimpanan cadangan.
+Tindakan dengan koin (transfer, langganan berbayar, dan sebagainya) juga memerlukan kata sandi akun Anda, yang tidak disimpan di perangkat.
+6. Audit independen
+EION belum pernah menjalani audit keamanan independen. Kami sedang mempersiapkannya dan akan menerbitkan temuannya di sini. Sampai saat itu, uraian ini adalah uraian kami sendiri, dan kami bertanggung jawab atas keakuratannya.
+7. Melaporkan kerentanan
+Jika Anda menemukan masalah keamanan di aplikasi, server, atau situs web ini, tulis ke <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> dengan subjek “Security”. Anda dapat menulis dalam bahasa Inggris atau Ukraina.
+Jelaskan apa yang rentan, cara mereproduksinya, dan apa akibat yang mungkin timbul. Versi aplikasi dan perangkat akan membantu.
+Kami akan mengonfirmasi penerimaan laporan Anda dalam 7 hari dan memberi tahu Anda ketika masalahnya sudah diperbaiki.
+Harap jangan memublikasikan detailnya sampai perbaikan dirilis dan pengguna memiliki waktu untuk memperbarui aplikasi.
+Saat menguji, jangan mengakses atau mengubah data orang lain, jangan membebani layanan secara berlebihan, dan jangan mengirim spam. Gunakan akun Anda sendiri.
+Kami tidak akan mengambil tindakan hukum terhadap siapa pun yang meneliti dengan iktikad baik dan mengikuti aturan ini. Belum ada program imbalan berbayar, tetapi dengan izin Anda kami akan berterima kasih kepada Anda secara publik.
+Kontak untuk peneliti keamanan dalam format standar: <a href="/.well-known/security.txt">security.txt</a>.

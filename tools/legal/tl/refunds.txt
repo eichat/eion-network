@@ -1,0 +1,25 @@
+Patakaran sa Refund
+May bisa mula Nobyembre 8, 2026. App: EION. Developer: Oleksandr Chemerys, indibidwal na negosyante (FOP), support@eion.network
+1. Sino ang nagbebenta
+Sa app ginagawa ang mga pagbili sa EION: sa Android sa pamamagitan ng <b>Google Play</b>, sa iPhone sa pamamagitan ng <b>App Store</b> kapag nailabas na ang iOS app (hindi pa ito available). Hindi pa puwedeng bumili sa computer: gumagana sa lahat ng device mo ang coins at Premium na binili sa phone mo. Kung sino ang tumanggap ng bayad, siya ang nagpoproseso ng refund; makakatulong kami sa bawat kaso.
+2. Coins
+Puwede kang humiling ng <b>buong refund sa loob ng 14 na araw</b> mula sa pagbili kung hindi pa nagagastos ang coins mula sa pagbiling iyon.
+Kung nagastos na ang bahagi ng mga ito, ire-refund namin ang bahaging hindi pa nagagastos.
+Pagkatapos ng refund, awtomatikong <b>inaalis sa balanse mo</b> ang biniling coins.
+Mga halagang binayaran mo lang ang saklaw ng refund. Walang refund para sa bonus na coins at kinitang coins.
+3. Premium subscription
+Puwede kang magkansela anumang oras: <b>Wallet → Premium → Kanselahin ang subscription</b>. Mananatiling aktibo ang Premium hanggang sa katapusan ng bayad na panahon, at hindi ka na sisingilin muli.
+Puwede kang humiling ng refund ng <b>unang bayad</b> sa isang subscription sa loob ng 14 na araw. Hindi nire-refund nang proporsyonal ang mga bahagi ng panahon, maliban kung iniaatas ng batas.
+Pagkatapos ng refund, ino-off ang Premium.
+Hindi nire-refund sa pera ang Premium na binayaran gamit ang coins (kasama ang awtomatikong renewal); ibinabalik namin sa balanse mo ang coins na nagastos sa Premium tanging kung pagkakamali namin ang pagsingil.
+4. Mga pagbili sa Google Play at App Store
+Sinusunod ng mga refund sa mga pagbili sa Android at iPhone ang mga patakaran ng store: sa Google Play, mula sa page ng order sa Google Play; sa App Store (kapag nailabas na ang iOS app), sa reportaproblem.apple.com. Makakatulong din kami - sumulat ka lang sa amin. Awtomatikong inaalis sa balanse mo ang mga pagbiling na-refund ng store.
+5. Paano humiling ng refund
+Mag-email sa <a href="mailto:support@eion.network">support@eion.network</a> at ilagay ang palayaw mo sa EION at ang numero ng order mula sa email ng resibo mo (o ang petsa at halaga). Sumasagot kami sa loob ng 3 araw ng trabaho.
+6. Mga maling pagsingil
+Kung dalawang beses kang nasingil o nasingil ka nang mali, ire-refund namin nang buo ang bayad na iyon.
+7. Mga chargeback at refund ng store
+Kung dinispute ang isang bayad sa bangko mo o na-refund ito sa pamamagitan ng Google Play o App Store, inaalis sa balanse mo ang biniling coins, ino-off ang Premium at kinakansela ang subscription. Kung naibayad mo na sa ibang tao ang coins na iyon, binabawi ang halaga mula sa mga tumanggap, itinitigil ang mga ad mo at bina-block ang account mo habang hinihintay ang pagsusuri. Pakiusap, sumulat ka muna sa amin - mas mabilis ang refund sa ganoong paraan at walang pag-block.
+8. Mga karapatan mo
+Hindi nililimitahan ng patakarang ito ang mga karapatan mo sa ilalim ng batas sa proteksyon ng mamimili ng bansa mo. Kung nasa EU o UK ka: para sa digital na content, nagtatapos ang karapatang umatras sa pagbili kapag naibigay na ang coins o Premium nang may pahintulot mo - hindi nito nililimitahan ang mga refund na inilarawan sa itaas.
+<a href="/terms/">Mga Tuntunin ng Serbisyo</a> · <a href="/privacy/">Patakaran sa Privacy</a>

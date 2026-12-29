@@ -1,0 +1,160 @@
+<!-- Згенеровано tools/build-legal.py - не правити вручну. -->
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Güvenlik ve şifreleme - EION</title>
+<meta name="description" content="Bu sayfa EION&#x27;un yazışmalarınızı nasıl koruduğunu açıklar: nelerin, hangi algoritmalarla şifrelendiğini, sunucumuzun neleri görebildiğini ve korumanın nere">
+<link rel="canonical" href="https://eion.network/tr/security/">
+<meta property="og:title" content="Güvenlik ve şifreleme - EION">
+<meta property="og:description" content="Bu sayfa EION&#x27;un yazışmalarınızı nasıl koruduğunu açıklar: nelerin, hangi algoritmalarla şifrelendiğini, sunucumuzun neleri görebildiğini ve korumanın nere">
+<meta property="og:url" content="https://eion.network/tr/security/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EION">
+<meta property="og:image" content="https://eion.network/img/og/tr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{--neon:#00d4ff;--bg:#020c14;--bg2:#0a1628;--text:#e8f4f8;--text2:#7ab8cc;--line:rgba(0,212,255,.16);--card:rgba(10,22,40,.5)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Onest',system-ui,-apple-system,sans-serif;line-height:1.72;font-size:16px}
+.glow{position:fixed;top:-40vh;left:50%;transform:translateX(-50%);width:120vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at center,rgba(0,212,255,.08),transparent 62%)}
+.wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 22px 90px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;
+  letter-spacing:.14em;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.brand:hover{color:var(--neon)}
+.lang{display:flex;gap:8px}
+.lang button{font:inherit;font-size:13px;padding:7px 15px;border:1px solid var(--line);background:var(--card);
+  color:var(--text2);border-radius:9px;cursor:pointer;transition:.2s}
+.lang button:hover{color:var(--neon);border-color:var(--neon)}
+.lang button[aria-pressed="true"]{background:var(--neon);border-color:var(--neon);color:#02121c;font-weight:600}
+h1{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.01em;
+  margin:26px 0 6px;line-height:1.25}
+h2{font-size:clamp(15px,2.4vw,18px);font-weight:700;letter-spacing:-.01em;
+  margin:40px 0 12px;color:var(--neon)}
+h3{font-size:16px;font-weight:600;margin:26px 0 7px;color:var(--text)}
+p,li{color:var(--text2)}
+p{margin-bottom:12px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin:5px 0}
+b,strong{color:var(--text);font-weight:600}
+.meta{color:var(--text2);font-size:14px;opacity:.75;margin-bottom:30px}
+.testnote{border:1px solid #d99a2b;border-radius:10px;padding:14px 16px;margin:0 0 28px;background:rgba(217,154,43,.08);font-size:15px;line-height:1.55}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--neon);
+  border-radius:12px;padding:18px 22px;margin:22px 0}
+.box p:last-child{margin-bottom:0}
+a{color:var(--neon);text-decoration:none;border-bottom:1px solid rgba(0,212,255,.3)}
+a:hover{border-bottom-color:var(--neon)}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:14.5px;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:10px 13px;text-align:left;vertical-align:top;white-space:normal}
+th{background:var(--card);color:var(--text);font-weight:600;font-size:13px;letter-spacing:.03em}
+footer{border-top:1px solid var(--line);margin-top:52px;padding-top:24px;color:var(--text2);font-size:14px;text-align:center}
+footer a{margin:0 9px;border-bottom:none;color:var(--text2)}
+footer a:hover{color:var(--neon)}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
+</style>
+<link rel="stylesheet" href="/service.css">
+</head>
+<body class="lang-tr">
+<nav id="nav"><a class="brand" href="/tr/">EION</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/tr/#features">Özellikler</a></li>
+    <li><a href="/tr/#download">İndir</a></li>
+    <li><a href="/tr/dome/">KUBBE</a></li>
+    <li><a href="/tr/pricing/">Fiyatlar</a></li>
+    <li><a href="/tr/#roadmap">Yol Haritası</a></li>
+    <li><a href="/tr/#faq">SSS</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang"><select id="langSel" aria-label="Language"><option value="/security/" lang="en">English</option><option value="/fr/security/" lang="fr">Français</option><option value="/de/security/" lang="de">Deutsch</option><option value="/ja/security/" lang="ja">日本語</option><option value="/ko/security/" lang="ko">한국어</option><option value="/zh/security/" lang="zh">中文</option><option value="/es/security/" lang="es">Español</option><option value="/ar/security/" lang="ar">العربية</option><option value="/pt/security/" lang="pt">Português</option><option value="/ru/security/" lang="ru">Русский</option><option value="/tr/security/" lang="tr" selected>Türkçe</option><option value="/hi/security/" lang="hi">हिन्दी</option><option value="/vi/security/" lang="vi">Tiếng Việt</option><option value="/uk/security/" lang="uk">Українська</option><option value="/id/security/" lang="id">Indonesia</option><option value="/th/security/" lang="th">ไทย</option><option value="/tl/security/" lang="tl">Filipino</option><option value="/nl/security/" lang="nl">Nederlands</option><option value="/pl/security/" lang="pl">Polski</option><option value="/it/security/" lang="it">Italiano</option><option value="/bn/security/" lang="bn">বাংলা</option></select></div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+<div class="wrap">
+<div class="glow"></div>
+<section role="main">
+<h1>Güvenlik ve şifreleme</h1>
+<p class="meta">Güncelleme: 27 Aralık 2026.</p>
+<p>Bu sayfa EION'un yazışmalarınızı nasıl koruduğunu açıklar: nelerin, hangi algoritmalarla şifrelendiğini, sunucumuzun neleri görebildiğini ve korumanın nerede bittiğini. Kendiniz değerlendirebilmeniz için henüz olmayanları da listeliyoruz.</p>
+
+<!--enc-en--><div class="enc"><div class="enc-flow"><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="you">Senin cihazın</b><div class="enc-msg"><span data-enc="msg">Yedide buluşalım mı?</span></div><small data-enc="key">Anahtar burada</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node enc-mid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><b data-enc="server">EION sunucusu</b><div class="enc-msg"><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code></div><small data-enc="cipher">Anahtar yok</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="peer">Karşı tarafın cihazı</b><div class="enc-msg"><span data-enc="msg">Yedide buluşalım mı?</span></div><small data-enc="key">Anahtar burada</small></div></div><div class="enc-cards"><div class="enc-card ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg><h2 data-enc="yes">Şifreli</h2><ul><li data-enc="yes1">Özel sohbetler ve gruplar: metin, fotoğraf, video, sesli mesaj, belge</li><li data-enc="yes2">Aramalar</li></ul></div><div class="enc-card no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 9.6-2M5 11h14v10H5z"/></svg><h2 data-enc="no">Şifreli değil</h2><ul><li data-enc="no1">Kanallar: herkese açıktır, isteyen abone olabilir</li><li data-enc="no2">Sunucumuzdan yanıt verdiğinde asistanla konuşmalar</li><li data-enc="no3">255’ten fazla cihazın olduğu veya birinin eski EION sürümü kullandığı gruplar</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h2 data-enc="srv">Sunucu ne görür</h2><ul><li data-enc="srv1">Kimin kime ne zaman yazdığını, kimin hangi grupta olduğunu</li><li data-enc="srv2">Dosyanın adını ve boyutunu, sesli mesajın süresini</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 data-enc="todo">Henüz olmayanlar</h2><ul><li data-enc="todo1">Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendin kontrol edemezsin</li><li data-enc="todo2">Bağımsız güvenlik denetimi</li><li data-enc="todo3">İleri gizlilik: çalınan bir cihaz anahtarıyla sunucuda hâlâ duranların şifresi çözülebilir</li></ul></div></div></div><!--/enc-->
+
+<h2>1. Anahtarlar</h2>
+<ul>
+  <li>Her cihazın, ilk gerek duyulduğunda cihazda oluşturulan kendi <b>X25519</b> anahtar çifti vardır.</li>
+  <li>Özel anahtar, işletim sisteminin güvenli deposunda (Android Keystore; Linux'ta Secret Service) ve sistem deposunun kayıtları kaybetmesi ihtimaline karşı yedek olarak uygulamanın özel ayarlarında tutulur. Özel anahtar hiçbir zaman sunucuya gönderilmez.</li>
+  <li>Android'de uygulama verilerinin bulut yedeklemesi devre dışıdır; dolayısıyla anahtar Google yedeklerine de girmez.</li>
+  <li>Başkalarının o cihaz için şifreleme yapabilmesi amacıyla yalnızca cihazın açık anahtarı yüklenir.</li>
+  <li>Anahtar kurtarılamaz: uygulamayı kaldırırsanız, eski anahtar için şifrelenmiş ve henüz teslim edilmemiş mesajlar okunamaz. Anahtarın cihaz dışında hiçbir yerde kopyası yoktur - bu bilinçli bir tercihtir.</li>
+</ul>
+
+<h2>2. Bir mesaj nasıl şifrelenir</h2>
+<ol>
+  <li>Uygulama her mesaj için yeni, rastgele bir X25519 anahtar çifti oluşturur.</li>
+  <li>Her alıcı cihazın anahtarıyla X25519 (ECDH) kullanılarak ortak bir sır hesaplanır ve bu sır <b>HKDF-SHA256</b> ile bir şifreleme anahtarına dönüştürülür (tuz olarak tek kullanımlık açık anahtar kullanılır, böylece her mesajın kendi anahtarı olur).</li>
+  <li>İçerik, bütünlüğü de denetleyen <b>AES-256-GCM</b> ile şifrelenir: iletim sırasında değiştirilmiş şifreli metin çözülmez.</li>
+  <li>Alıcının birden fazla cihazı varsa (ve sizin diğer cihazlarınız için), mesaj anahtarı her biri için ayrı ayrı şifrelenir - en fazla 255 cihaz.</li>
+</ol>
+<p><b>Ekler</b> (fotoğraflar, videolar, sesli mesajlar, belgeler) yüklenmeden önce cihazda şifrelenir: dosya tek bir rastgele AES-256-GCM anahtarıyla, bu anahtar da her alıcı cihaz için yukarıdaki şekilde. Depolamaya yalnızca şifreli veri ulaşır.</p>
+<p><b>Grupların</b> ortak bir anahtarı yoktur: her mesaj, gönderildiği anda gruptaki herkesin tüm cihazları için şifrelenir. Gruptan çıkarılan üye yeni mesajları okuyamaz, yeni üye ise yalnızca katıldıktan sonra gönderilenleri görür (sunucu da bu kuralı uygular). Bir grupta 255'ten fazla cihaz varsa veya biri şifreleme anahtarı olmayan bir uygulama sürümü kullanıyorsa, o gruptaki mesajlar şifrelenmeden gönderilir.</p>
+<p><b>Aramalar</b>, zorunlu <b>DTLS-SRTP</b> şifrelemesiyle WebRTC kullanır. Aramanın bağlanmasına yardımcı olan aktarma sunucuları yalnızca şifreli akışı iletir.</p>
+
+<h2>3. Sunucumuz neleri görebilir</h2>
+<p>Şifreli sohbetlerde bile sunucu, mesajları teslim etmek için bazı verilere ihtiyaç duyar:</p>
+<ul>
+  <li>kimin kime ne zaman yazdığı (meta veriler);</li>
+  <li>grup üyeliği;</li>
+  <li>dosyanın adı ve boyutu, sesli mesajın süresi ve dalga biçimi;</li>
+  <li>siz çevrimdışıyken Google'ın (Firebase) ilettiği anlık bildirimdeki gönderen takma adı veya grup adı. Mesaj metni bildirimde yer almaz.</li>
+</ul>
+<p>Şifrelenmeden saklananlar: <b>kanallar</b> (herkese açıktırlar - şifreleme hiçbir şeyi gizlemez, ama aramayı ve önizlemeleri bozardı), <b>çıkartmalar</b> (yalnızca çıkartmanın mağazadaki kodu gönderilir) ve sunucumuzda çalıştığında <b>asistanla yapılan konuşmalar</b>. Telefonunuza indirilen asistan telefonun kendisinde çalışır; sunucumuza yalnızca hava durumu veya döviz kuru gibi sorgular gider.</p>
+
+<h2>4. Bilmeniz gereken sınırlar</h2>
+<ul>
+  <li><b>Henüz anahtar doğrulama kodları yok.</b> Açık anahtarları sunucumuz dağıtır. Şifreleme, veritabanının çalınmasına ve dışarıdan erişime karşı korur, ancak kişinizin anahtarının değiştirilmediğini şimdilik kendiniz kontrol edemezsiniz.</li>
+  <li><b>İleriye dönük gizlilik yok.</b> Cihaz anahtarı uzun ömürlüdür: çalınırsa, sunucunun hâlâ sakladıklarının şifresini çözebilir (birebir sohbetlerde 7, gruplarda 30 güne kadar).</li>
+  <li><b>En zayıf nokta cihazdır.</b> Mesajlar cihazda şifresi çözülmüş olarak saklanır. Kilidi açık telefonunuza veya bilgisayar hesabınıza erişebilen herkes onları okuyabilir.</li>
+</ul>
+
+<h2>5. Sunucu ve veriler</h2>
+<ul>
+  <li>Veritabanına yalnızca sunucumuz erişebilir; uygulamanın verilerinize ilişkin istekleri için oturum belirteci gerekir.</li>
+  <li>Şifreler yalnızca bcrypt özetleri olarak saklanır.</li>
+  <li>Dosyalar özel depolamada tutulur ve süresi dolan bağlantılar üzerinden sunulur.</li>
+  <li>Veritabanının günlük yedeği, yedekleme deposuna gönderilmeden önce anahtarımızla şifrelenir.</li>
+  <li>Jeton işlemleri (transferler, ücretli abonelikler vb.) ayrıca, cihazda saklanmayan hesap şifrenizi gerektirir.</li>
+</ul>
+
+<h2>6. Bağımsız denetim</h2>
+<p>EION henüz bağımsız bir güvenlik denetiminden geçmedi. Buna hazırlanıyoruz ve sonuçları burada yayınlayacağız. O zamana kadar bu açıklama bize aittir ve doğruluğunun arkasındayız.</p>
+
+<h2>7. Güvenlik açığı bildirme</h2>
+<p>Uygulamada, sunucuda veya bu web sitesinde bir güvenlik sorunu bulduysanız, <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> adresine “Security” konusuyla yazın. İngilizce veya Ukraynaca yazabilirsiniz.</p>
+<ul>
+  <li>Neyin savunmasız olduğunu, sorunun nasıl yeniden oluşturulacağını ve nelere yol açabileceğini açıklayın. Uygulama sürümü ve cihaz bilgisi işimizi kolaylaştırır.</li>
+  <li>Bildiriminizi aldığımızı 7 gün içinde teyit eder ve sorun giderildiğinde size haber veririz.</li>
+  <li>Lütfen düzeltme yayınlanana ve kullanıcılar güncelleme yapacak zamanı bulana kadar ayrıntıları yayınlamayın.</li>
+  <li>Test sırasında başkalarının verilerine erişmeyin veya bunları değiştirmeyin, hizmeti aşırı yüklemeyin ve spam göndermeyin. Kendi hesaplarınızı kullanın.</li>
+</ul>
+<p>İyi niyetle araştırma yapan ve bu kurallara uyan hiç kimseye karşı yasal işlem başlatmayız. Henüz ücretli bir ödül programı yok, ancak izninizle size herkese açık olarak teşekkür ederiz.</p>
+<p>Güvenlik araştırmacıları için standart biçimde iletişim bilgileri: <a href="/.well-known/security.txt">security.txt</a>.</p>
+</section>
+<footer>
+  <a href="/tr/">eion.network</a>·<a href="/tr/privacy/">Gizlilik Politikası</a>·<a href="/tr/terms/">Kullanım Şartları</a>·<a href="/tr/pricing/">Fiyatlar</a>·<a href="/tr/refunds/">İade politikası</a>·<a href="/tr/security/">Güvenlik</a>·<a href="/tr/delete-account/">Hesabı sil</a>
+  <p style="margin-top:14px">© 2026 EION</p>
+</footer>
+</div>
+<script src="/service.js"></script>
+</body>
+</html>

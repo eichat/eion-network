@@ -1,0 +1,45 @@
+Güvenlik ve şifreleme
+Güncelleme: 27 Aralık 2026.
+Bu sayfa EION'un yazışmalarınızı nasıl koruduğunu açıklar: nelerin, hangi algoritmalarla şifrelendiğini, sunucumuzun neleri görebildiğini ve korumanın nerede bittiğini. Kendiniz değerlendirebilmeniz için henüz olmayanları da listeliyoruz.
+@4-20
+1. Anahtarlar
+Her cihazın, ilk gerek duyulduğunda cihazda oluşturulan kendi <b>X25519</b> anahtar çifti vardır.
+Özel anahtar, işletim sisteminin güvenli deposunda (Android Keystore; Linux'ta Secret Service) ve sistem deposunun kayıtları kaybetmesi ihtimaline karşı yedek olarak uygulamanın özel ayarlarında tutulur. Özel anahtar hiçbir zaman sunucuya gönderilmez.
+Android'de uygulama verilerinin bulut yedeklemesi devre dışıdır; dolayısıyla anahtar Google yedeklerine de girmez.
+Başkalarının o cihaz için şifreleme yapabilmesi amacıyla yalnızca cihazın açık anahtarı yüklenir.
+Anahtar kurtarılamaz: uygulamayı kaldırırsanız, eski anahtar için şifrelenmiş ve henüz teslim edilmemiş mesajlar okunamaz. Anahtarın cihaz dışında hiçbir yerde kopyası yoktur - bu bilinçli bir tercihtir.
+2. Bir mesaj nasıl şifrelenir
+Uygulama her mesaj için yeni, rastgele bir X25519 anahtar çifti oluşturur.
+Her alıcı cihazın anahtarıyla X25519 (ECDH) kullanılarak ortak bir sır hesaplanır ve bu sır <b>HKDF-SHA256</b> ile bir şifreleme anahtarına dönüştürülür (tuz olarak tek kullanımlık açık anahtar kullanılır, böylece her mesajın kendi anahtarı olur).
+İçerik, bütünlüğü de denetleyen <b>AES-256-GCM</b> ile şifrelenir: iletim sırasında değiştirilmiş şifreli metin çözülmez.
+Alıcının birden fazla cihazı varsa (ve sizin diğer cihazlarınız için), mesaj anahtarı her biri için ayrı ayrı şifrelenir - en fazla 255 cihaz.
+<b>Ekler</b> (fotoğraflar, videolar, sesli mesajlar, belgeler) yüklenmeden önce cihazda şifrelenir: dosya tek bir rastgele AES-256-GCM anahtarıyla, bu anahtar da her alıcı cihaz için yukarıdaki şekilde. Depolamaya yalnızca şifreli veri ulaşır.
+<b>Grupların</b> ortak bir anahtarı yoktur: her mesaj, gönderildiği anda gruptaki herkesin tüm cihazları için şifrelenir. Gruptan çıkarılan üye yeni mesajları okuyamaz, yeni üye ise yalnızca katıldıktan sonra gönderilenleri görür (sunucu da bu kuralı uygular). Bir grupta 255'ten fazla cihaz varsa veya biri şifreleme anahtarı olmayan bir uygulama sürümü kullanıyorsa, o gruptaki mesajlar şifrelenmeden gönderilir.
+<b>Aramalar</b>, zorunlu <b>DTLS-SRTP</b> şifrelemesiyle WebRTC kullanır. Aramanın bağlanmasına yardımcı olan aktarma sunucuları yalnızca şifreli akışı iletir.
+3. Sunucumuz neleri görebilir
+Şifreli sohbetlerde bile sunucu, mesajları teslim etmek için bazı verilere ihtiyaç duyar:
+kimin kime ne zaman yazdığı (meta veriler);
+grup üyeliği;
+dosyanın adı ve boyutu, sesli mesajın süresi ve dalga biçimi;
+siz çevrimdışıyken Google'ın (Firebase) ilettiği anlık bildirimdeki gönderen takma adı veya grup adı. Mesaj metni bildirimde yer almaz.
+Şifrelenmeden saklananlar: <b>kanallar</b> (herkese açıktırlar - şifreleme hiçbir şeyi gizlemez, ama aramayı ve önizlemeleri bozardı), <b>çıkartmalar</b> (yalnızca çıkartmanın mağazadaki kodu gönderilir) ve sunucumuzda çalıştığında <b>asistanla yapılan konuşmalar</b>. Telefonunuza indirilen asistan telefonun kendisinde çalışır; sunucumuza yalnızca hava durumu veya döviz kuru gibi sorgular gider.
+4. Bilmeniz gereken sınırlar
+<b>Henüz anahtar doğrulama kodları yok.</b> Açık anahtarları sunucumuz dağıtır. Şifreleme, veritabanının çalınmasına ve dışarıdan erişime karşı korur, ancak kişinizin anahtarının değiştirilmediğini şimdilik kendiniz kontrol edemezsiniz.
+<b>İleriye dönük gizlilik yok.</b> Cihaz anahtarı uzun ömürlüdür: çalınırsa, sunucunun hâlâ sakladıklarının şifresini çözebilir (birebir sohbetlerde 7, gruplarda 30 güne kadar).
+<b>En zayıf nokta cihazdır.</b> Mesajlar cihazda şifresi çözülmüş olarak saklanır. Kilidi açık telefonunuza veya bilgisayar hesabınıza erişebilen herkes onları okuyabilir.
+5. Sunucu ve veriler
+Veritabanına yalnızca sunucumuz erişebilir; uygulamanın verilerinize ilişkin istekleri için oturum belirteci gerekir.
+Şifreler yalnızca bcrypt özetleri olarak saklanır.
+Dosyalar özel depolamada tutulur ve süresi dolan bağlantılar üzerinden sunulur.
+Veritabanının günlük yedeği, yedekleme deposuna gönderilmeden önce anahtarımızla şifrelenir.
+Jeton işlemleri (transferler, ücretli abonelikler vb.) ayrıca, cihazda saklanmayan hesap şifrenizi gerektirir.
+6. Bağımsız denetim
+EION henüz bağımsız bir güvenlik denetiminden geçmedi. Buna hazırlanıyoruz ve sonuçları burada yayınlayacağız. O zamana kadar bu açıklama bize aittir ve doğruluğunun arkasındayız.
+7. Güvenlik açığı bildirme
+Uygulamada, sunucuda veya bu web sitesinde bir güvenlik sorunu bulduysanız, <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> adresine “Security” konusuyla yazın. İngilizce veya Ukraynaca yazabilirsiniz.
+Neyin savunmasız olduğunu, sorunun nasıl yeniden oluşturulacağını ve nelere yol açabileceğini açıklayın. Uygulama sürümü ve cihaz bilgisi işimizi kolaylaştırır.
+Bildiriminizi aldığımızı 7 gün içinde teyit eder ve sorun giderildiğinde size haber veririz.
+Lütfen düzeltme yayınlanana ve kullanıcılar güncelleme yapacak zamanı bulana kadar ayrıntıları yayınlamayın.
+Test sırasında başkalarının verilerine erişmeyin veya bunları değiştirmeyin, hizmeti aşırı yüklemeyin ve spam göndermeyin. Kendi hesaplarınızı kullanın.
+İyi niyetle araştırma yapan ve bu kurallara uyan hiç kimseye karşı yasal işlem başlatmayız. Henüz ücretli bir ödül programı yok, ancak izninizle size herkese açık olarak teşekkür ederiz.
+Güvenlik araştırmacıları için standart biçimde iletişim bilgileri: <a href="/.well-known/security.txt">security.txt</a>.

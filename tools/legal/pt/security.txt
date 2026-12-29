@@ -1,0 +1,45 @@
+Segurança e criptografia
+Atualizado em 27 de dezembro de 2026.
+Esta página explica como o EION protege as suas conversas: o que é criptografado, com quais algoritmos, o que o nosso servidor consegue ver e onde a proteção termina. Também listamos o que ainda não existe, para que você possa julgar por conta própria.
+@4-20
+1. Chaves
+Cada dispositivo tem o seu próprio par de chaves <b>X25519</b>, gerado no dispositivo na primeira vez em que é necessário.
+A chave privada fica no armazenamento seguro do sistema operacional (Android Keystore; Secret Service no Linux) e, como reserva para os casos em que o armazenamento do sistema perde registros, nas configurações privadas do aplicativo. A chave privada nunca é enviada ao servidor.
+No Android, o backup em nuvem dos dados do aplicativo está desativado, portanto a chave também não vai parar nos backups do Google.
+Somente a chave pública do dispositivo é enviada, para que outras pessoas possam criptografar para ele.
+A chave não pode ser recuperada: se você desinstalar o aplicativo, as mensagens criptografadas para a chave antiga que ainda não tinham sido entregues não poderão ser lidas. Não existe cópia da chave em nenhum lugar além do dispositivo - isso é intencional.
+2. Como uma mensagem é criptografada
+Para cada mensagem, o aplicativo cria um novo par de chaves X25519 aleatório.
+Um segredo compartilhado com a chave de cada dispositivo destinatário é calculado com X25519 (ECDH) e transformado em chave de criptografia com <b>HKDF-SHA256</b> (tendo como salt a chave pública de uso único, de modo que cada mensagem tem a sua própria chave).
+O conteúdo é criptografado com <b>AES-256-GCM</b>, que também verifica a integridade: um texto cifrado alterado no caminho não será decifrado.
+Se o destinatário tem vários dispositivos (e também para os seus outros dispositivos), a chave da mensagem é cifrada separadamente para cada um deles - até 255 dispositivos.
+<b>Os anexos</b> (fotos, vídeos, mensagens de voz, documentos) são criptografados no dispositivo antes do envio: o arquivo, com uma chave AES-256-GCM aleatória, e essa chave, para cada dispositivo destinatário, como descrito acima. Só o texto cifrado chega ao armazenamento.
+<b>Os grupos</b> não têm chave comum: cada mensagem é criptografada para todos os dispositivos de todos os que estão no grupo no momento do envio. Um membro removido não consegue ler as mensagens novas, e um membro novo vê apenas o que foi enviado depois da sua entrada (o servidor também garante isso). Se um grupo tem mais de 255 dispositivos, ou se alguém usa uma versão do aplicativo sem chave de criptografia, as mensagens desse grupo são enviadas sem criptografia.
+<b>As chamadas</b> usam WebRTC com criptografia <b>DTLS-SRTP</b> obrigatória. Os servidores de retransmissão que ajudam a conectar a chamada apenas repassam o fluxo criptografado.
+3. O que o nosso servidor consegue ver
+Mesmo nas conversas criptografadas, o servidor precisa de alguns dados para entregar as mensagens:
+quem escreve para quem e quando (metadados);
+a composição dos grupos;
+o nome e o tamanho do arquivo, a duração e a forma de onda da mensagem de voz;
+o apelido do remetente ou o nome do grupo na notificação push que o Google (Firebase) entrega enquanto você está offline. O texto da mensagem não está na notificação.
+Ficam armazenados sem criptografia os <b>canais</b> (são públicos - a criptografia não esconderia nada, mas inviabilizaria a busca e as pré-visualizações), os <b>stickers</b> (só é enviado o código do sticker na loja) e as <b>conversas com o assistente</b> quando ele funciona no nosso servidor. O assistente baixado para o celular funciona no próprio celular; só consultas como previsão do tempo ou câmbio vão para o nosso servidor.
+4. Limites que você deve conhecer
+<b>Ainda não há códigos de verificação de chaves.</b> As chaves públicas são distribuídas pelo nosso servidor. A criptografia protege contra o roubo do banco de dados e o acesso externo, mas por enquanto você não consegue conferir por conta própria se a chave do seu contato foi trocada.
+<b>Não há sigilo de encaminhamento.</b> A chave do dispositivo é de longo prazo: se for roubada, pode decifrar o que o servidor ainda guarda (até 7 dias nas conversas privadas e 30 nos grupos).
+<b>O dispositivo é o ponto mais fraco.</b> As mensagens ficam guardadas decifradas no dispositivo. Qualquer pessoa com acesso ao seu celular desbloqueado ou à sua conta no computador pode lê-las.
+5. Servidor e dados
+Somente o nosso servidor tem acesso ao banco de dados; os pedidos do aplicativo aos seus dados exigem um token de sessão.
+As senhas são armazenadas apenas como hashes bcrypt.
+Os arquivos ficam em armazenamento privado e são fornecidos por links que expiram.
+O backup diário do banco de dados é criptografado com a nossa chave antes de ser enviado ao armazenamento de backups.
+As operações com moedas (transferências, assinaturas pagas e outras) também exigem a senha da sua conta, que não fica guardada no dispositivo.
+6. Auditoria independente
+O EION ainda não passou por uma auditoria de segurança independente. Estamos nos preparando para uma e publicaremos os resultados aqui. Até lá, esta descrição é nossa, e respondemos pela sua exatidão.
+7. Como relatar uma vulnerabilidade
+Se você encontrou um problema de segurança no aplicativo, no servidor ou neste site, escreva para <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> com o assunto “Security”. Pode ser em inglês ou ucraniano.
+Descreva o que é vulnerável, como reproduzir o problema e a que ele poderia levar. A versão do aplicativo e o dispositivo ajudam.
+Confirmaremos o recebimento do seu relato em até 7 dias e avisaremos quando o problema for corrigido.
+Por favor, não publique detalhes até que a correção tenha saído e os usuários tenham tido tempo de atualizar.
+Durante os testes, não acesse nem altere dados de outras pessoas, não sobrecarregue o serviço e não envie spam. Use as suas próprias contas.
+Não tomaremos medidas judiciais contra quem pesquisa de boa-fé e segue estas regras. Ainda não há um programa de recompensas pagas, mas, com a sua permissão, agradeceremos publicamente.
+Contato para pesquisadores de segurança no formato padrão: <a href="/.well-known/security.txt">security.txt</a>.

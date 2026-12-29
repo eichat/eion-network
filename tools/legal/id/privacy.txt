@@ -1,0 +1,141 @@
+Kebijakan Privasi
+Berlaku sejak 27 Desember 2026. Berlaku untuk aplikasi EION di Android dan Linux serta layanan eion.network.
+EION adalah aplikasi pesan. Kebijakan ini menjelaskan data apa yang kami terima, mengapa, dengan siapa kami membagikannya, dan bagaimana Anda dapat menghapusnya. Kami berusaha menulis dengan jelas dan menghindari janji yang tidak kami tepati.
+1. Siapa yang bertanggung jawab
+EION dikembangkan dan dioperasikan oleh Oleksandr Chemerys, pengusaha perorangan (FOP, Ukraina), yang merupakan pengendali data Anda. Kontak: <a href="mailto:support@eion.network">support@eion.network</a>.
+2. Apa yang kami proses
+2.1. Akun
+<b>Nama panggilan</b> - wajib, bersifat publik.
+<b>Kata sandi</b> - hanya disimpan sebagai hash yang tidak dapat dibalik (bcrypt). Kami tidak dapat melihat atau memulihkannya.
+<b>Alamat email</b> - opsional, hanya digunakan untuk pemulihan akun.
+<b>Nomor telepon</b> - dikonfirmasi dengan kode yang dikirim melalui SMS, yang melindungi EION dari akun palsu. Jika SMS tidak dapat dikirim ke nomor Anda, Anda dapat mendaftar tanpa nomor. Nomor Anda tidak pernah ditampilkan kepada orang lain; hanya kontak yang sudah memilikinya di buku alamat mereka yang dapat menemukan Anda lewat nomor itu. Kami menyimpannya dalam format internasional (dengan kode negara).
+<b>Avatar, warna, status</b> - jika Anda mengaturnya; terlihat oleh orang lain.
+<b>Saldo koin dan status premium</b>, beserta log operasi koin.
+<b>Undangan</b> - siapa yang mengundang Anda (jika Anda memasukkannya saat mendaftar) dan siapa yang Anda undang. Agar hadiah undangan tidak dibayarkan untuk akun palsu, kami menghitung hari aktif orang yang diundang selama 14 hari pertamanya dan membandingkan pengenal perangkat orang yang diundang dan pengundangnya. Pengenal itu adalah angka acak yang dibuat oleh aplikasi itu sendiri; kami tidak mengumpulkan IMEI, nomor seri, atau ID iklan.
+<b>Permintaan penarikan koin</b> - jumlahnya, layanan pembayaran, rincian rekening yang Anda minta sebagai tujuan pembayaran, dan status permintaan. Rincian tersebut hanya digunakan untuk pembayaran itu.
+<b>Tanggal pembuatan akun dan waktu masuk terakhir</b> - kolom layanan.
+<b>Chat layanan “EION”.</b> Notifikasi tentang pembayaran, Premium, undangan, dan penarikan Anda (jenis peristiwa, jumlah, tanggal, status dibaca). Disimpan selama akun Anda ada, disertakan dalam ekspor data Anda, dan dihapus bersama akun Anda. Pesan ini tidak dienkripsi ujung ke ujung: pesan ini dibuat oleh server kami.
+2.2. Konten yang Anda buat
+Pesan di chat pribadi, grup, dan kanal; komentar, reaksi, stiker.
+File, foto, video, dan pesan suara yang Anda kirim.
+Catatan panggilan: siapa menelepon siapa, kapan, durasinya, apakah dijawab. <b>Isi panggilan tidak pernah direkam.</b>
+Laporan yang Anda kirim tentang pengguna lain.
+2.3. Data teknis
+<b>Token sesi</b> - agar Anda tidak perlu memasukkan kata sandi lagi.
+<b>Token notifikasi push</b> dan pengenal perangkat - untuk mengirimkan notifikasi.
+<b>Laporan kerusakan</b> - ketika aplikasi gagal, uraian teknis dikirim. Token, alamat email, dan parameter kueri otomatis dihapus dari teks kesalahan.
+<b>Alamat IP</b> muncul di log layanan penyedia hosting dan disimpan untuk waktu terbatas.
+<b>Penghitung jatah harian</b> - berapa permintaan AI, unggahan, panggilan melalui server perantara, dan terjemahan yang Anda lakukan dalam sehari; diperlukan untuk menghitung jatah gratis.
+<b>Memori jawaban asisten.</b> Agar model tidak ditanyai hal yang sama dua kali, kami menyimpan pertanyaan umum tentang EION beserta jawabannya, dan memori ini dipakai bersama oleh semua pengguna. Hanya pertanyaan pertama dalam percakapan yang masuk ke sana - tanpa angka, alamat, atau tautan, dijawab tanpa menyentuh data Anda, dan tidak memuat nama panggilan Anda. Entri disimpan hingga 30 hari.
+<b>Penilaian jawaban asisten (👍/👎).</b> Hanya jika Anda setuju saat pertama kali menilai jawaban (Anda dapat mematikannya di menu asisten kapan saja). Kami menyimpan penilaian, pertanyaan Anda dan jawaban asisten, komentar opsional, model mana yang menjawab, dan bahasa aplikasi - tanpa nama panggilan atau perangkat Anda. Kami menggunakannya untuk melatih dan menguji versi berikutnya dari model EIM. Harap jangan menilai jawaban yang memuat data pribadi. Penilaian lelucon yang diceritakan asisten juga menyesuaikan seberapa sering lelucon itu diceritakan; sebagian lelucon dalam koleksi berasal dari <a href="https://github.com/Sv443/JokeAPI">JokeAPI</a> oleh Sv443 (lisensi MIT).
+2.4. Buku alamat
+Jika Anda memberikan izin kontak, aplikasi mengirim nomor telepon yang telah dinormalisasi ke server untuk memeriksa kontak Anda yang mana yang sudah menggunakan EION. <b>Kami tidak menyimpan buku alamat Anda</b> - nomor hanya digunakan untuk pencocokan tersebut, dan nama kontak tidak pernah dikirim.
+2.5. Lokasi
+Hanya ketika Anda sendiri memilih "Kirim lokasi". Kami tidak mengumpulkan koordinat di latar belakang dan tidak melacak pergerakan.
+2.6. Apa yang TIDAK kami lakukan
+Tidak membagikan pesan, kontak, atau data profil Anda kepada jaringan iklan.
+Tidak menjual data kepada pihak ketiga.
+Tidak membaca pesan Anda untuk memilih iklan dan tidak membuat profil iklan.
+Aplikasi Anda tidak dipaksa mengambil apa pun dari situs milik orang lain. Lampiran, avatar, dan gambar pratinjau tautan hanya dimuat dari penyimpanan kami sendiri, dan pratinjaunya disusun oleh server kami. Jadi, siapa pun yang mengirimi Anda tautan, atau memasang avatarnya sendiri, tidak mengetahui alamat IP Anda maupun saat Anda membuka chat. Pengecualiannya adalah YouTube dan Twitch: gambar mini siaran dan tautannya mungkin dimuat dari YouTube atau Twitch, dan ketika Anda memulai pemutaran, video diputar oleh pemutar resmi YouTube atau Twitch di dalam aplikasi. YouTube atau Twitch kemudian melihat alamat IP Anda, sama seperti saat Anda menonton di situs mereka; orang yang mengirim tautan tidak melihatnya.
+2.7. Situs web eion.network
+Jika Anda menyetujuinya dalam pemberitahuan di situs web, Google Analytics diaktifkan; tanpa persetujuan Anda, Google Analytics tidak dimuat. Layanan ini mengumpulkan statistik kunjungan yang identitasnya telah dihilangkan (halaman, perkiraan wilayah, jenis perangkat) dengan menggunakan cookie. Data ini tidak dikaitkan dengan akun aplikasi Anda. Anda dapat menolaknya melalui pengaturan browser Anda atau <a href="https://tools.google.com/dlpage/gaoptout">add-on resmi Google</a>. Aplikasi EION sendiri tidak memuat analitik.
+2.8. Iklan di kanal
+Iklan hanya muncul di kanal publik dan gratis dengan minimal 100 pelanggan, kecuali jika pemilik dengan Premium telah mematikannya di pengaturan kanal. Tidak ada iklan di chat pribadi, grup, kanal pribadi, atau kanal berbayar. Pengguna Premium tidak melihat iklan.
+<b>Bagaimana iklan dipilih.</b> Hanya berdasarkan topik dan bahasa kanal, sebagaimana ditetapkan oleh pemiliknya. Kami tidak menggunakan pesan, kontak, profil, lokasi, riwayat tontonan, atau informasi lain apa pun tentang Anda untuk iklan, kami tidak membuat profil iklan, dan kami tidak membagikan data apa pun kepada pengiklan tentang siapa yang melihat iklan.
+<b>Penghitungan tayangan.</b> Untuk menghitung tayangan suatu iklan di suatu kanal tidak lebih dari sekali sehari per orang, server menyimpan sebentar di memori catatan bahwa “akun ini sudah melihat iklan ini di sini hari ini”. Catatan itu tidak pernah ditulis ke basis data dan hilang dalam sehari atau ketika server dimulai ulang. Basis data hanya menyimpan jumlah total tayangan dan ketukan per iklan dan kanal, tanpa pengenal pribadi. Tayangan oleh pemilik dan admin kanal, serta oleh pengiklan, tidak dihitung.
+<b>Kanal yang dipromosikan.</b> Pemilik kanal dapat membayar agar kanalnya muncul pertama di pencarian dan rekomendasi. Kanal itu dipilih hanya berdasarkan topik dan bahasa (dan, di pencarian, berdasarkan kecocokan dengan kueri Anda); tayangan dihitung dengan cara yang sama: catatan hanya di memori, jumlah total di basis data.
+<b>Mengetuk iklan</b> membuka situs web pengiklan di browser Anda; sejak saat itu aturan privasi situs tersebut yang berlaku. Kami hanya mencatat bahwa ketukan terjadi (penghitung).
+<b>Untuk pengiklan</b> kami menyimpan teks dan tautan iklan, topik dan bahasa yang dipilih, harga dan anggaran, statistik tayangan dan ketukan, serta nama panggilan pembuatnya. Ketika akun dihapus, iklannya dihentikan dan nama panggilan dalam catatan dianonimkan.
+3. Enkripsi - dinyatakan dengan jujur
+<b>Panggilan dienkripsi ujung ke ujung.</b> Audio dan video menggunakan WebRTC dengan enkripsi DTLS-SRTP yang wajib. Baik kami maupun server perantara mana pun tidak dapat mengakses isi panggilan.
+<b>Teks chat pribadi juga demikian.</b> Kunci dibuat di perangkat Anda dan tidak pernah meninggalkannya; server hanya menyimpan teks terenkripsi. Kami tidak dapat membaca pesan tersebut dan tidak dapat memulihkannya - bahkan atas permintaan Anda sendiri, dan tidak juga atas tuntutan hukum. Kunci tidak dicadangkan: jika Anda memasang ulang aplikasi, pesan yang belum tersampaikan dan dienkripsi untuk kunci sebelumnya menjadi tidak dapat dibaca. Itulah harga yang sengaja dibayar agar tidak ada salinan kunci di mana pun selain di perangkat Anda.
+<b>Begitu pula lampiran di chat pribadi.</b> Foto, video, pesan suara, dan dokumen dienkripsi di perangkat Anda sebelum diunggah, beserta keterangannya. Hanya teks terenkripsi yang sampai ke penyimpanan: baik kami maupun penyedia penyimpanan tidak dapat melihat isinya, bahkan dengan tautannya. Setiap file dienkripsi untuk kunci semua penerimanya - di chat pribadi yaitu Anda dan lawan bicara Anda, di grup setiap anggota - sehingga Anda tetap dapat membuka apa yang Anda kirim dari perangkat lain.
+<b>Apa yang dilihat server bahkan di chat terenkripsi.</b> Nama file, ukurannya, durasi pesan suara, dan bentuk gelombangnya dikirim tanpa enkripsi - pengiriman, pratinjau di daftar chat, dan pembersihan file otomatis bergantung padanya. Jadi kami tidak tahu apa yang ada di dalam foto, tetapi kami tahu bahwa Anda mengirim file dengan nama dan ukuran tersebut. Kami juga melihat siapa berbicara dengan siapa dan kapan: itulah metadata yang diperlukan aplikasi pesan agar dapat berfungsi. Catatan tersendiri tentang <b>notifikasi push</b>: ketika Anda offline, perangkat Anda dibangunkan oleh Google (Firebase), dan permintaan itu membawa nama panggilan pengirim atau nama grup - agar notifikasinya tidak anonim. Teks pesan tidak disertakan, tetapi Google memang melihat bahwa orang tersebut menulis kepada Anda, dan kapan. Selama Anda online, tidak ada push yang dikirim sama sekali.
+<b>Begitu pula grup.</b> Teks, balasan, pesan yang disematkan, dan lampiran di grup dienkripsi dengan cara yang sama: setiap pesan dienkripsi untuk setiap perangkat milik setiap anggota yang ada di grup pada saat pesan dikirim. Jadi anggota baru hanya melihat pesan yang dikirim setelah ia bergabung, dan anggota yang dikeluarkan tidak dapat membaca pesan baru. Jika ada anggota yang menggunakan versi aplikasi tanpa kunci enkripsi, atau grup memiliki lebih dari 255 perangkat, pesan di grup itu dikirim tanpa enkripsi. Stiker tidak dienkripsi: stiker hanyalah kode stiker dari toko.
+<b>Kanal, dengan sengaja, tidak dienkripsi.</b> Kanal bersifat publik: siapa pun dapat berlangganan, sehingga enkripsi tidak akan menyembunyikan konten dari siapa pun, tetapi akan merusak pencarian, pratinjau, dan notifikasi. Postingan dan komentar kanal disimpan tanpa enkripsi (file di penyimpanan privat, diberikan melalui tautan dengan masa berlaku terbatas). Secara teknis kami dapat mengaksesnya; kami tidak membacanya dalam operasi biasa, tetapi kami tidak menyatakan bahwa hal itu mustahil.
+<b>Dua batasan yang perlu diketahui.</b> Pertama, server kami mendistribusikan kunci publik, jadi sampai aplikasi memiliki kode verifikasi, enkripsi melindungi dari pencurian basis data, orang dalam, dan akses dari luar - tetapi secara formal tidak dari kami. Kedua, kuncinya bersifat statis: jika suatu saat bocor, kunci itu dapat mendekripsi apa pun yang masih disimpan server (hingga 7 hari untuk chat pribadi dan hingga 30 untuk grup).
+Kami menganggap kejujuran lebih penting daripada pemasaran, jadi kami menyatakan dengan tepat di mana enkripsi sudah ada dan di mana belum. Jika Anda membutuhkan kerahasiaan yang terjamin bahkan dari penyedia layanan, tunggu kode verifikasi atau gunakan aplikasi pesan yang sudah memilikinya.
+4. Siapa yang menerima data
+Penyedia
+Tujuan
+Apa yang diterimanya
+Hetzner (Jerman)
+Penyewaan server yang menjalankan layanan EION, basis datanya, dan penyimpanan filenya
+Akun, pesan, dan file disimpan di server ini; lalu lintas jaringan melewatinya dan log layanan disimpan di sana
+Backblaze B2
+Pencadangan basis data
+Salinan basis data yang dienkripsi dengan kunci kami sebelum dikirim: Backblaze hanya melihat teks terenkripsi
+Google Firebase (FCM)
+Notifikasi push
+Token perangkat; nama panggilan pengirim atau nama grup; jenis peristiwa (pesan, panggilan). Teks pesan TIDAK dikirim
+Sentry (wilayah UE)
+Laporan kerusakan
+Uraian teknis kesalahan, model perangkat, versi aplikasi, dan pengenal perangkat acak (tanpa nama panggilan, telepon, atau email; kami, tetapi bukan Sentry, dapat menggunakannya untuk mengetahui dari akun mana laporan berasal)
+Brevo
+Email layanan (pemulihan kata sandi)
+Alamat email dan teks pesan
+Penyedia pengiriman SMS
+Pengiriman kode verifikasi telepon melalui SMS
+Nomor telepon dan kode sekali pakai
+Groq
+Asisten AI bawaan dan terjemahan otomatis
+Permintaan Anda ke asisten (termasuk file teks yang dilampirkan) dan, jika Anda mengaktifkan terjemahan otomatis, teks pesan yang diterjemahkan (termasuk yang dikirim kepada Anda)
+Google (Gemini)
+Penyedia AI cadangan ketika penyedia utama tidak tersedia; melihat foto yang Anda kirim ke asisten; pencarian di basis pengetahuan asisten
+Sama seperti yang diterima Groq, ditambah foto yang dilampirkan pada permintaan ke asisten
+Layanan dari model yang Anda hubungkan sendiri (misalnya Claude, ChatGPT, Gemini, OpenRouter)
+Jawaban asisten sebagai pengganti model EIM, hanya jika Anda memasukkan kunci API Anda sendiri dan memilih model tersebut
+Pesan-pesan terakhir percakapan Anda dengan asisten, termasuk foto dan file teks yang dilampirkan, nama Anda di EION, data dari EION yang diperlukan untuk jawaban (bagian 4.1), kunci Anda, dan alamat IP perangkat Anda
+DuckDuckGo, Brave Search, Tavily
+Pencarian web ketika asisten membutuhkan fakta terkini
+Kueri pencarian yang disusun asisten dari pertanyaan Anda. Kueri itu dikirim oleh server kami, sehingga nama panggilan Anda dan alamat IP perangkat Anda tidak sampai kepada mereka
+Open-Meteo
+Cuaca ketika Anda bertanya kepada asisten
+Nama tempat
+Google Play
+Pembelian dalam aplikasi yang dipasang dari Google Play; Google adalah penjual dan menerima pembayaran
+Dari kami - hash nama panggilan Anda (nama panggilan tidak dapat dipulihkan darinya), agar pembelian dapat diverifikasi; data kartu dan akun Google tidak pernah sampai kepada kami, kami hanya menerima nomor pesanan dan produknya
+Layanan pembayaran untuk pencairan dana
+Pembayaran atas permintaan penarikan koin
+Rincian rekening penerima dan jumlah pembayaran
+YouTube
+Menonton siaran di kanal dan video dari tautan YouTube
+Alamat IP Anda dan data pemutaran video standar
+Twitch
+Menonton siaran dan rekaman Twitch di kanal dan dari tautan
+Alamat IP Anda dan data pemutaran video standar; judul dan cuplikan gambar siaran diambil dari Twitch oleh server kami sendiri, tanpa data Anda
+Google Analytics
+Statistik kunjungan untuk <b>situs web</b> (bukan aplikasi), hanya dengan persetujuan Anda
+Data kunjungan yang identitasnya telah dihilangkan
+4.1. Model Anda sendiri di asisten
+Anda dapat menghubungkan model dari layanan lain ke asisten dengan kunci API Anda sendiri. Ini opsional: selama Anda belum melakukannya, tidak ada satu pun yang dijelaskan di sini terjadi.
+<b>Ke mana percakapan dikirim.</b> Aplikasi mengirimkannya langsung ke layanan yang Anda pilih, tanpa melewati server EION. Bagaimana layanan itu menyimpan dan menggunakan data, termasuk apakah layanan itu melatih modelnya dengan data tersebut, ditentukan oleh ketentuan dan kebijakan privasinya sendiri serta oleh pengaturan Anda di sana. Paket gratis sering kali memiliki aturan yang berbeda dari paket berbayar.
+<b>Kunci</b> hanya disimpan di perangkat Anda, di penyimpanan aman. Kunci tidak pernah sampai ke server EION dan tidak dipindahkan ke perangkat Anda yang lain. Untuk menghapusnya dari perangkat, putuskan sambungan model di menu asisten; kuncinya sendiri dihapus di situs web layanan tersebut.
+<b>Cuaca, nilai tukar, pencarian web, bantuan EION.</b> Ketika model membutuhkan data semacam itu, aplikasi memintanya dari server EION, yang hanya menerima permintaan itu sendiri (misalnya, nama kota), bukan seluruh percakapan.
+<b>Data dari EION.</b> Jika Anda bertanya kepada asisten tentang saldo koin, premium, jatah harian yang terpakai, atau paket stiker Anda, atau memintanya mencari pengguna berdasarkan nama panggilan, jawaban server EION diteruskan ke model yang terhubung agar model itu dapat menjawab Anda.
+<b>Pembayaran dan akun</b> adalah urusan antara Anda dan layanan tersebut, sesuai tarifnya. EION tidak menerima sedikit pun dari uang itu.
+Agar percakapan kembali melalui EION, pilih EIM di menu asisten. Model yang terhubung tidak melihat pesan di chat, grup, dan kanal Anda kecuali Anda sendiri menempelkannya ke dalam percakapan dengan asisten.
+Kami juga dapat mengungkapkan data atas permintaan yang sah dari otoritas yang berwenang, sejauh diwajibkan oleh hukum.
+5. Penyimpanan
+<b>Akun</b> - sampai Anda menghapusnya.
+<b>Percakapan di server</b> - pesan pribadi yang sudah tersampaikan dihapus setelah 7 hari, pesan grup setelah 30; pesan yang belum tersampaikan menunggu penerima. Salinan percakapan Anda tetap ada di perangkat Anda dan tidak bergantung pada kami. Postingan dan komentar kanal disimpan sampai penulisnya atau pemilik kanal menghapusnya.
+<b>File dan media</b> - dihapus dari penyimpanan setelah tidak ada lagi pesan yang merujuk kepadanya, tetapi tidak lebih cepat dari 7 hari setelah diunggah (30 hari di grup, selama pesannya sendiri disimpan).
+<b>Permintaan penarikan dan log operasi koin</b> - disimpan untuk catatan akuntansi dan pajak. Setelah Anda menghapus akun, nama panggilan Anda dihapus dari catatan tersebut.
+<b>Undangan</b> - setelah Anda menghapus akun, nama panggilan Anda dihapus dari catatan tersebut.
+<b>Kode verifikasi</b> - 15 menit untuk email, 5 menit untuk telepon.
+<b>Laporan kerusakan</b> - sesuai masa penyimpanan Sentry, biasanya hingga 90 hari.
+6. Hak Anda
+Anda dapat memperoleh salinan data Anda, memperbaikinya, menghapus akun Anda, menarik persetujuan atas akses kontak atau lokasi (di pengaturan sistem), dan mengajukan keluhan kepada otoritas perlindungan data.
+Cara mendapatkan salinan data Anda
+Di aplikasi: <b>Pengaturan profil → Salinan data saya</b>. Kami membuat file JSON yang dapat Anda baca sendiri atau pindahkan ke layanan lain. File itu berisi profil Anda, log transaksi koin, percakapan pribadi Anda, pesan grup Anda sendiri, postingan dan komentar kanal Anda, langganan dan keanggotaan, paket stiker yang Anda beli atau buat, daftar blokir Anda, riwayat panggilan, dan penghitung jatah harian. Kata sandi akun Anda diperlukan: tanpanya tidak seorang pun dapat mengekspor data Anda, bahkan orang yang memegang perangkat Anda yang tidak terkunci.
+Dua batasan yang perlu dinyatakan dengan jelas. Pertama, <b>teks pesan pribadi dienkripsi ujung ke ujung</b> dan kuncinya hanya ada di perangkat Anda, sehingga teks aslinya ditambahkan ke arsip oleh aplikasi itu sendiri, dari salinan lokalnya. Pesan yang masuk ke perangkat Anda yang lain tetap terenkripsi di arsip dan ditandai <code>encrypted: true</code>; kami tidak dapat membacanya untuk Anda, maupun atas tuntutan siapa pun. Kedua, <b>file tidak disematkan</b> - arsip berisi tautan yang berfungsi selama file masih ada di penyimpanan. Pesan yang ditulis orang lain di grup dan kanal tidak disertakan: itu adalah data mereka.
+Cara menghapus akun Anda
+Di aplikasi: <b>Pengaturan profil → Hapus akun</b>. Tindakan ini menghapus profil dan avatar Anda, saldo koin, pesan pribadi, langganan kanal dan keanggotaan grup, reaksi, penanda dibaca, penghitung jatah harian, kode verifikasi, dan semua sesi, serta menghentikan notifikasi push. File dari percakapan pribadi Anda langsung dihapus dari penyimpanan - kecuali yang masih dirujuk oleh percakapan orang lain. Entri dalam log koin tidak dihapus tetapi <b>dianonimkan</b>: nama panggilan dihilangkan dan hanya jumlahnya yang tersisa - entri itu diperlukan untuk pembukuan koin dan agar transfer yang sama tidak dikreditkan dua kali. Pesan Anda di grup, serta postingan dan komentar kanal, tetap terlihat oleh para pesertanya - seperti di aplikasi pesan lain. Pemblokiran di platform, jika ada, tetap dipertahankan: jika tidak, menghapus akun akan menjadi cara untuk mencabutnya. Tindakan ini tidak dapat dibatalkan. Jika Anda tidak dapat mengakses aplikasi, tulis ke <a href="mailto:support@eion.network">support@eion.network</a> dari alamat yang tercantum di akun.
+7. Anak-anak
+EION tidak ditujukan untuk orang di bawah 13 tahun (di bawah 16 di Uni Eropa, kecuali hukum nasional menetapkan usia yang lebih rendah). Kami tidak dengan sengaja mengumpulkan data mereka. Jika Anda yakin seorang anak telah membuat akun, hubungi kami dan kami akan menghapusnya.
+8. Keamanan
+Akses ke basis data dibatasi hanya untuk server kami dan memerlukan token sesi. File disimpan di penyimpanan privat dan diberikan melalui tautan dengan masa berlaku terbatas. Kata sandi di-hash dengan bcrypt. Tindakan yang memindahkan koin - transfer, langganan berbayar - juga memerlukan kata sandi akun; kata sandi itu tidak pernah disimpan di perangkat, sehingga ponsel yang hilang atau dicuri tidak dapat membelanjakan saldo. Meski demikian, tidak ada sistem yang sepenuhnya aman.
+9. Perubahan
+Kami dapat memperbarui kebijakan ini. Tanggal di atas menunjukkan versi yang berlaku; kami akan mengumumkan perubahan penting di aplikasi.
+10. Kontak
+<a href="mailto:support@eion.network">support@eion.network</a>

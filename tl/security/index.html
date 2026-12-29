@@ -1,0 +1,160 @@
+<!-- Згенеровано tools/build-legal.py - не правити вручну. -->
+<!doctype html>
+<html lang="tl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seguridad at encryption - EION</title>
+<meta name="description" content="Ipinapaliwanag ng page na ito kung paano pinoprotektahan ng EION ang mga usapan mo: ano ang naka-encrypt, sa anong mga algorithm, ano ang nakikita ng serve">
+<link rel="canonical" href="https://eion.network/tl/security/">
+<meta property="og:title" content="Seguridad at encryption - EION">
+<meta property="og:description" content="Ipinapaliwanag ng page na ito kung paano pinoprotektahan ng EION ang mga usapan mo: ano ang naka-encrypt, sa anong mga algorithm, ano ang nakikita ng serve">
+<meta property="og:url" content="https://eion.network/tl/security/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EION">
+<meta property="og:image" content="https://eion.network/img/og/tl.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{--neon:#00d4ff;--bg:#020c14;--bg2:#0a1628;--text:#e8f4f8;--text2:#7ab8cc;--line:rgba(0,212,255,.16);--card:rgba(10,22,40,.5)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Onest',system-ui,-apple-system,sans-serif;line-height:1.72;font-size:16px}
+.glow{position:fixed;top:-40vh;left:50%;transform:translateX(-50%);width:120vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at center,rgba(0,212,255,.08),transparent 62%)}
+.wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 22px 90px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;
+  letter-spacing:.14em;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.brand:hover{color:var(--neon)}
+.lang{display:flex;gap:8px}
+.lang button{font:inherit;font-size:13px;padding:7px 15px;border:1px solid var(--line);background:var(--card);
+  color:var(--text2);border-radius:9px;cursor:pointer;transition:.2s}
+.lang button:hover{color:var(--neon);border-color:var(--neon)}
+.lang button[aria-pressed="true"]{background:var(--neon);border-color:var(--neon);color:#02121c;font-weight:600}
+h1{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.01em;
+  margin:26px 0 6px;line-height:1.25}
+h2{font-size:clamp(15px,2.4vw,18px);font-weight:700;letter-spacing:-.01em;
+  margin:40px 0 12px;color:var(--neon)}
+h3{font-size:16px;font-weight:600;margin:26px 0 7px;color:var(--text)}
+p,li{color:var(--text2)}
+p{margin-bottom:12px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin:5px 0}
+b,strong{color:var(--text);font-weight:600}
+.meta{color:var(--text2);font-size:14px;opacity:.75;margin-bottom:30px}
+.testnote{border:1px solid #d99a2b;border-radius:10px;padding:14px 16px;margin:0 0 28px;background:rgba(217,154,43,.08);font-size:15px;line-height:1.55}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--neon);
+  border-radius:12px;padding:18px 22px;margin:22px 0}
+.box p:last-child{margin-bottom:0}
+a{color:var(--neon);text-decoration:none;border-bottom:1px solid rgba(0,212,255,.3)}
+a:hover{border-bottom-color:var(--neon)}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:14.5px;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:10px 13px;text-align:left;vertical-align:top;white-space:normal}
+th{background:var(--card);color:var(--text);font-weight:600;font-size:13px;letter-spacing:.03em}
+footer{border-top:1px solid var(--line);margin-top:52px;padding-top:24px;color:var(--text2);font-size:14px;text-align:center}
+footer a{margin:0 9px;border-bottom:none;color:var(--text2)}
+footer a:hover{color:var(--neon)}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
+</style>
+<link rel="stylesheet" href="/service.css">
+</head>
+<body class="lang-tl">
+<nav id="nav"><a class="brand" href="/tl/">EION</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/tl/#features">Mga Feature</a></li>
+    <li><a href="/tl/#download">I-download</a></li>
+    <li><a href="/tl/dome/">SIMBORYO</a></li>
+    <li><a href="/tl/pricing/">Presyo</a></li>
+    <li><a href="/tl/#roadmap">Mga plano</a></li>
+    <li><a href="/tl/#faq">FAQ</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang"><select id="langSel" aria-label="Language"><option value="/security/" lang="en">English</option><option value="/fr/security/" lang="fr">Français</option><option value="/de/security/" lang="de">Deutsch</option><option value="/ja/security/" lang="ja">日本語</option><option value="/ko/security/" lang="ko">한국어</option><option value="/zh/security/" lang="zh">中文</option><option value="/es/security/" lang="es">Español</option><option value="/ar/security/" lang="ar">العربية</option><option value="/pt/security/" lang="pt">Português</option><option value="/ru/security/" lang="ru">Русский</option><option value="/tr/security/" lang="tr">Türkçe</option><option value="/hi/security/" lang="hi">हिन्दी</option><option value="/vi/security/" lang="vi">Tiếng Việt</option><option value="/uk/security/" lang="uk">Українська</option><option value="/id/security/" lang="id">Indonesia</option><option value="/th/security/" lang="th">ไทย</option><option value="/tl/security/" lang="tl" selected>Filipino</option><option value="/nl/security/" lang="nl">Nederlands</option><option value="/pl/security/" lang="pl">Polski</option><option value="/it/security/" lang="it">Italiano</option><option value="/bn/security/" lang="bn">বাংলা</option></select></div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+<div class="wrap">
+<div class="glow"></div>
+<section role="main">
+<h1>Seguridad at encryption</h1>
+<p class="meta">Na-update noong Disyembre 27, 2026.</p>
+<p>Ipinapaliwanag ng page na ito kung paano pinoprotektahan ng EION ang mga usapan mo: ano ang naka-encrypt, sa anong mga algorithm, ano ang nakikita ng server namin at hanggang saan ang proteksyon. Inililista rin namin kung ano ang wala pa, para ikaw mismo ang makapagpasya.</p>
+
+<!--enc-en--><div class="enc"><div class="enc-flow"><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="you">Device mo</b><div class="enc-msg"><span data-enc="msg">Kita tayo ng alas-siyete?</span></div><small data-enc="key">Narito ang key</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node enc-mid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><b data-enc="server">Server ng EION</b><div class="enc-msg"><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code></div><small data-enc="cipher">Walang key</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="peer">Device ng kausap mo</b><div class="enc-msg"><span data-enc="msg">Kita tayo ng alas-siyete?</span></div><small data-enc="key">Narito ang key</small></div></div><div class="enc-cards"><div class="enc-card ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg><h2 data-enc="yes">Naka-encrypt</h2><ul><li data-enc="yes1">Mga pribadong chat at grupo: text, larawan, video, voice message, dokumento</li><li data-enc="yes2">Mga tawag</li></ul></div><div class="enc-card no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 9.6-2M5 11h14v10H5z"/></svg><h2 data-enc="no">Hindi naka-encrypt</h2><ul><li data-enc="no1">Mga channel: pampubliko ang mga ito at puwedeng mag-subscribe ang kahit sino</li><li data-enc="no2">Mga usapan sa assistant kapag sumasagot ito mula sa aming server</li><li data-enc="no3">Mga grupong may higit sa 255 device o may miyembrong luma ang bersyon ng EION</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h2 data-enc="srv">Ano ang nakikita ng server</h2><ul><li data-enc="srv1">Kung sino ang sumusulat kanino at kailan, at kung sino ang nasa aling grupo</li><li data-enc="srv2">Pangalan at laki ng file, haba ng voice message</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 data-enc="todo">Ano ang wala pa</h2><ul><li data-enc="todo1">Mga verification code: sa ngayon, hindi mo pa masusuri nang mag-isa kung napalitan ang key ng kausap mo</li><li data-enc="todo2">Independiyenteng security audit</li><li data-enc="todo3">Forward secrecy: gamit ang nanakaw na key ng device, made-decrypt ang nakaimbak pa sa server</li></ul></div></div></div><!--/enc-->
+
+<h2>1. Mga susi</h2>
+<ul>
+  <li>May sariling pares ng <b>X25519</b> na susi ang bawat device, na ginagawa sa mismong device sa unang pagkakataong kailanganin ito.</li>
+  <li>Nakatago ang private key sa secure storage ng operating system (Android Keystore; Secret Service sa Linux) at, bilang reserba kapag nawalan ng mga entry ang storage ng system, sa mga pribadong setting ng app. Hindi kailanman ipinapadala sa server ang private key.</li>
+  <li>Naka-disable sa Android ang cloud backup ng data ng app, kaya hindi rin napupunta ang susi sa mga backup ng Google.</li>
+  <li>Public key lang ng device ang ina-upload, para makapag-encrypt ang iba para dito.</li>
+  <li>Hindi na mababawi ang susi: kung i-uninstall mo ang app, hindi na mababasa ang mga mensaheng naka-encrypt para sa lumang susi na hindi pa naihahatid. Walang kopya ng susi saanman maliban sa device - sadya itong ganito.</li>
+</ul>
+
+<h2>2. Paano ini-encrypt ang isang mensahe</h2>
+<ol>
+  <li>Para sa bawat mensahe, gumagawa ang app ng bago at random na pares ng X25519 na susi.</li>
+  <li>Kinakalkula ang isang shared secret sa susi ng bawat device ng tatanggap gamit ang X25519 (ECDH) at ginagawa itong encryption key gamit ang <b>HKDF-SHA256</b> (ang pang-isang-gamit na public key ang salt, kaya may sariling susi ang bawat mensahe).</li>
+  <li>Ini-encrypt ang nilalaman gamit ang <b>AES-256-GCM</b>, na sumusuri rin sa integridad: hindi made-decrypt ang ciphertext na binago habang ipinapadala.</li>
+  <li>Kung may ilang device ang tatanggap (at para sa iba mo pang sariling device), hiwalay na ini-encrypt ang susi ng mensahe para sa bawat isa sa mga ito - hanggang 255 device.</li>
+</ol>
+<p>Ang mga <b>attachment</b> (larawan, video, voice message, dokumento) ay ini-encrypt sa device bago i-upload: ang file gamit ang isang random na AES-256-GCM na susi, at ang susing iyon para sa bawat device ng tatanggap gaya ng nasa itaas. Ciphertext lang ang nakakarating sa storage.</p>
+<p>Walang shared na susi ang mga <b>grupo</b>: ini-encrypt ang bawat mensahe para sa lahat ng device ng lahat ng nasa grupo sa sandali ng pagpapadala. Hindi mababasa ng inalis na miyembro ang mga bagong mensahe, at ang nakikita lang ng bagong miyembro ay ang ipinadala pagkatapos niyang sumali (ipinapatupad din ito ng server). Kung may higit sa 255 device ang isang grupo, o may gumagamit ng bersyon ng app na walang encryption key, ipinapadala nang hindi naka-encrypt ang mga mensahe sa grupong iyon.</p>
+<p>Gumagamit ang mga <b>tawag</b> ng WebRTC na may mandatoryong <b>DTLS-SRTP</b> encryption. Ang mga relay server na tumutulong ikonekta ang tawag ay nagpapasa lang ng naka-encrypt na stream.</p>
+
+<h2>3. Ano ang nakikita ng server namin</h2>
+<p>Kahit sa mga naka-encrypt na chat, kailangan ng server ang ilang data para maihatid ang mga mensahe:</p>
+<ul>
+  <li>kung sino ang sumusulat kanino at kailan (metadata);</li>
+  <li>kung sino ang mga miyembro ng grupo;</li>
+  <li>ang pangalan at laki ng file, ang haba at waveform ng voice message;</li>
+  <li>ang palayaw ng nagpadala o pangalan ng grupo sa push notification na inihahatid ng Google (Firebase) habang offline ka. Wala sa notification ang text ng mensahe.</li>
+</ul>
+<p>Naka-store nang hindi naka-encrypt ang mga <b>channel</b> (pampubliko ang mga ito - walang maitatago ang encryption pero masisira nito ang paghahanap at mga preview), mga <b>sticker</b> (code lang ng sticker sa tindahan ang ipinapadala) at mga <b>usapan sa assistant</b> kapag tumatakbo ito sa server namin. Ang assistant na na-download sa phone mo ay sa mismong phone tumatakbo; mga paghahanap lang gaya ng panahon o palitan ng pera ang napupunta sa server namin.</p>
+
+<h2>4. Mga limitasyong dapat mong malaman</h2>
+<ul>
+  <li><b>Wala pang mga verification code para sa susi.</b> Ang server namin ang namamahagi ng mga public key. Pinoprotektahan ka ng encryption laban sa pagnanakaw ng database at pag-access mula sa labas, pero sa ngayon ay hindi mo pa masusuri nang mag-isa kung hindi napalitan ang susi ng contact mo.</li>
+  <li><b>Walang forward secrecy.</b> Pangmatagalan ang susi ng device: kung manakaw ito, made-decrypt nito ang naka-store pa sa server (hanggang 7 araw para sa mga pribadong chat at 30 para sa mga grupo).</li>
+  <li><b>Ang device ang pinakamahinang punto.</b> Naka-store sa device ang mga mensahe nang naka-decrypt. Mababasa ang mga ito ng sinumang may access sa naka-unlock mong phone o sa account mo sa computer.</li>
+</ul>
+
+<h2>5. Server at data</h2>
+<ul>
+  <li>Server lang namin ang may access sa database; kailangan ng session token ang mga request ng app para sa data mo.</li>
+  <li>Naka-store lang ang mga password bilang mga bcrypt hash.</li>
+  <li>Nakatago ang mga file sa pribadong storage at ibinibigay sa pamamagitan ng mga link na nag-e-expire.</li>
+  <li>Ini-encrypt gamit ang susi namin ang araw-araw na backup ng database bago ito ipadala sa backup storage.</li>
+  <li>Ang mga aksyon gamit ang coins (paglilipat, bayad na subscription at iba pa) ay nangangailangan din ng password ng account mo, na hindi naka-store sa device.</li>
+</ul>
+
+<h2>6. Independiyenteng audit</h2>
+<p>Hindi pa dumaan ang EION sa independiyenteng audit sa seguridad. Pinaghahandaan namin ito at ilalathala namin dito ang mga resulta. Hanggang sa panahong iyon, sarili naming paglalarawan ito, at pinaninindigan namin ang katumpakan nito.</p>
+
+<h2>7. Pag-uulat ng kahinaan sa seguridad</h2>
+<p>Kung may nakita kang problema sa seguridad sa app, sa server o sa website na ito, sumulat sa <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> na may paksang “Security”. Puwede sa Ingles o Ukrainian.</p>
+<ul>
+  <li>Ilarawan kung ano ang mahina, paano ito mauulit at ano ang maaaring idulot nito. Makakatulong ang bersyon ng app at ang device.</li>
+  <li>Kukumpirmahin namin ang pagtanggap ng ulat mo sa loob ng 7 araw at ipapaalam namin sa iyo kapag naayos na ito.</li>
+  <li>Pakiusap, huwag maglathala ng mga detalye hangga't hindi pa nailalabas ang ayos at hindi pa nagkakaroon ng panahon ang mga user na mag-update.</li>
+  <li>Habang sumusubok, huwag i-access o baguhin ang data ng ibang tao, huwag i-overload ang serbisyo at huwag magpadala ng spam. Gamitin ang sarili mong mga account.</li>
+</ul>
+<p>Hindi kami magsasagawa ng legal na aksyon laban sa sinumang nagsasaliksik nang may mabuting loob at sumusunod sa mga patakarang ito. Wala pang programang may bayad na gantimpala, pero kung papayag ka, pasasalamatan ka namin sa publiko.</p>
+<p>Contact para sa mga mananaliksik ng seguridad sa karaniwang format: <a href="/.well-known/security.txt">security.txt</a>.</p>
+</section>
+<footer>
+  <a href="/tl/">eion.network</a>·<a href="/tl/privacy/">Patakaran sa Privacy</a>·<a href="/tl/terms/">Mga Tuntunin ng Paggamit</a>·<a href="/tl/pricing/">Presyo</a>·<a href="/tl/refunds/">Patakaran sa refund</a>·<a href="/tl/security/">Seguridad</a>·<a href="/tl/delete-account/">Burahin ang account</a>
+  <p style="margin-top:14px">© 2026 EION</p>
+</footer>
+</div>
+<script src="/service.js"></script>
+</body>
+</html>

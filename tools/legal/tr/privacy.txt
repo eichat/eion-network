@@ -1,0 +1,141 @@
+Gizlilik Politikası
+Yürürlük tarihi: 27 Aralık 2026. Android ve Linux için EION uygulaması ile eion.network hizmeti için geçerlidir.
+EION bir mesajlaşma uygulamasıdır. Bu politika hangi verileri aldığımızı, neden aldığımızı, kimlerle paylaştığımızı ve bunları nasıl silebileceğinizi açıklar. Sade bir dille yazmaya ve tutmadığımız sözler vermekten kaçınmaya çalıştık.
+1. Kim sorumlu
+EION'u, verilerinizin sorumlusu olan şahıs işletmesi sahibi Oleksandr Chemerys (FOP, Ukrayna) geliştirir ve işletir. İletişim: <a href="mailto:support@eion.network">support@eion.network</a>.
+2. Neleri işliyoruz
+2.1. Hesap
+<b>Takma ad</b> - zorunlu, herkese açık.
+<b>Şifre</b> - yalnızca geri döndürülemez bir özet (bcrypt) olarak saklanır. Onu göremeyiz ve kurtaramayız.
+<b>E-posta adresi</b> - isteğe bağlı, yalnızca hesap kurtarma için kullanılır.
+<b>Telefon numarası</b> - SMS ile gönderilen bir kodla onaylanır; bu, EION'u sahte hesaplardan korur. Numaranıza SMS ulaştırılamıyorsa, numara olmadan kaydolabilirsiniz. Numaranız başkalarına hiçbir zaman gösterilmez; sizi numaranızla yalnızca onu zaten rehberinde bulunduran kişiler bulabilir. Numarayı uluslararası biçimde (ülke koduyla) saklarız.
+<b>Avatar, renk, durum</b> - ayarladıysanız; başkaları görebilir.
+<b>Jeton bakiyesi ve Premium durumu</b> ile jeton işlemlerinin kaydı.
+<b>Davetler</b> - sizi kimin davet ettiği (kayıt sırasında girdiyseniz) ve sizin kimleri davet ettiğiniz. Davet ödülünün sahte hesaplar için ödenmemesi amacıyla, davet edilen kişinin ilk 14 gündeki aktif günlerini sayar ve davet edilen ile davet edenin cihaz tanımlayıcılarını karşılaştırırız. Tanımlayıcı, uygulamanın kendisinin oluşturduğu rastgele bir sayıdır; IMEI, seri numarası veya reklam kimliği toplamayız.
+<b>Jeton çekim talepleri</b> - tutar, ödeme hizmeti, ödemenin yapılmasını istediğiniz hesabın bilgileri ve talebin durumu. Bu bilgiler yalnızca ödeme için kullanılır.
+<b>Hesap oluşturma tarihi ve son giriş zamanı</b> - hizmet alanları.
+<b>“EION” hizmet sohbeti.</b> Ödemeleriniz, Premium, davetler ve para çekme işlemleriyle ilgili bildirimler (olay türü, tutarlar, tarih, okunma durumu). Hesabınız var olduğu sürece saklanır, veri kopyanıza dahil edilir ve hesabınızla birlikte silinir. Bu mesajlar uçtan uca şifreli değildir: bunları sunucumuz oluşturur.
+2.2. Oluşturduğunuz içerik
+Birebir sohbetlerdeki, gruplardaki ve kanallardaki mesajlar; yorumlar, tepkiler, çıkartmalar.
+Gönderdiğiniz dosyalar, fotoğraflar, videolar ve sesli mesajlar.
+Arama kayıtları: kimin kimi, ne zaman aradığı, süre, yanıtlanıp yanıtlanmadığı. <b>Aramaların içeriği hiçbir zaman kaydedilmez.</b>
+Diğer kullanıcılar hakkında gönderdiğiniz şikâyetler.
+2.3. Teknik veriler
+<b>Oturum belirteci</b> - şifrenizi yeniden girmemeniz için.
+<b>Anlık bildirim belirteci</b> ve cihaz tanımlayıcısı - bildirimleri iletmek için.
+<b>Çökme raporları</b> - uygulama hata verdiğinde teknik bir açıklama gönderilir. Belirteçler, e-posta adresleri ve sorgu parametreleri hata metninden otomatik olarak çıkarılır.
+<b>IP adresi</b>, barındırma sağlayıcısının hizmet günlüklerinde görünür ve sınırlı bir süre saklanır.
+<b>Günlük limit sayaçları</b> - bir günde kaç yapay zekâ isteği, yükleme, aktarma sunucusu üzerinden arama ve çeviri yaptığınız; ücretsiz limiti hesaplamak için gereklidir.
+<b>Asistanın yanıt belleği.</b> Modele aynı şeyin iki kez sorulmaması için EION hakkındaki genel soruları yanıtlarıyla birlikte saklarız ve bu bellek kullanıcılar arasında ortaktır. Buraya yalnızca bir konuşmanın ilk sorusu girer - sayı, adres veya bağlantı içermeyen, verilerinize başvurulmadan yanıtlanan ve takma adınızı içermeyen sorular. Kayıtlar en fazla 30 gün tutulur.
+<b>Asistanın yanıtlarına verilen puanlar (👍/👎).</b> Yalnızca bir yanıtı ilk kez puanladığınızda kabul ederseniz (bunu asistan menüsünden istediğiniz zaman kapatabilirsiniz). Puanı, sorunuzu ve asistanın yanıtını, isteğe bağlı yorumu, hangi modelin yanıtladığını ve uygulama dilini saklarız - takma adınız veya cihazınız olmadan. Bunları EIM modelinin sonraki sürümlerini eğitmek ve test etmek için kullanırız. Lütfen kişisel veri içeren yanıtları puanlamayın. Asistanın anlattığı fıkralara verilen puanlar, o fıkranın ne sıklıkta anlatılacağını da ayarlar; koleksiyondaki bazı fıkralar Sv443'ün <a href="https://github.com/Sv443/JokeAPI">JokeAPI</a> projesinden alınmıştır (MIT lisansı).
+2.4. Rehber
+Kişilere erişim izni verirseniz, uygulama hangi kişilerinizin EION kullandığını kontrol etmek için standart biçime getirilmiş telefon numaralarını sunucuya gönderir. <b>Rehberinizi saklamayız</b> - numaralar yalnızca bu karşılaştırma için kullanılır ve kişi adları hiçbir zaman gönderilmez.
+2.5. Konum
+Yalnızca “Konum gönder” seçeneğini kendiniz seçtiğinizde. Arka planda koordinat toplamayız ve hareketlerinizi izlemeyiz.
+2.6. Neleri YAPMIYORUZ
+Mesajlarınızı, kişilerinizi veya profil verilerinizi reklam ağlarıyla paylaşmıyoruz.
+Verileri üçüncü taraflara satmıyoruz.
+Reklam seçmek için mesajlarınızı okumuyoruz ve reklam profilleri oluşturmuyoruz.
+Uygulamanız başkalarının sitelerinden bir şey yüklemeye zorlanmaz. Ekler, avatarlar ve bağlantı önizleme görselleri yalnızca kendi depolamamızdan yüklenir, önizlemenin kendisini ise sunucumuz oluşturur. Böylece size bağlantı gönderen veya kendi avatarını ayarlayan kişi ne IP adresinizi ne de sohbeti açtığınız anı öğrenir. İstisna YouTube ve Twitch'tir: yayınların ve bunlara ait bağlantıların küçük resimleri YouTube veya Twitch'ten yüklenebilir; oynatmayı başlattığınızda ise video, uygulama içindeki resmi YouTube veya Twitch oynatıcısında oynatılır. Bu durumda YouTube veya Twitch, tıpkı kendi sitelerinde izlediğinizde olduğu gibi IP adresinizi görür; bağlantıyı gönderen kişi görmez.
+2.7. eion.network web sitesi
+Web sitesindeki bildirimde kabul ederseniz Google Analytics açılır; onayınız olmadan yüklenmez. Çerezler kullanarak kimlik bilgilerinden arındırılmış ziyaret istatistikleri (sayfalar, yaklaşık bölge, cihaz türü) toplar. Bu veriler uygulama hesabınızla ilişkilendirilmez. Tarayıcı ayarlarınızdan veya <a href="https://tools.google.com/dlpage/gaoptout">resmi Google eklentisiyle</a> devre dışı bırakabilirsiniz. EION uygulamasının kendisinde analiz aracı yoktur.
+2.8. Kanallardaki reklamlar
+Reklamlar, Premium'u olan kanal sahibi bunları kanal ayarlarında kapatmadıkça, yalnızca en az 100 abonesi olan herkese açık ve ücretsiz kanallarda görünür. Özel sohbetlerde, gruplarda, özel veya ücretli kanallarda reklam yoktur. Premium kullanıcıları reklam görmez.
+<b>Reklam nasıl seçilir.</b> Yalnızca kanalın, sahibinin belirlediği konusuna ve diline göre. Reklam için mesajlarınızı, kişilerinizi, profilinizi, konumunuzu, görüntüleme geçmişinizi veya hakkınızdaki başka herhangi bir bilgiyi kullanmayız, reklam profilleri oluşturmayız ve bir reklamı kimin gördüğüne dair hiçbir veriyi reklamverenlerle paylaşmayız.
+<b>Görüntülemelerin sayılması.</b> Bir kanaldaki reklamın görüntülenmesini kişi başına günde en fazla bir kez saymak için sunucu, “bu hesap bu reklamı bugün burada zaten gördü” notunu kısa bir süre bellekte tutar. Bu not hiçbir zaman veritabanına yazılmaz ve bir gün içinde veya sunucu yeniden başlatıldığında kaybolur. Veritabanı, reklam ve kanal başına yalnızca toplam görüntüleme ve dokunma sayılarını, kişisel tanımlayıcı olmadan tutar. Kanal sahibinin, yöneticilerin ve reklamverenin görüntülemeleri sayılmaz.
+<b>Öne çıkarılan kanallar.</b> Kanal sahibi, kanalının aramada ve önerilerde ilk sırada görünmesi için ödeme yapabilir. Kanal yalnızca konu ve dile göre (aramada ayrıca sorgunuzla eşleşmeye göre) seçilir; gösterimler aynı şekilde sayılır: yalnızca bellekte bir not, veritabanında toplamlar.
+<b>Reklama dokunduğunuzda</b> reklamverenin web sitesi tarayıcınızda açılır; o andan itibaren o sitenin kendi gizlilik kuralları geçerlidir. Biz yalnızca dokunma olduğunu kaydederiz (bir sayaç).
+<b>Reklamverenler için</b> reklam metnini ve bağlantısını, seçilen konuları ve dilleri, fiyatı ve bütçeyi, görüntüleme ve dokunma istatistiklerini ve reklamı oluşturanın takma adını saklarız. Bir hesap silindiğinde reklamları durdurulur ve kayıtlardaki takma ad anonimleştirilir.
+3. Şifreleme - dürüstçe
+<b>Aramalar uçtan uca şifrelidir.</b> Ses ve görüntü, zorunlu DTLS-SRTP şifrelemesiyle WebRTC kullanır. Ne biz ne de herhangi bir aktarma sunucusu bir aramanın içeriğine erişebilir.
+<b>Birebir sohbetlerin metni de öyle.</b> Anahtar cihazınızda oluşturulur ve oradan hiç ayrılmaz; sunucu yalnızca şifreli metni saklar. Bu mesajları okuyamayız ve geri getiremeyiz - kendi talebiniz üzerine de, yasal bir talep üzerine de. Anahtar yedeklenmez: uygulamayı yeniden yüklerseniz, önceki anahtar için şifrelenmiş ve teslim edilmemiş mesajlar okunamaz hale gelir. Bu, anahtarın cihazınız dışında hiçbir yerde kopyasının olmamasının bilinçli bedelidir.
+<b>Birebir sohbetlerdeki ekler de öyle.</b> Fotoğraflar, videolar, sesli mesajlar ve belgeler, yüklenmeden önce açıklamalarıyla birlikte cihazınızda şifrelenir. Depolamaya yalnızca şifreli veri ulaşır: bağlantıya sahip olsak bile ne biz ne de depolama sağlayıcısı içeriği görebilir. Her dosya, tüm alıcılarının anahtarları için şifrelenir - birebir sohbette bunlar siz ve yazıştığınız kişi, grupta ise her üyedir - böylece gönderdiğinizi başka bir cihazdan da açabilirsiniz.
+<b>Sunucu şifreli sohbetlerde bile neleri görür.</b> Dosyanın adı, boyutu, sesli mesajın süresi ve dalga biçimi şifrelenmeden iletilir - teslimat, sohbet listesindeki önizleme ve otomatik dosya temizliği bunlara dayanır. Yani bir fotoğrafta ne olduğunu bilmeyiz, ama o adda ve o boyutta bir dosya gönderdiğinizi biliriz. Kimin kiminle ne zaman konuştuğunu da görürüz: bunlar, bir mesajlaşma uygulamasının çalışması için gereken meta verilerdir. <b>Anlık bildirimler</b> hakkında ayrı bir not: çevrimdışıyken cihazınızı Google (Firebase) uyandırır ve bu istek, bildirim anonim olmasın diye gönderenin takma adını veya grubun adını taşır. Mesaj metni dahil değildir, ancak Google bu kişinin size yazdığını ve bunun zamanını görür. Çevrimiçiyken hiç anlık bildirim gönderilmez.
+<b>Gruplar da öyle.</b> Gruplardaki metinler, yanıtlar, sabitlenmiş mesajlar ve ekler aynı şekilde şifrelenir: her mesaj, gönderildiği anda gruptaki her üyenin her cihazı için şifrelenir. Dolayısıyla yeni bir üye yalnızca katıldıktan sonra gönderilen mesajları görür, çıkarılan bir üye ise yenileri okuyamaz. Herhangi bir üye şifreleme anahtarı olmayan bir uygulama sürümü kullanıyorsa veya bir grupta 255'ten fazla cihaz varsa, o gruptaki mesajlar şifrelenmeden gönderilir. Çıkartmalar şifrelenmez: bunlar yalnızca mağazadaki bir çıkartma kodudur.
+<b>Kanallar ise bilinçli olarak şifreli değildir.</b> Kanallar herkese açıktır: herkes abone olabilir, dolayısıyla şifreleme içeriği kimseden gizlemez, ama aramayı, önizlemeleri ve bildirimleri bozardı. Kanal gönderileri ve yorumları şifrelenmeden saklanır (dosyalar özel depolamada tutulur ve süreli bağlantılarla sunulur). Teknik olarak bunlara erişebiliriz; olağan işleyişte okumayız, ancak bunun imkânsız olduğunu iddia etmiyoruz.
+<b>Bilinmesi gereken iki sınır.</b> Birincisi, açık anahtarları sunucumuz dağıtır; bu nedenle uygulamada doğrulama kodları olana kadar şifreleme, veritabanının çalınmasına, içeriden birine ve dışarıdan erişime karşı korur - ama biçimsel olarak bize karşı korumaz. İkincisi, anahtar sabittir: bir gün sızarsa, sunucunun hâlâ tuttuğu her şeyin şifresini çözebilir (birebir sohbetlerde 7, gruplarda 30 güne kadar).
+Dürüstlüğü pazarlamadan daha önemli görüyoruz; bu yüzden şifrelemenin nerede var olduğunu, nerede olmadığını tam olarak belirtiyoruz. Hizmet sağlayıcısına karşı bile garantili bir gizliliğe ihtiyacınız varsa, doğrulama kodlarını bekleyin veya bunlara zaten sahip bir mesajlaşma uygulaması kullanın.
+4. Verileri kimler alır
+Sağlayıcı
+Amaç
+Neleri alır
+Hetzner (Almanya)
+EION hizmetinin, veritabanının ve dosya deposunun çalıştığı sunucunun kiralanması
+Hesaplar, mesajlar ve dosyalar bu sunucuda saklanır; ağ trafiği buradan geçer ve hizmet günlükleri burada tutulur
+Backblaze B2
+Veritabanı yedeği
+Veritabanının, gönderilmeden önce anahtarımızla şifrelenmiş bir kopyası: Backblaze yalnızca şifreli veriyi görür
+Google Firebase (FCM)
+Anlık bildirimler
+Cihaz belirteci; gönderenin takma adı veya grubun adı; olay türü (mesaj, arama). Mesaj metni İLETİLMEZ
+Sentry (AB bölgesi)
+Çökme raporları
+Teknik hata açıklaması, cihaz modeli, uygulama sürümü ve rastgele bir cihaz tanımlayıcısı (takma ad, telefon veya e-posta yoktur; bir raporun hangi hesaptan geldiğini bununla Sentry değil, yalnızca biz belirleyebiliriz)
+Brevo
+Hizmet e-postaları (şifre kurtarma)
+E-posta adresi ve ileti metni
+SMS gönderim sağlayıcısı
+Telefon doğrulama kodunun SMS ile iletilmesi
+Telefon numarası ve tek kullanımlık kod
+Groq
+Yerleşik yapay zekâ asistanı ve otomatik çeviri
+Asistana yönelttiğiniz istekler (ekli metin dosyaları dahil) ve otomatik çeviriyi açtıysanız, çevrilen mesajların metni (size gönderilenler dahil)
+Google (Gemini)
+Ana sağlayıcı kullanılamadığında yedek yapay zekâ sağlayıcısı; asistana gönderdiğiniz fotoğrafların görüntülenmesi; asistanın bilgi tabanında arama
+Groq'un aldıklarının aynısı ve ek olarak asistana yönelik isteklere eklenen fotoğraflar
+Kendiniz bağladığınız modelin hizmeti (örneğin Claude, ChatGPT, Gemini, OpenRouter)
+EIM modeli yerine asistan yanıtları; yalnızca kendi API anahtarınızı girdiyseniz ve o modeli seçtiyseniz
+Ekli fotoğraflar ve metin dosyaları dahil asistanla konuşmanızın son mesajları, EION'daki adınız, yanıt için gereken EION verileri (4.1. bölüm), anahtarınız ve cihazınızın IP adresi
+DuckDuckGo, Brave Search, Tavily
+Asistan güncel bilgilere ihtiyaç duyduğunda web araması
+Asistanın sorunuzdan oluşturduğu bir arama sorgusu. Sorguyu sunucumuz gönderir, dolayısıyla takma adınız ve cihazınızın IP adresi onlara ulaşmaz
+Open-Meteo
+Asistana sorduğunuzda hava durumu
+Yerin adı
+Google Play
+Google Play'den yüklenen uygulamada uygulama içi satın almalar; satıcı Google'dır ve ödemeyi o alır
+Bizden - satın almanın doğrulanabilmesi için takma adınızın özeti (takma ad bundan geri elde edilemez); kart ve Google hesabı bilgileri bize hiçbir zaman ulaşmaz, biz yalnızca sipariş numarasını ve ürünü alırız
+Para çekme ödemeleri için ödeme hizmeti
+Jeton çekim talebinin ödenmesi
+Alıcının hesap bilgileri ve ödeme tutarı
+YouTube
+Kanallardaki yayınları ve YouTube bağlantılarındaki videoları izleme
+IP adresiniz ve standart video oynatma verileri
+Twitch
+Kanallardaki ve bağlantılardaki Twitch yayınlarını ve kayıtlarını izleme
+IP adresiniz ve standart video oynatma verileri; yayın başlıklarını ve karelerini Twitch'ten sunucumuz, verileriniz olmadan kendisi alır
+Google Analytics
+<b>Web sitesi</b> (uygulama değil) ziyaret istatistikleri, yalnızca onayınızla
+Kimlik bilgilerinden arındırılmış ziyaret verileri
+4.1. Asistanda kendi modeliniz
+Kendi API anahtarınızla asistana başka bir hizmetin modelini bağlayabilirsiniz. Bu isteğe bağlıdır: siz bunu yapana kadar burada açıklananların hiçbiri gerçekleşmez.
+<b>Konuşma nereye gider.</b> Uygulama, konuşmayı EION sunucusunu atlayarak doğrudan seçtiğiniz hizmete gönderir. O hizmetin verileri nasıl sakladığı ve kullandığı, modellerini bu verilerle eğitip eğitmediği dahil, kendi şartları ve gizlilik politikası ile oradaki ayarlarınıza bağlıdır. Ücretsiz planların kuralları çoğu zaman ücretli planlardan farklıdır.
+<b>Anahtar</b> yalnızca cihazınızda, güvenli depoda saklanır. EION sunucusuna hiçbir zaman ulaşmaz ve diğer cihazlarınıza aktarılmaz. Anahtarı cihazdan kaldırmak için asistan menüsünde modelin bağlantısını kesin; anahtarın kendisini silme işlemi hizmetin web sitesinde yapılır.
+<b>Hava durumu, döviz kurları, web araması, EION yardımı.</b> Model bu tür verilere ihtiyaç duyduğunda uygulama bunları EION sunucusundan ister; sunucu konuşmanın tamamını değil, yalnızca isteğin kendisini (örneğin bir şehrin adını) alır.
+<b>EION'dan gelen veriler.</b> Asistana jeton bakiyenizi, Premium durumunuzu, kullandığınız günlük limiti veya çıkartma paketlerinizi sorarsanız ya da ondan bir kullanıcıyı takma adıyla bulmasını isterseniz, size yanıt verebilmesi için EION sunucusunun yanıtı bağlı modele iletilir.
+<b>Ödeme ve hesap</b> sizinle hizmet arasındadır ve onun tarifelerine tabidir. EION bu paradan hiçbir şey almaz.
+Konuşmaların yeniden EION üzerinden geçmesi için asistan menüsünde EIM'i seçin. Bağlı model; sohbetlerinizdeki, gruplarınızdaki ve kanallarınızdaki mesajları, siz bunları asistanla konuşmaya kendiniz yapıştırmadıkça görmez.
+Yetkili bir makamın yasaya uygun talebi üzerine, yasanın gerektirdiği ölçüde de veri açıklayabiliriz.
+5. Saklama süreleri
+<b>Hesap</b> - siz silene kadar.
+<b>Sunucudaki yazışmalar</b> - teslim edilen birebir mesajlar 7 gün, grup mesajları 30 gün sonra silinir; teslim edilmemiş olanlar alıcıyı bekler. Yazışmalarınızın bir kopyası cihazlarınızda kalır ve bize bağlı değildir. Kanal gönderileri ve yorumları, yazarı veya kanal sahibi silene kadar saklanır.
+<b>Dosyalar ve medya</b> - hiçbir mesaj onlara atıfta bulunmadığında depolamadan silinir, ancak yüklemeden en erken 7 gün sonra (gruplarda 30 gün, yani mesajın kendisi kadar).
+<b>Çekim talepleri ve jeton işlemleri kaydı</b> - muhasebe ve vergi kayıtları için saklanır. Hesabınızı sildikten sonra takma adınız bunlardan çıkarılır.
+<b>Davetler</b> - hesabınızı sildikten sonra takma adınız bunlardan çıkarılır.
+<b>Doğrulama kodları</b> - e-posta için 15 dakika, telefon için 5 dakika.
+<b>Çökme raporları</b> - Sentry'nin saklama süresine göre, genellikle 90 güne kadar.
+6. Haklarınız
+Verilerinizin bir kopyasını alabilir, verilerinizi düzeltebilir, hesabınızı silebilir, kişilere veya konuma erişim onayınızı geri çekebilir (sistem ayarlarında) ve bir veri koruma makamına şikâyette bulunabilirsiniz.
+Verilerinizin bir kopyasını nasıl alırsınız
+Uygulamada: <b>Profil ayarları → Verilerimin bir kopyası</b>. Kendiniz okuyabileceğiniz veya başka bir hizmete taşıyabileceğiniz bir JSON dosyası oluştururuz. Dosya; profilinizi, jeton işlemleri kaydını, birebir yazışmalarınızı, gruplardaki kendi mesajlarınızı, kanal gönderilerinizi ve yorumlarınızı, abonelikleri ve üyelikleri, satın aldığınız veya oluşturduğunuz çıkartma paketlerini, engelleme listenizi, arama geçmişini ve günlük limit sayaçlarını içerir. Hesap şifreniz gerekir: şifre olmadan verilerinizi hiç kimse, kilidi açık cihazınızı elinde tutan biri bile dışa aktaramaz.
+Açıkça belirtilmesi gereken iki sınır var. Birincisi, <b>birebir mesajların metni uçtan uca şifrelidir</b> ve anahtar yalnızca cihazınızda bulunur; bu yüzden düz metni arşive uygulamanın kendisi, yerel kopyasından ekler. Başka bir cihazınıza gelen mesaj arşivde şifreli kalır ve <code>encrypted: true</code> olarak işaretlenir; onu ne sizin için ne de başka birinin talebi üzerine okuyabiliriz. İkincisi, <b>dosyalar arşive gömülmez</b> - arşivde, dosya depolamada kaldığı sürece çalışan bağlantılar bulunur. Başkalarının gruplarda ve kanallarda yazdığı mesajlar dahil edilmez: bunlar onların verileridir.
+Hesabınızı nasıl silersiniz
+Uygulamada: <b>Profil ayarları → Hesabı sil</b>. Bu işlem profilinizi ve avatarınızı, jeton bakiyenizi, birebir mesajları, kanal aboneliklerini ve grup üyeliklerini, tepkileri, okundu işaretlerini, günlük limit sayaçlarını, doğrulama kodlarını ve tüm oturumları siler ve anlık bildirimleri durdurur. Birebir yazışmalarınızdaki dosyalar depolamadan hemen silinir - başka birinin yazışmasında hâlâ atıfta bulunulanlar hariç. Jeton defterindeki kayıtlar silinmez, <b>anonimleştirilir</b>: takma ad çıkarılır ve yalnızca tutarlar kalır - bunlar jeton muhasebesi ve aynı transferin iki kez hesaba geçirilmemesi için gereklidir. Gruplardaki mesajlarınız ile kanal gönderileriniz ve yorumlarınız, diğer mesajlaşma uygulamalarında olduğu gibi, katılımcılarına görünür kalır. Varsa platform yasağı korunur: aksi halde hesabı silmek yasağı kaldırmanın bir yolu olurdu. İşlem geri alınamaz. Uygulamaya erişemiyorsanız, hesapta kayıtlı adresten <a href="mailto:support@eion.network">support@eion.network</a> adresine yazın.
+7. Çocuklar
+EION, 13 yaşından küçükler için tasarlanmamıştır (Avrupa Birliği'nde, ulusal yasa daha düşük bir yaş belirlemediyse 16 yaşından küçükler). Verilerini bilerek toplamayız. Bir çocuğun hesap oluşturduğunu düşünüyorsanız bize yazın, hesabı sileriz.
+8. Güvenlik
+Veritabanına yalnızca sunucumuz erişebilir ve bunun için oturum belirteci gerekir. Dosyalar özel depolamada tutulur ve süreli bağlantılarla sunulur. Şifreler bcrypt ile özetlenir. Jetonların hareket ettiği işlemler - transfer, ücretli abonelik - ayrıca hesap şifresini gerektirir; şifre cihazda hiçbir zaman saklanmaz, dolayısıyla kaybolan veya çalınan bir telefonla bakiye harcanamaz. Yine de hiçbir sistem kusursuz derecede güvenli değildir.
+9. Değişiklikler
+Bu politikayı güncelleyebiliriz. Yukarıdaki tarih güncel sürümü gösterir; önemli değişiklikleri uygulamada duyuracağız.
+10. İletişim
+<a href="mailto:support@eion.network">support@eion.network</a>

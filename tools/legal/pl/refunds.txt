@@ -1,0 +1,25 @@
+Polityka zwrotów
+Obowiązuje od 8 listopada 2026 r. Aplikacja: EION. Deweloper: Oleksandr Chemerys, indywidualny przedsiębiorca (FOP), support@eion.network
+1. Kto sprzedaje
+Zakupów w EION dokonuje się w aplikacji: na Androidzie przez <b>Google Play</b>, na iPhonie przez <b>App Store</b>, gdy aplikacja na iOS zostanie wydana (na razie nie jest dostępna). Zakup na komputerze nie jest jeszcze dostępny: monety i Premium kupione na telefonie działają na wszystkich Twoich urządzeniach. Zwrotu dokonuje ten, kto przyjął płatność; w każdym przypadku możemy pomóc.
+2. Monety
+Możesz zażądać <b>pełnego zwrotu w ciągu 14 dni</b> od zakupu, jeśli monety z tego zakupu nie zostały wydane.
+Jeśli część z nich została wydana, zwracamy pieniądze za część niewydaną.
+Po zwrocie pieniędzy kupione monety są automatycznie <b>usuwane z Twojego salda</b>.
+Zwroty obejmują wyłącznie zapłacone przez Ciebie kwoty. Monety bonusowe i zarobione nie podlegają zwrotowi.
+3. Subskrypcja Premium
+Możesz ją anulować w dowolnym momencie: <b>Portfel → Premium → Anuluj subskrypcję</b>. Premium pozostaje aktywne do końca opłaconego okresu i nie zostaną pobrane kolejne opłaty.
+Możesz zażądać zwrotu <b>pierwszej płatności</b> za subskrypcję w ciągu 14 dni. Za niepełne okresy nie zwracamy pieniędzy proporcjonalnie, chyba że wymaga tego prawo.
+Po zwrocie pieniędzy Premium zostaje wyłączone.
+Za Premium opłacone monetami (także przy automatycznym odnawianiu) nie zwracamy pieniędzy; monety wydane na Premium zwracamy na Twoje saldo tylko wtedy, gdy zostały pobrane z powodu naszego błędu.
+4. Zakupy w Google Play i App Store
+Zwroty za zakupy na Androidzie i iPhonie odbywają się według zasad sklepu: w Google Play - ze strony zamówienia w Google Play; w App Store (gdy aplikacja na iOS zostanie wydana) - na stronie reportaproblem.apple.com. My również możemy pomóc - po prostu do nas napisz. Zakupy, za które sklep zwrócił pieniądze, są automatycznie usuwane z Twojego salda.
+5. Jak poprosić o zwrot
+Napisz na <a href="mailto:support@eion.network">support@eion.network</a>, podając swój nick w EION i numer zamówienia z e-maila z potwierdzeniem zakupu (albo datę i kwotę). Odpowiadamy w ciągu 3 dni roboczych.
+6. Błędne obciążenia
+Jeśli opłata została pobrana dwukrotnie lub przez pomyłkę, zwracamy tę płatność w całości.
+7. Obciążenia zwrotne i zwroty ze sklepu
+Jeśli płatność zostanie zakwestionowana w Twoim banku lub zwrócona przez Google Play albo App Store, kupione monety są usuwane z Twojego salda, Premium zostaje wyłączone, a subskrypcja anulowana. Jeśli te monety posłużyły już do zapłaty innym osobom, kwota jest odzyskiwana od odbiorców, Twoje reklamy zostają zatrzymane, a Twoje konto zablokowane do czasu wyjaśnienia sprawy. Najpierw napisz do nas - tak zwrot nastąpi szybciej i bez blokady.
+8. Twoje prawa
+Niniejsza polityka nie ogranicza Twoich praw wynikających z przepisów o ochronie konsumentów w Twoim kraju. Jeśli jesteś w UE lub Wielkiej Brytanii: w przypadku treści cyfrowych prawo do odstąpienia od umowy wygasa z chwilą dostarczenia monet lub Premium za Twoją zgodą - nie ogranicza to zwrotów opisanych powyżej.
+<a href="/terms/">Regulamin</a> · <a href="/privacy/">Polityka prywatności</a>

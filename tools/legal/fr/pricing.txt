@@ -1,0 +1,27 @@
+Tarifs
+Application : EION - une messagerie pour Android et Linux. Vendeur : Oleksandr Chemerys, entrepreneur individuel (FOP), support@eion.network
+EION est gratuit : les messages, les appels, les groupes et les chaînes ne coûtent rien. Seules des fonctions supplémentaires sont payantes, en <b>pièces</b> - les unités internes de l’application.
+Pièces
+Pack
+Prix
+100 pièces
+500 pièces
+2 500 pièces
+10 000 pièces
+Les pièces servent à payer : Premium, les packs de stickers, les thèmes de jeux, la promotion de chaînes et les publicités dans les chaînes, les abonnements payants à des chaînes, les dons pendant les diffusions en direct, les transferts à d’autres personnes, ainsi que tout ce qui dépasse les limites quotidiennes gratuites (requêtes à l’assistant, envoi de fichiers, traduction automatique), les nouveaux envois de codes par SMS (🪙 5, le premier est gratuit) et l’annulation d’un coup dans les jeux (🪙 5).
+<b>Gratuit chaque jour :</b> 15 requêtes à l’IA, 200 Mo d’envois et 200 traductions sous Linux ; sous Android, la traduction est illimitée. Un nouveau compte sans numéro de téléphone confirmé dispose de 5 requêtes à l’IA par jour pendant les 3 premiers jours.
+Premium
+Période
+En argent
+En pièces
+Mois
+300 pièces
+An
+2 520 pièces
+Premium comprend : un modèle d’assistant plus puissant, des fichiers jusqu’à 20 Mo au lieu de 5, une couleur de pseudo personnalisée, un statut sous votre pseudo, un cadre d’avatar, la traduction automatique des groupes et des chaînes, 2 boosts de chaîne gratuits, l’absence de publicité dans les chaînes et la possibilité de désactiver les publicités dans votre propre chaîne. La liste complète et à jour se trouve dans la fenêtre Premium de l’application.
+Un abonnement payant se renouvelle automatiquement jusqu’à sa résiliation ; vous pouvez le résilier à tout moment. Google Play peut proposer un mois d’essai gratuit - une seule fois par personne.
+Devise et taxes
+Les prix en dollars américains sont des prix de base (aux États-Unis, hors taxes). Dans les autres pays, la boutique fixe un prix local dans votre devise, taxes comprises (TVA ou autre taxe) - il peut être supérieur ou inférieur à la conversion au taux de change. L’application affiche ce prix local, et vous voyez le montant final avant de confirmer.
+Qui encaisse le paiement
+Les achats se font dans l’application : sur Android via <b>Google Play</b>, sur iPhone via l’<b>App Store</b> une fois l’application iOS publiée (elle n’est pas encore disponible). L’achat sur ordinateur n’est pas encore disponible : les pièces et Premium achetés sur votre téléphone fonctionnent sur tous vos appareils.
+Remboursements - selon la <a href="/refunds/">Politique de remboursement</a>. Règles relatives aux pièces et à Premium - dans les <a href="/terms/">Conditions d’utilisation</a>.

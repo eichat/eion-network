@@ -1,0 +1,20 @@
+Hesap ve Veri Silme
+Uygulama: EION. Geliştirici: Oleksandr Chemerys, şahıs işletmesi sahibi (FOP), support@eion.network
+1. seçenek - uygulamada
+EION'u açın ve hesabınıza giriş yapın.
+<b>Profil ayarları</b> bölümüne gidin (profil simgesi).
+<b>“Hesabı sil”</b> seçeneğini seçin ve şifrenizle onaylayın.
+2. seçenek - talep üzerine
+Uygulamaya erişemiyorsanız, hesapta kayıtlı adresten <a href="mailto:support@eion.network">support@eion.network</a> adresine takma adınızı belirterek yazın. Hesabı 30 gün içinde siler ve size onay göndeririz.
+Neler silinir
+Profil: takma ad, e-posta, telefon numarası, avatar, durum.
+Dosyalarıyla birlikte doğrudan mesajlarınız ve tepkileriniz.
+EION jeton bakiyesi ve Premium durumu - <b>tazminat ödenmeksizin</b>.
+Oturum ve anlık bildirim belirteçleri, kanal abonelikleri, grup üyelikleri.
+Neler kalabilir
+Gruplardaki mesajlarınız ile kanallardaki gönderileriniz ve yorumlarınız - diğer katılımcılar bunları görmeye devam eder.
+Diğer kullanıcıların cihazlarında saklanan mesaj kopyaları - bunlara erişimimiz yoktur.
+Kimlik bilgilerinden arındırılmış teknik günlükler ve çökme raporları - sınırlı bir süre, adınız olmadan saklanır.
+Yasa gereği saklamak zorunda olduğumuz kayıtlar.
+<b>Silme işlemi geri alınamaz.</b> Hesaplar, yazışmalar ve jetonlar sonradan geri getirilemez.
+<a href="/privacy/">Gizlilik Politikası</a> · <a href="/terms/">Hizmet Şartları</a>

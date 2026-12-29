@@ -1,0 +1,45 @@
+Seguridad y cifrado
+Actualizado el 27 de diciembre de 2026.
+Esta página explica cómo protege EION sus conversaciones: qué se cifra, con qué algoritmos, qué puede ver nuestro servidor y dónde termina la protección. También indicamos lo que aún falta, para que pueda juzgar por sí mismo.
+@4-20
+1. Claves
+Cada dispositivo tiene su propio par de claves <b>X25519</b>, generado en el propio dispositivo la primera vez que se necesita.
+La clave privada se guarda en el almacenamiento seguro del sistema operativo (Android Keystore; Secret Service en Linux) y, como reserva por si el almacenamiento del sistema pierde registros, en los ajustes privados de la app. La clave privada nunca se envía al servidor.
+En Android, la copia de seguridad en la nube de los datos de la app está desactivada, así que la clave tampoco acaba en las copias de Google.
+Solo se sube la clave pública del dispositivo, para que los demás puedan cifrar para él.
+La clave no se puede recuperar: si desinstala la app, los mensajes cifrados para la clave anterior que aún no se hubieran entregado no se podrán leer. No existe ninguna copia de la clave fuera del dispositivo: está diseñado así.
+2. Cómo se cifra un mensaje
+Para cada mensaje, la app crea un nuevo par de claves X25519 aleatorio.
+Con X25519 (ECDH) se calcula un secreto compartido con la clave de cada dispositivo destinatario, y con <b>HKDF-SHA256</b> se convierte en una clave de cifrado (la sal es la clave pública de un solo uso, por lo que cada mensaje tiene su propia clave).
+El contenido se cifra con <b>AES-256-GCM</b>, que también comprueba la integridad: un texto cifrado alterado por el camino no se descifrará.
+Si el destinatario tiene varios dispositivos (y para los otros dispositivos que usted tenga), la clave del mensaje se cifra por separado para cada uno de ellos, hasta 255 dispositivos.
+Los <b>archivos adjuntos</b> (fotos, vídeos, mensajes de voz, documentos) se cifran en el dispositivo antes de subirse: el archivo, con una clave AES-256-GCM aleatoria, y esa clave, para cada dispositivo destinatario como se describe arriba. Al almacenamiento solo llega texto cifrado.
+Los <b>grupos</b> no tienen una clave común: cada mensaje se cifra para todos los dispositivos de todas las personas que están en el grupo en el momento del envío. Un miembro expulsado no puede leer los mensajes nuevos, y un miembro nuevo solo ve lo enviado después de su entrada (el servidor también lo garantiza). Si un grupo tiene más de 255 dispositivos o alguien usa una versión de la app sin clave de cifrado, los mensajes de ese grupo se envían sin cifrar.
+Las <b>llamadas</b> usan WebRTC con cifrado <b>DTLS-SRTP</b> obligatorio. Los servidores de retransmisión que ayudan a conectar una llamada solo transmiten el flujo cifrado.
+3. Qué puede ver nuestro servidor
+Incluso en los chats cifrados, el servidor necesita algunos datos para entregar los mensajes:
+quién escribe a quién y cuándo (metadatos);
+la composición de los grupos;
+el nombre y el tamaño de un archivo, la duración de un mensaje de voz y su forma de onda;
+el apodo del remitente o el nombre del grupo en la notificación push que entrega Google (Firebase) mientras usted no está en línea. El texto del mensaje no figura en la notificación.
+Se guardan sin cifrar los <b>canales</b> (son públicos: el cifrado no ocultaría nada, pero estropearía la búsqueda y las vistas previas), los <b>stickers</b> (solo se envía el código del sticker en la tienda) y las <b>conversaciones con el asistente</b> cuando este funciona en nuestro servidor. El asistente descargado en el teléfono funciona en el propio teléfono; a nuestro servidor solo van consultas como el tiempo o los tipos de cambio.
+4. Límites que conviene conocer
+<b>Aún no hay códigos de verificación de claves.</b> Las claves públicas las distribuye nuestro servidor. El cifrado protege contra el robo de la base de datos y el acceso externo, pero por ahora usted no puede comprobar por sí mismo que no han cambiado la clave de su contacto.
+<b>No hay secreto hacia adelante.</b> La clave del dispositivo es de larga duración: si la roban, con ella se puede descifrar lo que el servidor aún guarda (hasta 7 días en los chats privados y 30 en los grupos).
+<b>El dispositivo es el punto más débil.</b> En el dispositivo, los mensajes se guardan descifrados. Cualquiera que tenga acceso a su teléfono desbloqueado o a su cuenta en el PC puede leerlos.
+5. Servidor y datos
+Solo nuestro servidor tiene acceso a la base de datos; las solicitudes de la app para obtener sus datos requieren un token de sesión.
+Las contraseñas se guardan únicamente como hashes bcrypt.
+Los archivos se guardan en un almacenamiento privado y se entregan mediante enlaces que caducan.
+La copia de seguridad diaria de la base de datos se cifra con nuestra clave antes de enviarse al almacenamiento de copias.
+Las operaciones con monedas (transferencias, suscripciones de pago, etc.) requieren además la contraseña de su cuenta, que no se guarda en el dispositivo.
+6. Auditoría independiente
+EION aún no ha pasado una auditoría de seguridad independiente. Nos estamos preparando para ella y publicaremos aquí sus resultados. Hasta entonces, esta descripción es nuestra y respondemos de su exactitud.
+7. Cómo informar de una vulnerabilidad
+Si ha encontrado un problema de seguridad en la app, en el servidor o en este sitio web, escriba a <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> con el asunto «Security». Puede escribir en inglés o en ucraniano.
+Describa qué es vulnerable, cómo reproducirlo y a qué podría dar lugar. Es útil indicar la versión de la app y el dispositivo.
+Confirmaremos la recepción de su informe en un plazo de 7 días y le avisaremos cuando el problema esté corregido.
+Le pedimos que no publique los detalles hasta que la corrección esté disponible y los usuarios hayan tenido tiempo de actualizar.
+Durante las pruebas, no acceda a datos de otras personas ni los modifique, no sobrecargue el servicio y no envíe spam. Use sus propias cuentas.
+No emprenderemos acciones legales contra quien investigue de buena fe y siga estas reglas. Aún no hay un programa de recompensas económicas, pero, con su permiso, se lo agradeceremos públicamente.
+Contacto para investigadores de seguridad en el formato estándar: <a href="/.well-known/security.txt">security.txt</a>.

@@ -1,0 +1,77 @@
+Regulamin
+Obowiązuje od 27 grudnia 2026 r.
+Zakładając konto EION, akceptujesz niniejszy regulamin. Jeśli się z nim nie zgadzasz, prosimy nie korzystać z serwisu.
+1. Czym jest EION
+EION to komunikator do wysyłania tekstu, plików i wiadomości głosowych oraz do połączeń, z grupami i kanałami. Serwis jest udostępniany bezpłatnie, w stanie „takim, w jakim jest”. Za niektóre funkcje (Premium, zestawy naklejek, płatne subskrypcje kanałów) płaci się monetami w aplikacji.
+2. Twoje konto
+Musisz mieć co najmniej 13 lat (16 w Unii Europejskiej, chyba że prawo Twojego kraju ustala niższy wiek).
+Odpowiadasz za bezpieczeństwo swojego hasła. Nie możemy odzyskać hasła - możemy jedynie wysłać kod do jego zresetowania na potwierdzony adres e-mail.
+Jedno konto - jedna osoba. Nie podszywaj się pod inną osobę ani organizację.
+Odpowiadasz za wszystko, co dzieje się na Twoim koncie.
+3. Zasady zachowania
+Nie wolno używać EION do:
+rozpowszechniania treści niezgodnych z prawem lub brutalnych: materiałów przedstawiających seksualne wykorzystywanie dzieci, obrazów rzeczywistej przemocy lub torturowania ludzi, okrucieństwa wobec zwierząt, intymnych zdjęć i nagrań publikowanych bez zgody przedstawionej osoby oraz nawoływania do przemocy, terroryzmu lub nienawiści;
+nękania i zastraszania innych użytkowników oraz kierowania wobec nich gróźb;
+wysyłania spamu, oszukańczych ofert, phishingu lub złośliwego oprogramowania;
+naruszania praw autorskich lub innych praw osób trzecich;
+prób złamania zabezpieczeń serwisu, obchodzenia limitów lub automatycznego zbierania danych innych użytkowników;
+sztucznego zawyżania liczby monet, wyświetleń lub subskrybentów.
+Naruszenia mogą prowadzić do usunięcia treści, ograniczenia funkcji lub zawieszenia konta - bez zwrotu wydanych monet.
+4. Twoje treści
+Wszystko, co tworzysz w EION, pozostaje Twoje. Aby serwis mógł działać, udzielasz nam niewyłącznego, nieodpłatnego prawa do przechowywania, zwielokrotniania i przesyłania Twoich treści, wyłącznie w celu dostarczania ich odbiorcom i prowadzenia serwisu. Prawo to wygasa, gdy usuniesz treść lub swoje konto.
+Odpowiadasz za zgodność z prawem tego, co wysyłasz. Nie sprawdzamy treści z wyprzedzeniem, ale możemy je usunąć po zgłoszeniu lub na podstawie wymogu prawnego.
+5. Monety
+<b>Monety są wewnętrzną jednostką rozliczeniową serwisu.</b> Nie są pieniędzmi, pieniądzem elektronicznym, papierami wartościowymi ani kryptowalutą. Nie mają wartości poza EION i obecnie nie można ich wymienić na pieniądze; wypłata jest planowana tylko dla monet zarobionych (poniżej). Zwroty za kupione monety i Premium odbywają się zgodnie z naszą <a href="/refunds/">Polityką zwrotów</a>.
+Monety służą do przelewów między użytkownikami oraz do płacenia za Premium, zestawy naklejek, płatne subskrypcje kanałów i za wszystko powyżej bezpłatnych limitów dziennych - zapytania do asystenta AI, przesyłanie plików i automatyczne tłumaczenie - a także za ponowne kody SMS (🪙 5 za SMS; pierwszy jest bezpłatny) i cofnięcie ruchu w grach (🪙 5). Monetami płaci się również za reklamy w kanałach (punkt 8).
+<b>Zakup za pieniądze.</b> Monety i subskrypcja Premium (ceny - punkt 6) są sprzedawane w aplikacji: na Androidzie przez Google Play, a na iPhonie przez App Store, gdy aplikacja na iOS zostanie wydana (na razie nie jest dostępna). Zakup na komputerze nie jest jeszcze dostępny. Subskrypcja odnawia się automatycznie do czasu anulowania. Zwroty odbywają się zgodnie z naszą <a href="/refunds/">Polityką zwrotów</a>.
+<b>Są trzy rodzaje monet.</b> Monety <b>bonusowe</b> to te, które przyznaliśmy my (bonus za rejestrację, rekompensaty, promocje). Monety <b>kupione</b> to te nabyte za pieniądze. Monety <b>zarobione</b> to Twój dochód jako autora: Twoja część, gdy ktoś kupuje Twój zestaw naklejek, subskrybuje Twój płatny kanał, płaci za kontakt z Tobą, przekazuje darowiznę podczas Twojej transmisji lub ogląda reklamy w Twoim kanale.
+<b>Monety kupione</b> można wydać na wszystko, także na płatności dla innych osób, ale nie można ich wypłacić - nawet po tym, jak ktoś Ci je przekaże. Zwykły przelew nie zmienia rodzaju monet.
+<b>Monety bonusowe można wydać tylko na własne funkcje EION</b> - Premium, gry, wzmocnienia, prezenty, oficjalne zestawy naklejek, promocję kanału. Nie można ich przekazać innej osobie, wypłacić ani wydać tam, gdzie część płatności trafia do innej osoby (zestaw naklejek stworzony przez użytkownika, płatna subskrypcja, płatny kontakt z właścicielem kanału, darowizna, reklamy w kanałach) - do tego potrzebne są monety kupione lub zarobione.
+<b>Wypłata.</b> <b>Obecnie monet nie można wypłacić</b> ani wymienić na pieniądze. Gdy wypłata stanie się dostępna, ogłosimy to w aplikacji. Będzie można wypłacić tylko monety zarobione - przez serwis płatniczy, od 2000 monet na jeden wniosek (100 monet = 0,75 $).
+<b>33 dni.</b> Zarobione monety można wydawać w EION od razu, a gdy wypłata będzie dostępna - wypłacić po 33 dniach od ich otrzymania. Okres ten jest przewidziany na zwroty i spory dotyczące płatności. Okno wypłaty pokazuje, ile monet jest jeszcze wstrzymanych i kiedy pierwsze z nich staną się dostępne.
+<b>Weryfikacja przed wypłatą.</b> Serwis płatniczy może przed wypłatą zweryfikować Twoją tożsamość. Odbiorcą musi być właściciel konta. Możemy wstrzymać wypłatę w celu sprawdzenia - na okres do 180 dni - jeśli występują oznaki oszustwa, sztucznej aktywności lub naruszenia niniejszego regulaminu.
+<b>Anulowanie zarobków.</b> Możemy anulować zarobki uzyskane dzięki sztucznej aktywności, płatnościom na własną rzecz (także z innych Twoich kont), skradzionym środkom płatniczym lub innemu naruszeniu niniejszego regulaminu - zarówno przed wypłatą, jak i z Twojego salda.
+<b>Podatki.</b> Zarobione monety są Twoim dochodem. Odpowiadasz za zapłatę należnych od niego podatków zgodnie z prawem Twojego kraju.
+W ramach konta na funkcje EION najpierw wydawane są monety bonusowe, więc zarobiona część zostaje u Ciebie.
+<b>Jeśli płatność zostanie cofnięta.</b> Jeśli pieniądze za kupione monety zostaną zwrócone (przez bank, Google Play lub App Store), monety te są usuwane z salda kupującego. Jeśli kupujący zapłacił już nimi innym osobom, odzyskujemy tę kwotę od odbiorców - z monet, które otrzymali od kupującego po tym zakupie - i powiadamiamy ich na czacie serwisowym „EION”. Reklamy kupującego zostają zatrzymane, a konto zablokowane do czasu wyjaśnienia sprawy.
+<b>Zaproszenia.</b> Gdy ktoś zarejestruje się z Twojego linku, przez 12 miesięcy otrzymujesz 10% wartości jego zakupów (monet i Premium kupionych za pieniądze) w postaci monet zarobionych. Bonusy za rejestrację, kody promocyjne i bezpłatne okresy próbne się nie liczą. Zapraszanie samego siebie (własnych kont lub urządzeń albo innych osób w celu obejścia zasad) jest niedozwolone. Jeśli pieniądze za zakup zostaną zwrócone, Twoja część również zostanie usunięta. Możemy zmienić lub zakończyć ten program, ogłaszając to w aplikacji; to, co już zostało przyznane, pozostaje Twoje.
+Przelewy między użytkownikami są bezpłatne.
+Z płatnych subskrypcji i płatnego kontaktu z właścicielem kanału właściciel otrzymuje 70%, a serwis 30%.
+Ze sprzedaży zestawu naklejek autora autor otrzymuje 70%, a serwis 30%.
+Z darowizn podczas transmisji na żywo osoba prowadząca transmisję otrzymuje 70%, a serwis 30%.
+Możemy zmieniać ceny i zasady, ogłaszając to w aplikacji.
+Jeśli konto zostanie zawieszone za naruszenie niniejszego regulaminu, monety nie podlegają zwrotowi.
+6. Premium
+<b>Cena.</b> Premium kosztuje 300 monet miesięcznie lub 2520 monet rocznie. Za pieniądze: 2,99 $ miesięcznie lub 24,99 $ rocznie - przez Google Play na Androidzie lub App Store na iPhonie (gdy aplikacja na iOS zostanie wydana). Sklepy pokazują cenę w Twojej walucie; w zależności od kraju może zostać doliczony VAT lub inny podatek. Ostateczną kwotę z podatkami widzisz w oknie płatności przed potwierdzeniem.
+<b>Płatna subskrypcja</b> odnawia się automatycznie na koniec każdego okresu do czasu anulowania. Możesz ją anulować w dowolnym momencie: Portfel → Premium → Anuluj subskrypcję (na Androidzie - także w Google Play). Premium pozostaje aktywne do końca opłaconego okresu.
+<b>Bezpłatny miesiąc próbny</b> (w Google Play, tam gdzie jest oferowany) przysługuje raz na osobę. Jeśli nie anulujesz przed końcem okresu próbnego, rozpocznie się płatna subskrypcja.
+<b>Automatyczne odnawianie za monety.</b> Jeśli włączysz je w oknie Premium, około godziny przed końcem Premium pobierzemy cenę kolejnego okresu z Twoich monet. Jeśli monet zabraknie, automatyczne odnawianie zostanie wyłączone, o czym powiadomimy Cię na czacie serwisowym „EION”. Automatyczne odnawianie możesz w każdej chwili wyłączyć tym samym przełącznikiem. Dopóki aktywna jest płatna subskrypcja, monety nie są pobierane.
+<b>Co obejmuje Premium</b>, pokazuje okno Premium. Zestaw funkcji może się zmieniać; nigdy nie skracamy okresu, który został już opłacony.
+Premium jest osobiste: działa na Twoim koncie na wszystkich jego urządzeniach i nie można go przenieść na inną osobę.
+<b>Zwroty</b> - zgodnie z <a href="/refunds/">Polityką zwrotów</a>.
+7. Kanały i grupy
+Właściciel kanału odpowiada za jego treść i za to, co obiecuje płacącym subskrybentom. Serwis nie gwarantuje jakości ani ciągłości treści publikowanych przez innych użytkowników i nie jest stroną relacji między właścicielem kanału a jego subskrybentami.
+8. Reklama
+<b>Kto może się reklamować.</b> Każdy użytkownik EION. Reklama składa się z tekstu o długości do 160 znaków i opcjonalnego linku (https) oraz tematów i języków kanałów, w których ma się pojawiać.
+<b>Płatność.</b> Za reklamy płaci się monetami za tysiąc wyświetleń. Minimalna cena za 1000 wyświetleń i minimalny budżet są podane w aplikacji podczas tworzenia reklamy; możemy je zmieniać, podobnie jak część przypadającą właścicielowi kanału, ogłaszając to w aplikacji. Zmiana nie dotyczy reklam już utworzonych: zachowują one cenę i warunki obowiązujące w chwili ich utworzenia. Cały budżet jest blokowany z góry i pobierany w miarę naliczania wyświetleń. Wyświetlenie jednej reklamy w jednym kanale liczy się najwyżej raz dziennie na osobę. Połowa pobranych monet trafia do właściciela kanału, w którym pokazano reklamę, a połowa do serwisu. Utworzenie reklamy wymaga hasła konta. Nie gwarantujemy ani liczby wyświetleń, ani żadnego rezultatu reklamy.
+<b>Weryfikacja.</b> EION sprawdza każdą reklamę przed jej pierwszym wyświetleniem. Możemy odrzucić lub usunąć reklamę bez podania przyczyny; niewykorzystany budżet jest wtedy zwracany. Reklamodawca może w dowolnym momencie wstrzymać lub zakończyć reklamę, a pozostały budżet jest zwracany. Jeśli konto reklamodawcy zostanie usunięte, jego reklamy są zatrzymywane, a niewykorzystany budżet nie jest zwracany, tak jak reszta salda.
+<b>Nie wolno reklamować:</b> oszustw i phishingu; gier hazardowych i zakładów; piramid finansowych, obietnic zysku i ofert inwestycyjnych (w tym kryptowalut i tokenów); treści dla dorosłych; przemocy i mowy nienawiści; broni, narkotyków, tytoniu, alkoholu i leków; reklam politycznych; towarów lub usług, które naruszają prawo lub prawa innych osób. Linki nie mogą prowadzić do stron, które rozpowszechniają złośliwe oprogramowanie lub zbierają hasła.
+<b>Odpowiedzialność reklamodawcy.</b> Reklamodawca ponosi pełną odpowiedzialność za treść reklamy, link oraz reklamowane towary lub usługi, w tym za ich rzetelność i zgodność z przepisami o reklamie i ochronie konsumentów, oraz zwalnia EION z odpowiedzialności za straty wynikające z roszczeń osób trzecich lub organów publicznych związanych z reklamą i pokrywa takie straty. Weryfikacja przez EION nie zwalnia reklamodawcy z tej odpowiedzialności.
+<b>Dla właścicieli kanałów.</b> Reklamy są dostępne dla publicznych, bezpłatnych kanałów mających co najmniej 100 subskrybentów (próg może się zmienić) i pojawiają się w nich automatycznie; właściciel z Premium może je wyłączyć w ustawieniach kanału, a gdy Premium się skończy, reklamy wracają. Użytkownicy Premium nie widzą reklam, a ich wizyty nie są liczone jako wyświetlenia. Nie wybierasz konkretnych reklam - EION dobiera je według tematu i języka kanału. Twoja część jest wypłacana w monetach; sztuczne zawyżanie liczby wyświetleń prowadzi do usunięcia reklam i blokady.
+<b>Promocja kanału.</b> Właściciel publicznego kanału może zapłacić za to, by kanał pojawiał się na początku w wyszukiwarce kanałów i rekomendacjach, przy takiej samej minimalnej cenie i budżecie jak w przypadku reklam. Taki kanał jest oznaczony „Reklama”; osoby, które już go subskrybują, i użytkownicy Premium go tam nie widzą. Cała płatność trafia do serwisu. Wyświetlenie liczy się najwyżej raz dziennie na osobę. Pozostałe zasady z tego punktu stosuje się tak samo, w tym dotyczące weryfikacji, zwrotu niewykorzystanego budżetu i odpowiedzialności za opis kanału. Jeśli kanał zostanie usunięty, promocja się kończy, a niewykorzystany budżet jest zwracany.
+<b>Oznaczenie.</b> Każda reklama jest oznaczona „Reklama” wraz z nickiem reklamodawcy i oddzielona od treści kanału; przycisk „Co to jest?” wyjaśnia, dlaczego została pokazana.
+9. Dostępność
+Dążymy do tego, by EION działał bez przerw, ale tego nie gwarantujemy. Serwis może być czasowo niedostępny z powodu prac technicznych, awarii u dostawców infrastruktury lub okoliczności od nas niezależnych. Możemy zmieniać lub wycofywać poszczególne funkcje.
+10. Brak gwarancji
+Serwis jest udostępniany w stanie „takim, w jakim jest” i „w miarę dostępności”, bez jakichkolwiek gwarancji, wyraźnych lub dorozumianych, w tym przydatności do określonego celu, nieprzerwanego działania lub braku błędów.
+11. Ograniczenie odpowiedzialności
+W zakresie dozwolonym przez prawo nie odpowiadamy za szkody pośrednie, utracone zyski, utratę danych lub treści ani za działania innych użytkowników. Ponieważ serwis jest bezpłatny, nasza łączna odpowiedzialność jest ograniczona do kwoty faktycznie zapłaconej nam przez Ciebie w ciągu ostatnich 12 miesięcy (zero, jeśli takiej płatności nie było).
+12. Zakończenie korzystania
+Możesz usunąć swoje konto w dowolnym momencie w ustawieniach profilu. Możemy zawiesić lub ograniczyć dostęp w przypadku naruszenia niniejszego regulaminu, wymogu prawnego lub zakończenia działalności serwisu.
+13. Zmiany
+Możemy według własnego uznania aktualizować niniejszy regulamin oraz zmieniać ceny, stawki, części przypadające autorom i właścicielom kanałów, limity i zestaw płatnych funkcji. Data powyżej wskazuje aktualną wersję; o istotnych zmianach poinformujemy w aplikacji. Zmiany nie skracają już opłaconego okresu Premium. Dalsze korzystanie z serwisu po zmianach oznacza ich akceptację; jeśli się z nimi nie zgadzasz, możesz przestać korzystać z EION i usunąć swoje konto.
+14. Prawo właściwe
+Niniejszy regulamin podlega prawu Ukrainy. Nie pozbawia to konsumentów ochrony wynikającej z bezwzględnie obowiązujących przepisów kraju ich zwykłego pobytu.
+Dla Twojej wygody niniejszy regulamin jest dostępny w kilku językach. W razie rozbieżności między tekstami obowiązuje wersja angielska, a dla użytkowników w Ukrainie - ukraińska, w zakresie dozwolonym przez prawo Twojego kraju.
+15. Kontakt
+<a href="mailto:support@eion.network">support@eion.network</a>

@@ -1,0 +1,160 @@
+<!-- Згенеровано tools/build-legal.py - не правити вручну. -->
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bảo mật và mã hóa - EION</title>
+<meta name="description" content="Trang này giải thích EION bảo vệ các cuộc trò chuyện của bạn như thế nào: những gì được mã hóa, bằng thuật toán nào, máy chủ của chúng tôi thấy được gì và ">
+<link rel="canonical" href="https://eion.network/vi/security/">
+<meta property="og:title" content="Bảo mật và mã hóa - EION">
+<meta property="og:description" content="Trang này giải thích EION bảo vệ các cuộc trò chuyện của bạn như thế nào: những gì được mã hóa, bằng thuật toán nào, máy chủ của chúng tôi thấy được gì và ">
+<meta property="og:url" content="https://eion.network/vi/security/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EION">
+<meta property="og:image" content="https://eion.network/img/og/vi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{--neon:#00d4ff;--bg:#020c14;--bg2:#0a1628;--text:#e8f4f8;--text2:#7ab8cc;--line:rgba(0,212,255,.16);--card:rgba(10,22,40,.5)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Onest',system-ui,-apple-system,sans-serif;line-height:1.72;font-size:16px}
+.glow{position:fixed;top:-40vh;left:50%;transform:translateX(-50%);width:120vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at center,rgba(0,212,255,.08),transparent 62%)}
+.wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 22px 90px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;
+  letter-spacing:.14em;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.brand:hover{color:var(--neon)}
+.lang{display:flex;gap:8px}
+.lang button{font:inherit;font-size:13px;padding:7px 15px;border:1px solid var(--line);background:var(--card);
+  color:var(--text2);border-radius:9px;cursor:pointer;transition:.2s}
+.lang button:hover{color:var(--neon);border-color:var(--neon)}
+.lang button[aria-pressed="true"]{background:var(--neon);border-color:var(--neon);color:#02121c;font-weight:600}
+h1{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.01em;
+  margin:26px 0 6px;line-height:1.25}
+h2{font-size:clamp(15px,2.4vw,18px);font-weight:700;letter-spacing:-.01em;
+  margin:40px 0 12px;color:var(--neon)}
+h3{font-size:16px;font-weight:600;margin:26px 0 7px;color:var(--text)}
+p,li{color:var(--text2)}
+p{margin-bottom:12px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin:5px 0}
+b,strong{color:var(--text);font-weight:600}
+.meta{color:var(--text2);font-size:14px;opacity:.75;margin-bottom:30px}
+.testnote{border:1px solid #d99a2b;border-radius:10px;padding:14px 16px;margin:0 0 28px;background:rgba(217,154,43,.08);font-size:15px;line-height:1.55}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--neon);
+  border-radius:12px;padding:18px 22px;margin:22px 0}
+.box p:last-child{margin-bottom:0}
+a{color:var(--neon);text-decoration:none;border-bottom:1px solid rgba(0,212,255,.3)}
+a:hover{border-bottom-color:var(--neon)}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:14.5px;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:10px 13px;text-align:left;vertical-align:top;white-space:normal}
+th{background:var(--card);color:var(--text);font-weight:600;font-size:13px;letter-spacing:.03em}
+footer{border-top:1px solid var(--line);margin-top:52px;padding-top:24px;color:var(--text2);font-size:14px;text-align:center}
+footer a{margin:0 9px;border-bottom:none;color:var(--text2)}
+footer a:hover{color:var(--neon)}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
+</style>
+<link rel="stylesheet" href="/service.css">
+</head>
+<body class="lang-vi">
+<nav id="nav"><a class="brand" href="/vi/">EION</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/vi/#features">Tính năng</a></li>
+    <li><a href="/vi/#download">Tải xuống</a></li>
+    <li><a href="/vi/dome/">MÁI VÒM</a></li>
+    <li><a href="/vi/pricing/">Bảng giá</a></li>
+    <li><a href="/vi/#roadmap">Lộ trình</a></li>
+    <li><a href="/vi/#faq">Câu hỏi thường gặp</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang"><select id="langSel" aria-label="Language"><option value="/security/" lang="en">English</option><option value="/fr/security/" lang="fr">Français</option><option value="/de/security/" lang="de">Deutsch</option><option value="/ja/security/" lang="ja">日本語</option><option value="/ko/security/" lang="ko">한국어</option><option value="/zh/security/" lang="zh">中文</option><option value="/es/security/" lang="es">Español</option><option value="/ar/security/" lang="ar">العربية</option><option value="/pt/security/" lang="pt">Português</option><option value="/ru/security/" lang="ru">Русский</option><option value="/tr/security/" lang="tr">Türkçe</option><option value="/hi/security/" lang="hi">हिन्दी</option><option value="/vi/security/" lang="vi" selected>Tiếng Việt</option><option value="/uk/security/" lang="uk">Українська</option><option value="/id/security/" lang="id">Indonesia</option><option value="/th/security/" lang="th">ไทย</option><option value="/tl/security/" lang="tl">Filipino</option><option value="/nl/security/" lang="nl">Nederlands</option><option value="/pl/security/" lang="pl">Polski</option><option value="/it/security/" lang="it">Italiano</option><option value="/bn/security/" lang="bn">বাংলা</option></select></div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+<div class="wrap">
+<div class="glow"></div>
+<section role="main">
+<h1>Bảo mật và mã hóa</h1>
+<p class="meta">Cập nhật ngày 27 tháng Mười Hai năm 2026.</p>
+<p>Trang này giải thích EION bảo vệ các cuộc trò chuyện của bạn như thế nào: những gì được mã hóa, bằng thuật toán nào, máy chủ của chúng tôi thấy được gì và sự bảo vệ dừng ở đâu. Chúng tôi cũng nêu những gì chưa có để bạn tự đánh giá.</p>
+
+<!--enc-en--><div class="enc"><div class="enc-flow"><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="you">Thiết bị của bạn</b><div class="enc-msg"><span data-enc="msg">Bảy giờ gặp nhau nhé?</span></div><small data-enc="key">Khóa ở đây</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node enc-mid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><b data-enc="server">Máy chủ EION</b><div class="enc-msg"><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code></div><small data-enc="cipher">Không có khóa</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="peer">Thiết bị của người kia</b><div class="enc-msg"><span data-enc="msg">Bảy giờ gặp nhau nhé?</span></div><small data-enc="key">Khóa ở đây</small></div></div><div class="enc-cards"><div class="enc-card ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg><h2 data-enc="yes">Được mã hóa</h2><ul><li data-enc="yes1">Chat riêng và nhóm: văn bản, ảnh, video, tin nhắn thoại, tài liệu</li><li data-enc="yes2">Cuộc gọi</li></ul></div><div class="enc-card no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 9.6-2M5 11h14v10H5z"/></svg><h2 data-enc="no">Không mã hóa</h2><ul><li data-enc="no1">Kênh: công khai, ai cũng có thể đăng ký</li><li data-enc="no2">Trò chuyện với trợ lý khi trợ lý trả lời từ máy chủ của chúng tôi</li><li data-enc="no3">Nhóm có hơn 255 thiết bị hoặc có người dùng phiên bản EION cũ</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h2 data-enc="srv">Máy chủ thấy gì</h2><ul><li data-enc="srv1">Ai nhắn cho ai và khi nào, ai ở nhóm nào</li><li data-enc="srv2">Tên và dung lượng tệp, độ dài tin nhắn thoại</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 data-enc="todo">Những gì chưa có</h2><ul><li data-enc="todo1">Mã xác minh: hiện bạn chưa thể tự kiểm tra xem khóa của người kia có bị tráo hay không</li><li data-enc="todo2">Kiểm toán bảo mật độc lập</li><li data-enc="todo3">Bảo mật chuyển tiếp: khóa thiết bị bị đánh cắp có thể giải mã những gì máy chủ còn lưu</li></ul></div></div></div><!--/enc-->
+
+<h2>1. Khóa</h2>
+<ul>
+  <li>Mỗi thiết bị có cặp khóa <b>X25519</b> riêng, được tạo ngay trên thiết bị khi cần đến lần đầu.</li>
+  <li>Khóa riêng tư được giữ trong kho bảo mật của hệ điều hành (Android Keystore; Secret Service trên Linux) và, để dự phòng khi kho hệ thống làm mất dữ liệu, trong phần cài đặt riêng của ứng dụng. Khóa riêng tư không bao giờ được gửi lên máy chủ.</li>
+  <li>Trên Android, sao lưu dữ liệu ứng dụng lên đám mây đã bị tắt, nên khóa cũng không lọt vào bản sao lưu của Google.</li>
+  <li>Chỉ khóa công khai của thiết bị được tải lên để người khác có thể mã hóa cho thiết bị đó.</li>
+  <li>Khóa không thể khôi phục: nếu bạn gỡ ứng dụng, những tin nhắn được mã hóa cho khóa cũ mà chưa được gửi tới sẽ không đọc được. Không có bản sao nào của khóa ở bất cứ đâu ngoài thiết bị - đây là chủ ý thiết kế.</li>
+</ul>
+
+<h2>2. Tin nhắn được mã hóa như thế nào</h2>
+<ol>
+  <li>Với mỗi tin nhắn, ứng dụng tạo một cặp khóa X25519 ngẫu nhiên mới.</li>
+  <li>Bí mật chung với khóa của từng thiết bị nhận được tính bằng X25519 (ECDH) và chuyển thành khóa mã hóa bằng <b>HKDF-SHA256</b> (với salt là khóa công khai dùng một lần, nên mỗi tin nhắn có khóa riêng).</li>
+  <li>Nội dung được mã hóa bằng <b>AES-256-GCM</b>, thuật toán này cũng kiểm tra tính toàn vẹn: bản mã bị sửa đổi trên đường truyền sẽ không giải mã được.</li>
+  <li>Nếu người nhận có nhiều thiết bị (và đối với các thiết bị khác của chính bạn), khóa của tin nhắn được bọc riêng cho từng thiết bị - tối đa 255 thiết bị.</li>
+</ol>
+<p><b>Tệp đính kèm</b> (ảnh, video, tin nhắn thoại, tài liệu) được mã hóa trên thiết bị trước khi tải lên: tệp được mã hóa bằng một khóa AES-256-GCM ngẫu nhiên, còn khóa đó được mã hóa cho từng thiết bị nhận như trên. Chỉ bản mã đến được kho lưu trữ.</p>
+<p><b>Nhóm</b> không có khóa chung: mỗi tin nhắn được mã hóa cho mọi thiết bị của tất cả những người có trong nhóm vào thời điểm gửi. Thành viên đã bị xóa không đọc được tin nhắn mới, còn thành viên mới chỉ thấy những gì được gửi sau khi tham gia (máy chủ cũng thực thi điều này). Nếu nhóm có hơn 255 thiết bị hoặc có người dùng phiên bản ứng dụng không có khóa mã hóa, tin nhắn trong nhóm đó được gửi không mã hóa.</p>
+<p><b>Cuộc gọi</b> dùng WebRTC với mã hóa <b>DTLS-SRTP</b> bắt buộc. Các máy chủ chuyển tiếp giúp kết nối cuộc gọi chỉ truyền luồng dữ liệu đã mã hóa.</p>
+
+<h2>3. Máy chủ của chúng tôi thấy được gì</h2>
+<p>Ngay cả trong các cuộc trò chuyện được mã hóa, máy chủ vẫn cần một số dữ liệu để chuyển tin nhắn:</p>
+<ul>
+  <li>ai viết cho ai và khi nào (siêu dữ liệu);</li>
+  <li>thành phần của nhóm;</li>
+  <li>tên và kích thước tệp, độ dài và dạng sóng của tin nhắn thoại;</li>
+  <li>biệt danh người gửi hoặc tên nhóm trong thông báo đẩy mà Google (Firebase) chuyển tới khi bạn ngoại tuyến. Trong thông báo không có nội dung tin nhắn.</li>
+</ul>
+<p>Những gì được lưu không mã hóa: <b>kênh</b> (kênh là công khai - mã hóa sẽ không giấu được gì mà còn làm hỏng tìm kiếm và bản xem trước), <b>nhãn dán</b> (chỉ gửi mã của nhãn dán trong cửa hàng) và <b>cuộc trò chuyện với trợ lý</b> khi trợ lý chạy trên máy chủ của chúng tôi. Trợ lý tải về điện thoại chạy ngay trên điện thoại; chỉ những truy vấn như thời tiết hay tỷ giá mới đến máy chủ của chúng tôi.</p>
+
+<h2>4. Những giới hạn bạn nên biết</h2>
+<ul>
+  <li><b>Chưa có mã xác minh khóa.</b> Khóa công khai do máy chủ của chúng tôi phân phối. Mã hóa bảo vệ khỏi việc đánh cắp cơ sở dữ liệu và truy cập từ bên ngoài, nhưng hiện bạn chưa thể tự kiểm tra xem khóa của người kia có bị tráo hay không.</li>
+  <li><b>Không có bảo mật chuyển tiếp.</b> Khóa thiết bị là khóa dài hạn: nếu bị đánh cắp, nó có thể giải mã những gì máy chủ còn lưu (tối đa 7 ngày với trò chuyện riêng và 30 ngày với nhóm).</li>
+  <li><b>Thiết bị là điểm yếu nhất.</b> Tin nhắn được lưu trên thiết bị ở dạng đã giải mã. Bất kỳ ai truy cập được vào điện thoại đã mở khóa hoặc tài khoản máy tính của bạn đều đọc được chúng.</li>
+</ul>
+
+<h2>5. Máy chủ và dữ liệu</h2>
+<ul>
+  <li>Chỉ máy chủ của chúng tôi có quyền truy cập cơ sở dữ liệu; các yêu cầu của ứng dụng tới dữ liệu của bạn phải có token phiên.</li>
+  <li>Mật khẩu chỉ được lưu dưới dạng mã băm bcrypt.</li>
+  <li>Tệp được giữ trong kho lưu trữ riêng tư và cung cấp qua các liên kết có thời hạn.</li>
+  <li>Bản sao lưu cơ sở dữ liệu hằng ngày được mã hóa bằng khóa của chúng tôi trước khi gửi tới kho sao lưu.</li>
+  <li>Các thao tác với xu (chuyển xu, đăng ký trả phí, v.v.) còn yêu cầu mật khẩu tài khoản, mật khẩu này không được lưu trên thiết bị.</li>
+</ul>
+
+<h2>6. Kiểm toán độc lập</h2>
+<p>EION chưa được kiểm toán bảo mật độc lập. Chúng tôi đang chuẩn bị cho việc này và sẽ công bố kết quả tại đây. Cho đến lúc đó, bản mô tả này là của chính chúng tôi và chúng tôi chịu trách nhiệm về tính chính xác của nó.</p>
+
+<h2>7. Báo cáo lỗ hổng</h2>
+<p>Nếu bạn phát hiện vấn đề bảo mật trong ứng dụng, máy chủ hoặc trang web này, hãy viết tới <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> với tiêu đề “Security”. Bạn có thể viết bằng tiếng Anh hoặc tiếng Ukraina.</p>
+<ul>
+  <li>Hãy mô tả chỗ có lỗ hổng, cách tái hiện và hậu quả có thể xảy ra. Phiên bản ứng dụng và thiết bị cũng là thông tin hữu ích.</li>
+  <li>Chúng tôi sẽ xác nhận đã nhận báo cáo của bạn trong vòng 7 ngày và cho bạn biết khi lỗi được khắc phục.</li>
+  <li>Vui lòng không công bố chi tiết cho đến khi bản sửa lỗi được phát hành và người dùng đã có thời gian cập nhật.</li>
+  <li>Khi kiểm thử, không truy cập hay thay đổi dữ liệu của người khác, không làm quá tải dịch vụ và không gửi thư rác. Hãy dùng tài khoản của chính bạn.</li>
+</ul>
+<p>Chúng tôi sẽ không có hành động pháp lý với bất kỳ ai nghiên cứu một cách thiện chí và tuân theo các quy tắc này. Hiện chưa có chương trình trả thưởng, nhưng nếu bạn cho phép, chúng tôi sẽ công khai cảm ơn bạn.</p>
+<p>Thông tin liên hệ cho nhà nghiên cứu bảo mật theo định dạng chuẩn: <a href="/.well-known/security.txt">security.txt</a>.</p>
+</section>
+<footer>
+  <a href="/vi/">eion.network</a>·<a href="/vi/privacy/">Chính sách quyền riêng tư</a>·<a href="/vi/terms/">Điều khoản sử dụng</a>·<a href="/vi/pricing/">Bảng giá</a>·<a href="/vi/refunds/">Chính sách hoàn tiền</a>·<a href="/vi/security/">Bảo mật</a>·<a href="/vi/delete-account/">Xóa tài khoản</a>
+  <p style="margin-top:14px">© 2026 EION</p>
+</footer>
+</div>
+<script src="/service.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+Ketentuan Penggunaan
+Berlaku sejak 27 Desember 2026.
+Dengan membuat akun EION, Anda menyetujui ketentuan ini. Jika Anda tidak setuju, harap jangan menggunakan layanan ini.
+1. Apa itu EION
+EION adalah aplikasi pesan untuk teks, file, pesan suara, dan panggilan, dengan grup dan kanal. Layanan ini disediakan secara gratis, "sebagaimana adanya". Fitur tertentu (premium, paket stiker, langganan kanal berbayar) dibayar dengan koin dalam aplikasi.
+2. Akun Anda
+Anda harus berusia minimal 13 tahun (16 di Uni Eropa, kecuali hukum nasional Anda menetapkan usia yang lebih rendah).
+Anda bertanggung jawab menjaga keamanan kata sandi Anda. Kami tidak dapat memulihkan kata sandi - hanya dapat mengirim kode pengaturan ulang ke alamat email yang terverifikasi.
+Satu akun, satu orang. Jangan menyamar sebagai orang atau organisasi lain.
+Anda bertanggung jawab atas segala sesuatu yang terjadi di akun Anda.
+3. Aturan perilaku
+Anda tidak boleh menggunakan EION untuk:
+menyebarkan konten yang melanggar hukum atau mengandung kekerasan: materi pelecehan seksual terhadap anak, penggambaran kekerasan nyata atau penyiksaan terhadap orang, kekejaman terhadap hewan, gambar intim yang diterbitkan tanpa persetujuan orang yang ditampilkan, serta hasutan untuk melakukan kekerasan, terorisme, atau kebencian;
+melecehkan, mengancam, atau merundung pengguna lain;
+mengirim spam, skema penipuan, phishing, atau malware;
+melanggar hak cipta atau hak lain milik pihak ketiga;
+mencoba merusak layanan, mengakali batasan, atau mengumpulkan data pengguna lain secara otomatis;
+menaikkan jumlah koin, tayangan, atau pelanggan secara artifisial.
+Pelanggaran dapat mengakibatkan penghapusan konten, pembatasan fitur, atau penangguhan akun - tanpa pengembalian koin yang sudah dipakai.
+4. Konten Anda
+Semua yang Anda buat di EION tetap menjadi milik Anda. Agar layanan dapat berfungsi, Anda memberi kami hak non-eksklusif dan bebas royalti untuk menyimpan, mereproduksi, dan mengirimkan konten Anda, semata-mata untuk menyampaikannya kepada penerima dan mengoperasikan layanan. Hak ini berakhir ketika Anda menghapus konten atau akun Anda.
+Anda bertanggung jawab atas keabsahan hukum dari apa yang Anda kirim. Kami tidak meninjau konten terlebih dahulu, tetapi kami dapat menghapusnya setelah ada laporan atau kewajiban hukum.
+5. Koin
+<b>Koin adalah satuan pembukuan internal layanan.</b> Koin bukan uang, uang elektronik, efek, atau mata uang kripto. Koin tidak memiliki nilai di luar EION dan saat ini tidak dapat ditukar dengan uang; penarikan direncanakan hanya untuk koin yang diperoleh (lihat di bawah). Pengembalian dana untuk koin yang dibeli dan Premium mengikuti <a href="/refunds/">Kebijakan Pengembalian Dana</a> kami.
+Koin dipakai untuk premium, paket stiker, langganan kanal berbayar, transfer antarpengguna, dan untuk segala sesuatu di atas jatah gratis harian - permintaan ke asisten AI, unggahan, dan terjemahan otomatis - serta kode SMS ulang (🪙 5 per SMS; yang pertama gratis) dan pembatalan langkah dalam permainan (🪙 5). Koin juga dipakai untuk membayar iklan di kanal (bagian 8).
+<b>Pembelian dengan uang.</b> Koin dan langganan Premium (harga - bagian 6) dijual di aplikasi: di Android oleh Google Play dan di iPhone oleh App Store setelah aplikasi iOS dirilis (saat ini belum tersedia). Pembelian di komputer belum tersedia. Langganan diperpanjang secara otomatis sampai dibatalkan. Pengembalian dana mengikuti <a href="/refunds/">Kebijakan Pengembalian Dana</a> kami.
+<b>Ada tiga jenis koin.</b> Koin <b>bonus</b> adalah koin yang kami berikan (bonus pendaftaran, kompensasi, promosi). Koin <b>yang dibeli</b> adalah koin yang dibeli dengan uang. Koin <b>yang diperoleh</b> adalah penghasilan Anda sebagai kreator: bagian Anda ketika seseorang membeli paket stiker Anda, berlangganan kanal berbayar Anda, membayar untuk menghubungi Anda, berdonasi di siaran Anda, atau melihat iklan di kanal Anda.
+<b>Koin yang dibeli</b> dapat dipakai untuk apa saja, termasuk membayar orang lain, tetapi tidak dapat ditarik - bahkan setelah seseorang mentransfernya kepada Anda. Transfer biasa tidak mengubah jenis koin.
+<b>Koin bonus hanya dapat dipakai untuk fitur EION sendiri</b> - Premium, permainan, boost, hadiah, paket stiker resmi, promosi kanal. Koin bonus tidak dapat ditransfer ke orang lain, ditarik, atau dipakai jika sebagian pembayaran diberikan kepada orang lain (paket stiker buatan pengguna, langganan berbayar, kontak berbayar dengan pemilik kanal, donasi, iklan di kanal) - untuk itu diperlukan koin yang dibeli atau diperoleh.
+<b>Penarikan.</b> <b>Saat ini koin tidak dapat ditarik</b> atau ditukar dengan uang. Kami akan mengumumkannya di aplikasi ketika penarikan sudah tersedia. Hanya koin yang diperoleh yang akan memenuhi syarat - melalui layanan pembayaran, mulai dari 2.000 koin per permintaan (100 koin = $0,75).
+<b>33 hari.</b> Koin yang diperoleh dapat langsung dipakai di EION dan, setelah penarikan tersedia, ditarik 33 hari setelah koin itu masuk. Jangka waktu ini mencakup pengembalian dana dan sengketa pembayaran. Jendela penarikan menunjukkan berapa koin yang masih ditahan dan kapan koin pertama di antaranya tersedia.
+<b>Verifikasi sebelum pembayaran.</b> Layanan pembayaran dapat memverifikasi identitas Anda sebelum membayarkan dana. Penerima harus merupakan pemilik akun. Kami dapat menahan pembayaran untuk peninjauan - hingga 180 hari - jika ada tanda-tanda penipuan, aktivitas artifisial, atau pelanggaran ketentuan ini.
+<b>Penghasilan yang dibatalkan.</b> Kami dapat membatalkan penghasilan yang didapat melalui aktivitas artifisial, pembayaran kepada diri sendiri (termasuk dari akun Anda yang lain), metode pembayaran curian, atau pelanggaran lain terhadap ketentuan ini - baik sebelum penarikan maupun dari saldo Anda.
+<b>Pajak.</b> Koin yang diperoleh adalah penghasilan Anda. Anda bertanggung jawab membayar pajak apa pun atas penghasilan tersebut menurut hukum negara Anda.
+Di dalam satu akun, koin bonus dipakai lebih dahulu untuk fitur EION, sehingga bagian yang Anda peroleh tetap ada pada Anda.
+<b>Jika pembayaran dibatalkan.</b> Jika uang untuk koin yang dibeli dikembalikan (oleh bank, Google Play, atau App Store), koin tersebut dihapus dari saldo pembeli. Jika pembeli sudah membayar orang lain dengan koin itu, kami menarik kembali jumlah tersebut dari para penerima - dari koin yang mereka terima dari pembeli setelah pembelian itu - dan memberi tahu mereka di chat layanan “EION”. Iklan pembeli dihentikan dan akunnya diblokir sampai peninjauan selesai.
+<b>Undangan.</b> Ketika seseorang mendaftar dengan tautan Anda, selama 12 bulan Anda menerima 10% dari pembeliannya (koin dan Premium yang dibeli dengan uang) sebagai koin yang diperoleh. Bonus pendaftaran, kode promo, dan uji coba gratis tidak dihitung. Mengundang diri sendiri (akun atau perangkat Anda sendiri, atau orang lain untuk mengakali aturan) tidak diperbolehkan. Jika dana suatu pembelian dikembalikan, bagian Anda juga dihapus. Kami dapat mengubah atau mengakhiri program ini dengan mengumumkannya di aplikasi; apa yang sudah dikreditkan tetap menjadi milik Anda.
+Transfer antarpengguna tidak dikenai biaya.
+Untuk langganan berbayar dan kontak berbayar dengan pemilik kanal, pemilik menerima 70% dan layanan 30%.
+Untuk penjualan paket stiker buatan kreator, kreator menerima 70% dan layanan 30%.
+Untuk donasi di siaran langsung, penyiar menerima 70% dan layanan 30%.
+Kami dapat mengubah harga dan aturan dengan mengumumkannya di aplikasi.
+Jika akun ditangguhkan karena melanggar ketentuan ini, koin tidak dikembalikan.
+6. Premium
+<b>Harga.</b> Premium berharga 300 koin per bulan atau 2.520 koin per tahun. Dengan uang: $2,99 per bulan atau $24,99 per tahun - melalui Google Play di Android atau App Store di iPhone (setelah aplikasi iOS dirilis). Toko menampilkan harga dalam mata uang Anda; tergantung negara Anda, PPN atau pajak lain mungkin ditambahkan. Anda melihat jumlah akhir termasuk pajak di jendela pembayaran sebelum mengonfirmasi.
+<b>Langganan berbayar</b> diperpanjang secara otomatis di akhir setiap periode sampai dibatalkan. Anda dapat membatalkannya kapan saja: Dompet → Premium → Batalkan langganan (di Android - juga di Google Play). Premium tetap aktif sampai akhir periode yang sudah dibayar.
+<b>Satu bulan uji coba gratis</b> (di Google Play, jika ditawarkan) tersedia satu kali per orang. Jika Anda tidak membatalkan sebelum uji coba berakhir, langganan berbayar dimulai.
+<b>Perpanjangan otomatis dengan koin.</b> Jika Anda mengaktifkannya di jendela Premium, sekitar satu jam sebelum Premium berakhir kami mengambil harga periode berikutnya dari koin Anda. Jika koin Anda tidak cukup, perpanjangan otomatis dimatikan dan kami memberi tahu Anda di chat layanan “EION”. Anda dapat mematikan perpanjangan otomatis kapan saja dengan sakelar yang sama. Selama langganan berbayar aktif, tidak ada koin yang diambil.
+<b>Apa yang tercakup dalam Premium</b> ditampilkan di jendela Premium. Rangkaian fiturnya dapat berubah; kami tidak pernah memperpendek periode yang sudah dibayar.
+Premium bersifat pribadi: berlaku untuk akun Anda di semua perangkatnya dan tidak dapat dialihkan.
+<b>Pengembalian dana</b> - sesuai <a href="/refunds/">Kebijakan Pengembalian Dana</a>.
+7. Kanal dan grup
+Pemilik kanal bertanggung jawab atas konten kanalnya dan atas apa yang ia janjikan kepada pelanggan berbayar. Layanan tidak menjamin kualitas atau kesinambungan konten yang diterbitkan pengguna lain dan bukan pihak dalam hubungan antara pemilik kanal dan pelanggannya.
+8. Iklan
+<b>Siapa yang dapat beriklan.</b> Setiap pengguna EION. Iklan terdiri dari teks hingga 160 karakter dan tautan opsional (https), serta topik dan bahasa kanal tempat iklan itu akan muncul.
+<b>Pembayaran.</b> Iklan dibayar dengan koin per seribu tayangan. Harga minimum per 1000 tayangan dan anggaran minimum ditampilkan di aplikasi saat Anda membuat iklan; kami dapat mengubahnya, begitu pula bagian pemilik kanal, dengan mengumumkannya di aplikasi. Perubahan tidak memengaruhi iklan yang sudah dibuat: iklan tersebut tetap memakai harga dan ketentuan yang berlaku saat dibuat. Seluruh anggaran ditahan di muka dan ditagih seiring bertambahnya tayangan. Tayangan dihitung paling banyak sekali sehari per orang untuk satu iklan di satu kanal. Separuh dari koin yang ditagih diberikan kepada pemilik kanal tempat iklan ditampilkan dan separuh kepada layanan. Pembuatan iklan memerlukan kata sandi akun. Kami tidak menjamin jumlah tayangan maupun hasil apa pun dari iklan.
+<b>Peninjauan.</b> EION meninjau setiap iklan sebelum pertama kali ditampilkan. Kami dapat menolak atau menghapus iklan tanpa memberikan alasan; sisa anggaran yang belum terpakai kemudian dikembalikan. Pengiklan dapat menjeda atau menghentikan iklan kapan saja dan sisa anggaran dikembalikan. Jika akun pengiklan dihapus, iklannya dihentikan dan anggaran yang belum terpakai tidak dikembalikan, sama seperti sisa saldo lainnya.
+<b>Anda tidak boleh mengiklankan:</b> penipuan dan phishing; perjudian dan taruhan; skema piramida, janji keuntungan, dan penawaran investasi (termasuk kripto dan token); konten dewasa; kekerasan dan ujaran kebencian; senjata, narkoba, tembakau, alkohol, dan obat-obatan; iklan politik; barang atau jasa yang melanggar hukum atau hak orang lain. Tautan tidak boleh mengarah ke situs yang menyebarkan malware atau mengumpulkan kata sandi.
+<b>Tanggung jawab pengiklan.</b> Pengiklan bertanggung jawab penuh atas konten iklan, tautan, serta barang atau jasa yang diiklankan, termasuk keakuratannya dan kepatuhannya terhadap hukum periklanan dan perlindungan konsumen, dan mengganti kerugian EION yang timbul dari klaim pihak ketiga atau otoritas publik terkait iklan tersebut. Peninjauan oleh EION tidak membebaskan pengiklan dari tanggung jawab ini.
+<b>Untuk pemilik kanal.</b> Iklan tersedia untuk kanal publik dan gratis dengan minimal 100 pelanggan (ambang batas ini dapat berubah) dan ditampilkan di sana secara otomatis; pemilik dengan Premium dapat mematikannya di pengaturan kanal, dan ketika Premium berakhir, iklan ditampilkan kembali. Pengguna Premium tidak melihat iklan, dan kunjungan mereka tidak dihitung sebagai tayangan. Anda tidak memilih iklan tertentu - EION memilihnya berdasarkan topik dan bahasa kanal. Bagian Anda dibayarkan dalam koin; menaikkan tayangan secara artifisial mengakibatkan penghapusan iklan dan pemblokiran.
+<b>Promosi kanal.</b> Pemilik kanal publik dapat membayar agar kanalnya muncul pertama di pencarian dan rekomendasi kanal, dengan harga dan anggaran minimum yang sama seperti iklan. Kanal semacam itu diberi tanda “Iklan”; orang yang sudah berlangganan kanal tersebut dan pengguna Premium tidak melihatnya. Seluruh pembayaran diberikan kepada layanan. Tayangan dihitung paling banyak sekali sehari per orang. Aturan lain di bagian ini berlaku dengan cara yang sama, termasuk peninjauan, pengembalian anggaran yang belum terpakai, dan tanggung jawab atas deskripsi kanal. Jika kanal dihapus, promosinya dihentikan dan anggaran yang belum terpakai dikembalikan.
+<b>Penandaan.</b> Setiap iklan diberi tanda “Iklan” beserta nama panggilan pengiklan dan dipisahkan dari konten kanal; tombol “Apa ini?” menjelaskan mengapa iklan itu ditampilkan.
+9. Ketersediaan
+Kami berupaya agar EION berjalan tanpa gangguan, tetapi tidak menjaminnya. Layanan mungkin tidak tersedia untuk sementara karena pemeliharaan, kegagalan penyedia infrastruktur, atau keadaan di luar kendali kami. Kami dapat mengubah atau menghentikan fitur tertentu.
+10. Tanpa jaminan
+Layanan disediakan "sebagaimana adanya" dan "sebagaimana tersedia", tanpa jaminan dalam bentuk apa pun, baik tersurat maupun tersirat, termasuk kesesuaian untuk tujuan tertentu, pengoperasian tanpa gangguan, atau bebas dari kesalahan.
+11. Batasan tanggung jawab
+Sejauh diizinkan oleh hukum, kami tidak bertanggung jawab atas kerugian tidak langsung, kehilangan keuntungan, atau kehilangan data maupun konten, dan juga tidak atas tindakan pengguna lain. Karena layanan ini gratis, total tanggung jawab kami dibatasi pada jumlah yang benar-benar Anda bayarkan kepada kami dalam 12 bulan terakhir (nol jika tidak ada pembayaran semacam itu).
+12. Pengakhiran
+Anda dapat menghapus akun Anda kapan saja di pengaturan profil. Kami dapat menangguhkan atau membatasi akses jika terjadi pelanggaran ketentuan ini, ada kewajiban hukum, atau layanan dihentikan.
+13. Perubahan
+Kami dapat, atas kebijakan kami sendiri, memperbarui ketentuan ini dan mengubah harga, tarif, bagian kreator dan pemilik kanal, batasan, serta rangkaian fitur berbayar. Tanggal di atas menunjukkan versi yang berlaku; kami akan mengumumkan perubahan penting di aplikasi. Perubahan tidak memperpendek periode Premium yang sudah dibayar. Melanjutkan penggunaan setelah perubahan berarti menyetujuinya; jika Anda tidak setuju, Anda dapat berhenti menggunakan EION dan menghapus akun Anda.
+14. Hukum yang berlaku
+Ketentuan ini diatur oleh hukum Ukraina. Hal ini tidak menghilangkan perlindungan yang diberikan kepada konsumen oleh aturan yang bersifat memaksa di negara tempat tinggal tetap mereka.
+Ketentuan ini tersedia dalam beberapa bahasa demi kenyamanan Anda. Jika terdapat perbedaan antara teks-teks tersebut, yang berlaku adalah teks bahasa Inggris, dan bagi pengguna di Ukraina teks bahasa Ukraina, sejauh diizinkan oleh hukum negara Anda.
+15. Kontak
+<a href="mailto:support@eion.network">support@eion.network</a>

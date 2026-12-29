@@ -1,0 +1,141 @@
+Patakaran sa Privacy
+May bisa mula Disyembre 27, 2026. Para ito sa EION app para sa Android at Linux at sa serbisyong eion.network.
+Ang EION ay isang messenger. Ipinapaliwanag ng patakarang ito kung anong data ang natatanggap namin, bakit, kanino namin ito ibinabahagi, at paano mo ito matatanggal. Sinikap naming magsulat nang malinaw at umiwas sa mga pangakong hindi namin tinutupad.
+1. Sino ang responsable
+Si Oleksandr Chemerys, indibidwal na negosyante (FOP, Ukraine), ang bumubuo at nagpapatakbo ng EION, at siya ang controller ng data mo. Contact: <a href="mailto:support@eion.network">support@eion.network</a>.
+2. Ano ang pinoproseso namin
+2.1. Account
+<b>Palayaw</b> - kinakailangan, pampubliko.
+<b>Password</b> - naka-store lang bilang hash na hindi maibabalik sa orihinal (bcrypt). Hindi namin ito makikita o mababawi.
+<b>Email address</b> - opsyonal, ginagamit lang para sa pagbawi ng account.
+<b>Numero ng telepono</b> - kinukumpirma gamit ang code na ipinapadala sa SMS, na nagpoprotekta sa EION laban sa mga pekeng account. Kung hindi maihatid ang SMS sa numero mo, puwede kang magrehistro nang wala nito. Hindi kailanman ipinapakita sa ibang tao ang numero mo; ang mga contact lang na mayroon na nito sa address book nila ang makakahanap sa iyo gamit ito. Iniimbak namin ito sa internasyonal na format (kasama ang country code).
+<b>Avatar, kulay, status</b> - kung itatakda mo ang mga ito; nakikita ng iba.
+<b>Balanse ng coins at Premium status</b>, kasama ang log ng mga operasyon sa coins.
+<b>Mga imbitasyon</b> - kung sino ang nag-imbita sa iyo (kung inilagay mo ito sa pag-sign up) at kung sino ang inimbitahan mo. Para hindi mabayaran ang gantimpala sa imbitasyon para sa mga pekeng account, binibilang namin ang mga araw na aktibo ang inimbitahan sa unang 14 na araw niya at inihahambing ang mga identifier ng device ng inimbitahan at ng nag-imbita. Ang identifier ay random na numerong ginagawa ng mismong app; hindi kami nangongolekta ng IMEI, mga serial number o advertising ID.
+<b>Mga hiling na pag-withdraw ng coins</b> - ang halaga, ang payment service, ang mga detalye ng account kung saan mo gustong mabayaran, at ang status ng hiling. Ginagamit lang ang mga detalyeng iyon para sa payout.
+<b>Petsa ng paggawa ng account at oras ng huling pag-sign in</b> - mga field para sa serbisyo.
+<b>“EION” na service chat.</b> Mga notification tungkol sa mga bayad mo, Premium, imbitasyon at pag-withdraw (uri ng kaganapan, mga halaga, petsa, kung nabasa na). Itinatago habang umiiral ang account mo, kasama sa pag-export ng data mo at tinatanggal kasabay ng account mo. Hindi end-to-end encrypted ang mga mensaheng ito: ginagawa ang mga ito ng server namin.
+2.2. Content na ginagawa mo
+Mga mensahe sa mga pribadong chat, grupo at channel; mga komento, reaction, sticker.
+Mga file, larawan, video at voice message na ipinapadala mo.
+Mga record ng tawag: sino ang tumawag kanino, kailan, gaano katagal, kung nasagot. <b>Hindi kailanman nire-record ang nilalaman ng tawag.</b>
+Mga ulat na isinusumite mo tungkol sa ibang user.
+2.3. Teknikal na data
+<b>Session token</b> - para hindi mo na muling ilagay ang password mo.
+<b>Push notification token</b> at identifier ng device - para maihatid ang mga notification.
+<b>Mga crash report</b> - kapag pumalya ang app, may ipinapadalang teknikal na paglalarawan. Awtomatikong inaalis sa text ng error ang mga token, email address at query parameter.
+Lumalabas ang <b>IP address</b> sa mga service log ng hosting provider at itinatago nang limitadong panahon.
+<b>Mga bilang ng limitasyon bawat araw</b> - kung ilang AI request, upload, tawag na dumaan sa relay at pagsasalin ang nagawa mo sa isang araw; kailangan para bilangin ang libreng limitasyon.
+<b>Ang memorya ng mga sagot ng assistant.</b> Para hindi tanungin ang model ng parehong bagay nang dalawang beses, iniimbak namin ang mga pangkalahatang tanong tungkol sa EION kasama ang mga sagot, at pinagsasaluhan ng mga user ang memoryang ito. Ang unang tanong lang ng usapan ang puwedeng makapasok - walang mga numero, address o link, sinagot nang hindi ginagamit ang data mo at hindi naglalaman ng palayaw mo. Nananatili ang mga entry nang hanggang 30 araw.
+<b>Mga rating ng mga sagot ng assistant (👍/👎).</b> Tanging kung sasang-ayon ka kapag nag-rate ka ng sagot sa unang pagkakataon (puwede mo itong i-off sa menu ng assistant anumang oras). Iniimbak namin ang rating, ang tanong mo at ang sagot ng assistant, opsyonal na komento, kung aling model ang sumagot at ang wika ng app - nang wala ang palayaw o device mo. Ginagamit namin ang mga ito para sanayin at subukan ang mga susunod na bersyon ng EIM model. Mangyaring huwag mag-rate ng mga sagot na may personal na data. Inaayos din ng mga rating ng mga birong sinabi ng assistant kung gaano kadalas sasabihin ang birong iyon; ang ilang biro sa koleksyon ay mula sa <a href="https://github.com/Sv443/JokeAPI">JokeAPI</a> ni Sv443 (lisensyang MIT).
+2.4. Address book
+Kung magbibigay ka ng pahintulot sa mga contact, ipinapadala ng app sa server ang mga numero ng telepono sa pinag-isang format para suriin kung alin sa mga contact mo ang gumagamit na ng EION. <b>Hindi namin iniimbak ang address book mo</b> - ginagamit lang ang mga numero para sa paghahambing na iyon, at hindi kailanman ipinapadala ang mga pangalan ng contact.
+2.5. Lokasyon
+Tanging kapag ikaw mismo ang pumili ng "Magpadala ng lokasyon". Hindi kami nangongolekta ng mga coordinate sa background at hindi namin sinusubaybayan ang paggalaw.
+2.6. Ano ang HINDI namin ginagawa
+Walang pagbabahagi ng mga mensahe, contact o data ng profile mo sa mga ad network.
+Walang pagbebenta ng data sa mga third party.
+Walang pagbabasa ng mga mensahe mo para pumili ng ads at walang mga profile para sa ads.
+Hindi inuutusan ang app mo na kumuha ng anuman mula sa mga site ng ibang tao. Ang mga attachment, avatar at larawan sa preview ng link ay nilo-load lang mula sa sarili naming storage, at ang server namin ang bumubuo ng mismong preview. Kaya ang sinumang nagpadala sa iyo ng link, o nagtakda ng sarili niyang avatar, ay hindi malalaman ang IP address mo ni ang sandaling binuksan mo ang chat. Ang mga eksepsyon ay YouTube at Twitch: maaaring i-load mula sa YouTube o Twitch ang mga thumbnail ng mga stream at ng mga link ng mga ito, at kapag sinimulan mo ang pag-play, ang opisyal na player ng YouTube o Twitch sa loob ng app ang nagpe-play ng video. Nakikita noon ng YouTube o Twitch ang IP address mo, gaya ng kapag nanonood ka sa site nila; hindi ito nakikita ng taong nagpadala ng link.
+2.7. Ang website na eion.network
+Kung sasang-ayon ka sa abiso sa website, ino-on ang Google Analytics; kung wala ang pahintulot mo, hindi ito nilo-load. Nangongolekta ito ng mga estadistika ng pagbisita na inalisan ng pagkakakilanlan (mga page, tinatayang rehiyon, uri ng device) gamit ang cookies. Hindi naka-link ang data na ito sa account mo sa app. Puwede kang tumanggi sa pamamagitan ng mga setting ng browser mo o ng <a href="https://tools.google.com/dlpage/gaoptout">opisyal na add-on ng Google</a>. Walang analytics ang mismong EION app.
+2.8. Ads sa mga channel
+Lumalabas lang ang ads sa mga pampubliko at libreng channel na may hindi bababa sa 100 subscriber, maliban kung in-off ang mga ito ng may-ari na may Premium sa mga setting ng channel. Walang ads sa mga pribadong chat, grupo, pribado o bayad na channel. Walang nakikitang ads ang mga Premium user.
+<b>Paano pinipili ang ad.</b> Ayon lang sa paksa at wika ng channel, na itinakda ng may-ari nito. Hindi namin ginagamit ang mga mensahe, contact, profile, lokasyon, history ng panonood o anumang iba pang impormasyon tungkol sa iyo para sa advertising, hindi kami bumubuo ng mga profile para sa advertising, at hindi kami nagbabahagi sa mga advertiser ng anumang data tungkol sa kung sino ang nakakita ng ad.
+<b>Pagbibilang ng mga view.</b> Para mabilang ang view ng isang ad sa isang channel nang hindi hihigit sa isang beses bawat araw bawat tao, panandaliang nagtatago ang server sa memorya ng tala na “nakita na ng account na ito ang ad na ito rito ngayong araw”. Hindi ito kailanman isinusulat sa database at nawawala ito sa loob ng isang araw o kapag nag-restart ang server. Ang itinatago lang ng database ay kabuuang bilang ng view at tap bawat ad at channel, nang walang mga personal na identifier. Hindi binibilang ang mga view ng may-ari at mga admin ng channel, at ng advertiser.
+<b>Mga pino-promote na channel.</b> Maaaring magbayad ang may-ari ng channel para lumabas muna ang channel niya sa paghahanap at mga rekomendasyon. Pinipili lang ito ayon sa paksa at wika (at, sa paghahanap, ayon sa pagtugma sa hinahanap mo); binibilang ang mga impression sa parehong paraan: tala sa memorya lang, mga kabuuan sa database.
+<b>Ang pag-tap sa ad</b> ay nagbubukas ng website ng advertiser sa browser mo; mula roon, ang sariling mga patakaran sa privacy ng site na iyon ang umiiral. Itinatala lang namin na may nangyaring pag-tap (isang bilang).
+<b>Para sa mga advertiser</b>, iniimbak namin ang text at link ng ad, mga napiling paksa at wika, presyo at badyet, estadistika ng view at tap, at ang palayaw ng may-akda. Kapag tinanggal ang isang account, itinitigil ang mga ad nito at ginagawang anonymous ang palayaw sa mga record.
+3. Encryption - sinasabi nang tapat
+<b>End-to-end encrypted ang mga tawag.</b> Gumagamit ang audio at video ng WebRTC na may mandatoryong DTLS-SRTP encryption. Hindi namin maa-access ang nilalaman ng tawag, at hindi rin ito maa-access ng anumang relay server.
+<b>Ganoon din ang text ng mga pribadong chat.</b> Ginagawa ang susi sa device mo at hindi kailanman umaalis dito; ciphertext lang ang iniimbak ng server. Hindi namin mababasa ang mga mensaheng iyon at hindi namin maibabalik ang mga ito - kahit sa sarili mong hiling, at kahit sa legal na utos. Walang backup ang susi: kung ire-reinstall mo ang app, hindi na mababasa ang mga hindi pa naihahatid na mensaheng naka-encrypt para sa dating susi. Iyon ang sinadyang kapalit ng pagiging walang kopya ng susi saanman maliban sa device mo.
+<b>Ganoon din ang mga attachment sa mga pribadong chat.</b> Ini-encrypt sa device mo ang mga larawan, video, voice message at dokumento bago i-upload, kasama ang mga caption ng mga ito. Ciphertext lang ang nakakarating sa storage: hindi namin makikita ang nilalaman, at hindi rin ito makikita ng storage provider, kahit may link. Ini-encrypt ang bawat file para sa mga susi ng lahat ng tatanggap nito - sa pribadong chat, ikaw at ang kausap mo; sa grupo, bawat miyembro - kaya mabubuksan mo pa rin mula sa ibang device ang ipinadala mo.
+<b>Ano ang nakikita ng server kahit sa mga naka-encrypt na chat.</b> Hindi naka-encrypt na ipinapadala ang pangalan ng file, ang laki nito, ang haba ng voice message at ang waveform nito - nakasalalay sa mga ito ang paghahatid, ang preview sa listahan ng chat at ang awtomatikong paglilinis ng mga file. Kaya hindi namin alam kung ano ang nasa larawan, pero alam namin na nagpadala ka ng file na may ganoong pangalan at ganoong laki. Nakikita rin namin kung sino ang nakikipag-usap kanino at kailan: iyon ang metadata na kailangan ng messenger para gumana. Hiwalay na paalala tungkol sa mga <b>push notification</b>: kapag offline ka, Google (Firebase) ang gumigising sa device mo, at dala ng request na iyon ang palayaw ng nagpadala o ang pangalan ng grupo - para hindi anonymous ang notification. Hindi kasama ang text ng mensahe, pero nakikita ng Google na sumusulat sa iyo ang partikular na taong ito, at kung kailan. Habang online ka, walang push na ipinapadala.
+<b>Ganoon din ang mga grupo.</b> Ini-encrypt sa parehong paraan ang text, mga reply, naka-pin na mensahe at attachment sa mga grupo: ini-encrypt ang bawat mensahe para sa bawat device ng bawat miyembrong nasa grupo sa sandaling ipinadala ito. Kaya ang nakikita lang ng bagong miyembro ay ang mga mensaheng ipinadala pagkatapos niyang sumali, at hindi mababasa ng inalis na miyembro ang mga bago. Kung may miyembrong gumagamit ng bersyon ng app na walang encryption key, o may higit sa 255 device ang grupo, ipinapadala nang hindi naka-encrypt ang mga mensahe sa grupong iyon. Hindi naka-encrypt ang mga sticker: code lang ng sticker mula sa tindahan ang mga ito.
+<b>Ang mga channel, sadyang hindi.</b> Pampubliko ang mga channel: puwedeng mag-subscribe ang kahit sino, kaya walang mapagtataguan ng content ang encryption habang sinisira nito ang paghahanap, mga preview at notification. Naka-store nang hindi naka-encrypt ang mga post at komento sa channel (ang mga file ay nasa pribadong storage, ibinibigay sa pamamagitan ng mga link na may limitadong oras). Sa teknikal na paraan, maa-access namin ang mga ito; hindi namin binabasa ang mga ito sa karaniwang operasyon, pero hindi namin sinasabing imposible ito.
+<b>Dalawang limitasyong dapat malaman.</b> Una, ang server namin ang namamahagi ng mga public key, kaya hangga't walang mga verification code ang app, nagpoprotekta ang encryption laban sa pagnanakaw ng database, sa taong nasa loob at sa pag-access mula sa labas - pero sa pormal na pananalita, hindi laban sa amin. Pangalawa, hindi nagbabago ang susi: kung sakaling tumagas ito, made-decrypt nito ang anumang hawak pa ng server (hanggang 7 araw para sa mga pribadong chat at hanggang 30 para sa mga grupo).
+Mas mahalaga sa amin ang katapatan kaysa marketing, kaya eksakto naming sinasabi kung saan mayroon nang encryption at kung saan wala. Kung kailangan mo ng garantisadong pagiging kumpidensyal kahit mula sa provider ng serbisyo, hintayin ang mga verification code o gumamit ng messenger na mayroon na nito.
+4. Sino ang tumatanggap ng data
+Provider
+Layunin
+Ano ang natatanggap nito
+Hetzner (Germany)
+Pag-upa ng server na nagpapatakbo sa serbisyo ng EION, sa database nito at sa storage ng file
+Naka-store sa server na ito ang mga account, mensahe at file; dumadaan dito ang network traffic at dito itinatago ang mga service log
+Backblaze B2
+Backup ng database
+Kopya ng database na ini-encrypt gamit ang susi namin bago ipadala: ciphertext lang ang nakikita ng Backblaze
+Google Firebase (FCM)
+Mga push notification
+Token ng device; palayaw ng nagpadala o pangalan ng grupo; uri ng kaganapan (mensahe, tawag). HINDI ipinapadala ang text ng mensahe
+Sentry (rehiyon ng EU)
+Mga crash report
+Teknikal na paglalarawan ng error, modelo ng device, bersyon ng app at random na identifier ng device (walang palayaw, telepono o email; magagamit ito namin, pero hindi ng Sentry, para malaman kung saang account nagmula ang ulat)
+Brevo
+Mga email ng serbisyo (pagbawi ng password)
+Email address at text ng mensahe
+Provider ng paghahatid ng SMS
+Paghahatid ng verification code ng telepono sa SMS
+Numero ng telepono at ang pang-isang-gamit na code
+Groq
+Built-in na AI assistant at awtomatikong pagsasalin
+Mga request mo sa assistant (kasama ang mga naka-attach na text file) at, kung in-on mo ang awtomatikong pagsasalin, ang text ng mga mensaheng isinasalin (kasama ang mga ipinadala sa iyo)
+Google (Gemini)
+Reserbang AI provider kapag hindi available ang pangunahin; pagtingin sa mga larawang ipinapadala mo sa assistant; paghahanap sa knowledge base ng assistant
+Kapareho ng natatanggap ng Groq, pati ang mga larawang naka-attach sa mga request sa assistant
+Ang serbisyo ng model na ikaw mismo ang nagkonekta (halimbawa Claude, ChatGPT, Gemini, OpenRouter)
+Mga sagot ng assistant sa halip na ang EIM model, tanging kung inilagay mo ang sarili mong API key at pinili mo ang model na iyon
+Ang mga pinakabagong mensahe ng usapan mo sa assistant, kasama ang mga naka-attach na larawan at text file, ang pangalan mo sa EION, data mula sa EION na kailangan para sa sagot (seksyon 4.1), ang susi mo at ang IP address ng device mo
+DuckDuckGo, Brave Search, Tavily
+Paghahanap sa web kapag kailangan ng assistant ng mga napapanahong impormasyon
+Query sa paghahanap na binubuo ng assistant mula sa tanong mo. Server namin ang nagpapadala nito, kaya hindi nakakarating sa kanila ang palayaw mo at ang IP address ng device mo
+Open-Meteo
+Panahon kapag nagtanong ka sa assistant
+Ang pangalan ng lugar
+Google Play
+Mga pagbili sa loob ng app na na-install mula sa Google Play; Google ang nagbebenta at tumatanggap ng bayad
+Mula sa amin - hash ng palayaw mo (hindi mababawi ang palayaw mula rito), para ma-verify ang pagbili; hindi kailanman nakakarating sa amin ang mga detalye ng card at Google account, numero ng order at produkto lang ang natatanggap namin
+Payment service para sa mga payout
+Pagbabayad ng hiling na pag-withdraw ng coins
+Ang mga detalye ng account ng tatanggap at ang halaga ng payout
+YouTube
+Panonood ng mga stream sa mga channel at ng mga video mula sa mga link ng YouTube
+Ang IP address mo at karaniwang data ng pag-play ng video
+Twitch
+Panonood ng mga stream at recording ng Twitch sa mga channel at mula sa mga link
+Ang IP address mo at karaniwang data ng pag-play ng video; server namin mismo ang kumukuha ng mga pamagat at frame ng stream mula sa Twitch, nang wala ang data mo
+Google Analytics
+Estadistika ng pagbisita sa <b>website</b> (hindi sa app), tanging kung may pahintulot mo
+Data ng pagbisita na inalisan ng pagkakakilanlan
+4.1. Sarili mong model sa assistant
+Puwede kang magkonekta sa assistant ng model mula sa ibang serbisyo gamit ang sarili mong API key. Opsyonal ito: hangga't hindi mo ito ginagawa, walang mangyayari sa mga inilalarawan dito.
+<b>Saan napupunta ang usapan.</b> Direkta itong ipinapadala ng app sa serbisyong pinili mo, nang hindi dumadaan sa server ng EION. Kung paano iniimbak at ginagamit ng serbisyong iyon ang data, kasama kung sinasanay nito ang mga model nito gamit iyon, ay itinatakda ng sarili nitong mga tuntunin at patakaran sa privacy at ng mga setting mo roon. Kadalasang iba ang mga patakaran ng mga libreng plan kaysa sa mga bayad.
+<b>Ang susi</b> ay naka-store lang sa device mo, sa secure storage. Hindi ito kailanman nakakarating sa server ng EION at hindi inililipat sa iba mo pang device. Para alisin ito sa device, idiskonekta ang model sa menu ng assistant; ang mismong susi ay tinatanggal sa website ng serbisyo.
+<b>Panahon, palitan ng pera, paghahanap sa web, tulong sa EION.</b> Kapag kailangan ng model ang ganoong data, hinihiling ito ng app sa server ng EION, na natatanggap lang ang mismong request (halimbawa, ang pangalan ng lungsod), hindi ang buong usapan.
+<b>Data mula sa EION.</b> Kung magtatanong ka sa assistant tungkol sa balanse ng coins mo, Premium, nagamit na limitasyon sa araw o mga sticker pack, o hihilingin mong humanap ito ng user ayon sa palayaw, ipinapasa sa nakakonektang model ang sagot ng server ng EION para makasagot ito sa iyo.
+<b>Ang bayad at account</b> ay sa pagitan mo at ng serbisyo, ayon sa mga singil nito. Walang natatanggap ang EION mula sa perang iyon.
+Para dumaan muli sa EION ang mga usapan, piliin ang EIM sa menu ng assistant. Hindi nakikita ng nakakonektang model ang mga mensahe sa mga chat, grupo at channel mo maliban kung ikaw mismo ang mag-paste ng mga ito sa usapan sa assistant.
+Maaari rin kaming magbigay ng data kapag may naaayon sa batas na kahilingan mula sa awtoridad na may kapangyarihan, hanggang sa saklaw na iniaatas ng batas.
+5. Gaano katagal itinatago
+<b>Account</b> - hanggang sa tanggalin mo ito.
+<b>Mga usapan sa server</b> - inaalis ang mga naihatid nang pribadong mensahe pagkalipas ng 7 araw, ang mga mensahe sa grupo pagkalipas ng 30; hinihintay ng mga hindi pa naihahatid ang tatanggap. Nananatili ang kopya ng mga usapan mo sa mga device mo at hindi ito nakadepende sa amin. Itinatago ang mga post at komento sa channel hanggang sa tanggalin ang mga ito ng may-akda o ng may-ari ng channel.
+<b>Mga file at media</b> - inaalis sa storage kapag wala nang mensaheng tumutukoy sa mga ito, pero hindi mas maaga sa 7 araw pagkatapos i-upload (30 araw sa mga grupo, hangga't umiiral ang mismong mensahe).
+<b>Mga hiling na pag-withdraw at ang log ng mga operasyon sa coins</b> - itinatago para sa mga record sa accounting at buwis. Pagkatapos mong tanggalin ang account mo, inaalis ang palayaw mo sa mga ito.
+<b>Mga imbitasyon</b> - pagkatapos mong tanggalin ang account mo, inaalis ang palayaw mo sa mga ito.
+<b>Mga verification code</b> - 15 minuto para sa email, 5 minuto para sa telepono.
+<b>Mga crash report</b> - ayon sa tagal ng pagtatago ng Sentry, karaniwang hanggang 90 araw.
+6. Mga karapatan mo
+Maaari kang kumuha ng kopya ng data mo, itama ito, tanggalin ang account mo, bawiin ang pahintulot sa access sa mga contact o lokasyon (sa mga setting ng system), at maghain ng reklamo sa awtoridad sa proteksyon ng data.
+Paano kumuha ng kopya ng data mo
+Sa app: <b>Mga setting ng profile → Kopya ng aking data</b>. Bumubuo kami ng JSON file na puwede mong basahin mismo o ilipat sa ibang serbisyo. Laman nito ang profile mo, ang log ng mga transaksyon sa coins, ang mga pribadong usapan mo, ang sarili mong mga mensahe sa grupo, ang mga post at komento mo sa channel, mga subscription at pagiging miyembro, mga sticker pack na binili o ginawa mo, ang block list mo, history ng tawag at mga bilang ng limitasyon bawat araw. Kailangan ang password ng account mo: kung wala ito, walang makakapag-export ng data mo, kahit ang taong may hawak ng naka-unlock mong device.
+Dalawang limitasyong dapat sabihin nang malinaw. Una, <b>end-to-end encrypted ang text ng mga pribadong mensahe</b> at nasa device mo lang ang susi, kaya ang mismong app ang nagdaragdag ng nababasang text sa archive, mula sa lokal na kopya nito. Ang mensaheng dumating sa ibang device mo ay mananatiling naka-encrypt sa archive at may markang <code>encrypted: true</code>; hindi namin ito mababasa para sa iyo, ni sa utos ng sinuman. Pangalawa, <b>hindi naka-embed ang mga file</b> - mga link ang laman ng archive na gumagana habang nananatili ang file sa storage. Hindi kasama ang mga mensaheng isinulat ng ibang tao sa mga grupo at channel: data nila ang mga iyon.
+Paano tanggalin ang account mo
+Sa app: <b>Mga setting ng profile → Tanggalin ang account</b>. Inaalis nito ang profile at avatar mo, balanse ng coins, mga pribadong mensahe, mga subscription sa channel at pagiging miyembro sa mga grupo, mga reaction, mga marka ng nabasa, mga bilang ng limitasyon bawat araw, mga verification code at lahat ng session, at itinitigil nito ang mga push notification. Agad na inaalis sa storage ang mga file mula sa mga pribadong usapan mo - maliban sa mga tinutukoy pa ng usapan ng ibang tao. Hindi tinatanggal ang mga entry sa ledger ng coins kundi <b>ginagawang anonymous</b>: inaalis ang palayaw at mga halaga lang ang natitira - kailangan ang mga ito para sa pagtutuos ng coins at para hindi maibigay nang dalawang beses ang iisang paglilipat. Nananatiling nakikita ng mga kalahok ang mga mensahe mo sa mga grupo, kasama ang mga post at komento sa channel - gaya sa ibang messenger. Pinananatili ang ban sa platform, kung mayroon: kung hindi, magiging paraan ang pagtanggal ng account para maalis ito. Hindi na mababawi ang aksyong ito. Kung hindi mo ma-access ang app, sumulat sa <a href="mailto:support@eion.network">support@eion.network</a> mula sa email address na nasa account.
+7. Mga bata
+Hindi para sa mga taong wala pang 13 taong gulang ang EION (wala pang 16 sa European Union, maliban kung mas mababang edad ang itinakda ng pambansang batas). Hindi namin sinasadyang mangolekta ng data nila. Kung naniniwala kang may batang gumawa ng account, makipag-ugnayan sa amin at tatanggalin namin ito.
+8. Seguridad
+Limitado sa server namin ang access sa database at nangangailangan ito ng session token. Nakatago ang mga file sa pribadong storage at ibinibigay sa pamamagitan ng mga link na may limitadong oras. Naka-hash ang mga password gamit ang bcrypt. Ang mga aksyong naglilipat ng coins - paglilipat, bayad na subscription - ay nangangailangan din ng password ng account; hindi ito kailanman naka-store sa device, kaya hindi magagastos ang balanse gamit ang nawala o nanakaw na phone. Gayunman, walang sistemang ganap na ligtas.
+9. Mga pagbabago
+Maaari naming i-update ang patakarang ito. Ipinapakita ng petsa sa itaas ang kasalukuyang bersyon; iaanunsyo namin sa app ang mahahalagang pagbabago.
+10. Makipag-ugnayan
+<a href="mailto:support@eion.network">support@eion.network</a>

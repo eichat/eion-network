@@ -1,0 +1,27 @@
+Precios
+App: EION - una mensajería para Android y Linux. Vendedor: Oleksandr Chemerys, empresario individual (FOP), support@eion.network
+EION es gratis: los mensajes, las llamadas, los grupos y los canales no cuestan nada. Solo son de pago las funciones adicionales, que se pagan con <b>monedas</b>, las unidades internas de la app.
+Monedas
+Paquete
+Precio
+100 monedas
+500 monedas
+2500 monedas
+10 000 monedas
+Con monedas se pagan: Premium, paquetes de stickers, temas para los juegos, promoción de canales y anuncios en canales, suscripciones de pago a canales, donaciones en directos, transferencias a otras personas y todo lo que supere los límites diarios gratuitos (consultas al asistente, subida de archivos, traducción automática), los códigos SMS repetidos (🪙 5, el primero es gratis) y deshacer una jugada en los juegos (🪙 5).
+<b>Gratis cada día:</b> 15 consultas de IA, 200 MB de subidas y 200 traducciones en Linux; en Android la traducción no tiene límite. Una cuenta nueva sin número de teléfono confirmado recibe 5 consultas de IA al día durante los primeros 3 días.
+Premium
+Periodo
+Con dinero
+Con monedas
+Mes
+300 monedas
+Año
+2520 monedas
+Premium incluye: un modelo más potente del asistente, archivos de hasta 20 MB en vez de 5, un color personalizado del apodo, un estado debajo del apodo, un marco para el avatar, traducción automática de grupos y canales, 2 impulsos de canal gratis, ningún anuncio en los canales y la opción de desactivar los anuncios en su propio canal. La lista completa y actualizada está en la ventana de Premium de la app.
+La suscripción de pago se renueva automáticamente hasta que se cancele; puede cancelarla en cualquier momento. Google Play puede ofrecer un mes de prueba gratis, una sola vez por persona.
+Moneda e impuestos
+Los precios en dólares estadounidenses son precios base (en EE. UU., sin impuestos). En los demás países la tienda fija un precio local en su moneda, con impuestos incluidos (IVA u otro impuesto); puede ser superior o inferior a la conversión según el tipo de cambio. La app muestra ese precio local y usted ve el importe final antes de confirmar.
+Quién recibe el pago
+Las compras se hacen en la app: en Android a través de <b>Google Play</b> y en iPhone a través del <b>App Store</b> cuando se publique la app para iOS (aún no está disponible). La compra desde un PC aún no está disponible: las monedas y Premium comprados en el teléfono funcionan en todos sus dispositivos.
+Reembolsos: según la <a href="/refunds/">Política de reembolso</a>. Reglas de las monedas y de Premium: en los <a href="/terms/">Términos del servicio</a>.

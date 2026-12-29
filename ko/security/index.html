@@ -1,0 +1,161 @@
+<!-- Згенеровано tools/build-legal.py - не правити вручну. -->
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>보안 및 암호화 - EION</title>
+<meta name="description" content="이 페이지에서는 EION이 대화를 어떻게 보호하는지 설명합니다. 무엇이 어떤 알고리즘으로 암호화되는지, 당사 서버가 무엇을 볼 수 있는지, 보호가 어디까지인지 알려 드립니다. 직접 판단하실 수 있도록 아직 갖추지 못한 것도 함께 적었습니다.">
+<link rel="canonical" href="https://eion.network/ko/security/">
+<meta property="og:title" content="보안 및 암호화 - EION">
+<meta property="og:description" content="이 페이지에서는 EION이 대화를 어떻게 보호하는지 설명합니다. 무엇이 어떤 알고리즘으로 암호화되는지, 당사 서버가 무엇을 볼 수 있는지, 보호가 어디까지인지 알려 드립니다. 직접 판단하실 수 있도록 아직 갖추지 못한 것도 함께 적었습니다.">
+<meta property="og:url" content="https://eion.network/ko/security/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EION">
+<meta property="og:image" content="https://eion.network/img/og/ko.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{--neon:#00d4ff;--bg:#020c14;--bg2:#0a1628;--text:#e8f4f8;--text2:#7ab8cc;--line:rgba(0,212,255,.16);--card:rgba(10,22,40,.5)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Onest',system-ui,-apple-system,sans-serif;line-height:1.72;font-size:16px}
+.glow{position:fixed;top:-40vh;left:50%;transform:translateX(-50%);width:120vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at center,rgba(0,212,255,.08),transparent 62%)}
+.wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 22px 90px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;
+  letter-spacing:.14em;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.brand:hover{color:var(--neon)}
+.lang{display:flex;gap:8px}
+.lang button{font:inherit;font-size:13px;padding:7px 15px;border:1px solid var(--line);background:var(--card);
+  color:var(--text2);border-radius:9px;cursor:pointer;transition:.2s}
+.lang button:hover{color:var(--neon);border-color:var(--neon)}
+.lang button[aria-pressed="true"]{background:var(--neon);border-color:var(--neon);color:#02121c;font-weight:600}
+h1{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.01em;
+  margin:26px 0 6px;line-height:1.25}
+h2{font-size:clamp(15px,2.4vw,18px);font-weight:700;letter-spacing:-.01em;
+  margin:40px 0 12px;color:var(--neon)}
+h3{font-size:16px;font-weight:600;margin:26px 0 7px;color:var(--text)}
+p,li{color:var(--text2)}
+p{margin-bottom:12px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin:5px 0}
+b,strong{color:var(--text);font-weight:600}
+.meta{color:var(--text2);font-size:14px;opacity:.75;margin-bottom:30px}
+.testnote{border:1px solid #d99a2b;border-radius:10px;padding:14px 16px;margin:0 0 28px;background:rgba(217,154,43,.08);font-size:15px;line-height:1.55}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--neon);
+  border-radius:12px;padding:18px 22px;margin:22px 0}
+.box p:last-child{margin-bottom:0}
+a{color:var(--neon);text-decoration:none;border-bottom:1px solid rgba(0,212,255,.3)}
+a:hover{border-bottom-color:var(--neon)}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:14.5px;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:10px 13px;text-align:left;vertical-align:top;white-space:normal}
+th{background:var(--card);color:var(--text);font-weight:600;font-size:13px;letter-spacing:.03em}
+footer{border-top:1px solid var(--line);margin-top:52px;padding-top:24px;color:var(--text2);font-size:14px;text-align:center}
+footer a{margin:0 9px;border-bottom:none;color:var(--text2)}
+footer a:hover{color:var(--neon)}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
+</style>
+<link rel="stylesheet" href="/service.css">
+<link rel="stylesheet" href="/fonts/noto-ko.css">
+</head>
+<body class="lang-ko">
+<nav id="nav"><a class="brand" href="/ko/">EION</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/ko/#features">기능</a></li>
+    <li><a href="/ko/#download">다운로드</a></li>
+    <li><a href="/ko/dome/">돔</a></li>
+    <li><a href="/ko/pricing/">요금</a></li>
+    <li><a href="/ko/#roadmap">로드맵</a></li>
+    <li><a href="/ko/#faq">자주 묻는 질문</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang"><select id="langSel" aria-label="Language"><option value="/security/" lang="en">English</option><option value="/fr/security/" lang="fr">Français</option><option value="/de/security/" lang="de">Deutsch</option><option value="/ja/security/" lang="ja">日本語</option><option value="/ko/security/" lang="ko" selected>한국어</option><option value="/zh/security/" lang="zh">中文</option><option value="/es/security/" lang="es">Español</option><option value="/ar/security/" lang="ar">العربية</option><option value="/pt/security/" lang="pt">Português</option><option value="/ru/security/" lang="ru">Русский</option><option value="/tr/security/" lang="tr">Türkçe</option><option value="/hi/security/" lang="hi">हिन्दी</option><option value="/vi/security/" lang="vi">Tiếng Việt</option><option value="/uk/security/" lang="uk">Українська</option><option value="/id/security/" lang="id">Indonesia</option><option value="/th/security/" lang="th">ไทย</option><option value="/tl/security/" lang="tl">Filipino</option><option value="/nl/security/" lang="nl">Nederlands</option><option value="/pl/security/" lang="pl">Polski</option><option value="/it/security/" lang="it">Italiano</option><option value="/bn/security/" lang="bn">বাংলা</option></select></div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+<div class="wrap">
+<div class="glow"></div>
+<section role="main">
+<h1>보안 및 암호화</h1>
+<p class="meta">업데이트: 2026년 12월 27일.</p>
+<p>이 페이지에서는 EION이 대화를 어떻게 보호하는지 설명합니다. 무엇이 어떤 알고리즘으로 암호화되는지, 당사 서버가 무엇을 볼 수 있는지, 보호가 어디까지인지 알려 드립니다. 직접 판단하실 수 있도록 아직 갖추지 못한 것도 함께 적었습니다.</p>
+
+<!--enc-en--><div class="enc"><div class="enc-flow"><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="you">내 기기</b><div class="enc-msg"><span data-enc="msg">일곱 시에 볼까?</span></div><small data-enc="key">키는 여기에</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node enc-mid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><b data-enc="server">EION 서버</b><div class="enc-msg"><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code></div><small data-enc="cipher">키 없음</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="peer">상대방 기기</b><div class="enc-msg"><span data-enc="msg">일곱 시에 볼까?</span></div><small data-enc="key">키는 여기에</small></div></div><div class="enc-cards"><div class="enc-card ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg><h2 data-enc="yes">암호화됨</h2><ul><li data-enc="yes1">개인 채팅과 그룹: 텍스트, 사진, 동영상, 음성 메시지, 문서</li><li data-enc="yes2">통화</li></ul></div><div class="enc-card no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 9.6-2M5 11h14v10H5z"/></svg><h2 data-enc="no">암호화되지 않음</h2><ul><li data-enc="no1">채널: 공개되어 있으며 누구나 구독할 수 있습니다</li><li data-enc="no2">서버에서 답할 때의 어시스턴트와의 대화</li><li data-enc="no3">기기가 255대를 넘거나 누군가 오래된 EION 버전을 쓰는 그룹</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h2 data-enc="srv">서버가 보는 것</h2><ul><li data-enc="srv1">누가 누구에게 언제 쓰는지, 누가 어느 그룹에 있는지</li><li data-enc="srv2">파일 이름과 크기, 음성 메시지 길이</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 data-enc="todo">아직 없는 것</h2><ul><li data-enc="todo1">확인 코드: 상대의 키가 바뀌지 않았는지 지금은 직접 확인할 수 없습니다</li><li data-enc="todo2">독립적인 보안 감사</li><li data-enc="todo3">순방향 비밀성: 기기 키를 도난당하면 서버에 아직 남아 있는 내용을 복호화할 수 있습니다</li></ul></div></div></div><!--/enc-->
+
+<h2>1. 키</h2>
+<ul>
+  <li>각 기기에는 고유한 <b>X25519</b> 키 쌍이 있으며, 처음 필요할 때 해당 기기에서 생성됩니다.</li>
+  <li>개인 키는 운영체제의 보안 저장소(Android Keystore, Linux에서는 Secret Service)에 보관되며, 시스템 저장소에서 항목이 유실되는 경우에 대비해 앱의 비공개 설정에도 보관됩니다. 개인 키는 서버로 전송되지 않습니다.</li>
+  <li>Android에서는 앱 데이터의 클라우드 백업이 비활성화되어 있으므로 키가 Google 백업에 들어가지도 않습니다.</li>
+  <li>다른 사람이 해당 기기용으로 암호화할 수 있도록 기기의 공개 키만 업로드됩니다.</li>
+  <li>키는 복구할 수 없습니다. 앱을 제거하면 이전 키로 암호화되었지만 아직 전달되지 않은 메시지는 읽을 수 없습니다. 키의 사본은 기기 외에는 어디에도 없으며, 이는 의도된 설계입니다.</li>
+</ul>
+
+<h2>2. 메시지가 암호화되는 방식</h2>
+<ol>
+  <li>앱은 메시지마다 새로운 무작위 X25519 키 쌍을 만듭니다.</li>
+  <li>수신자의 각 기기 키와의 공유 비밀을 X25519(ECDH)로 계산하고, 이를 <b>HKDF-SHA256</b>으로 암호화 키로 변환합니다(일회용 공개 키를 솔트로 사용하므로 메시지마다 키가 다릅니다).</li>
+  <li>내용은 <b>AES-256-GCM</b>으로 암호화되며, 이 알고리즘은 무결성도 확인합니다. 전송 중에 변조된 암호문은 복호화되지 않습니다.</li>
+  <li>수신자의 기기가 여러 대인 경우(그리고 사용자 본인의 다른 기기에 대해서도) 메시지 키는 각 기기용으로 따로 암호화됩니다. 최대 255대까지 지원됩니다.</li>
+</ol>
+<p><b>첨부 파일</b>(사진, 동영상, 음성 메시지, 문서)은 업로드 전에 기기에서 암호화됩니다. 파일은 무작위 AES-256-GCM 키 하나로 암호화되고, 그 키는 위와 같은 방식으로 각 수신 기기용으로 암호화됩니다. 저장소에는 암호문만 전달됩니다.</p>
+<p><b>그룹</b>에는 공유 키가 없습니다. 모든 메시지는 전송 시점에 그룹에 있는 모든 사람의 모든 기기용으로 암호화됩니다. 그룹에서 제외된 구성원은 새 메시지를 읽을 수 없으며, 새 구성원은 참여한 이후에 전송된 것만 볼 수 있습니다(서버에서도 이를 강제합니다). 그룹의 기기가 255대를 넘거나 누군가 암호화 키가 없는 앱 버전을 사용하는 경우, 해당 그룹의 메시지는 암호화되지 않은 상태로 전송됩니다.</p>
+<p><b>통화</b>는 <b>DTLS-SRTP</b> 암호화가 필수인 WebRTC를 사용합니다. 통화 연결을 돕는 중계 서버는 암호화된 스트림을 전달하기만 합니다.</p>
+
+<h2>3. 당사 서버가 볼 수 있는 것</h2>
+<p>암호화된 채팅에서도 메시지를 전달하려면 서버에 일부 데이터가 필요합니다:</p>
+<ul>
+  <li>누가 누구에게 언제 메시지를 보내는지(메타데이터)</li>
+  <li>그룹 구성원 정보</li>
+  <li>파일의 이름과 크기, 음성 메시지의 길이와 파형</li>
+  <li>오프라인일 때 Google(Firebase)이 전달하는 푸시 알림에 포함된 발신자의 닉네임 또는 그룹 이름. 메시지 내용은 알림에 포함되지 않습니다.</li>
+</ul>
+<p>암호화되지 않은 상태로 저장되는 것은 <b>채널</b>(공개되어 있으므로 암호화해도 숨겨지는 것은 없고 검색과 미리보기만 작동하지 않게 됩니다), <b>스티커</b>(스티커의 상점 코드만 전송됩니다), 그리고 당사 서버에서 실행되는 <b>어시스턴트와의 대화</b>입니다. 휴대전화에 다운로드한 어시스턴트는 휴대전화 자체에서 실행되며, 날씨나 환율 같은 조회 요청만 당사 서버로 전송됩니다.</p>
+
+<h2>4. 알아 두셔야 할 한계</h2>
+<ul>
+  <li><b>아직 키 확인 코드가 없습니다.</b> 공개 키는 당사 서버가 배포합니다. 암호화는 데이터베이스 탈취와 외부의 접근을 막아 주지만, 현재로서는 상대방의 키가 바꿔치기되지 않았는지 직접 확인할 수 없습니다.</li>
+  <li><b>순방향 비밀성이 없습니다.</b> 기기 키는 장기간 사용됩니다. 키가 탈취되면 서버에 아직 저장되어 있는 내용(개인 채팅은 최대 7일, 그룹은 최대 30일)을 복호화할 수 있습니다.</li>
+  <li><b>가장 취약한 지점은 기기입니다.</b> 메시지는 기기에 복호화된 상태로 저장됩니다. 잠금 해제된 휴대전화나 컴퓨터 계정에 접근할 수 있는 사람은 누구나 메시지를 읽을 수 있습니다.</li>
+</ul>
+
+<h2>5. 서버와 데이터</h2>
+<ul>
+  <li>데이터베이스에는 당사 서버만 접근할 수 있으며, 앱이 사용자의 데이터를 요청하려면 세션 토큰이 필요합니다.</li>
+  <li>비밀번호는 bcrypt 해시로만 저장됩니다.</li>
+  <li>파일은 비공개 저장소에 보관되며 유효 기간이 있는 링크를 통해 제공됩니다.</li>
+  <li>매일 생성되는 데이터베이스 백업은 백업 저장소로 전송되기 전에 당사의 키로 암호화됩니다.</li>
+  <li>코인 관련 작업(송금, 유료 구독 등)에는 계정 비밀번호도 필요하며, 이 비밀번호는 기기에 저장되지 않습니다.</li>
+</ul>
+
+<h2>6. 독립 감사</h2>
+<p>EION은 아직 독립적인 보안 감사를 받지 않았습니다. 현재 감사를 준비하고 있으며 결과를 이곳에 공개할 예정입니다. 그때까지 이 설명은 당사가 직접 작성한 것이며, 그 정확성에 대해 책임을 집니다.</p>
+
+<h2>7. 취약점 신고</h2>
+<p>앱, 서버 또는 이 웹사이트에서 보안 문제를 발견하신 경우 제목을 “Security”로 하여 <a href="mailto:support@eion.network?subject=Security">support@eion.network</a>로 보내 주십시오. 영어나 우크라이나어로 작성하시면 됩니다.</p>
+<ul>
+  <li>무엇이 취약한지, 어떻게 재현하는지, 어떤 결과로 이어질 수 있는지 설명해 주십시오. 앱 버전과 기기 정보도 도움이 됩니다.</li>
+  <li>7일 이내에 신고 접수를 확인해 드리고, 문제가 수정되면 알려 드립니다.</li>
+  <li>수정 버전이 배포되고 사용자들이 업데이트할 시간을 가질 때까지 세부 내용을 공개하지 말아 주십시오.</li>
+  <li>테스트 중에는 다른 사람의 데이터에 접근하거나 이를 변경하지 말고, 서비스에 과부하를 주거나 스팸을 보내지 마십시오. 본인의 계정을 사용해 주십시오.</li>
+</ul>
+<p>선의로 연구하고 이 규칙을 지키는 분에게는 법적 조치를 취하지 않습니다. 아직 유료 포상 프로그램은 없지만, 동의해 주시면 공개적으로 감사를 표하겠습니다.</p>
+<p>보안 연구자를 위한 표준 형식의 연락처: <a href="/.well-known/security.txt">security.txt</a>.</p>
+</section>
+<footer>
+  <a href="/ko/">eion.network</a>·<a href="/ko/privacy/">개인정보 처리방침</a>·<a href="/ko/terms/">이용약관</a>·<a href="/ko/pricing/">요금</a>·<a href="/ko/refunds/">환불 정책</a>·<a href="/ko/security/">보안</a>·<a href="/ko/delete-account/">계정 삭제</a>
+  <p style="margin-top:14px">© 2026 EION</p>
+</footer>
+</div>
+<script src="/service.js"></script>
+</body>
+</html>

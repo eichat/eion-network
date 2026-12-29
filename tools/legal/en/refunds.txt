@@ -6,7 +6,7 @@ Purchases in EION are made in the app: on Android through <b>Google Play</b>, on
 You can request a <b>full refund within 14 days</b> of purchase if the coins from that purchase have not been spent.
 If part of them has been spent, we refund the unspent part.
 After a refund, the purchased coins are <b>removed from your balance</b> automatically.
-Refunds cover only the amounts you paid. Bonus and earned coins cannot be exchanged for money.
+Refunds cover only the amounts you paid. Bonus and earned coins are not refundable.
 3. Premium subscription
 You can cancel at any time: <b>Wallet → Premium → Cancel subscription</b>. Premium stays active until the end of the paid period, and you won't be charged again.
 You can request a refund of the <b>first payment</b> of a subscription within 14 days. Partial periods are not refunded pro rata, except where the law requires it.

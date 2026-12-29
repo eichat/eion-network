@@ -1,0 +1,45 @@
+Bảo mật và mã hóa
+Cập nhật ngày 27 tháng Mười Hai năm 2026.
+Trang này giải thích EION bảo vệ các cuộc trò chuyện của bạn như thế nào: những gì được mã hóa, bằng thuật toán nào, máy chủ của chúng tôi thấy được gì và sự bảo vệ dừng ở đâu. Chúng tôi cũng nêu những gì chưa có để bạn tự đánh giá.
+@4-20
+1. Khóa
+Mỗi thiết bị có cặp khóa <b>X25519</b> riêng, được tạo ngay trên thiết bị khi cần đến lần đầu.
+Khóa riêng tư được giữ trong kho bảo mật của hệ điều hành (Android Keystore; Secret Service trên Linux) và, để dự phòng khi kho hệ thống làm mất dữ liệu, trong phần cài đặt riêng của ứng dụng. Khóa riêng tư không bao giờ được gửi lên máy chủ.
+Trên Android, sao lưu dữ liệu ứng dụng lên đám mây đã bị tắt, nên khóa cũng không lọt vào bản sao lưu của Google.
+Chỉ khóa công khai của thiết bị được tải lên để người khác có thể mã hóa cho thiết bị đó.
+Khóa không thể khôi phục: nếu bạn gỡ ứng dụng, những tin nhắn được mã hóa cho khóa cũ mà chưa được gửi tới sẽ không đọc được. Không có bản sao nào của khóa ở bất cứ đâu ngoài thiết bị - đây là chủ ý thiết kế.
+2. Tin nhắn được mã hóa như thế nào
+Với mỗi tin nhắn, ứng dụng tạo một cặp khóa X25519 ngẫu nhiên mới.
+Bí mật chung với khóa của từng thiết bị nhận được tính bằng X25519 (ECDH) và chuyển thành khóa mã hóa bằng <b>HKDF-SHA256</b> (với salt là khóa công khai dùng một lần, nên mỗi tin nhắn có khóa riêng).
+Nội dung được mã hóa bằng <b>AES-256-GCM</b>, thuật toán này cũng kiểm tra tính toàn vẹn: bản mã bị sửa đổi trên đường truyền sẽ không giải mã được.
+Nếu người nhận có nhiều thiết bị (và đối với các thiết bị khác của chính bạn), khóa của tin nhắn được bọc riêng cho từng thiết bị - tối đa 255 thiết bị.
+<b>Tệp đính kèm</b> (ảnh, video, tin nhắn thoại, tài liệu) được mã hóa trên thiết bị trước khi tải lên: tệp được mã hóa bằng một khóa AES-256-GCM ngẫu nhiên, còn khóa đó được mã hóa cho từng thiết bị nhận như trên. Chỉ bản mã đến được kho lưu trữ.
+<b>Nhóm</b> không có khóa chung: mỗi tin nhắn được mã hóa cho mọi thiết bị của tất cả những người có trong nhóm vào thời điểm gửi. Thành viên đã bị xóa không đọc được tin nhắn mới, còn thành viên mới chỉ thấy những gì được gửi sau khi tham gia (máy chủ cũng thực thi điều này). Nếu nhóm có hơn 255 thiết bị hoặc có người dùng phiên bản ứng dụng không có khóa mã hóa, tin nhắn trong nhóm đó được gửi không mã hóa.
+<b>Cuộc gọi</b> dùng WebRTC với mã hóa <b>DTLS-SRTP</b> bắt buộc. Các máy chủ chuyển tiếp giúp kết nối cuộc gọi chỉ truyền luồng dữ liệu đã mã hóa.
+3. Máy chủ của chúng tôi thấy được gì
+Ngay cả trong các cuộc trò chuyện được mã hóa, máy chủ vẫn cần một số dữ liệu để chuyển tin nhắn:
+ai viết cho ai và khi nào (siêu dữ liệu);
+thành phần của nhóm;
+tên và kích thước tệp, độ dài và dạng sóng của tin nhắn thoại;
+biệt danh người gửi hoặc tên nhóm trong thông báo đẩy mà Google (Firebase) chuyển tới khi bạn ngoại tuyến. Trong thông báo không có nội dung tin nhắn.
+Những gì được lưu không mã hóa: <b>kênh</b> (kênh là công khai - mã hóa sẽ không giấu được gì mà còn làm hỏng tìm kiếm và bản xem trước), <b>nhãn dán</b> (chỉ gửi mã của nhãn dán trong cửa hàng) và <b>cuộc trò chuyện với trợ lý</b> khi trợ lý chạy trên máy chủ của chúng tôi. Trợ lý tải về điện thoại chạy ngay trên điện thoại; chỉ những truy vấn như thời tiết hay tỷ giá mới đến máy chủ của chúng tôi.
+4. Những giới hạn bạn nên biết
+<b>Chưa có mã xác minh khóa.</b> Khóa công khai do máy chủ của chúng tôi phân phối. Mã hóa bảo vệ khỏi việc đánh cắp cơ sở dữ liệu và truy cập từ bên ngoài, nhưng hiện bạn chưa thể tự kiểm tra xem khóa của người kia có bị tráo hay không.
+<b>Không có bảo mật chuyển tiếp.</b> Khóa thiết bị là khóa dài hạn: nếu bị đánh cắp, nó có thể giải mã những gì máy chủ còn lưu (tối đa 7 ngày với trò chuyện riêng và 30 ngày với nhóm).
+<b>Thiết bị là điểm yếu nhất.</b> Tin nhắn được lưu trên thiết bị ở dạng đã giải mã. Bất kỳ ai truy cập được vào điện thoại đã mở khóa hoặc tài khoản máy tính của bạn đều đọc được chúng.
+5. Máy chủ và dữ liệu
+Chỉ máy chủ của chúng tôi có quyền truy cập cơ sở dữ liệu; các yêu cầu của ứng dụng tới dữ liệu của bạn phải có token phiên.
+Mật khẩu chỉ được lưu dưới dạng mã băm bcrypt.
+Tệp được giữ trong kho lưu trữ riêng tư và cung cấp qua các liên kết có thời hạn.
+Bản sao lưu cơ sở dữ liệu hằng ngày được mã hóa bằng khóa của chúng tôi trước khi gửi tới kho sao lưu.
+Các thao tác với xu (chuyển xu, đăng ký trả phí, v.v.) còn yêu cầu mật khẩu tài khoản, mật khẩu này không được lưu trên thiết bị.
+6. Kiểm toán độc lập
+EION chưa được kiểm toán bảo mật độc lập. Chúng tôi đang chuẩn bị cho việc này và sẽ công bố kết quả tại đây. Cho đến lúc đó, bản mô tả này là của chính chúng tôi và chúng tôi chịu trách nhiệm về tính chính xác của nó.
+7. Báo cáo lỗ hổng
+Nếu bạn phát hiện vấn đề bảo mật trong ứng dụng, máy chủ hoặc trang web này, hãy viết tới <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> với tiêu đề “Security”. Bạn có thể viết bằng tiếng Anh hoặc tiếng Ukraina.
+Hãy mô tả chỗ có lỗ hổng, cách tái hiện và hậu quả có thể xảy ra. Phiên bản ứng dụng và thiết bị cũng là thông tin hữu ích.
+Chúng tôi sẽ xác nhận đã nhận báo cáo của bạn trong vòng 7 ngày và cho bạn biết khi lỗi được khắc phục.
+Vui lòng không công bố chi tiết cho đến khi bản sửa lỗi được phát hành và người dùng đã có thời gian cập nhật.
+Khi kiểm thử, không truy cập hay thay đổi dữ liệu của người khác, không làm quá tải dịch vụ và không gửi thư rác. Hãy dùng tài khoản của chính bạn.
+Chúng tôi sẽ không có hành động pháp lý với bất kỳ ai nghiên cứu một cách thiện chí và tuân theo các quy tắc này. Hiện chưa có chương trình trả thưởng, nhưng nếu bạn cho phép, chúng tôi sẽ công khai cảm ơn bạn.
+Thông tin liên hệ cho nhà nghiên cứu bảo mật theo định dạng chuẩn: <a href="/.well-known/security.txt">security.txt</a>.

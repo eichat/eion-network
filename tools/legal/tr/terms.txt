@@ -1,0 +1,77 @@
+Hizmet Şartları
+Yürürlük tarihi: 27 Aralık 2026.
+Bir EION hesabı oluşturarak bu şartları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen hizmeti kullanmayın.
+1. EION nedir
+EION; metin, dosya, sesli mesaj ve aramalar için grupları ve kanalları olan bir mesajlaşma uygulamasıdır. Hizmet ücretsiz ve “olduğu gibi” sunulur. Bazı özellikler (Premium, çıkartma paketleri, ücretli kanal abonelikleri) uygulama içi jetonlarla ödenir.
+2. Hesabınız
+En az 13 yaşında olmalısınız (Avrupa Birliği'nde, ulusal yasanız daha düşük bir yaş belirlemediyse 16).
+Şifrenizi güvende tutmak sizin sorumluluğunuzdadır. Şifreyi kurtaramayız - yalnızca doğrulanmış bir e-posta adresine sıfırlama kodu gönderebiliriz.
+Bir hesap, bir kişi. Kendinizi başka bir kişi veya kuruluş gibi tanıtmayın.
+Hesabınız altında gerçekleşen her şeyden siz sorumlusunuz.
+3. Davranış kuralları
+EION'u şu amaçlarla kullanamazsınız:
+yasa dışı veya şiddet içeren içerik yaymak: çocukların cinsel istismarına ilişkin materyaller, insanlara yönelik gerçek şiddet veya işkence görüntüleri, hayvanlara eziyet, görüntülenen kişinin rızası olmadan yayınlanan mahrem görüntüler ve şiddete, teröre veya nefrete teşvik;
+diğer kullanıcıları taciz etmek, tehdit etmek veya zorbalığa uğratmak;
+spam, dolandırıcılık amaçlı teklifler, kimlik avı içerikleri veya kötü amaçlı yazılım göndermek;
+telif haklarını veya üçüncü tarafların diğer haklarını ihlal etmek;
+hizmeti bozmaya çalışmak, sınırlamaları aşmak veya diğer kullanıcıların verilerini otomatik olarak toplamak;
+jetonları, görüntülemeleri veya aboneleri yapay olarak artırmak.
+İhlaller; içeriğin kaldırılmasına, özelliklerin kısıtlanmasına veya hesabın askıya alınmasına yol açabilir - harcanan jetonlar iade edilmez.
+4. İçeriğiniz
+EION'da oluşturduğunuz her şey size ait kalır. Hizmetin çalışabilmesi için bize, içeriğinizi yalnızca alıcılarına ulaştırmak ve hizmeti işletmek amacıyla saklama, çoğaltma ve iletme konusunda münhasır olmayan, telif ücretsiz bir hak verirsiniz. Bu hak, içeriği veya hesabınızı sildiğinizde sona erer.
+Gönderdiklerinizin yasalara uygunluğundan siz sorumlusunuz. İçeriği önceden incelemeyiz, ancak bir şikâyet veya yasal gereklilik üzerine kaldırabiliriz.
+5. Jeton
+<b>Jetonlar hizmetin iç hesap birimidir.</b> Para, elektronik para, menkul kıymet veya kripto para değildir. EION dışında hiçbir değeri yoktur ve şu anda parayla değiştirilemez; paraya çevirme yalnızca kazanılan jetonlar için planlanmaktadır (aşağıya bakın). Satın alınan jetonların ve Premium'un iadesi <a href="/refunds/">İade Politikası</a> uyarınca yapılır.
+Jetonlar Premium, çıkartma paketleri, ücretli kanal abonelikleri, kullanıcılar arası transferler ve günlük ücretsiz limitleri aşan her şey için - yapay zekâ asistanına istekler, yüklemeler ve otomatik çeviri - ayrıca tekrar gönderilen SMS kodları (SMS başına 🪙 5; ilki ücretsizdir) ve oyunlarda hamleyi geri alma (🪙 5) için kullanılır. Kanallardaki reklamlar da jetonla ödenir (8. bölüm).
+<b>Parayla satın alma.</b> Jetonlar ve Premium aboneliği (fiyatlar 6. bölümde) uygulamada satılır: Android'de Google Play tarafından, iPhone'da ise iOS uygulaması yayınlandığında App Store tarafından (henüz mevcut değildir). Bilgisayarda satın alma henüz mümkün değildir. Abonelik, iptal edilene kadar otomatik olarak yenilenir. İadeler <a href="/refunds/">İade Politikası</a> uyarınca yapılır.
+<b>Üç tür jeton vardır.</b> <b>Bonus</b> jetonlar, bizim verdiğimiz jetonlardır (kayıt bonusu, telafi, promosyonlar). <b>Satın alınan</b> jetonlar parayla alınır. <b>Kazanılan</b> jetonlar ise içerik sahibi olarak gelirinizdir: biri çıkartma paketinizi satın aldığında, ücretli kanalınıza abone olduğunda, sizinle iletişim kurmak için ödeme yaptığında, yayınınızda bağış yaptığında veya kanalınızdaki reklamları görüntülediğinde size düşen paydır.
+<b>Satın alınan jetonlar</b> başka kişilere ödeme yapmak dahil her şey için harcanabilir, ancak paraya çevrilemez - biri bunları size transfer etmiş olsa bile. Basit bir transfer jetonun türünü değiştirmez.
+<b>Bonus jetonlar yalnızca EION'un kendi özelliklerine harcanabilir</b> - Premium, oyunlar, kanal takviyeleri, hediyeler, resmi çıkartma paketleri, kanal tanıtımı. Başka bir kişiye transfer edilemez, çekilemez ve ödemenin bir kısmının başka bir kişiye gittiği yerlerde (bir kullanıcının hazırladığı çıkartma paketi, ücretli abonelik, kanal sahibiyle ücretli iletişim, bağış, kanallardaki reklamlar) harcanamaz - bunlar için satın alınan veya kazanılan jetonlar gerekir.
+<b>Paraya çevirme.</b> <b>Jetonlar şu anda çekilemez</b> ve parayla değiştirilemez. Paraya çevirme kullanıma açıldığında uygulamada duyuracağız. Yalnızca kazanılan jetonlar buna uygun olacaktır - bir ödeme hizmeti üzerinden, talep başına en az 2.000 jeton (100 jeton = $0,75).
+<b>33 gün.</b> Kazanılan jetonlar EION içinde hemen harcanabilir; paraya çevirme kullanıma açıldığında ise geldikleri tarihten 33 gün sonra çekilebilir. Bu süre, iadeleri ve ödeme itirazlarını karşılamak içindir. Paraya çevirme penceresi, kaç jetonun hâlâ beklemede olduğunu ve ilklerinin ne zaman kullanılabilir olacağını gösterir.
+<b>Ödeme öncesi doğrulama.</b> Ödeme hizmeti, ödeme yapmadan önce kimliğinizi doğrulayabilir. Alıcı, hesap sahibi olmalıdır. Dolandırıcılık, yapay etkinlik veya bu şartların ihlaline dair belirtiler varsa, bir ödemeyi inceleme için - 180 güne kadar - bekletebiliriz.
+<b>İptal edilen kazançlar.</b> Yapay etkinlik, kendinize yapılan ödemeler (diğer hesaplarınızdan yapılanlar dahil), çalıntı ödeme araçları veya bu şartların başka bir ihlali yoluyla elde edilen kazançları iptal edebiliriz - hem paraya çevirmeden önce hem de bakiyenizden.
+<b>Vergiler.</b> Kazanılan jetonlar sizin gelirinizdir. Bu gelire ilişkin vergileri ülkenizin yasalarına göre ödemekten siz sorumlusunuz.
+Bir hesapta EION özellikleri için önce bonus jetonlar harcanır; böylece kazandığınız kısım sizde kalır.
+<b>Bir ödeme geri alınırsa.</b> Satın alınan jetonların parası (banka, Google Play veya App Store tarafından) iade edilirse, bu jetonlar onları satın alan kişinin bakiyesinden silinir. Bu kişi bu jetonlarla başka kişilere ödeme yapmışsa, bu tutarı ödemeyi alan kişilerden - o satın almadan sonra ondan aldıkları jetonlardan - geri alır ve kendilerini “EION” hizmet sohbetinde bilgilendiririz. Satın alan kişinin reklamları durdurulur ve hesabı inceleme sonuçlanana kadar engellenir.
+<b>Davetler.</b> Biri sizin bağlantınızla kaydolduğunda, 12 ay boyunca onun satın almalarının (parayla alınan jetonlar ve Premium) %10'unu kazanılan jeton olarak alırsınız. Kayıt bonusları, promosyon kodları ve ücretsiz denemeler sayılmaz. Kendinizi davet etmeniz (kendi hesaplarınız veya cihazlarınız ya da kuralları aşmak için başka kişiler) yasaktır. Bir satın alma iade edilirse, sizin payınız da silinir. Programı uygulamada duyurarak değiştirebilir veya sona erdirebiliriz; hesabınıza daha önce geçmiş olanlar sizde kalır.
+Kullanıcılar arası transferler ücretsizdir.
+Ücretli aboneliklerde ve kanal sahibiyle ücretli iletişimde kanal sahibi %70, hizmet %30 alır.
+Bir içerik sahibinin çıkartma paketi satışlarında içerik sahibi %70, hizmet %30 alır.
+Canlı yayındaki bağışlarda yayıncı %70, hizmet %30 alır.
+Fiyatları ve kuralları uygulamada duyurarak değiştirebiliriz.
+Bir hesap bu şartların ihlali nedeniyle askıya alınırsa jetonlar iade edilmez.
+6. Premium
+<b>Fiyat.</b> Premium aylık 300 jeton veya yıllık 2.520 jetondur. Parayla: aylık $2,99 veya yıllık $24,99 - Android'de Google Play, iPhone'da App Store üzerinden (iOS uygulaması yayınlandığında). Mağazalar fiyatı kendi para biriminizde gösterir; ülkenize bağlı olarak KDV veya başka bir vergi eklenebilir. Vergiler dahil nihai tutarı onaylamadan önce ödeme penceresinde görürsünüz.
+<b>Ücretli abonelik</b>, iptal edilene kadar her dönemin sonunda otomatik olarak yenilenir. İstediğiniz zaman iptal edebilirsiniz: Cüzdan → Premium → Aboneliği iptal et (Android'de - Google Play'den de). Premium, ödenmiş dönemin sonuna kadar etkin kalır.
+<b>Ücretsiz deneme ayı</b> (Google Play'de, sunulduğu yerlerde) kişi başına bir kez kullanılabilir. Deneme bitmeden iptal etmezseniz ücretli abonelik başlar.
+<b>Jetonla otomatik yenileme.</b> Bunu Premium penceresinde açarsanız, Premium bitmeden yaklaşık bir saat önce sonraki dönemin ücretini jetonlarınızdan alırız. Yeterli jetonunuz yoksa otomatik yenileme kapatılır ve size “EION” hizmet sohbetinde haber veririz. Otomatik yenilemeyi aynı anahtarla istediğiniz zaman kapatabilirsiniz. Ücretli abonelik etkinken jeton alınmaz.
+<b>Premium'un neler içerdiği</b> Premium penceresinde gösterilir. Özellikler değişebilir; önceden ödenmiş bir dönemi hiçbir zaman kısaltmayız.
+Premium kişiseldir: hesabınızın tüm cihazlarında geçerlidir ve devredilemez.
+<b>İadeler</b> <a href="/refunds/">İade Politikası</a> uyarınca yapılır.
+7. Kanallar ve gruplar
+Kanalın içeriğinden ve ücretli abonelere vaat ettiklerinden kanal sahibi sorumludur. Hizmet, diğer kullanıcıların yayınladığı içeriğin kalitesini veya sürekliliğini garanti etmez ve kanal sahibi ile aboneleri arasındaki ilişkinin tarafı değildir.
+8. Reklam
+<b>Kimler reklam verebilir.</b> Her EION kullanıcısı. Bir reklam, en fazla 160 karakterlik metin ve isteğe bağlı bir bağlantı (https) ile reklamın görünmesi istenen kanal konularından ve dillerinden oluşur.
+<b>Ödeme.</b> Reklamlar, bin görüntüleme başına jetonla ödenir. 1000 görüntüleme başına asgari fiyat ve asgari bütçe, reklam oluştururken uygulamada gösterilir; bunları ve kanal sahibinin payını uygulamada duyurarak değiştirebiliriz. Değişiklik, önceden oluşturulmuş reklamları etkilemez: bunlar, oluşturuldukları sırada geçerli olan fiyat ve koşulları korur. Bütçenin tamamı baştan ayrılır ve görüntülemeler geldikçe tahsil edilir. Bir kanaldaki bir reklam için kişi başına günde en fazla bir görüntüleme sayılır. Tahsil edilen jetonların yarısı reklamın gösterildiği kanalın sahibine, yarısı hizmete gider. Reklam oluşturmak için hesap şifresi gerekir. Görüntüleme sayısını da reklamın herhangi bir sonucunu da garanti etmeyiz.
+<b>İnceleme.</b> EION her reklamı ilk gösteriminden önce inceler. Bir reklamı gerekçe göstermeden reddedebilir veya kaldırabiliriz; bu durumda harcanmamış bütçe iade edilir. Reklamveren, reklamı istediği zaman duraklatabilir veya durdurabilir ve kalan bütçe iade edilir. Reklamverenin hesabı silinirse reklamları durdurulur ve bakiyenin geri kalanı iade edilmediği gibi harcanmamış bütçe de iade edilmez.
+<b>Şunların reklamı yapılamaz:</b> dolandırıcılık ve kimlik avı; kumar ve bahis; piramit şemaları, kâr vaatleri ve yatırım teklifleri (kripto para ve tokenlar dahil); yetişkinlere yönelik içerik; şiddet ve nefret söylemi; silah, uyuşturucu, tütün, alkol ve ilaç; siyasi reklam; yasaları veya başkalarının haklarını ihlal eden mal veya hizmetler. Bağlantılar, kötü amaçlı yazılım yayan veya şifre toplayan sitelere yönlendirmemelidir.
+<b>Reklamverenin sorumluluğu.</b> Reklamveren; reklamın içeriğinden, bağlantısından ve tanıtılan mal veya hizmetlerden, bunların doğruluğu ile reklam ve tüketiciyi koruma mevzuatına uygunluğu dahil olmak üzere tamamen sorumludur ve reklamla ilgili üçüncü taraf veya kamu makamı taleplerinden doğan zararları EION'a tazmin eder. EION'un incelemesi reklamvereni bu sorumluluktan kurtarmaz.
+<b>Kanal sahipleri için.</b> Reklamlar, en az 100 abonesi olan herkese açık, ücretsiz kanallarda kullanılabilir (bu eşik değişebilir) ve orada otomatik olarak gösterilir; Premium'u olan kanal sahibi bunları kanal ayarlarında kapatabilir, Premium sona erdiğinde reklamlar yeniden başlar. Premium kullanıcıları reklam görmez ve ziyaretleri görüntüleme olarak sayılmaz. Belirli reklamları siz seçmezsiniz - EION bunları kanalın konusuna ve diline göre seçer. Payınız jetonla ödenir; görüntülemeleri yapay olarak artırmak reklamların kaldırılmasına ve engellenmeye yol açar.
+<b>Kanal tanıtımı.</b> Herkese açık bir kanalın sahibi, kanalının kanal aramasında ve önerilerde ilk sırada görünmesi için, reklamlarla aynı asgari fiyat ve bütçeyle ödeme yapabilir. Böyle bir kanal “Reklam” olarak işaretlenir; kanala zaten abone olanlar ve Premium kullanıcıları bunu görmez. Ödemenin tamamı hizmete gider. Kişi başına günde en fazla bir gösterim sayılır. İnceleme, harcanmamış bütçenin iadesi ve kanal açıklamasına ilişkin sorumluluk dahil, bu bölümün diğer kuralları aynı şekilde geçerlidir. Kanal silinirse tanıtım durdurulur ve harcanmamış bütçe iade edilir.
+<b>İşaretleme.</b> Her reklam, reklamverenin takma adıyla birlikte “Reklam” olarak işaretlenir ve kanalın içeriğinden ayrı tutulur; “Bu nedir?” düğmesi reklamın neden gösterildiğini açıklar.
+9. Kullanılabilirlik
+EION'un kesintisiz çalışmasını hedefliyoruz, ancak bunu garanti etmiyoruz. Hizmet; bakım, altyapı sağlayıcısındaki arızalar veya kontrolümüz dışındaki koşullar nedeniyle geçici olarak kullanılamayabilir. Tek tek özellikleri değiştirebilir veya sonlandırabiliriz.
+10. Garanti verilmemesi
+Hizmet; belirli bir amaca uygunluk, kesintisiz çalışma veya hatasızlık dahil, açık veya zımni hiçbir garanti verilmeksizin “olduğu gibi” ve “mevcut olduğu ölçüde” sunulur.
+11. Sorumluluğun sınırlandırılması
+Yasaların izin verdiği ölçüde; dolaylı zararlardan, kâr kaybından, veri veya içerik kaybından ve diğer kullanıcıların eylemlerinden sorumlu değiliz. Hizmet ücretsiz olduğundan, toplam sorumluluğumuz son 12 ayda bize fiilen ödediğiniz tutarla sınırlıdır (böyle bir ödeme yapılmamışsa sıfırdır).
+12. Sona erme
+Hesabınızı istediğiniz zaman profil ayarlarından silebilirsiniz. Bu şartların ihlali, yasal bir gereklilik veya hizmetin sonlandırılması durumunda erişimi askıya alabilir veya kısıtlayabiliriz.
+13. Değişiklikler
+Takdirimize bağlı olarak bu şartları güncelleyebilir; fiyatları, tarifeleri, içerik ve kanal sahiplerinin paylarını, limitleri ve ücretli özelliklerin kapsamını değiştirebiliriz. Yukarıdaki tarih güncel sürümü gösterir; önemli değişiklikleri uygulamada duyuracağız. Değişiklikler, önceden ödenmiş bir Premium dönemini kısaltmaz. Değişikliklerden sonra kullanmaya devam etmeniz kabul anlamına gelir; kabul etmiyorsanız EION'u kullanmayı bırakabilir ve hesabınızı silebilirsiniz.
+14. Uygulanacak hukuk
+Bu şartlar Ukrayna hukukuna tabidir. Bu, tüketicileri mutat meskenlerinin bulunduğu ülkenin emredici kurallarının sağladığı korumadan yoksun bırakmaz.
+Bu şartlar, size kolaylık sağlamak amacıyla birden fazla dilde sunulmaktadır. Metinler arasında fark varsa, ülkenizin yasalarının izin verdiği ölçüde İngilizce metin, Ukrayna'daki kullanıcılar için ise Ukraynaca metin geçerlidir.
+15. İletişim
+<a href="mailto:support@eion.network">support@eion.network</a>

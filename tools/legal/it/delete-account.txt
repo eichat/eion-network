@@ -1,0 +1,20 @@
+Eliminazione dell’account e dei dati
+App: EION. Sviluppatore: Oleksandr Chemerys, imprenditore individuale (FOP), support@eion.network
+Opzione 1 - nell’app
+Apra EION e acceda al Suo account.
+Vada alle <b>impostazioni profilo</b> (icona del profilo).
+Scelga <b>«Elimina account»</b> e confermi con la password.
+Opzione 2 - su richiesta
+Se non può accedere all’app, scriva a <a href="mailto:support@eion.network">support@eion.network</a> dall’indirizzo associato all’account, indicando il Suo nickname. Elimineremo l’account entro 30 giorni e Le invieremo una conferma.
+Che cosa viene eliminato
+Profilo: nickname, email, numero di telefono, avatar, stato.
+I Suoi messaggi diretti con i relativi file e le Sue reazioni.
+Il saldo di monete EION e lo stato Premium - <b>senza alcun indennizzo</b>.
+Token di sessione e push, iscrizioni ai canali, partecipazione ai gruppi.
+Che cosa può rimanere
+I Suoi messaggi nei gruppi e i Suoi post e commenti nei canali - gli altri partecipanti continuano a vederli.
+Copie dei messaggi conservate sui dispositivi di altri utenti - non vi abbiamo accesso.
+Registri tecnici e segnalazioni di arresto anomalo privi di dati identificativi - conservati per un periodo limitato, senza il Suo nome.
+Dati che la legge ci obbliga a conservare.
+<b>L’eliminazione è irreversibile.</b> Account, corrispondenza e monete non potranno più essere ripristinati.
+<a href="/privacy/">Informativa sulla privacy</a> · <a href="/terms/">Termini di servizio</a>

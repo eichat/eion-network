@@ -1,0 +1,160 @@
+<!-- Згенеровано tools/build-legal.py - не правити вручну. -->
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keamanan dan enkripsi - EION</title>
+<meta name="description" content="Halaman ini menjelaskan bagaimana EION melindungi percakapan Anda: apa yang dienkripsi, dengan algoritma apa, apa yang dapat dilihat server kami, dan di ma">
+<link rel="canonical" href="https://eion.network/id/security/">
+<meta property="og:title" content="Keamanan dan enkripsi - EION">
+<meta property="og:description" content="Halaman ini menjelaskan bagaimana EION melindungi percakapan Anda: apa yang dienkripsi, dengan algoritma apa, apa yang dapat dilihat server kami, dan di ma">
+<meta property="og:url" content="https://eion.network/id/security/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EION">
+<meta property="og:image" content="https://eion.network/img/og/id.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{--neon:#00d4ff;--bg:#020c14;--bg2:#0a1628;--text:#e8f4f8;--text2:#7ab8cc;--line:rgba(0,212,255,.16);--card:rgba(10,22,40,.5)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Onest',system-ui,-apple-system,sans-serif;line-height:1.72;font-size:16px}
+.glow{position:fixed;top:-40vh;left:50%;transform:translateX(-50%);width:120vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at center,rgba(0,212,255,.08),transparent 62%)}
+.wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 22px 90px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;
+  letter-spacing:.14em;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.brand:hover{color:var(--neon)}
+.lang{display:flex;gap:8px}
+.lang button{font:inherit;font-size:13px;padding:7px 15px;border:1px solid var(--line);background:var(--card);
+  color:var(--text2);border-radius:9px;cursor:pointer;transition:.2s}
+.lang button:hover{color:var(--neon);border-color:var(--neon)}
+.lang button[aria-pressed="true"]{background:var(--neon);border-color:var(--neon);color:#02121c;font-weight:600}
+h1{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.01em;
+  margin:26px 0 6px;line-height:1.25}
+h2{font-size:clamp(15px,2.4vw,18px);font-weight:700;letter-spacing:-.01em;
+  margin:40px 0 12px;color:var(--neon)}
+h3{font-size:16px;font-weight:600;margin:26px 0 7px;color:var(--text)}
+p,li{color:var(--text2)}
+p{margin-bottom:12px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin:5px 0}
+b,strong{color:var(--text);font-weight:600}
+.meta{color:var(--text2);font-size:14px;opacity:.75;margin-bottom:30px}
+.testnote{border:1px solid #d99a2b;border-radius:10px;padding:14px 16px;margin:0 0 28px;background:rgba(217,154,43,.08);font-size:15px;line-height:1.55}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--neon);
+  border-radius:12px;padding:18px 22px;margin:22px 0}
+.box p:last-child{margin-bottom:0}
+a{color:var(--neon);text-decoration:none;border-bottom:1px solid rgba(0,212,255,.3)}
+a:hover{border-bottom-color:var(--neon)}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:14.5px;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:10px 13px;text-align:left;vertical-align:top;white-space:normal}
+th{background:var(--card);color:var(--text);font-weight:600;font-size:13px;letter-spacing:.03em}
+footer{border-top:1px solid var(--line);margin-top:52px;padding-top:24px;color:var(--text2);font-size:14px;text-align:center}
+footer a{margin:0 9px;border-bottom:none;color:var(--text2)}
+footer a:hover{color:var(--neon)}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
+</style>
+<link rel="stylesheet" href="/service.css">
+</head>
+<body class="lang-id">
+<nav id="nav"><a class="brand" href="/id/">EION</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/id/#features">Fitur</a></li>
+    <li><a href="/id/#download">Unduh</a></li>
+    <li><a href="/id/dome/">KUBAH</a></li>
+    <li><a href="/id/pricing/">Harga</a></li>
+    <li><a href="/id/#roadmap">Peta Jalan</a></li>
+    <li><a href="/id/#faq">FAQ</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang"><select id="langSel" aria-label="Language"><option value="/security/" lang="en">English</option><option value="/fr/security/" lang="fr">Français</option><option value="/de/security/" lang="de">Deutsch</option><option value="/ja/security/" lang="ja">日本語</option><option value="/ko/security/" lang="ko">한국어</option><option value="/zh/security/" lang="zh">中文</option><option value="/es/security/" lang="es">Español</option><option value="/ar/security/" lang="ar">العربية</option><option value="/pt/security/" lang="pt">Português</option><option value="/ru/security/" lang="ru">Русский</option><option value="/tr/security/" lang="tr">Türkçe</option><option value="/hi/security/" lang="hi">हिन्दी</option><option value="/vi/security/" lang="vi">Tiếng Việt</option><option value="/uk/security/" lang="uk">Українська</option><option value="/id/security/" lang="id" selected>Indonesia</option><option value="/th/security/" lang="th">ไทย</option><option value="/tl/security/" lang="tl">Filipino</option><option value="/nl/security/" lang="nl">Nederlands</option><option value="/pl/security/" lang="pl">Polski</option><option value="/it/security/" lang="it">Italiano</option><option value="/bn/security/" lang="bn">বাংলা</option></select></div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+<div class="wrap">
+<div class="glow"></div>
+<section role="main">
+<h1>Keamanan dan enkripsi</h1>
+<p class="meta">Diperbarui 27 Desember 2026.</p>
+<p>Halaman ini menjelaskan bagaimana EION melindungi percakapan Anda: apa yang dienkripsi, dengan algoritma apa, apa yang dapat dilihat server kami, dan di mana batas perlindungannya. Kami juga mencantumkan apa yang belum ada, agar Anda dapat menilainya sendiri.</p>
+
+<!--enc-en--><div class="enc"><div class="enc-flow"><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="you">Perangkat Anda</b><div class="enc-msg"><span data-enc="msg">Ketemu jam tujuh?</span></div><small data-enc="key">Kunci ada di sini</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node enc-mid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><b data-enc="server">Server EION</b><div class="enc-msg"><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code></div><small data-enc="cipher">Tidak ada kunci</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="peer">Perangkat lawan bicara</b><div class="enc-msg"><span data-enc="msg">Ketemu jam tujuh?</span></div><small data-enc="key">Kunci ada di sini</small></div></div><div class="enc-cards"><div class="enc-card ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg><h2 data-enc="yes">Terenkripsi</h2><ul><li data-enc="yes1">Chat pribadi dan grup: teks, foto, video, pesan suara, dokumen</li><li data-enc="yes2">Panggilan</li></ul></div><div class="enc-card no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 9.6-2M5 11h14v10H5z"/></svg><h2 data-enc="no">Tidak terenkripsi</h2><ul><li data-enc="no1">Kanal: bersifat publik dan siapa pun bisa berlangganan</li><li data-enc="no2">Percakapan dengan asisten saat ia menjawab dari server kami</li><li data-enc="no3">Grup dengan lebih dari 255 perangkat atau yang anggotanya memakai versi EION lama</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h2 data-enc="srv">Yang dilihat server</h2><ul><li data-enc="srv1">Siapa menulis kepada siapa dan kapan, siapa ada di grup mana</li><li data-enc="srv2">Nama dan ukuran file, durasi pesan suara</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 data-enc="todo">Yang belum ada</h2><ul><li data-enc="todo1">Kode verifikasi: untuk saat ini Anda belum bisa memeriksa sendiri apakah kunci kontak Anda telah ditukar</li><li data-enc="todo2">Audit keamanan independen</li><li data-enc="todo3">Forward secrecy: kunci perangkat yang dicuri dapat mendekripsi apa yang masih disimpan server</li></ul></div></div></div><!--/enc-->
+
+<h2>1. Kunci</h2>
+<ul>
+  <li>Setiap perangkat memiliki pasangan kunci <b>X25519</b> sendiri, yang dibuat di perangkat saat pertama kali diperlukan.</li>
+  <li>Kunci privat disimpan di penyimpanan aman sistem operasi (Android Keystore; Secret Service di Linux) dan, sebagai cadangan jika penyimpanan sistem kehilangan entri, di pengaturan privat aplikasi. Kunci privat tidak pernah dikirim ke server.</li>
+  <li>Pencadangan data aplikasi ke cloud dinonaktifkan di Android, sehingga kunci juga tidak masuk ke cadangan Google.</li>
+  <li>Hanya kunci publik perangkat yang diunggah, agar orang lain dapat mengenkripsi untuk perangkat itu.</li>
+  <li>Kunci tidak dapat dipulihkan: jika Anda menghapus instalan aplikasi, pesan yang dienkripsi untuk kunci lama dan belum tersampaikan tidak dapat dibaca. Tidak ada salinan kunci di mana pun selain di perangkat - memang dirancang demikian.</li>
+</ul>
+
+<h2>2. Bagaimana pesan dienkripsi</h2>
+<ol>
+  <li>Untuk setiap pesan, aplikasi membuat pasangan kunci X25519 acak yang baru.</li>
+  <li>Rahasia bersama dengan kunci setiap perangkat penerima dihitung dengan X25519 (ECDH) dan diubah menjadi kunci enkripsi dengan <b>HKDF-SHA256</b> (dengan kunci publik sekali pakai sebagai salt, sehingga setiap pesan memiliki kuncinya sendiri).</li>
+  <li>Isinya dienkripsi dengan <b>AES-256-GCM</b>, yang juga memeriksa integritas: teks terenkripsi yang diubah di perjalanan tidak akan dapat didekripsi.</li>
+  <li>Jika penerima memiliki beberapa perangkat (dan untuk perangkat Anda yang lain), kunci pesan dibungkus secara terpisah untuk masing-masing perangkat - hingga 255 perangkat.</li>
+</ol>
+<p><b>Lampiran</b> (foto, video, pesan suara, dokumen) dienkripsi di perangkat sebelum diunggah: file dengan satu kunci AES-256-GCM acak, dan kunci itu untuk setiap perangkat penerima seperti di atas. Hanya teks terenkripsi yang sampai ke penyimpanan.</p>
+<p><b>Grup</b> tidak memiliki kunci bersama: setiap pesan dienkripsi untuk semua perangkat milik semua orang yang ada di grup pada saat pengiriman. Anggota yang dikeluarkan tidak dapat membaca pesan baru, dan anggota baru hanya melihat apa yang dikirim setelah ia bergabung (server juga menegakkan hal ini). Jika grup memiliki lebih dari 255 perangkat, atau ada yang memakai versi aplikasi tanpa kunci enkripsi, pesan di grup itu dikirim tanpa enkripsi.</p>
+<p><b>Panggilan</b> menggunakan WebRTC dengan enkripsi <b>DTLS-SRTP</b> yang wajib. Server perantara yang membantu menghubungkan panggilan hanya meneruskan aliran data terenkripsi.</p>
+
+<h2>3. Apa yang dapat dilihat server kami</h2>
+<p>Bahkan di chat terenkripsi, server memerlukan sejumlah data untuk mengirimkan pesan:</p>
+<ul>
+  <li>siapa menulis kepada siapa dan kapan (metadata);</li>
+  <li>keanggotaan grup;</li>
+  <li>nama file, ukurannya, durasi pesan suara dan bentuk gelombangnya;</li>
+  <li>nama panggilan pengirim atau nama grup dalam notifikasi push yang dikirimkan Google (Firebase) saat Anda offline. Teks pesan tidak ada dalam notifikasi.</li>
+</ul>
+<p>Yang disimpan tanpa enkripsi adalah <b>kanal</b> (kanal bersifat publik - enkripsi tidak akan menyembunyikan apa pun, tetapi akan merusak pencarian dan pratinjau), <b>stiker</b> (hanya kode stiker di toko yang dikirim), dan <b>percakapan dengan asisten</b> saat asisten berjalan di server kami. Asisten yang diunduh ke ponsel Anda berjalan di ponsel itu sendiri; hanya pencarian data seperti cuaca atau nilai tukar yang dikirim ke server kami.</p>
+
+<h2>4. Batasan yang perlu Anda ketahui</h2>
+<ul>
+  <li><b>Belum ada kode verifikasi kunci.</b> Kunci publik didistribusikan oleh server kami. Enkripsi melindungi dari pencurian basis data dan akses dari luar, tetapi untuk saat ini Anda tidak dapat memeriksa sendiri bahwa kunci kontak Anda tidak ditukar.</li>
+  <li><b>Tidak ada forward secrecy.</b> Kunci perangkat bersifat jangka panjang: jika dicuri, kunci itu dapat mendekripsi apa yang masih disimpan server (hingga 7 hari untuk chat pribadi dan 30 untuk grup).</li>
+  <li><b>Perangkat adalah titik terlemah.</b> Pesan disimpan di perangkat dalam keadaan terdekripsi. Siapa pun yang memiliki akses ke ponsel Anda yang tidak terkunci atau ke akun komputer Anda dapat membacanya.</li>
+</ul>
+
+<h2>5. Server dan data</h2>
+<ul>
+  <li>Hanya server kami yang memiliki akses ke basis data; permintaan aplikasi atas data Anda memerlukan token sesi.</li>
+  <li>Kata sandi hanya disimpan sebagai hash bcrypt.</li>
+  <li>File disimpan di penyimpanan privat dan diberikan melalui tautan yang memiliki masa berlaku.</li>
+  <li>Cadangan basis data harian dienkripsi dengan kunci kami sebelum dikirim ke penyimpanan cadangan.</li>
+  <li>Tindakan dengan koin (transfer, langganan berbayar, dan sebagainya) juga memerlukan kata sandi akun Anda, yang tidak disimpan di perangkat.</li>
+</ul>
+
+<h2>6. Audit independen</h2>
+<p>EION belum pernah menjalani audit keamanan independen. Kami sedang mempersiapkannya dan akan menerbitkan temuannya di sini. Sampai saat itu, uraian ini adalah uraian kami sendiri, dan kami bertanggung jawab atas keakuratannya.</p>
+
+<h2>7. Melaporkan kerentanan</h2>
+<p>Jika Anda menemukan masalah keamanan di aplikasi, server, atau situs web ini, tulis ke <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> dengan subjek “Security”. Anda dapat menulis dalam bahasa Inggris atau Ukraina.</p>
+<ul>
+  <li>Jelaskan apa yang rentan, cara mereproduksinya, dan apa akibat yang mungkin timbul. Versi aplikasi dan perangkat akan membantu.</li>
+  <li>Kami akan mengonfirmasi penerimaan laporan Anda dalam 7 hari dan memberi tahu Anda ketika masalahnya sudah diperbaiki.</li>
+  <li>Harap jangan memublikasikan detailnya sampai perbaikan dirilis dan pengguna memiliki waktu untuk memperbarui aplikasi.</li>
+  <li>Saat menguji, jangan mengakses atau mengubah data orang lain, jangan membebani layanan secara berlebihan, dan jangan mengirim spam. Gunakan akun Anda sendiri.</li>
+</ul>
+<p>Kami tidak akan mengambil tindakan hukum terhadap siapa pun yang meneliti dengan iktikad baik dan mengikuti aturan ini. Belum ada program imbalan berbayar, tetapi dengan izin Anda kami akan berterima kasih kepada Anda secara publik.</p>
+<p>Kontak untuk peneliti keamanan dalam format standar: <a href="/.well-known/security.txt">security.txt</a>.</p>
+</section>
+<footer>
+  <a href="/id/">eion.network</a>·<a href="/id/privacy/">Kebijakan Privasi</a>·<a href="/id/terms/">Ketentuan Penggunaan</a>·<a href="/id/pricing/">Harga</a>·<a href="/id/refunds/">Kebijakan pengembalian dana</a>·<a href="/id/security/">Keamanan</a>·<a href="/id/delete-account/">Hapus akun</a>
+  <p style="margin-top:14px">© 2026 EION</p>
+</footer>
+</div>
+<script src="/service.js"></script>
+</body>
+</html>

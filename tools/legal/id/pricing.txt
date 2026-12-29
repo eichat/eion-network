@@ -1,0 +1,27 @@
+Harga
+Aplikasi: EION - aplikasi pesan untuk Android dan Linux. Penjual: Oleksandr Chemerys, pengusaha perorangan (FOP), support@eion.network
+EION gratis: pesan, panggilan, grup, dan kanal tidak dikenai biaya. Hanya fitur tambahan yang berbayar, dengan <b>koin</b> - satuan internal aplikasi.
+Koin
+Paket
+Harga
+100 koin
+500 koin
+2.500 koin
+10.000 koin
+Koin dipakai untuk membayar: Premium, paket stiker, tema permainan, promosi kanal dan iklan di kanal, langganan kanal berbayar, donasi di siaran langsung, transfer ke orang lain, serta segala sesuatu di atas batas gratis harian (permintaan ke asisten, unggahan file, terjemahan otomatis), kode SMS ulang (🪙 5, yang pertama gratis), dan pembatalan langkah dalam permainan (🪙 5).
+<b>Gratis setiap hari:</b> 15 permintaan AI, 200 MB unggahan, dan 200 terjemahan di Linux; di Android terjemahan tidak dibatasi. Akun baru tanpa nomor telepon terkonfirmasi mendapat 5 permintaan AI per hari selama 3 hari pertama.
+Premium
+Periode
+Dengan uang
+Dengan koin
+Bulan
+300 koin
+Tahun
+2.520 koin
+Premium mencakup: model asisten yang lebih kuat, file hingga 20 MB, bukan 5, warna nama panggilan khusus, status di bawah nama panggilan, bingkai avatar, terjemahan otomatis grup dan kanal, 2 boost kanal gratis, tanpa iklan di kanal, dan opsi untuk mematikan iklan di kanal Anda sendiri. Daftar lengkap dan terkini ada di jendela Premium di aplikasi.
+Langganan berbayar diperpanjang secara otomatis sampai dibatalkan; Anda dapat membatalkannya kapan saja. Google Play mungkin menawarkan satu bulan uji coba gratis - satu kali per orang.
+Mata uang dan pajak
+Harga dalam dolar AS adalah harga dasar (di AS, sebelum pajak). Di negara lain, toko menetapkan harga lokal dalam mata uang Anda termasuk pajak (PPN atau pajak lain) - harga itu bisa lebih tinggi atau lebih rendah daripada hasil konversi menurut kurs. Aplikasi menampilkan harga lokal tersebut, dan Anda melihat jumlah akhir sebelum mengonfirmasi.
+Siapa yang menerima pembayaran
+Pembelian dilakukan di aplikasi: di Android melalui <b>Google Play</b>, di iPhone melalui <b>App Store</b> setelah aplikasi iOS dirilis (saat ini belum tersedia). Pembelian di komputer belum tersedia: koin dan Premium yang dibeli di ponsel berlaku di semua perangkat Anda.
+Pengembalian dana - sesuai <a href="/refunds/">Kebijakan Pengembalian Dana</a>. Aturan koin dan Premium - dalam <a href="/terms/">Ketentuan Penggunaan</a>.

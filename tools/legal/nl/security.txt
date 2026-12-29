@@ -1,0 +1,45 @@
+Beveiliging en versleuteling
+Bijgewerkt op 27 december 2026.
+Op deze pagina leest u hoe EION uw gesprekken beschermt: wat er is versleuteld, met welke algoritmen, wat onze server kan zien en waar de bescherming ophoudt. Wij vermelden ook wat er nog niet is, zodat u zelf kunt oordelen.
+@4-20
+1. Sleutels
+Elk apparaat heeft een eigen <b>X25519</b>-sleutelpaar, dat op het apparaat wordt aangemaakt wanneer het voor het eerst nodig is.
+De privésleutel wordt bewaard in de beveiligde opslag van het besturingssysteem (Android Keystore; Secret Service op Linux) en, als reserve voor het geval de systeemopslag gegevens verliest, in de privé-instellingen van de app. De privésleutel wordt nooit naar de server gestuurd.
+Cloudback-up van appgegevens is op Android uitgeschakeld, zodat de sleutel ook niet in back-ups van Google terechtkomt.
+Alleen de publieke sleutel van het apparaat wordt geüpload, zodat anderen ervoor kunnen versleutelen.
+De sleutel kan niet worden hersteld: als u de app verwijdert, kunnen berichten die voor de oude sleutel zijn versleuteld en nog niet waren afgeleverd, niet worden gelezen. Er bestaat nergens een kopie van de sleutel behalve op het apparaat - dat is een bewuste keuze.
+2. Hoe een bericht wordt versleuteld
+Voor elk bericht maakt de app een nieuw willekeurig X25519-sleutelpaar aan.
+Met X25519 (ECDH) wordt een gedeeld geheim met de sleutel van elk ontvangend apparaat berekend, dat met <b>HKDF-SHA256</b> wordt omgezet in een versleutelingssleutel (met de eenmalige publieke sleutel als salt, zodat elk bericht een eigen sleutel heeft).
+De inhoud wordt versleuteld met <b>AES-256-GCM</b>, dat ook de integriteit controleert: cijfertekst die onderweg is gewijzigd, kan niet worden ontsleuteld.
+Als de ontvanger meerdere apparaten heeft (en voor uw eigen andere apparaten), wordt de berichtsleutel voor elk daarvan afzonderlijk versleuteld - tot 255 apparaten.
+<b>Bijlagen</b> (foto’s, video’s, spraakberichten, documenten) worden vóór het uploaden op het apparaat versleuteld: het bestand met één willekeurige AES-256-GCM-sleutel, en die sleutel voor elk ontvangend apparaat zoals hierboven beschreven. Alleen cijfertekst bereikt de opslag.
+<b>Groepen</b> hebben geen gedeelde sleutel: elk bericht wordt versleuteld voor alle apparaten van iedereen die op het moment van verzenden in de groep zit. Een verwijderd lid kan nieuwe berichten niet lezen en een nieuw lid ziet alleen wat na de toetreding is verzonden (ook de server dwingt dit af). Als een groep meer dan 255 apparaten heeft, of iemand een appversie zonder versleutelingssleutel gebruikt, worden berichten in die groep onversleuteld verzonden.
+<b>Gesprekken</b> gebruiken WebRTC met verplichte <b>DTLS-SRTP</b>-versleuteling. Relayservers die helpen om een gesprek tot stand te brengen, geven alleen de versleutelde stroom door.
+3. Wat onze server kan zien
+Ook in versleutelde chats heeft de server bepaalde gegevens nodig om berichten af te leveren:
+wie aan wie schrijft en wanneer (metagegevens);
+wie lid is van welke groep;
+de naam en grootte van een bestand, de duur en golfvorm van een spraakbericht;
+de bijnaam van de afzender of de groepsnaam in de pushmelding die Google (Firebase) aflevert terwijl u offline bent. De berichttekst staat niet in de melding.
+Onversleuteld opgeslagen worden <b>kanalen</b> (die zijn openbaar - versleuteling zou niets verbergen, maar wel het zoeken en de voorbeelden onmogelijk maken), <b>stickers</b> (alleen de winkelcode van de sticker wordt verzonden) en <b>gesprekken met de assistent</b> wanneer die op onze server draait. Een assistent die u naar uw telefoon hebt gedownload, draait op de telefoon zelf; alleen opvragingen zoals het weer of wisselkoersen gaan naar onze server.
+4. Beperkingen die u moet kennen
+<b>Nog geen codes om sleutels te verifiëren.</b> Publieke sleutels worden door onze server verspreid. Versleuteling beschermt tegen diefstal van de database en toegang van buitenaf, maar voorlopig kunt u niet zelf controleren of de sleutel van uw contact niet is verwisseld.
+<b>Geen forward secrecy.</b> Een apparaatsleutel is langdurig geldig: als die wordt gestolen, kan daarmee worden ontsleuteld wat de server nog bewaart (tot 7 dagen voor privéchats en 30 voor groepen).
+<b>Het apparaat is het zwakste punt.</b> Berichten staan ontsleuteld op het apparaat. Iedereen met toegang tot uw ontgrendelde telefoon of computeraccount kan ze lezen.
+5. Server en gegevens
+Alleen onze server heeft toegang tot de database; voor verzoeken van de app om uw gegevens is een sessietoken vereist.
+Wachtwoorden worden alleen als bcrypt-hashes opgeslagen.
+Bestanden worden in privéopslag bewaard en aangeboden via links die verlopen.
+De dagelijkse databaseback-up wordt met onze sleutel versleuteld voordat die naar de back-upopslag wordt gestuurd.
+Voor handelingen met munten (overdrachten, betaalde abonnementen enzovoort) is ook uw accountwachtwoord vereist, dat niet op het apparaat wordt opgeslagen.
+6. Onafhankelijke audit
+EION heeft nog geen onafhankelijke beveiligingsaudit gehad. Wij bereiden er een voor en zullen de bevindingen hier publiceren. Tot dan is deze beschrijving van onszelf en staan wij in voor de juistheid ervan.
+7. Een kwetsbaarheid melden
+Als u een beveiligingsprobleem in de app, de server of deze website hebt gevonden, schrijf dan naar <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> met als onderwerp “Security”. Dat kan in het Engels of Oekraïens.
+Beschrijf wat er kwetsbaar is, hoe het te reproduceren is en waartoe het kan leiden. Vermelding van de appversie en het apparaat helpt.
+Wij bevestigen de ontvangst van uw melding binnen 7 dagen en laten het u weten wanneer het probleem is verholpen.
+Publiceer geen details voordat de oplossing is uitgebracht en gebruikers tijd hebben gehad om bij te werken.
+Verschaf uzelf tijdens het testen geen toegang tot gegevens van anderen en wijzig die niet, overbelast de dienst niet en verstuur geen spam. Gebruik uw eigen accounts.
+Wij ondernemen geen juridische stappen tegen wie te goeder trouw onderzoek doet en deze regels volgt. Er is nog geen programma met betaalde beloningen, maar met uw toestemming bedanken wij u publiekelijk.
+Contact voor beveiligingsonderzoekers in het standaardformaat: <a href="/.well-known/security.txt">security.txt</a>.

@@ -1,0 +1,25 @@
+İade Politikası
+Yürürlük tarihi: 8 Kasım 2026. Uygulama: EION. Geliştirici: Oleksandr Chemerys, şahıs işletmesi sahibi (FOP), support@eion.network
+1. Satıcı kim
+EION'da satın alma işlemleri uygulamada yapılır: Android'de <b>Google Play</b> üzerinden, iPhone'da ise iOS uygulaması yayınlandığında <b>App Store</b> üzerinden (henüz mevcut değildir). Bilgisayarda satın alma henüz mümkün değildir: telefonunuzda satın aldığınız jetonlar ve Premium tüm cihazlarınızda geçerlidir. İadeleri, ödemeyi alan taraf gerçekleştirir; her durumda yardımcı olabiliriz.
+2. Jeton
+Bir satın alma işlemindeki jetonlar harcanmamışsa, satın alma tarihinden itibaren <b>14 gün içinde tam iade</b> talep edebilirsiniz.
+Jetonların bir kısmı harcanmışsa, harcanmamış kısmın bedelini iade ederiz.
+İadeden sonra satın alınan jetonlar otomatik olarak <b>bakiyenizden silinir</b>.
+İadeler yalnızca ödediğiniz tutarları kapsar. Bonus jetonlar ve kazanılan jetonlar iade edilmez.
+3. Premium aboneliği
+İstediğiniz zaman iptal edebilirsiniz: <b>Cüzdan → Premium → Aboneliği iptal et</b>. Premium, ödenmiş dönemin sonuna kadar etkin kalır ve sizden bir daha ücret alınmaz.
+Bir aboneliğin <b>ilk ödemesi</b> için 14 gün içinde iade talep edebilirsiniz. Yasanın gerektirdiği durumlar dışında, kullanılmayan süre için orantılı iade yapılmaz.
+İadeden sonra Premium kapatılır.
+Jetonla ödenen Premium (otomatik yenileme dahil) para olarak iade edilmez; Premium için harcanan jetonları yalnızca ücret bizim hatamızla alınmışsa bakiyenize geri veririz.
+4. Google Play ve App Store satın almaları
+Android ve iPhone'daki satın almaların iadesi mağazanın kurallarına tabidir: Google Play'de, Google Play'deki sipariş sayfasından; App Store'da (iOS uygulaması yayınlandığında) reportaproblem.apple.com adresinden. Biz de yardımcı olabiliriz - bize yazmanız yeterli. Mağazanın iade ettiği satın almalar bakiyenizden otomatik olarak silinir.
+5. İade nasıl talep edilir
+<a href="mailto:support@eion.network">support@eion.network</a> adresine EION takma adınızı ve makbuz e-postanızdaki sipariş numarasını (veya tarih ve tutarı) yazın. 3 iş günü içinde yanıt veririz.
+6. Hatalı ödemeler
+Sizden iki kez veya yanlışlıkla ücret alındıysa, bu ödemeyi tam olarak iade ederiz.
+7. Ters ibraz ve mağaza iadeleri
+Bir ödemeye bankanız nezdinde itiraz edilirse veya ödeme Google Play ya da App Store üzerinden iade edilirse, satın alınan jetonlar bakiyenizden silinir, Premium kapatılır ve abonelik iptal edilir. Bu jetonlarla başka kişilere ödeme yaptıysanız, tutar alıcılardan geri alınır, reklamlarınız durdurulur ve hesabınız inceleme sonuçlanana kadar engellenir. Lütfen önce bize yazın - iade böylece daha hızlı ve engelleme olmadan yapılır.
+8. Haklarınız
+Bu politika, ülkenizin tüketiciyi koruma mevzuatından doğan haklarınızı sınırlamaz. AB'de veya Birleşik Krallık'taysanız: dijital içerikte cayma hakkı, jetonlar veya Premium onayınızla sağlandığı anda sona erer - bu, yukarıda açıklanan iadeleri sınırlamaz.
+<a href="/terms/">Hizmet Şartları</a> · <a href="/privacy/">Gizlilik Politikası</a>

@@ -1,0 +1,20 @@
+Exclusão da conta e dos dados
+Aplicativo: EION. Desenvolvedor: Oleksandr Chemerys, empresário individual (FOP), support@eion.network
+Opção 1 - no aplicativo
+Abra o EION e entre na sua conta.
+Vá para as <b>configurações do perfil</b> (ícone do perfil).
+Escolha <b>"Eliminar conta"</b> e confirme com a sua senha.
+Opção 2 - por solicitação
+Se você não consegue acessar o aplicativo, escreva para <a href="mailto:support@eion.network">support@eion.network</a> a partir do endereço de e-mail vinculado à conta, informando o seu apelido. Excluiremos a conta em até 30 dias e enviaremos uma confirmação.
+O que é excluído
+Perfil: apelido, e-mail, número de telefone, avatar, status.
+Suas mensagens diretas com os respectivos arquivos e suas reações.
+Saldo de moedas do EION e status Premium - <b>sem compensação</b>.
+Tokens de sessão e de notificações push, inscrições em canais, participação em grupos.
+O que pode permanecer
+Suas mensagens em grupos e suas publicações e comentários em canais - os outros participantes continuam a vê-los.
+Cópias das mensagens guardadas nos dispositivos de outros usuários - não temos acesso a elas.
+Registros técnicos e relatórios de falhas desidentificados - guardados por tempo limitado, sem o seu nome.
+Registros que somos obrigados por lei a conservar.
+<b>A exclusão é irreversível.</b> Depois dela, não é possível restaurar a conta, as conversas nem as moedas.
+<a href="/privacy/">Política de Privacidade</a> · <a href="/terms/">Termos de Uso</a>

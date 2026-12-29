@@ -1,0 +1,161 @@
+<!-- Згенеровано tools/build-legal.py - не правити вручну. -->
+<!doctype html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ความปลอดภัยและการเข้ารหัส - EION</title>
+<meta name="description" content="หน้านี้อธิบายว่า EION ปกป้องการสนทนาของคุณอย่างไร: อะไรบ้างที่เข้ารหัส ใช้อัลกอริทึมใด เซิร์ฟเวอร์ของเราเห็นอะไร และการปกป้องสิ้นสุดตรงไหน เรายังระบุสิ่งที">
+<link rel="canonical" href="https://eion.network/th/security/">
+<meta property="og:title" content="ความปลอดภัยและการเข้ารหัส - EION">
+<meta property="og:description" content="หน้านี้อธิบายว่า EION ปกป้องการสนทนาของคุณอย่างไร: อะไรบ้างที่เข้ารหัส ใช้อัลกอริทึมใด เซิร์ฟเวอร์ของเราเห็นอะไร และการปกป้องสิ้นสุดตรงไหน เรายังระบุสิ่งที">
+<meta property="og:url" content="https://eion.network/th/security/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EION">
+<meta property="og:image" content="https://eion.network/img/og/th.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{--neon:#00d4ff;--bg:#020c14;--bg2:#0a1628;--text:#e8f4f8;--text2:#7ab8cc;--line:rgba(0,212,255,.16);--card:rgba(10,22,40,.5)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Onest',system-ui,-apple-system,sans-serif;line-height:1.72;font-size:16px}
+.glow{position:fixed;top:-40vh;left:50%;transform:translateX(-50%);width:120vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at center,rgba(0,212,255,.08),transparent 62%)}
+.wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 22px 90px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;
+  letter-spacing:.14em;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.brand:hover{color:var(--neon)}
+.lang{display:flex;gap:8px}
+.lang button{font:inherit;font-size:13px;padding:7px 15px;border:1px solid var(--line);background:var(--card);
+  color:var(--text2);border-radius:9px;cursor:pointer;transition:.2s}
+.lang button:hover{color:var(--neon);border-color:var(--neon)}
+.lang button[aria-pressed="true"]{background:var(--neon);border-color:var(--neon);color:#02121c;font-weight:600}
+h1{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.01em;
+  margin:26px 0 6px;line-height:1.25}
+h2{font-size:clamp(15px,2.4vw,18px);font-weight:700;letter-spacing:-.01em;
+  margin:40px 0 12px;color:var(--neon)}
+h3{font-size:16px;font-weight:600;margin:26px 0 7px;color:var(--text)}
+p,li{color:var(--text2)}
+p{margin-bottom:12px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin:5px 0}
+b,strong{color:var(--text);font-weight:600}
+.meta{color:var(--text2);font-size:14px;opacity:.75;margin-bottom:30px}
+.testnote{border:1px solid #d99a2b;border-radius:10px;padding:14px 16px;margin:0 0 28px;background:rgba(217,154,43,.08);font-size:15px;line-height:1.55}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--neon);
+  border-radius:12px;padding:18px 22px;margin:22px 0}
+.box p:last-child{margin-bottom:0}
+a{color:var(--neon);text-decoration:none;border-bottom:1px solid rgba(0,212,255,.3)}
+a:hover{border-bottom-color:var(--neon)}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:14.5px;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:10px 13px;text-align:left;vertical-align:top;white-space:normal}
+th{background:var(--card);color:var(--text);font-weight:600;font-size:13px;letter-spacing:.03em}
+footer{border-top:1px solid var(--line);margin-top:52px;padding-top:24px;color:var(--text2);font-size:14px;text-align:center}
+footer a{margin:0 9px;border-bottom:none;color:var(--text2)}
+footer a:hover{color:var(--neon)}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
+</style>
+<link rel="stylesheet" href="/service.css">
+<link rel="stylesheet" href="/fonts/noto-th.css">
+</head>
+<body class="lang-th">
+<nav id="nav"><a class="brand" href="/th/">EION</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/th/#features">คุณสมบัติ</a></li>
+    <li><a href="/th/#download">ดาวน์โหลด</a></li>
+    <li><a href="/th/dome/">โดม</a></li>
+    <li><a href="/th/pricing/">ราคา</a></li>
+    <li><a href="/th/#roadmap">แผนงาน</a></li>
+    <li><a href="/th/#faq">คำถามที่พบบ่อย</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang"><select id="langSel" aria-label="Language"><option value="/security/" lang="en">English</option><option value="/fr/security/" lang="fr">Français</option><option value="/de/security/" lang="de">Deutsch</option><option value="/ja/security/" lang="ja">日本語</option><option value="/ko/security/" lang="ko">한국어</option><option value="/zh/security/" lang="zh">中文</option><option value="/es/security/" lang="es">Español</option><option value="/ar/security/" lang="ar">العربية</option><option value="/pt/security/" lang="pt">Português</option><option value="/ru/security/" lang="ru">Русский</option><option value="/tr/security/" lang="tr">Türkçe</option><option value="/hi/security/" lang="hi">हिन्दी</option><option value="/vi/security/" lang="vi">Tiếng Việt</option><option value="/uk/security/" lang="uk">Українська</option><option value="/id/security/" lang="id">Indonesia</option><option value="/th/security/" lang="th" selected>ไทย</option><option value="/tl/security/" lang="tl">Filipino</option><option value="/nl/security/" lang="nl">Nederlands</option><option value="/pl/security/" lang="pl">Polski</option><option value="/it/security/" lang="it">Italiano</option><option value="/bn/security/" lang="bn">বাংলা</option></select></div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+<div class="wrap">
+<div class="glow"></div>
+<section role="main">
+<h1>ความปลอดภัยและการเข้ารหัส</h1>
+<p class="meta">อัปเดตเมื่อวันที่ 27 ธันวาคม 2026</p>
+<p>หน้านี้อธิบายว่า EION ปกป้องการสนทนาของคุณอย่างไร: อะไรบ้างที่เข้ารหัส ใช้อัลกอริทึมใด เซิร์ฟเวอร์ของเราเห็นอะไร และการปกป้องสิ้นสุดตรงไหน เรายังระบุสิ่งที่ยังไม่มีด้วย เพื่อให้คุณตัดสินใจได้เอง</p>
+
+<!--enc-en--><div class="enc"><div class="enc-flow"><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="you">อุปกรณ์ของคุณ</b><div class="enc-msg"><span data-enc="msg">เจอกันหนึ่งทุ่มไหม</span></div><small data-enc="key">กุญแจอยู่ที่นี่</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node enc-mid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><b data-enc="server">เซิร์ฟเวอร์ EION</b><div class="enc-msg"><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code></div><small data-enc="cipher">ไม่มีกุญแจ</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="peer">อุปกรณ์ของคู่สนทนา</b><div class="enc-msg"><span data-enc="msg">เจอกันหนึ่งทุ่มไหม</span></div><small data-enc="key">กุญแจอยู่ที่นี่</small></div></div><div class="enc-cards"><div class="enc-card ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg><h2 data-enc="yes">เข้ารหัส</h2><ul><li data-enc="yes1">แชทส่วนตัวและกลุ่ม: ข้อความ รูปภาพ วิดีโอ ข้อความเสียง เอกสาร</li><li data-enc="yes2">การโทร</li></ul></div><div class="enc-card no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 9.6-2M5 11h14v10H5z"/></svg><h2 data-enc="no">ไม่เข้ารหัส</h2><ul><li data-enc="no1">ช่อง: เป็นสาธารณะ ใครก็ติดตามได้</li><li data-enc="no2">การสนทนากับผู้ช่วยเมื่อตอบจากเซิร์ฟเวอร์ของเรา</li><li data-enc="no3">กลุ่มที่มีมากกว่า 255 อุปกรณ์ หรือมีคนใช้ EION เวอร์ชันเก่า</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h2 data-enc="srv">สิ่งที่เซิร์ฟเวอร์เห็น</h2><ul><li data-enc="srv1">ใครเขียนถึงใครและเมื่อไร ใครอยู่ในกลุ่มใด</li><li data-enc="srv2">ชื่อและขนาดไฟล์ ความยาวข้อความเสียง</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 data-enc="todo">สิ่งที่ยังไม่มี</h2><ul><li data-enc="todo1">รหัสยืนยัน: ตอนนี้คุณยังตรวจสอบเองไม่ได้ว่ากุญแจของคู่สนทนาถูกสับเปลี่ยนหรือไม่</li><li data-enc="todo2">การตรวจสอบความปลอดภัยโดยหน่วยงานอิสระ</li><li data-enc="todo3">Forward secrecy: หากกุญแจอุปกรณ์ถูกขโมย จะใช้ถอดรหัสสิ่งที่เซิร์ฟเวอร์ยังเก็บอยู่ได้</li></ul></div></div></div><!--/enc-->
+
+<h2>1. กุญแจ</h2>
+<ul>
+  <li>อุปกรณ์แต่ละเครื่องมีคู่กุญแจ <b>X25519</b> ของตัวเอง ซึ่งสร้างขึ้นบนอุปกรณ์เมื่อจำเป็นต้องใช้ครั้งแรก</li>
+  <li>กุญแจส่วนตัวเก็บไว้ในที่จัดเก็บที่ปลอดภัยของระบบปฏิบัติการ (Android Keystore หรือ Secret Service บน Linux) และเก็บสำรองไว้ในการตั้งค่าส่วนตัวของแอปด้วย เผื่อกรณีที่ที่จัดเก็บของระบบทำรายการสูญหาย กุญแจส่วนตัวไม่เคยถูกส่งไปยังเซิร์ฟเวอร์</li>
+  <li>การสำรองข้อมูลแอปบนคลาวด์ถูกปิดไว้บน Android กุญแจจึงไม่ไปอยู่ในข้อมูลสำรองของ Google เช่นกัน</li>
+  <li>มีเพียงกุญแจสาธารณะของอุปกรณ์เท่านั้นที่ถูกอัปโหลด เพื่อให้ผู้อื่นเข้ารหัสข้อความถึงอุปกรณ์นั้นได้</li>
+  <li>กุญแจกู้คืนไม่ได้: หากคุณถอนการติดตั้งแอป ข้อความที่เข้ารหัสสำหรับกุญแจเดิมและยังไม่ได้นำส่งจะอ่านไม่ได้ ไม่มีสำเนาของกุญแจอยู่ที่ใดนอกจากบนอุปกรณ์ - เราออกแบบไว้เช่นนี้โดยตั้งใจ</li>
+</ul>
+
+<h2>2. ข้อความถูกเข้ารหัสอย่างไร</h2>
+<ol>
+  <li>สำหรับทุกข้อความ แอปจะสร้างคู่กุญแจ X25519 แบบสุ่มขึ้นใหม่</li>
+  <li>ความลับร่วมกับกุญแจของอุปกรณ์ผู้รับแต่ละเครื่องคำนวณด้วย X25519 (ECDH) แล้วแปลงเป็นกุญแจเข้ารหัสด้วย <b>HKDF-SHA256</b> (ใช้กุญแจสาธารณะแบบใช้ครั้งเดียวเป็น salt ทุกข้อความจึงมีกุญแจของตัวเอง)</li>
+  <li>เนื้อหาเข้ารหัสด้วย <b>AES-256-GCM</b> ซึ่งตรวจสอบความถูกต้องครบถ้วนด้วย: ข้อมูลเข้ารหัสที่ถูกแก้ไขระหว่างทางจะถอดรหัสไม่ได้</li>
+  <li>หากผู้รับมีอุปกรณ์หลายเครื่อง (รวมถึงอุปกรณ์เครื่องอื่นของคุณเอง) กุญแจของข้อความจะถูกเข้ารหัสห่อหุ้มแยกกันสำหรับแต่ละเครื่อง - สูงสุด 255 เครื่อง</li>
+</ol>
+<p><b>ไฟล์แนบ</b> (รูปภาพ วิดีโอ ข้อความเสียง เอกสาร) เข้ารหัสบนอุปกรณ์ก่อนอัปโหลด: ตัวไฟล์เข้ารหัสด้วยกุญแจ AES-256-GCM แบบสุ่มหนึ่งดอก และกุญแจนั้นเข้ารหัสสำหรับอุปกรณ์ผู้รับแต่ละเครื่องตามวิธีข้างต้น มีเพียงข้อมูลที่เข้ารหัสแล้วเท่านั้นที่ไปถึงที่จัดเก็บ</p>
+<p><b>กลุ่ม</b>ไม่มีกุญแจร่วม: ทุกข้อความเข้ารหัสสำหรับอุปกรณ์ทุกเครื่องของทุกคนที่อยู่ในกลุ่มขณะที่ส่ง สมาชิกที่ถูกนำออกอ่านข้อความใหม่ไม่ได้ และสมาชิกใหม่เห็นเฉพาะสิ่งที่ส่งหลังจากเข้าร่วม (เซิร์ฟเวอร์ก็บังคับใช้กฎนี้เช่นกัน) หากกลุ่มมีอุปกรณ์มากกว่า 255 เครื่อง หรือมีคนใช้แอปเวอร์ชันที่ไม่มีกุญแจเข้ารหัส ข้อความในกลุ่มนั้นจะถูกส่งโดยไม่เข้ารหัส</p>
+<p><b>การโทร</b>ใช้ WebRTC พร้อมการเข้ารหัส <b>DTLS-SRTP</b> แบบบังคับ เซิร์ฟเวอร์รีเลย์ที่ช่วยเชื่อมต่อการโทรทำหน้าที่เพียงส่งต่อสตรีมที่เข้ารหัสแล้วเท่านั้น</p>
+
+<h2>3. เซิร์ฟเวอร์ของเราเห็นอะไรบ้าง</h2>
+<p>แม้ในแชทที่เข้ารหัส เซิร์ฟเวอร์ก็ต้องใช้ข้อมูลบางอย่างเพื่อนำส่งข้อความ:</p>
+<ul>
+  <li>ใครเขียนถึงใครและเมื่อใด (เมทาดาทา)</li>
+  <li>รายชื่อสมาชิกกลุ่ม</li>
+  <li>ชื่อและขนาดไฟล์ ความยาวและรูปคลื่นของข้อความเสียง</li>
+  <li>ชื่อเล่นของผู้ส่งหรือชื่อกลุ่มในการแจ้งเตือนแบบพุชที่ Google (Firebase) นำส่งขณะคุณออฟไลน์ การแจ้งเตือนไม่มีเนื้อหาข้อความ</li>
+</ul>
+<p>สิ่งที่จัดเก็บโดยไม่เข้ารหัส ได้แก่ <b>ช่อง</b> (เป็นสาธารณะ - การเข้ารหัสจะไม่ปกปิดอะไรเลย แต่จะทำให้การค้นหาและการแสดงตัวอย่างใช้ไม่ได้) <b>สติกเกอร์</b> (ส่งเฉพาะรหัสสติกเกอร์จากร้านค้า) และ<b>การสนทนากับผู้ช่วย</b>เมื่อผู้ช่วยทำงานบนเซิร์ฟเวอร์ของเรา ผู้ช่วยที่ดาวน์โหลดไว้ในโทรศัพท์ของคุณทำงานบนตัวโทรศัพท์เอง มีเพียงการค้นข้อมูล เช่น สภาพอากาศหรืออัตราแลกเปลี่ยน เท่านั้นที่ส่งมายังเซิร์ฟเวอร์ของเรา</p>
+
+<h2>4. ข้อจำกัดที่คุณควรรู้</h2>
+<ul>
+  <li><b>ยังไม่มีรหัสยืนยันกุญแจ</b> กุญแจสาธารณะแจกจ่ายโดยเซิร์ฟเวอร์ของเรา การเข้ารหัสป้องกันการขโมยฐานข้อมูลและการเข้าถึงจากภายนอก แต่ตอนนี้คุณยังตรวจสอบเองไม่ได้ว่ากุญแจของคู่สนทนาไม่ได้ถูกสับเปลี่ยน</li>
+  <li><b>ไม่มี forward secrecy</b> กุญแจของอุปกรณ์เป็นแบบระยะยาว: หากถูกขโมย จะใช้ถอดรหัสสิ่งที่เซิร์ฟเวอร์ยังเก็บอยู่ได้ (สูงสุด 7 วันสำหรับแชทส่วนตัว และ 30 วันสำหรับกลุ่ม)</li>
+  <li><b>อุปกรณ์คือจุดที่อ่อนแอที่สุด</b> ข้อความจัดเก็บบนอุปกรณ์ในรูปแบบที่ถอดรหัสแล้ว ผู้ที่เข้าถึงโทรศัพท์ที่ปลดล็อกหรือบัญชีคอมพิวเตอร์ของคุณได้ก็อ่านข้อความเหล่านั้นได้</li>
+</ul>
+
+<h2>5. เซิร์ฟเวอร์และข้อมูล</h2>
+<ul>
+  <li>มีเพียงเซิร์ฟเวอร์ของเราเท่านั้นที่เข้าถึงฐานข้อมูลได้ คำขอข้อมูลของคุณจากแอปต้องใช้โทเคนเซสชัน</li>
+  <li>รหัสผ่านจัดเก็บเป็นค่าแฮช bcrypt เท่านั้น</li>
+  <li>ไฟล์เก็บไว้ในที่จัดเก็บส่วนตัวและให้บริการผ่านลิงก์ที่มีวันหมดอายุ</li>
+  <li>ข้อมูลสำรองของฐานข้อมูลรายวันเข้ารหัสด้วยกุญแจของเราก่อนส่งไปยังที่จัดเก็บข้อมูลสำรอง</li>
+  <li>การดำเนินการกับเหรียญ (การโอน การสมัครสมาชิกแบบชำระเงิน และอื่น ๆ) ต้องใช้รหัสผ่านบัญชีของคุณด้วย ซึ่งไม่ได้จัดเก็บไว้บนอุปกรณ์</li>
+</ul>
+
+<h2>6. การตรวจสอบโดยอิสระ</h2>
+<p>EION ยังไม่เคยผ่านการตรวจสอบความปลอดภัยโดยหน่วยงานอิสระ เรากำลังเตรียมการสำหรับการตรวจสอบและจะเผยแพร่ผลที่พบที่นี่ จนกว่าจะถึงเวลานั้น คำอธิบายนี้เป็นของเราเอง และเรายืนยันในความถูกต้องของคำอธิบายนี้</p>
+
+<h2>7. การแจ้งช่องโหว่</h2>
+<p>หากคุณพบปัญหาด้านความปลอดภัยในแอป เซิร์ฟเวอร์ หรือเว็บไซต์นี้ โปรดเขียนถึง <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> โดยใช้หัวเรื่อง “Security” เขียนเป็นภาษาอังกฤษหรือภาษายูเครนก็ได้</p>
+<ul>
+  <li>อธิบายว่าอะไรมีช่องโหว่ ทำซ้ำได้อย่างไร และอาจนำไปสู่อะไร การระบุเวอร์ชันแอปและอุปกรณ์จะช่วยได้มาก</li>
+  <li>เราจะยืนยันการรับรายงานของคุณภายใน 7 วัน และแจ้งให้ทราบเมื่อแก้ไขแล้ว</li>
+  <li>โปรดอย่าเผยแพร่รายละเอียดจนกว่าการแก้ไขจะออกมาแล้วและผู้ใช้มีเวลาอัปเดต</li>
+  <li>ระหว่างการทดสอบ อย่าเข้าถึงหรือเปลี่ยนแปลงข้อมูลของผู้อื่น อย่าทำให้บริการทำงานหนักเกินไป และอย่าส่งสแปม ให้ใช้บัญชีของคุณเอง</li>
+</ul>
+<p>เราจะไม่ดำเนินคดีกับผู้ที่ทำการวิจัยโดยสุจริตและปฏิบัติตามกฎเหล่านี้ ขณะนี้ยังไม่มีโครงการให้เงินรางวัล แต่หากคุณอนุญาต เราจะขอบคุณคุณต่อสาธารณะ</p>
+<p>ข้อมูลติดต่อสำหรับนักวิจัยด้านความปลอดภัยในรูปแบบมาตรฐาน: <a href="/.well-known/security.txt">security.txt</a></p>
+</section>
+<footer>
+  <a href="/th/">eion.network</a>·<a href="/th/privacy/">นโยบายความเป็นส่วนตัว</a>·<a href="/th/terms/">เงื่อนไขการใช้งาน</a>·<a href="/th/pricing/">ราคา</a>·<a href="/th/refunds/">นโยบายการคืนเงิน</a>·<a href="/th/security/">ความปลอดภัย</a>·<a href="/th/delete-account/">ลบบัญชี</a>
+  <p style="margin-top:14px">© 2026 EION</p>
+</footer>
+</div>
+<script src="/service.js"></script>
+</body>
+</html>

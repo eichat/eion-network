@@ -1,0 +1,45 @@
+Sécurité et chiffrement
+Mis à jour le 27 décembre 2026.
+Cette page explique comment EION protège vos conversations : ce qui est chiffré, avec quels algorithmes, ce que notre serveur peut voir et où s’arrête la protection. Nous indiquons aussi ce qui n’existe pas encore, pour que vous puissiez juger par vous-même.
+@4-20
+1. Clés
+Chaque appareil possède sa propre paire de clés <b>X25519</b>, générée sur l’appareil la première fois qu’elle est nécessaire.
+La clé privée est conservée dans le stockage sécurisé du système d’exploitation (Android Keystore ; Secret Service sous Linux) et, en secours si le stockage système perd des entrées, dans les paramètres privés de l’application. La clé privée n’est jamais envoyée au serveur.
+La sauvegarde des données de l’application dans le cloud est désactivée sur Android, de sorte que la clé ne se retrouve pas non plus dans les sauvegardes Google.
+Seule la clé publique de l’appareil est envoyée au serveur, afin que les autres puissent chiffrer pour elle.
+La clé ne peut pas être récupérée : si vous désinstallez l’application, les messages chiffrés pour l’ancienne clé et pas encore distribués ne pourront pas être lus. Il n’existe aucune copie de la clé ailleurs que sur l’appareil - c’est voulu.
+2. Comment un message est chiffré
+Pour chaque message, l’application crée une nouvelle paire de clés X25519 aléatoire.
+Un secret partagé avec la clé de chaque appareil destinataire est calculé avec X25519 (ECDH) et transformé en clé de chiffrement avec <b>HKDF-SHA256</b> (avec la clé publique à usage unique comme sel, de sorte que chaque message a sa propre clé).
+Le contenu est chiffré avec <b>AES-256-GCM</b>, qui vérifie aussi l’intégrité : un texte chiffré modifié en transit ne se déchiffrera pas.
+Si le destinataire a plusieurs appareils (et pour vos propres autres appareils), la clé du message est chiffrée séparément pour chacun d’eux - jusqu’à 255 appareils.
+<b>Les pièces jointes</b> (photos, vidéos, messages vocaux, documents) sont chiffrées sur l’appareil avant l’envoi : le fichier avec une clé AES-256-GCM aléatoire, et cette clé pour chaque appareil destinataire comme ci-dessus. Seul le texte chiffré parvient au stockage.
+<b>Les groupes</b> n’ont pas de clé commune : chaque message est chiffré pour tous les appareils de toutes les personnes présentes dans le groupe au moment de l’envoi. Un membre exclu ne peut pas lire les nouveaux messages, et un nouveau membre ne voit que ce qui a été envoyé après son arrivée (le serveur l’impose également). Si un groupe compte plus de 255 appareils, ou si quelqu’un utilise une version de l’application sans clé de chiffrement, les messages de ce groupe sont envoyés non chiffrés.
+<b>Les appels</b> utilisent WebRTC avec chiffrement <b>DTLS-SRTP</b> obligatoire. Les serveurs relais qui aident à établir un appel ne font que transmettre le flux chiffré.
+3. Ce que notre serveur peut voir
+Même dans les discussions chiffrées, le serveur a besoin de certaines données pour distribuer les messages :
+qui écrit à qui et quand (métadonnées) ;
+la composition des groupes ;
+le nom et la taille d’un fichier, la durée et la forme d’onde d’un message vocal ;
+le pseudo de l’expéditeur ou le nom du groupe dans la notification push que Google (Firebase) distribue lorsque vous êtes hors ligne. Le texte du message ne figure pas dans la notification.
+Sont stockés non chiffrés : <b>les chaînes</b> (elles sont publiques - le chiffrement ne cacherait rien, mais empêcherait la recherche et les aperçus), <b>les stickers</b> (seul le code du sticker dans la boutique est envoyé) et <b>les conversations avec l’assistant</b> lorsqu’il fonctionne sur notre serveur. Un assistant téléchargé sur votre téléphone fonctionne sur le téléphone lui-même ; seules les recherches d’informations comme la météo ou les taux de change passent par notre serveur.
+4. Limites à connaître
+<b>Pas encore de codes de vérification des clés.</b> Les clés publiques sont distribuées par notre serveur. Le chiffrement protège contre le vol de la base de données et les accès extérieurs, mais pour l’instant vous ne pouvez pas vérifier vous-même que la clé de votre contact n’a pas été remplacée.
+<b>Pas de confidentialité persistante.</b> La clé d’un appareil est durable : si elle est volée, elle peut déchiffrer ce que le serveur conserve encore (jusqu’à 7 jours pour les discussions privées et 30 pour les groupes).
+<b>L’appareil est le point le plus faible.</b> Les messages sont stockés déchiffrés sur l’appareil. Toute personne ayant accès à votre téléphone déverrouillé ou à votre session d’ordinateur peut les lire.
+5. Serveur et données
+Seul notre serveur a accès à la base de données ; les demandes de l’application portant sur vos données nécessitent un jeton de session.
+Les mots de passe sont stockés uniquement sous forme d’empreintes bcrypt.
+Les fichiers sont conservés dans un stockage privé et fournis via des liens qui expirent.
+La sauvegarde quotidienne de la base de données est chiffrée avec notre clé avant d’être envoyée vers le stockage de sauvegarde.
+Les opérations sur les pièces (transferts, abonnements payants, etc.) nécessitent aussi le mot de passe de votre compte, qui n’est pas stocké sur l’appareil.
+6. Audit indépendant
+EION n’a pas encore fait l’objet d’un audit de sécurité indépendant. Nous nous y préparons et en publierons les conclusions ici. D’ici là, cette description est la nôtre, et nous nous portons garants de son exactitude.
+7. Signaler une vulnérabilité
+Si vous avez trouvé un problème de sécurité dans l’application, le serveur ou ce site, écrivez à <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> avec pour objet « Security ». Vous pouvez écrire en anglais ou en ukrainien.
+Décrivez ce qui est vulnérable, comment le reproduire et à quoi cela pourrait mener. La version de l’application et l’appareil sont des informations utiles.
+Nous accuserons réception de votre signalement dans un délai de 7 jours et vous préviendrons lorsque le problème sera corrigé.
+Merci de ne pas publier de détails avant que la correction soit disponible et que les utilisateurs aient eu le temps de faire la mise à jour.
+Pendant vos tests, n’accédez pas aux données d’autres personnes et ne les modifiez pas, ne surchargez pas le service et n’envoyez pas de spam. Utilisez vos propres comptes.
+Nous n’engagerons pas de poursuites contre quiconque mène ses recherches de bonne foi et respecte ces règles. Il n’y a pas encore de programme de récompenses rémunérées, mais avec votre accord nous vous remercierons publiquement.
+Contact pour les chercheurs en sécurité au format standard : <a href="/.well-known/security.txt">security.txt</a>.

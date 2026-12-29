@@ -6,7 +6,7 @@ Käufe in EION erfolgen in der App: unter Android über <b>Google Play</b>, auf 
 Sie können innerhalb von 14 Tagen nach dem Kauf eine <b>vollständige Erstattung</b> verlangen, wenn die Coins aus diesem Kauf nicht ausgegeben wurden.
 Wurde ein Teil ausgegeben, erstatten wir den nicht ausgegebenen Teil.
 Nach einer Erstattung werden die gekauften Coins automatisch <b>von Ihrem Guthaben abgezogen</b>.
-Erstattet werden nur die von Ihnen gezahlten Beträge. Bonus-Coins und verdiente Coins können nicht gegen Geld getauscht werden.
+Erstattet werden nur die von Ihnen gezahlten Beträge. Bonus-Coins und verdiente Coins werden nicht erstattet.
 3. Premium-Abo
 Sie können jederzeit kündigen: <b>Wallet → Premium → Abo kündigen</b>. Premium bleibt bis zum Ende des bezahlten Zeitraums aktiv, und es wird nichts mehr abgebucht.
 Die Erstattung der <b>ersten Zahlung</b> eines Abos können Sie innerhalb von 14 Tagen verlangen. Angebrochene Zeiträume werden nicht anteilig erstattet, außer wenn das Gesetz es verlangt.

@@ -1,0 +1,20 @@
+Usunięcie konta i danych
+Aplikacja: EION. Deweloper: Oleksandr Chemerys, indywidualny przedsiębiorca (FOP), support@eion.network
+Sposób 1 - w aplikacji
+Otwórz EION i zaloguj się na swoje konto.
+Przejdź do <b>ustawień profilu</b> (ikona profilu).
+Wybierz <b>„Usuń konto”</b> i potwierdź hasłem.
+Sposób 2 - na wniosek
+Jeśli nie masz dostępu do aplikacji, napisz na <a href="mailto:support@eion.network">support@eion.network</a> z adresu przypisanego do konta i podaj swój nick. Usuniemy konto w ciągu 30 dni i potwierdzimy Ci to.
+Co zostaje usunięte
+Profil: nick, e-mail, numer telefonu, awatar, status.
+Twoje wiadomości bezpośrednie wraz z plikami oraz Twoje reakcje.
+Saldo monet EION i status Premium - <b>bez rekompensaty</b>.
+Tokeny sesji i powiadomień push, subskrypcje kanałów, członkostwo w grupach.
+Co może pozostać
+Twoje wiadomości w grupach oraz posty i komentarze w kanałach - inni uczestnicy nadal je widzą.
+Kopie wiadomości zapisane na urządzeniach innych użytkowników - nie mamy do nich dostępu.
+Dzienniki techniczne i raporty o awariach pozbawione danych identyfikujących - przechowywane przez ograniczony czas, bez Twojego imienia.
+Zapisy, które musimy przechowywać na mocy prawa.
+<b>Usunięcie jest nieodwracalne.</b> Konta, korespondencji i monet nie można potem przywrócić.
+<a href="/privacy/">Polityka prywatności</a> · <a href="/terms/">Regulamin</a>

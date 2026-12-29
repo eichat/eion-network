@@ -1,0 +1,20 @@
+Xóa tài khoản và dữ liệu
+Ứng dụng: EION. Nhà phát triển: Oleksandr Chemerys, cá nhân kinh doanh (FOP), support@eion.network
+Cách 1 - trong ứng dụng
+Mở EION và đăng nhập vào tài khoản của bạn.
+Vào <b>cài đặt hồ sơ</b> (biểu tượng hồ sơ).
+Chọn <b>"Xóa tài khoản"</b> và xác nhận bằng mật khẩu.
+Cách 2 - gửi yêu cầu
+Nếu bạn không truy cập được ứng dụng, hãy gửi email tới <a href="mailto:support@eion.network">support@eion.network</a> từ địa chỉ gắn với tài khoản và ghi rõ biệt danh của bạn. Chúng tôi sẽ xóa tài khoản trong vòng 30 ngày và gửi xác nhận cho bạn.
+Những gì bị xóa
+Hồ sơ: biệt danh, email, số điện thoại, ảnh đại diện, trạng thái.
+Tin nhắn trực tiếp của bạn cùng các tệp kèm theo và cảm xúc của bạn.
+Số dư xu EION và trạng thái Premium - <b>không được bồi hoàn</b>.
+Token phiên và token thông báo đẩy, các đăng ký kênh, tư cách thành viên nhóm.
+Những gì có thể còn lại
+Tin nhắn của bạn trong nhóm cùng bài đăng và bình luận của bạn trong kênh - những người tham gia khác vẫn thấy chúng.
+Bản sao tin nhắn lưu trên thiết bị của người dùng khác - chúng tôi không có quyền truy cập vào các bản sao đó.
+Nhật ký kỹ thuật và báo cáo sự cố đã loại bỏ thông tin nhận dạng - được lưu trong thời gian giới hạn, không kèm tên của bạn.
+Các hồ sơ mà pháp luật yêu cầu chúng tôi phải lưu giữ.
+<b>Việc xóa không thể hoàn tác.</b> Sau đó không thể khôi phục tài khoản, nội dung trò chuyện và xu.
+<a href="/privacy/">Chính sách quyền riêng tư</a> · <a href="/terms/">Điều khoản sử dụng</a>
