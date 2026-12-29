@@ -180,15 +180,25 @@ footer a:hover{color:var(--neon)}
 <tr><td>Провайдер SMS-розсилок</td><td>Доставка коду підтвердження номера в SMS</td><td>Номер телефону й одноразовий код</td></tr>
 <tr><td>Groq</td><td>Вбудований AI-асистент і автопереклад</td><td>Ваші запити до асистента (разом із вкладеними текстовими файлами), а якщо ви ввімкнули автопереклад - текст повідомлень, які перекладаються (зокрема надісланих вам)</td></tr>
 <tr><td>Google (Gemini)</td><td>Запасний постачальник AI, коли основний недоступний; перегляд фото, які ви надсилаєте асистенту; пошук по довідці асистента</td><td>Те саме, що отримує Groq, а також фото, вкладені в запит до асистента</td></tr>
+<tr><td>Сервіс моделі, яку ви підключили самі (наприклад Claude, ChatGPT, Gemini, OpenRouter)</td><td>Відповіді асистента замість моделі EIM, лише якщо ви ввели свій ключ API і вибрали цю модель</td><td>Останні повідомлення вашої розмови з асистентом разом із вкладеними фото й текстовими файлами, ваше ім'я в EION, дані з EION, потрібні для відповіді (розділ 4.1), ваш ключ та IP-адресу пристрою</td></tr>
 <tr><td>DuckDuckGo, Brave Search, Tavily</td><td>Пошук в інтернеті, коли асистенту потрібні свіжі факти</td><td>Пошуковий запит, який асистент складає з вашого питання. Запит надсилає наш сервер, тож ваш нік та IP-адреса пристрою туди не потрапляють</td></tr>
 <tr><td>Open-Meteo</td><td>Погода на запит до асистента</td><td>Назву населеного пункту</td></tr>
-<tr><td>Публічний вузол мережі Solana</td><td>Показ балансу токена й перекази (зараз вимкнено)</td><td>Публічну адресу вашого гаманця</td></tr>
 <tr><td>Google Play</td><td>Покупки в застосунку, встановленому з Google Play; Google - продавець і приймає оплату</td><td>Від нас - хеш ніка (за ним нік не відновити), щоб покупку можна було перевірити; дані картки й рахунку Google до нас не потрапляють, ми отримуємо лише номер замовлення й товар</td></tr>
 <tr><td>Платіжний сервіс для виплат</td><td>Виплата за заявкою на виведення монет</td><td>Реквізити рахунку отримувача й сума виплати</td></tr>
 <tr><td>YouTube</td><td>Перегляд трансляцій у каналах і відео з посилань YouTube</td><td>Вашу IP-адресу й стандартні дані відтворення відео</td></tr>
 <tr><td>Twitch</td><td>Перегляд трансляцій і записів Twitch у каналах і за посиланнями</td><td>Вашу IP-адресу й стандартні дані відтворення відео; назви трансляцій і кадри наш сервер отримує з Twitch сам, без ваших даних</td></tr>
 <tr><td>Google Analytics</td><td>Статистика відвідувань <b>сайту</b> (не застосунку), лише за вашою згодою</td><td>Знеособлені дані відвідування</td></tr>
 </table>
+<h3 id="own-model">4.1. Ваша власна модель в асистенті</h3>
+<p>В асистенті можна підключити модель іншого сервісу за вашим ключем API. Це необов'язково: доки ви цього не зробили, нічого з описаного тут не відбувається.</p>
+<ul>
+  <li><b>Куди йде розмова.</b> Застосунок надсилає її прямо вибраному сервісу, повз сервер EION. Як сервіс зберігає й використовує ці дані, зокрема чи навчає на них свої моделі, визначають його умови й політика та ваші налаштування в ньому. На безкоштовних тарифах правила часто інші, ніж на платних.</li>
+  <li><b>Ключ</b> зберігається лише на вашому пристрої, у захищеному сховищі. На сервер EION він не потрапляє й на інші ваші пристрої не переходить. Щоб прибрати його з пристрою, відключіть модель у меню асистента; сам ключ видаляється на сайті сервісу.</li>
+  <li><b>Погода, курси валют, пошук в інтернеті, довідка EION.</b> Коли моделі потрібні такі дані, застосунок звертається по них до сервера EION: він отримує лише сам запит (наприклад, назву міста), а не всю розмову.</li>
+  <li><b>Дані з EION.</b> Якщо ви питаєте асистента про свій баланс монет, преміум, витрачену денну норму чи набори наліпок або просите знайти користувача за ніком, відповідь сервера EION передається підключеній моделі, щоб вона могла вам відповісти.</li>
+  <li><b>Оплата й обліковий запис</b> - між вами й сервісом, за його тарифами. EION цих грошей не отримує.</li>
+</ul>
+<p>Щоб розмови знову йшли через EION, виберіть EIM у меню асистента. Повідомлень у чатах, групах і каналах підключена модель не бачить, якщо ви самі не вставите їх у розмову з асистентом.</p>
 <p>Ми також можемо розкрити дані на законну вимогу компетентного органу - у межах, які вимагає закон.</p>
 
 <h2>5. Скільки зберігаються дані</h2>
@@ -321,15 +331,25 @@ footer a:hover{color:var(--neon)}
 <tr><td>SMS delivery provider</td><td>Delivering the phone verification code by SMS</td><td>Phone number and the one-time code</td></tr>
 <tr><td>Groq</td><td>Built-in AI assistant and auto-translation</td><td>Your requests to the assistant (including attached text files) and, if you enabled auto-translation, the text of the messages being translated (including those sent to you)</td></tr>
 <tr><td>Google (Gemini)</td><td>Fallback AI provider when the main one is unavailable; viewing photos you send to the assistant; search across the assistant's knowledge base</td><td>The same as Groq receives, plus photos attached to requests to the assistant</td></tr>
+<tr><td>The service of a model you connected yourself (for example Claude, ChatGPT, Gemini, OpenRouter)</td><td>Assistant answers instead of the EIM model, only if you entered your own API key and selected that model</td><td>The latest messages of your conversation with the assistant, including attached photos and text files, your name in EION, data from EION needed for the answer (section 4.1), your key and your device's IP address</td></tr>
 <tr><td>DuckDuckGo, Brave Search, Tavily</td><td>Web search when the assistant needs up-to-date facts</td><td>A search query the assistant builds from your question. Our server sends it, so your nickname and your device's IP address do not reach them</td></tr>
 <tr><td>Open-Meteo</td><td>Weather when you ask the assistant</td><td>The name of the place</td></tr>
-<tr><td>A public Solana network node</td><td>Showing the token balance and making transfers (currently off)</td><td>The public address of your wallet</td></tr>
 <tr><td>Google Play</td><td>In-app purchases in the app installed from Google Play; Google is the seller and takes the payment</td><td>From us - a hash of your nickname (the nickname cannot be recovered from it), so the purchase can be verified; card and Google account details never reach us, we receive only the order number and the product</td></tr>
 <tr><td>Payment service for payouts</td><td>Paying out a coin withdrawal request</td><td>The recipient account details and the payout amount</td></tr>
 <tr><td>YouTube</td><td>Watching streams in channels and videos from YouTube links</td><td>Your IP address and standard video playback data</td></tr>
 <tr><td>Twitch</td><td>Watching Twitch streams and recordings in channels and from links</td><td>Your IP address and standard video playback data; our server fetches stream titles and frames from Twitch itself, without your data</td></tr>
 <tr><td>Google Analytics</td><td>Visit statistics for the <b>website</b> (not the app), only with your consent</td><td>De-identified visit data</td></tr>
 </table>
+<h3 id="own-model-en">4.1. Your own model in the assistant</h3>
+<p>You can connect a model from another service to the assistant with your own API key. This is optional: until you do so, nothing described here happens.</p>
+<ul>
+  <li><b>Where the conversation goes.</b> The app sends it directly to the service you chose, bypassing the EION server. How that service stores and uses the data, including whether it trains its models on it, is determined by its own terms and privacy policy and by your settings there. Free plans often have different rules from paid ones.</li>
+  <li><b>The key</b> is stored only on your device, in secure storage. It never reaches the EION server and is not transferred to your other devices. To remove it from the device, disconnect the model in the assistant menu; the key itself is deleted on the service's website.</li>
+  <li><b>Weather, exchange rates, web search, EION help.</b> When the model needs such data, the app requests it from the EION server, which receives only the request itself (for example, the name of a city), not the whole conversation.</li>
+  <li><b>Data from EION.</b> If you ask the assistant about your coin balance, premium, used daily allowance or sticker packs, or ask it to find a user by nickname, the EION server's answer is passed to the connected model so that it can reply to you.</li>
+  <li><b>Payment and account</b> are between you and the service, at its rates. EION receives none of that money.</li>
+</ul>
+<p>To have conversations go through EION again, select EIM in the assistant menu. The connected model does not see messages in your chats, groups and channels unless you paste them into a conversation with the assistant yourself.</p>
 <p>We may also disclose data upon a lawful request from a competent authority, to the extent required by law.</p>
 
 <h2>5. Retention</h2>
