@@ -1,5 +1,5 @@
 プライバシーポリシー
-2026年12月27日から適用。Android および Linux 向けの EION アプリと、eion.network のサービスに適用されます。
+2026年12月29日から適用。Android および Linux 向けの EION アプリと、eion.network のサービスに適用されます。
 EION はメッセンジャーです。本ポリシーでは、当社がどのようなデータを、なぜ受け取り、誰と共有するのか、また、どうすれば削除できるのかを説明します。わかりやすく書き、守れない約束はしないよう努めました。
 1. 責任者
 EION は、個人事業主（FOP、ウクライナ）の Oleksandr Chemerys が開発、運営しており、同人がお客様のデータの管理者です。連絡先：<a href="mailto:support@eion.network">support@eion.network</a>。

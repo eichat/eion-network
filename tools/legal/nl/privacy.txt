@@ -1,5 +1,5 @@
 Privacybeleid
-Van kracht vanaf 27 december 2026. Geldt voor de EION-app voor Android en Linux en voor de dienst eion.network.
+Van kracht vanaf 29 december 2026. Geldt voor de EION-app voor Android en Linux en voor de dienst eion.network.
 EION is een messenger. Dit beleid legt uit welke gegevens wij ontvangen, waarom, met wie wij ze delen en hoe u ze kunt verwijderen. Wij hebben geprobeerd duidelijk te schrijven en geen beloften te doen die wij niet nakomen.
 1. Wie verantwoordelijk is
 EION wordt ontwikkeld en beheerd door Oleksandr Chemerys, individueel ondernemer (FOP, Oekraïne), die de verwerkingsverantwoordelijke voor uw gegevens is. Contact: <a href="mailto:support@eion.network">support@eion.network</a>.

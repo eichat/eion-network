@@ -1,5 +1,5 @@
 Polityka prywatności
-Obowiązuje od 27 grudnia 2026 r. Dotyczy aplikacji EION na Androida i Linuksa oraz serwisu eion.network.
+Obowiązuje od 29 grudnia 2026 r. Dotyczy aplikacji EION na Androida i Linuksa oraz serwisu eion.network.
 EION to komunikator. Niniejsza polityka wyjaśnia, jakie dane otrzymujemy, w jakim celu, komu je przekazujemy i jak możesz je usunąć. Staraliśmy się pisać prosto i nie składać obietnic, których nie dotrzymujemy.
 1. Kto odpowiada za dane
 EION tworzy i prowadzi Oleksandr Chemerys, indywidualny przedsiębiorca (FOP, Ukraina), który jest administratorem Twoich danych. Kontakt: <a href="mailto:support@eion.network">support@eion.network</a>.

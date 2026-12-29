@@ -1,5 +1,5 @@
 개인정보 처리방침
-시행일: 2026년 12월 27일. Android 및 Linux용 EION 앱과 eion.network 서비스에 적용됩니다.
+시행일: 2026년 12월 29일. Android 및 Linux용 EION 앱과 eion.network 서비스에 적용됩니다.
 EION은 메신저입니다. 이 방침은 당사가 어떤 데이터를 왜 받는지, 누구와 공유하는지, 어떻게 삭제할 수 있는지 설명합니다. 쉽게 쓰고 지키지 못할 약속은 하지 않으려고 노력했습니다.
 1. 책임자
 EION은 개인사업자(FOP, 우크라이나) Oleksandr Chemerys가 개발하고 운영하며, 그가 사용자 데이터의 처리 책임자(컨트롤러)입니다. 연락처: <a href="mailto:support@eion.network">support@eion.network</a>.

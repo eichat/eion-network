@@ -1,5 +1,5 @@
 Hizmet Şartları
-Yürürlük tarihi: 27 Aralık 2026.
+Yürürlük tarihi: 29 Aralık 2026.
 Bir EION hesabı oluşturarak bu şartları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen hizmeti kullanmayın.
 1. EION nedir
 EION; metin, dosya, sesli mesaj ve aramalar için grupları ve kanalları olan bir mesajlaşma uygulamasıdır. Hizmet ücretsiz ve “olduğu gibi” sunulur. Bazı özellikler (Premium, çıkartma paketleri, ücretli kanal abonelikleri) uygulama içi jetonlarla ödenir.

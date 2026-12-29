@@ -1,5 +1,5 @@
 Chính sách quyền riêng tư
-Có hiệu lực từ ngày 27 tháng Mười Hai năm 2026. Áp dụng cho ứng dụng EION trên Android và Linux và cho dịch vụ eion.network.
+Có hiệu lực từ ngày 29 tháng Mười Hai năm 2026. Áp dụng cho ứng dụng EION trên Android và Linux và cho dịch vụ eion.network.
 EION là một ứng dụng nhắn tin. Chính sách này giải thích chúng tôi nhận những dữ liệu nào, để làm gì, chia sẻ với ai và bạn có thể xóa chúng ra sao. Chúng tôi đã cố gắng viết đơn giản và tránh những lời hứa mà mình không giữ.
 1. Ai chịu trách nhiệm
 EION được phát triển và vận hành bởi Oleksandr Chemerys, cá nhân kinh doanh (FOP, Ukraina), là bên kiểm soát dữ liệu của bạn. Liên hệ: <a href="mailto:support@eion.network">support@eion.network</a>.

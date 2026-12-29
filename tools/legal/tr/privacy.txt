@@ -1,5 +1,5 @@
 Gizlilik Politikası
-Yürürlük tarihi: 27 Aralık 2026. Android ve Linux için EION uygulaması ile eion.network hizmeti için geçerlidir.
+Yürürlük tarihi: 29 Aralık 2026. Android ve Linux için EION uygulaması ile eion.network hizmeti için geçerlidir.
 EION bir mesajlaşma uygulamasıdır. Bu politika hangi verileri aldığımızı, neden aldığımızı, kimlerle paylaştığımızı ve bunları nasıl silebileceğinizi açıklar. Sade bir dille yazmaya ve tutmadığımız sözler vermekten kaçınmaya çalıştık.
 1. Kim sorumlu
 EION'u, verilerinizin sorumlusu olan şahıs işletmesi sahibi Oleksandr Chemerys (FOP, Ukrayna) geliştirir ve işletir. İletişim: <a href="mailto:support@eion.network">support@eion.network</a>.

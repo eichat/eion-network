@@ -1,5 +1,5 @@
 Datenschutzerklärung
-Gültig ab 27. Dezember 2026. Gilt für die EION-App für Android und Linux und für den Dienst eion.network.
+Gültig ab 29. Dezember 2026. Gilt für die EION-App für Android und Linux und für den Dienst eion.network.
 EION ist ein Messenger. Diese Erklärung beschreibt, welche Daten wir erhalten, warum, an wen wir sie weitergeben und wie Sie sie löschen können. Wir haben uns bemüht, verständlich zu schreiben und nichts zu versprechen, was wir nicht halten.
 1. Wer verantwortlich ist
 EION wird von Oleksandr Chemerys, Einzelunternehmer (FOP, Ukraine), entwickelt und betrieben; er ist der Verantwortliche für Ihre Daten. Kontakt: <a href="mailto:support@eion.network">support@eion.network</a>.

@@ -1,5 +1,5 @@
 Informativa sulla privacy
-In vigore dal 27 dicembre 2026. Si applica all’app EION per Android e Linux e al servizio eion.network.
+In vigore dal 29 dicembre 2026. Si applica all’app EION per Android e Linux e al servizio eion.network.
 EION è un messenger. Questa informativa spiega quali dati riceviamo, perché, con chi li condividiamo e come può eliminarli. Abbiamo cercato di scrivere in modo semplice e di evitare promesse che non manteniamo.
 1. Chi è responsabile
 EION è sviluppato e gestito da Oleksandr Chemerys, imprenditore individuale (FOP, Ucraina), titolare del trattamento dei Suoi dati. Contatto: <a href="mailto:support@eion.network">support@eion.network</a>.

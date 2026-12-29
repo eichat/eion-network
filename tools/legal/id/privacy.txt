@@ -1,5 +1,5 @@
 Kebijakan Privasi
-Berlaku sejak 27 Desember 2026. Berlaku untuk aplikasi EION di Android dan Linux serta layanan eion.network.
+Berlaku sejak 29 Desember 2026. Berlaku untuk aplikasi EION di Android dan Linux serta layanan eion.network.
 EION adalah aplikasi pesan. Kebijakan ini menjelaskan data apa yang kami terima, mengapa, dengan siapa kami membagikannya, dan bagaimana Anda dapat menghapusnya. Kami berusaha menulis dengan jelas dan menghindari janji yang tidak kami tepati.
 1. Siapa yang bertanggung jawab
 EION dikembangkan dan dioperasikan oleh Oleksandr Chemerys, pengusaha perorangan (FOP, Ukraina), yang merupakan pengendali data Anda. Kontak: <a href="mailto:support@eion.network">support@eion.network</a>.

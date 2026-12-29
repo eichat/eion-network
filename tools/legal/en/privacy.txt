@@ -1,5 +1,5 @@
 Privacy Policy
-Effective 27 December 2026. Applies to the EION app for Android and Linux and to the eion.network service.
+Effective 29 December 2026. Applies to the EION app for Android and Linux and to the eion.network service.
 EION is a messenger. This policy explains what data we receive, why, who we share it with, and how you can delete it. We have tried to write plainly and to avoid promises we do not keep.
 1. Who is responsible
 EION is developed and operated by Oleksandr Chemerys, individual entrepreneur (FOP, Ukraine), who is the controller of your data. Contact: <a href="mailto:support@eion.network">support@eion.network</a>.

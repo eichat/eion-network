@@ -1,5 +1,5 @@
 Política de privacidad
-Vigente desde el 27 de diciembre de 2026. Se aplica a la app EION para Android y Linux y al servicio eion.network.
+Vigente desde el 29 de diciembre de 2026. Se aplica a la app EION para Android y Linux y al servicio eion.network.
 EION es una mensajería. Esta política explica qué datos recibimos, para qué, con quién los compartimos y cómo puede eliminarlos. Hemos procurado escribir con claridad y evitar promesas que no cumplimos.
 1. Quién es el responsable
 EION es desarrollada y gestionada por Oleksandr Chemerys, empresario individual (FOP, Ucrania), que es el responsable del tratamiento de sus datos. Contacto: <a href="mailto:support@eion.network">support@eion.network</a>.

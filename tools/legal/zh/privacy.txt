@@ -1,5 +1,5 @@
 隐私政策
-自 2026年12月27日 起生效。适用于 Android 和 Linux 版 EION 应用以及 eion.network 服务。
+自 2026年12月29日 起生效。适用于 Android 和 Linux 版 EION 应用以及 eion.network 服务。
 EION 是一款即时通讯应用。本政策说明我们会收到哪些数据、原因何在、与谁共享，以及您如何删除这些数据。我们力求用浅显的语言书写，并避免作出我们不会兑现的承诺。
 1. 谁负责
 EION 由个体经营者 Oleksandr Chemerys（FOP，乌克兰）开发和运营，他是您数据的控制者。联系方式：<a href="mailto:support@eion.network">support@eion.network</a>。
