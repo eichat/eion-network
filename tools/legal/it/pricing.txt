@@ -8,6 +8,7 @@ Prezzo
 500 monete
 2.500 monete
 10.000 monete
+Il prezzo nel Suo Paese può essere diverso: l’app lo mostra prima del pagamento.
 Con le monete si pagano: Premium, pacchetti di sticker, temi per i giochi, promozione dei canali e pubblicità nei canali, abbonamenti ai canali a pagamento, donazioni nelle dirette, trasferimenti ad altre persone e tutto ciò che supera i limiti giornalieri gratuiti (richieste all’assistente, caricamento di file, traduzione automatica), i codici SMS ripetuti (🪙 5, il primo è gratuito) e l’annullamento di una mossa nei giochi (🪙 5).
 <b>Gratis ogni giorno:</b> 15 richieste all’IA, 200 MB di caricamenti e 200 traduzioni su Linux; su Android la traduzione non ha limiti. Un nuovo account senza numero di telefono confermato riceve 5 richieste all’IA al giorno per i primi 3 giorni.
 Premium
@@ -18,6 +19,7 @@ Mese
 300 monete
 Anno
 2.520 monete
+Il prezzo nel Suo Paese può essere diverso: l’app lo mostra prima del pagamento.
 Premium comprende: un modello più potente per l’assistente, file fino a 20 MB invece di 5, un colore personalizzato del nickname, uno stato sotto il nickname, una cornice per l’avatar, la traduzione automatica di gruppi e canali, 2 boost di canale gratuiti, nessuna pubblicità nei canali e la possibilità di disattivare la pubblicità nel proprio canale. L’elenco completo e aggiornato si trova nella finestra Premium dell’app.
 L’abbonamento a pagamento si rinnova automaticamente fino all’annullamento; può annullarlo in qualsiasi momento. Google Play può offrire un mese di prova gratuito - una sola volta per persona.
 Valuta e imposte

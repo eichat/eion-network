@@ -8,6 +8,7 @@ Harga
 500 koin
 2.500 koin
 10.000 koin
+Harga di negara Anda bisa berbeda: aplikasi menampilkannya sebelum pembayaran.
 Koin dipakai untuk membayar: Premium, paket stiker, tema permainan, promosi kanal dan iklan di kanal, langganan kanal berbayar, donasi di siaran langsung, transfer ke orang lain, serta segala sesuatu di atas batas gratis harian (permintaan ke asisten, unggahan file, terjemahan otomatis), kode SMS ulang (🪙 5, yang pertama gratis), dan pembatalan langkah dalam permainan (🪙 5).
 <b>Gratis setiap hari:</b> 15 permintaan AI, 200 MB unggahan, dan 200 terjemahan di Linux; di Android terjemahan tidak dibatasi. Akun baru tanpa nomor telepon terkonfirmasi mendapat 5 permintaan AI per hari selama 3 hari pertama.
 Premium
@@ -18,6 +19,7 @@ Bulan
 300 koin
 Tahun
 2.520 koin
+Harga di negara Anda bisa berbeda: aplikasi menampilkannya sebelum pembayaran.
 Premium mencakup: model asisten yang lebih kuat, file hingga 20 MB, bukan 5, warna nama panggilan khusus, status di bawah nama panggilan, bingkai avatar, terjemahan otomatis grup dan kanal, 2 boost kanal gratis, tanpa iklan di kanal, dan opsi untuk mematikan iklan di kanal Anda sendiri. Daftar lengkap dan terkini ada di jendela Premium di aplikasi.
 Langganan berbayar diperpanjang secara otomatis sampai dibatalkan; Anda dapat membatalkannya kapan saja. Google Play mungkin menawarkan satu bulan uji coba gratis - satu kali per orang.
 Mata uang dan pajak
