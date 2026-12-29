@@ -3,7 +3,7 @@ Application : EION. Développeur : Oleksandr Chemerys, entrepreneur individuel
 Option 1 - dans l’application
 Ouvrez EION et connectez-vous à votre compte.
 Allez dans les <b>paramètres du profil</b> (icône du profil).
-Choisissez <b>« Supprimer le compte »</b> et confirmez avec votre mot de passe.
+Choisissez <b>« Supprimer le compte »</b> et confirmez avec votre mot de passe. Si votre compte n’a pas de mot de passe, confirmez avec un code à usage unique ou en vous reconnectant avec Google.
 Option 2 - sur demande
 Si vous n’avez pas accès à l’application, écrivez à <a href="mailto:support@eion.network">support@eion.network</a> depuis l’adresse associée au compte, en indiquant votre pseudo. Nous supprimerons le compte dans un délai de 30 jours et vous le confirmerons.
 Ce qui est supprimé

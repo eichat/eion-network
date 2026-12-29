@@ -146,7 +146,7 @@ Der Wächter
 Er bewacht jede neue Stufe. Besiege ihn und es geht weiter.
 Ab Stufe 9: Arena, Amulette und Banden mit eigener Flagge und eigenem Chat.
 Ist das Spiel wirklich kostenlos?
-Ja. Ausrüstung und Zauber kaufst du mit Credits, und die verdienst du im Spiel: durch Siege, Funde und neue Stufen. Fehlen dir Credits, kannst du mit EION-Münzen zahlen, musst es aber nicht.
+Ja. Ausrüstung und Zauber kaufst du mit Credits, und die verdienst du im Spiel: durch Siege, Funde und neue Stufen. Fehlen dir Credits, kannst du mit EION-Coins zahlen, musst es aber nicht.
 Gegen wen kämpfe ich?
 Gegen Bots und Ratten, Freunde oder andere Spieler. Stelle eine Herausforderung ein und warte in der Kneipe auf einen Gegner.
 Mehr über das Spiel'''),
@@ -405,7 +405,7 @@ Bekçi
 Her yeni seviyeyi o korur. Onu yen ve yoluna devam et.
 9. seviyeden itibaren: Arena, muskalar ve kendi bayrağı ile sohbeti olan çeteler.
 Oyun gerçekten ücretsiz mi?
-Evet. Eşyalar ve büyüler krediyle alınır; kredi de oyunda kazanılır: galibiyetlerle, buluntularla, yeni seviyelerle. Kredin yetmezse EION parasıyla ödeyebilirsin ama zorunlu değil.
+Evet. Eşyalar ve büyüler krediyle alınır; kredi de oyunda kazanılır: galibiyetlerle, buluntularla, yeni seviyelerle. Kredin yetmezse EION jetonuyla ödeyebilirsin ama zorunlu değil.
 Kiminle dövüşülür?
 Botlar ve farelerle, arkadaşlarınla ya da diğer oyuncularla. Dövüş ilanı ver ve rakibini Meyhane’de bekle.
 Oyun hakkında daha fazlası'''),

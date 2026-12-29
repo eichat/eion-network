@@ -1,5 +1,5 @@
 Preços
-Aplicativo: EION - um mensageiro para Android e Linux. Vendedor: Oleksandr Chemerys, empresário individual (FOP), support@eion.network
+Aplicativo: EION - um mensageiro para Android e Linux. Desenvolvedor: Oleksandr Chemerys, empresário individual (FOP), support@eion.network
 O EION é gratuito: mensagens, chamadas, grupos e canais não custam nada. Só os recursos extras são pagos, com <b>moedas</b> - as unidades internas do aplicativo.
 Moedas
 Pacote

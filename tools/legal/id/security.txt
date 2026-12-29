@@ -1,5 +1,5 @@
 Keamanan dan enkripsi
-Diperbarui 27 Desember 2026.
+Diperbarui 29 Desember 2026.
 Halaman ini menjelaskan bagaimana EION melindungi percakapan Anda: apa yang dienkripsi, dengan algoritma apa, apa yang dapat dilihat server kami, dan di mana batas perlindungannya. Kami juga mencantumkan apa yang belum ada, agar Anda dapat menilainya sendiri.
 @4-20
 1. Kunci
@@ -22,7 +22,7 @@ siapa menulis kepada siapa dan kapan (metadata);
 keanggotaan grup;
 nama file, ukurannya, durasi pesan suara dan bentuk gelombangnya;
 nama panggilan pengirim atau nama grup dalam notifikasi push yang dikirimkan Google (Firebase) saat Anda offline. Teks pesan tidak ada dalam notifikasi.
-Yang disimpan tanpa enkripsi adalah <b>kanal</b> (kanal bersifat publik - enkripsi tidak akan menyembunyikan apa pun, tetapi akan merusak pencarian dan pratinjau), <b>stiker</b> (hanya kode stiker di toko yang dikirim), dan <b>percakapan dengan asisten</b> saat asisten berjalan di server kami. Asisten yang diunduh ke ponsel Anda berjalan di ponsel itu sendiri; hanya pencarian data seperti cuaca atau nilai tukar yang dikirim ke server kami.
+Yang disimpan tanpa enkripsi adalah <b>kanal</b> (kanal bersifat publik - enkripsi tidak akan menyembunyikan apa pun, tetapi akan merusak pencarian dan pratinjau), <b>stiker</b> (hanya kode stiker di toko yang dikirim), dan <b>percakapan dengan asisten</b> saat asisten berjalan di server kami. Asisten yang diunduh ke ponsel Anda berjalan di ponsel itu sendiri; hanya pencarian data seperti cuaca atau nilai tukar yang dikirim ke server kami. Jika Anda menghubungkan model sendiri, percakapan dikirim langsung ke layanan model tersebut, tanpa melewati server kami (lihat <a href="/privacy/#own-model-en">Kebijakan Privasi</a>).
 4. Batasan yang perlu Anda ketahui
 <b>Belum ada kode verifikasi kunci.</b> Kunci publik didistribusikan oleh server kami. Enkripsi melindungi dari pencurian basis data dan akses dari luar, tetapi untuk saat ini Anda tidak dapat memeriksa sendiri bahwa kunci kontak Anda tidak ditukar.
 <b>Tidak ada forward secrecy.</b> Kunci perangkat bersifat jangka panjang: jika dicuri, kunci itu dapat mendekripsi apa yang masih disimpan server (hingga 7 hari untuk chat pribadi dan 30 untuk grup).

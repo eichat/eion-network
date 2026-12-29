@@ -16,7 +16,7 @@
   "f2_desc": "Risponde alle domande, scrive bozze, traduce, legge foto e file di testo.",
   "f3_title": "Videochiamate HD",
   "f3_desc": "Audio e video senza limiti e senza costi.",
-  "f4_title": "Gruppi",
+  "f4_title": "Gruppi e canali",
   "f4_desc": "Ruoli, commenti, reazioni, abbonamenti a pagamento e dirette da YouTube e Twitch.",
   "f5_title": "Crittografia end-to-end",
   "f5_desc": "Solo tu e le persone con cui parli potete leggere le chat private e i gruppi o ascoltare le chiamate. La chiave resta sul tuo dispositivo e il server vede solo testo cifrato. I canali sono aperti perché sono pubblici.",
@@ -57,7 +57,7 @@
   "rm_1_1": "App per Android e Linux",
   "rm_1_2": "Chat, gruppi, canali, dirette",
   "rm_1_3": "Chiamate cifrate, assistente IA",
-  "rm_1_4": "Monete, premium, negozio di adesivi",
+  "rm_1_4": "Monete, premium, negozio di sticker",
   "rm_ph2": "Fase 2 - completata",
   "rm_h2": "Versione 1.0",
   "rm_2_1": "Pubblicazione su Google Play",
@@ -82,7 +82,7 @@
   "faq": [
     {
       "q": "Che cos’è EION?",
-      "a": "Una messaggistica: chat, gruppi, canali con commenti e dirette, chiamate cifrate, un assistente IA integrato e monete interne."
+      "a": "Un’app di messaggistica: chat, gruppi, canali con commenti e dirette, chiamate cifrate, un assistente IA integrato e monete interne."
     },
     {
       "q": "EION è gratuito?",
@@ -94,7 +94,7 @@
     },
     {
       "q": "Che cosa sono le monete EION?",
-      "a": "Una valuta interna dell’app: premium, pacchetti di adesivi, abbonamenti a pagamento ai canali, trasferimenti tra utenti e tutto ciò che supera la quota giornaliera gratuita - richieste IA, caricamenti, traduzione automatica. La registrazione dà 🪙 50. Non sono denaro né criptovaluta e al momento non si possono cambiare in denaro; il prelievo delle monete guadagnate è previsto. Per ogni amico invitato ricevi il 10% dei suoi acquisti per 12 mesi, in monete guadagnate."
+      "a": "Una valuta interna dell’app: premium, pacchetti di sticker, abbonamenti a pagamento ai canali, trasferimenti tra utenti e tutto ciò che supera la quota giornaliera gratuita - richieste IA, caricamenti, traduzione automatica. La registrazione dà 🪙 50. Non sono denaro né criptovaluta e al momento non si possono cambiare in denaro; il prelievo delle monete guadagnate è previsto. Per ogni amico invitato ricevi il 10% dei suoi acquisti per 12 mesi, in monete guadagnate."
     },
     {
       "q": "Quali piattaforme sono supportate?",
@@ -115,7 +115,7 @@
   "tok_today": "Oggi, nell’app",
   "tok_use1": "Premium",
   "tok_use1v": "limiti più alti, file più grandi",
-  "tok_use2": "Pacchetti di adesivi",
+  "tok_use2": "Pacchetti di sticker",
   "tok_use2v": "acquisto una tantum",
   "tok_use3": "Canali a pagamento",
   "tok_use3v": "70% all’autore",
@@ -193,7 +193,7 @@
   "w3_title": "Chiamate senza limiti",
   "w3_desc": "Audio e video quanto vuoi, senza costi.",
   "w4_title": "Gli autori guadagnano",
-  "w4_desc": "Il 70% in monete per ogni pacchetto di adesivi venduto. Il prelievo in denaro è in programma.",
+  "w4_desc": "Il 70% in monete per ogni pacchetto di sticker venduto. Il prelievo in denaro è in programma.",
   "paid_label": "Cosa si paga",
   "paid_title": "Il messenger <span>è gratuito</span>",
   "paid_lead": "Chat, gruppi e chiamate non costano nulla. Si pagano solo Premium e piccoli extra.",
@@ -201,7 +201,7 @@
   "paid_save": "30% in meno rispetto al mensile",
   "paid_note": "Il prezzo nel tuo Paese può essere diverso: l’app lo mostra prima del pagamento.",
   "coins_title": "Monete per le piccole cose",
-  "coins_lead": "Adesivi, canali a pagamento e tutto ciò che supera la quota gratuita. 100 🪙 ≈ $1.",
+  "coins_lead": "Sticker, canali a pagamento e tutto ciò che supera la quota gratuita. 100 🪙 ≈ $1.",
   "paid_month": "/ mese",
   "paid_year": "/ anno",
   "enc_lead": "Sì, le chat private, i gruppi e le chiamate sono crittografati end-to-end.",

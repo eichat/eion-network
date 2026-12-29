@@ -1,5 +1,5 @@
 Seguridad at encryption
-Na-update noong Disyembre 27, 2026.
+Na-update noong Disyembre 29, 2026.
 Ipinapaliwanag ng page na ito kung paano pinoprotektahan ng EION ang mga usapan mo: ano ang naka-encrypt, sa anong mga algorithm, ano ang nakikita ng server namin at hanggang saan ang proteksyon. Inililista rin namin kung ano ang wala pa, para ikaw mismo ang makapagpasya.
 @4-20
 1. Mga susi
@@ -22,7 +22,7 @@ kung sino ang sumusulat kanino at kailan (metadata);
 kung sino ang mga miyembro ng grupo;
 ang pangalan at laki ng file, ang haba at waveform ng voice message;
 ang palayaw ng nagpadala o pangalan ng grupo sa push notification na inihahatid ng Google (Firebase) habang offline ka. Wala sa notification ang text ng mensahe.
-Naka-store nang hindi naka-encrypt ang mga <b>channel</b> (pampubliko ang mga ito - walang maitatago ang encryption pero masisira nito ang paghahanap at mga preview), mga <b>sticker</b> (code lang ng sticker sa tindahan ang ipinapadala) at mga <b>usapan sa assistant</b> kapag tumatakbo ito sa server namin. Ang assistant na na-download sa phone mo ay sa mismong phone tumatakbo; mga paghahanap lang gaya ng panahon o palitan ng pera ang napupunta sa server namin.
+Naka-store nang hindi naka-encrypt ang mga <b>channel</b> (pampubliko ang mga ito - walang maitatago ang encryption pero masisira nito ang paghahanap at mga preview), mga <b>sticker</b> (code lang ng sticker sa tindahan ang ipinapadala) at mga <b>usapan sa assistant</b> kapag tumatakbo ito sa server namin. Ang assistant na na-download sa phone mo ay sa mismong phone tumatakbo; mga paghahanap lang gaya ng panahon o palitan ng pera ang napupunta sa server namin. Kung ikokonekta mo ang sarili mong model, direktang napupunta ang usapan sa serbisyo ng model na iyon at hindi dumadaan sa server namin (tingnan ang <a href="/privacy/#own-model-en">Patakaran sa Privacy</a>).
 4. Mga limitasyong dapat mong malaman
 <b>Wala pang mga verification code para sa susi.</b> Ang server namin ang namamahagi ng mga public key. Pinoprotektahan ka ng encryption laban sa pagnanakaw ng database at pag-access mula sa labas, pero sa ngayon ay hindi mo pa masusuri nang mag-isa kung hindi napalitan ang susi ng contact mo.
 <b>Walang forward secrecy.</b> Pangmatagalan ang susi ng device: kung manakaw ito, made-decrypt nito ang naka-store pa sa server (hanggang 7 araw para sa mga pribadong chat at 30 para sa mga grupo).

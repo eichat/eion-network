@@ -1,5 +1,5 @@
 মূল্য
-অ্যাপ: EION - Android ও Linux-এর জন্য মেসেঞ্জার। বিক্রেতা: Oleksandr Chemerys, ব্যক্তি উদ্যোক্তা (FOP), support@eion.network
+অ্যাপ: EION - Android ও Linux-এর জন্য মেসেঞ্জার। ডেভেলপার: Oleksandr Chemerys, ব্যক্তি উদ্যোক্তা (FOP), support@eion.network
 EION বিনামূল্যের: বার্তা, কল, গ্রুপ ও চ্যানেলের কোনো খরচ নেই। শুধু বাড়তি সুবিধার দাম আছে, যা <b>কয়েন</b> দিয়ে দিতে হয় - এটি অ্যাপের অভ্যন্তরীণ একক।
 কয়েন
 প্যাক

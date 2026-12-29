@@ -1,5 +1,5 @@
 Tarifs
-Application : EION - une messagerie pour Android et Linux. Vendeur : Oleksandr Chemerys, entrepreneur individuel (FOP), support@eion.network
+Application : EION - une messagerie pour Android et Linux. Développeur : Oleksandr Chemerys, entrepreneur individuel (FOP), support@eion.network
 EION est gratuit : les messages, les appels, les groupes et les chaînes ne coûtent rien. Seules des fonctions supplémentaires sont payantes, en <b>pièces</b> - les unités internes de l’application.
 Pièces
 Pack

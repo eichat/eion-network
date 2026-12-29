@@ -1,5 +1,5 @@
 Beveiliging en versleuteling
-Bijgewerkt op 27 december 2026.
+Bijgewerkt op 29 december 2026.
 Op deze pagina leest u hoe EION uw gesprekken beschermt: wat er is versleuteld, met welke algoritmen, wat onze server kan zien en waar de bescherming ophoudt. Wij vermelden ook wat er nog niet is, zodat u zelf kunt oordelen.
 @4-20
 1. Sleutels
@@ -22,7 +22,7 @@ wie aan wie schrijft en wanneer (metagegevens);
 wie lid is van welke groep;
 de naam en grootte van een bestand, de duur en golfvorm van een spraakbericht;
 de bijnaam van de afzender of de groepsnaam in de pushmelding die Google (Firebase) aflevert terwijl u offline bent. De berichttekst staat niet in de melding.
-Onversleuteld opgeslagen worden <b>kanalen</b> (die zijn openbaar - versleuteling zou niets verbergen, maar wel het zoeken en de voorbeelden onmogelijk maken), <b>stickers</b> (alleen de winkelcode van de sticker wordt verzonden) en <b>gesprekken met de assistent</b> wanneer die op onze server draait. Een assistent die u naar uw telefoon hebt gedownload, draait op de telefoon zelf; alleen opvragingen zoals het weer of wisselkoersen gaan naar onze server.
+Onversleuteld opgeslagen worden <b>kanalen</b> (die zijn openbaar - versleuteling zou niets verbergen, maar wel het zoeken en de voorbeelden onmogelijk maken), <b>stickers</b> (alleen de winkelcode van de sticker wordt verzonden) en <b>gesprekken met de assistent</b> wanneer die op onze server draait. Een assistent die u naar uw telefoon hebt gedownload, draait op de telefoon zelf; alleen opvragingen zoals het weer of wisselkoersen gaan naar onze server. Als u uw eigen model koppelt, gaat het gesprek rechtstreeks naar de dienst van dat model, buiten onze server om (zie het <a href="/privacy/#own-model-en">Privacybeleid</a>).
 4. Beperkingen die u moet kennen
 <b>Nog geen codes om sleutels te verifiëren.</b> Publieke sleutels worden door onze server verspreid. Versleuteling beschermt tegen diefstal van de database en toegang van buitenaf, maar voorlopig kunt u niet zelf controleren of de sleutel van uw contact niet is verwisseld.
 <b>Geen forward secrecy.</b> Een apparaatsleutel is langdurig geldig: als die wordt gestolen, kan daarmee worden ontsleuteld wat de server nog bewaart (tot 7 dagen voor privéchats en 30 voor groepen).

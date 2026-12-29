@@ -10,7 +10,7 @@ EION dikembangkan dan dioperasikan oleh Oleksandr Chemerys, pengusaha perorangan
 <b>Alamat email</b> - opsional, hanya digunakan untuk pemulihan akun.
 <b>Nomor telepon</b> - dikonfirmasi dengan kode yang dikirim melalui SMS, yang melindungi EION dari akun palsu. Jika SMS tidak dapat dikirim ke nomor Anda, Anda dapat mendaftar tanpa nomor. Nomor Anda tidak pernah ditampilkan kepada orang lain; hanya kontak yang sudah memilikinya di buku alamat mereka yang dapat menemukan Anda lewat nomor itu. Kami menyimpannya dalam format internasional (dengan kode negara).
 <b>Avatar, warna, status</b> - jika Anda mengaturnya; terlihat oleh orang lain.
-<b>Saldo koin dan status premium</b>, beserta log operasi koin.
+<b>Saldo koin dan status Premium</b>, beserta log operasi koin.
 <b>Undangan</b> - siapa yang mengundang Anda (jika Anda memasukkannya saat mendaftar) dan siapa yang Anda undang. Agar hadiah undangan tidak dibayarkan untuk akun palsu, kami menghitung hari aktif orang yang diundang selama 14 hari pertamanya dan membandingkan pengenal perangkat orang yang diundang dan pengundangnya. Pengenal itu adalah angka acak yang dibuat oleh aplikasi itu sendiri; kami tidak mengumpulkan IMEI, nomor seri, atau ID iklan.
 <b>Permintaan penarikan koin</b> - jumlahnya, layanan pembayaran, rincian rekening yang Anda minta sebagai tujuan pembayaran, dan status permintaan. Rincian tersebut hanya digunakan untuk pembayaran itu.
 <b>Tanggal pembuatan akun dan waktu masuk terakhir</b> - kolom layanan.

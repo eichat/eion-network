@@ -1,5 +1,5 @@
 Segurança e criptografia
-Atualizado em 27 de dezembro de 2026.
+Atualizado em 29 de dezembro de 2026.
 Esta página explica como o EION protege as suas conversas: o que é criptografado, com quais algoritmos, o que o nosso servidor consegue ver e onde a proteção termina. Também listamos o que ainda não existe, para que você possa julgar por conta própria.
 @4-20
 1. Chaves
@@ -22,7 +22,7 @@ quem escreve para quem e quando (metadados);
 a composição dos grupos;
 o nome e o tamanho do arquivo, a duração e a forma de onda da mensagem de voz;
 o apelido do remetente ou o nome do grupo na notificação push que o Google (Firebase) entrega enquanto você está offline. O texto da mensagem não está na notificação.
-Ficam armazenados sem criptografia os <b>canais</b> (são públicos - a criptografia não esconderia nada, mas inviabilizaria a busca e as pré-visualizações), os <b>stickers</b> (só é enviado o código do sticker na loja) e as <b>conversas com o assistente</b> quando ele funciona no nosso servidor. O assistente baixado para o celular funciona no próprio celular; só consultas como previsão do tempo ou câmbio vão para o nosso servidor.
+Ficam armazenados sem criptografia os <b>canais</b> (são públicos - a criptografia não esconderia nada, mas inviabilizaria a busca e as pré-visualizações), os <b>stickers</b> (só é enviado o código do sticker na loja) e as <b>conversas com o assistente</b> quando ele funciona no nosso servidor. O assistente baixado para o celular funciona no próprio celular; só consultas como previsão do tempo ou câmbio vão para o nosso servidor. Se você conectar o seu próprio modelo, a conversa vai diretamente para o serviço desse modelo, sem passar pelo nosso servidor (veja a <a href="/privacy/#own-model-en">Política de Privacidade</a>).
 4. Limites que você deve conhecer
 <b>Ainda não há códigos de verificação de chaves.</b> As chaves públicas são distribuídas pelo nosso servidor. A criptografia protege contra o roubo do banco de dados e o acesso externo, mas por enquanto você não consegue conferir por conta própria se a chave do seu contato foi trocada.
 <b>Não há sigilo de encaminhamento.</b> A chave do dispositivo é de longo prazo: se for roubada, pode decifrar o que o servidor ainda guarda (até 7 dias nas conversas privadas e 30 nos grupos).

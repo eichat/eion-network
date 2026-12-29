@@ -1,5 +1,5 @@
 价格
-应用：EION - 适用于 Android 和 Linux 的即时通讯应用。卖方：Oleksandr Chemerys，个体经营者（FOP），support@eion.network
+应用：EION - 适用于 Android 和 Linux 的即时通讯应用。开发者：Oleksandr Chemerys，个体经营者（FOP），support@eion.network
 EION 是免费的：消息、通话、群组和频道都不收费。只有额外功能需要付费，以<b>金币</b>支付 - 金币是应用的内部单位。
 金币
 套餐

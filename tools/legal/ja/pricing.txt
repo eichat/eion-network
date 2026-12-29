@@ -1,5 +1,5 @@
 料金
-アプリ：EION - Android と Linux 向けのメッセンジャー。販売者：Oleksandr Chemerys、個人事業主（FOP）、support@eion.network
+アプリ：EION - Android と Linux 向けのメッセンジャー。開発者：Oleksandr Chemerys、個人事業主（FOP）、support@eion.network
 EION は無料です。メッセージ、通話、グループ、チャンネルに料金はかかりません。有料なのは追加機能だけで、支払いにはアプリ内の単位である<b>コイン</b>を使います。
 コイン
 パック

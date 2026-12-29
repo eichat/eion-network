@@ -1,5 +1,5 @@
 Security and encryption
-Updated 27 December 2026.
+Updated 29 December 2026.
 This page explains how EION protects your conversations: what is encrypted, with which algorithms, what our server can see and where the protection ends. We also list what is not there yet, so you can judge for yourself.
 <span data-enc="msg">Shall we meet at seven?</span>
 <code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code>
@@ -38,7 +38,7 @@ who writes to whom and when (metadata);
 group membership;
 a file's name, size, a voice message's length and waveform;
 the sender's nickname or group name in the push notification Google (Firebase) delivers while you are offline. The message text is not in the notification.
-Stored unencrypted are <b>channels</b> (they are public - encryption would hide nothing but would break search and previews), <b>stickers</b> (only the sticker's store code is sent) and <b>conversations with the assistant</b> when it runs on our server. An assistant downloaded to your phone runs on the phone itself; only lookups such as weather or exchange rates go to our server.
+Stored unencrypted are <b>channels</b> (they are public - encryption would hide nothing but would break search and previews), <b>stickers</b> (only the sticker's store code is sent) and <b>conversations with the assistant</b> when it runs on our server. An assistant downloaded to your phone runs on the phone itself; only lookups such as weather or exchange rates go to our server. If you connect your own model, the conversation goes directly to that model's service, bypassing our server (see the <a href="/privacy/#own-model-en">Privacy Policy</a>).
 4. Limits you should know about
 <b>No key verification codes yet.</b> Public keys are distributed by our server. Encryption protects against database theft and outside access, but for now you cannot check for yourself that your contact's key has not been swapped.
 <b>No forward secrecy.</b> A device key is long-term: if it is stolen, it can decrypt what the server still stores (up to 7 days for direct chats and 30 for groups).

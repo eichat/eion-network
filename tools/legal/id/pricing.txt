@@ -1,5 +1,5 @@
 Harga
-Aplikasi: EION - aplikasi pesan untuk Android dan Linux. Penjual: Oleksandr Chemerys, pengusaha perorangan (FOP), support@eion.network
+Aplikasi: EION - aplikasi pesan untuk Android dan Linux. Pengembang: Oleksandr Chemerys, pengusaha perorangan (FOP), support@eion.network
 EION gratis: pesan, panggilan, grup, dan kanal tidak dikenai biaya. Hanya fitur tambahan yang berbayar, dengan <b>koin</b> - satuan internal aplikasi.
 Koin
 Paket

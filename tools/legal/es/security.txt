@@ -1,5 +1,5 @@
 Seguridad y cifrado
-Actualizado el 27 de diciembre de 2026.
+Actualizado el 29 de diciembre de 2026.
 Esta página explica cómo protege EION sus conversaciones: qué se cifra, con qué algoritmos, qué puede ver nuestro servidor y dónde termina la protección. También indicamos lo que aún falta, para que pueda juzgar por sí mismo.
 @4-20
 1. Claves
@@ -22,7 +22,7 @@ quién escribe a quién y cuándo (metadatos);
 la composición de los grupos;
 el nombre y el tamaño de un archivo, la duración de un mensaje de voz y su forma de onda;
 el apodo del remitente o el nombre del grupo en la notificación push que entrega Google (Firebase) mientras usted no está en línea. El texto del mensaje no figura en la notificación.
-Se guardan sin cifrar los <b>canales</b> (son públicos: el cifrado no ocultaría nada, pero estropearía la búsqueda y las vistas previas), los <b>stickers</b> (solo se envía el código del sticker en la tienda) y las <b>conversaciones con el asistente</b> cuando este funciona en nuestro servidor. El asistente descargado en el teléfono funciona en el propio teléfono; a nuestro servidor solo van consultas como el tiempo o los tipos de cambio.
+Se guardan sin cifrar los <b>canales</b> (son públicos: el cifrado no ocultaría nada, pero estropearía la búsqueda y las vistas previas), los <b>stickers</b> (solo se envía el código del sticker en la tienda) y las <b>conversaciones con el asistente</b> cuando este funciona en nuestro servidor. El asistente descargado en el teléfono funciona en el propio teléfono; a nuestro servidor solo van consultas como el tiempo o los tipos de cambio. Si conecta su propio modelo, la conversación va directamente al servicio de ese modelo, sin pasar por nuestro servidor (véase la <a href="/privacy/#own-model-en">Política de privacidad</a>).
 4. Límites que conviene conocer
 <b>Aún no hay códigos de verificación de claves.</b> Las claves públicas las distribuye nuestro servidor. El cifrado protege contra el robo de la base de datos y el acceso externo, pero por ahora usted no puede comprobar por sí mismo que no han cambiado la clave de su contacto.
 <b>No hay secreto hacia adelante.</b> La clave del dispositivo es de larga duración: si la roban, con ella se puede descifrar lo que el servidor aún guarda (hasta 7 días en los chats privados y 30 en los grupos).

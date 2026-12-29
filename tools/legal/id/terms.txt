@@ -2,7 +2,7 @@ Ketentuan Penggunaan
 Berlaku sejak 29 Desember 2026.
 Dengan membuat akun EION, Anda menyetujui ketentuan ini. Jika Anda tidak setuju, harap jangan menggunakan layanan ini.
 1. Apa itu EION
-EION adalah aplikasi pesan untuk teks, file, pesan suara, dan panggilan, dengan grup dan kanal. Layanan ini disediakan secara gratis, "sebagaimana adanya". Fitur tertentu (premium, paket stiker, langganan kanal berbayar) dibayar dengan koin dalam aplikasi.
+EION adalah aplikasi pesan untuk teks, file, pesan suara, dan panggilan, dengan grup dan kanal. Layanan ini disediakan secara gratis, "sebagaimana adanya". Fitur tertentu (Premium, paket stiker, langganan kanal berbayar) dibayar dengan koin dalam aplikasi.
 2. Akun Anda
 Anda harus berusia minimal 13 tahun (16 di Uni Eropa, kecuali hukum nasional Anda menetapkan usia yang lebih rendah).
 Anda bertanggung jawab menjaga keamanan kata sandi Anda. Kami tidak dapat memulihkan kata sandi - hanya dapat mengirim kode pengaturan ulang ke alamat email yang terverifikasi.
@@ -22,7 +22,7 @@ Semua yang Anda buat di EION tetap menjadi milik Anda. Agar layanan dapat berfun
 Anda bertanggung jawab atas keabsahan hukum dari apa yang Anda kirim. Kami tidak meninjau konten terlebih dahulu, tetapi kami dapat menghapusnya setelah ada laporan atau kewajiban hukum.
 5. Koin
 <b>Koin adalah satuan pembukuan internal layanan.</b> Koin bukan uang, uang elektronik, efek, atau mata uang kripto. Koin tidak memiliki nilai di luar EION dan saat ini tidak dapat ditukar dengan uang; penarikan direncanakan hanya untuk koin yang diperoleh (lihat di bawah). Pengembalian dana untuk koin yang dibeli dan Premium mengikuti <a href="/refunds/">Kebijakan Pengembalian Dana</a> kami.
-Koin dipakai untuk premium, paket stiker, langganan kanal berbayar, transfer antarpengguna, dan untuk segala sesuatu di atas jatah gratis harian - permintaan ke asisten AI, unggahan, dan terjemahan otomatis - serta kode SMS ulang (🪙 5 per SMS; yang pertama gratis) dan pembatalan langkah dalam permainan (🪙 5). Koin juga dipakai untuk membayar iklan di kanal (bagian 8).
+Koin dipakai untuk Premium, paket stiker, langganan kanal berbayar, transfer antarpengguna, dan untuk segala sesuatu di atas jatah gratis harian - permintaan ke asisten AI, unggahan, dan terjemahan otomatis - serta kode SMS ulang (🪙 5 per SMS; yang pertama gratis) dan pembatalan langkah dalam permainan (🪙 5). Koin juga dipakai untuk membayar iklan di kanal (bagian 8).
 <b>Pembelian dengan uang.</b> Koin dan langganan Premium (harga - bagian 6) dijual di aplikasi: di Android oleh Google Play dan di iPhone oleh App Store setelah aplikasi iOS dirilis (saat ini belum tersedia). Pembelian di komputer belum tersedia. Langganan diperpanjang secara otomatis sampai dibatalkan. Pengembalian dana mengikuti <a href="/refunds/">Kebijakan Pengembalian Dana</a> kami.
 <b>Ada tiga jenis koin.</b> Koin <b>bonus</b> adalah koin yang kami berikan (bonus pendaftaran, kompensasi, promosi). Koin <b>yang dibeli</b> adalah koin yang dibeli dengan uang. Koin <b>yang diperoleh</b> adalah penghasilan Anda sebagai kreator: bagian Anda ketika seseorang membeli paket stiker Anda, berlangganan kanal berbayar Anda, membayar untuk menghubungi Anda, berdonasi di siaran Anda, atau melihat iklan di kanal Anda.
 <b>Koin yang dibeli</b> dapat dipakai untuk apa saja, termasuk membayar orang lain, tetapi tidak dapat ditarik - bahkan setelah seseorang mentransfernya kepada Anda. Transfer biasa tidak mengubah jenis koin.

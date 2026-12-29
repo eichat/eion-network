@@ -3,7 +3,7 @@ App: EION. Developer: Oleksandr Chemerys, individual entrepreneur (FOP), support
 Option 1 - in the app
 Open EION and sign in to your account.
 Go to <b>profile settings</b> (profile icon).
-Choose <b>"Delete account"</b> and confirm with your password.
+Choose <b>"Delete account"</b> and confirm with your password. If your account has no password, confirm with a one-time code or by signing in with Google again.
 Option 2 - by request
 If you cannot access the app, email <a href="mailto:support@eion.network">support@eion.network</a> from the address on the account, stating your nickname. We will delete the account within 30 days and confirm to you.
 What is deleted

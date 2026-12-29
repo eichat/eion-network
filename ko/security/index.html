@@ -82,7 +82,7 @@ footer a:hover{color:var(--neon)}
 <div class="glow"></div>
 <section role="main">
 <h1>보안 및 암호화</h1>
-<p class="meta">업데이트: 2026년 12월 27일.</p>
+<p class="meta">업데이트: 2026년 12월 29일.</p>
 <p>이 페이지에서는 EION이 대화를 어떻게 보호하는지 설명합니다. 무엇이 어떤 알고리즘으로 암호화되는지, 당사 서버가 무엇을 볼 수 있는지, 보호가 어디까지인지 알려 드립니다. 직접 판단하실 수 있도록 아직 갖추지 못한 것도 함께 적었습니다.</p>
 
 <!--enc-en--><div class="enc"><div class="enc-flow"><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="you">내 기기</b><div class="enc-msg"><span data-enc="msg">일곱 시에 볼까?</span></div><small data-enc="key">키는 여기에</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node enc-mid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><b data-enc="server">EION 서버</b><div class="enc-msg"><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code></div><small data-enc="cipher">키 없음</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="peer">상대방 기기</b><div class="enc-msg"><span data-enc="msg">일곱 시에 볼까?</span></div><small data-enc="key">키는 여기에</small></div></div><div class="enc-cards"><div class="enc-card ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg><h2 data-enc="yes">암호화됨</h2><ul><li data-enc="yes1">개인 채팅과 그룹: 텍스트, 사진, 동영상, 음성 메시지, 문서</li><li data-enc="yes2">통화</li></ul></div><div class="enc-card no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 9.6-2M5 11h14v10H5z"/></svg><h2 data-enc="no">암호화되지 않음</h2><ul><li data-enc="no1">채널: 공개되어 있으며 누구나 구독할 수 있습니다</li><li data-enc="no2">서버에서 답할 때의 어시스턴트와의 대화</li><li data-enc="no3">기기가 255대를 넘거나 누군가 오래된 EION 버전을 쓰는 그룹</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h2 data-enc="srv">서버가 보는 것</h2><ul><li data-enc="srv1">누가 누구에게 언제 쓰는지, 누가 어느 그룹에 있는지</li><li data-enc="srv2">파일 이름과 크기, 음성 메시지 길이</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 data-enc="todo">아직 없는 것</h2><ul><li data-enc="todo1">확인 코드: 상대의 키가 바뀌지 않았는지 지금은 직접 확인할 수 없습니다</li><li data-enc="todo2">독립적인 보안 감사</li><li data-enc="todo3">순방향 비밀성: 기기 키를 도난당하면 서버에 아직 남아 있는 내용을 복호화할 수 있습니다</li></ul></div></div></div><!--/enc-->
@@ -115,7 +115,7 @@ footer a:hover{color:var(--neon)}
   <li>파일의 이름과 크기, 음성 메시지의 길이와 파형</li>
   <li>오프라인일 때 Google(Firebase)이 전달하는 푸시 알림에 포함된 발신자의 닉네임 또는 그룹 이름. 메시지 내용은 알림에 포함되지 않습니다.</li>
 </ul>
-<p>암호화되지 않은 상태로 저장되는 것은 <b>채널</b>(공개되어 있으므로 암호화해도 숨겨지는 것은 없고 검색과 미리보기만 작동하지 않게 됩니다), <b>스티커</b>(스티커의 상점 코드만 전송됩니다), 그리고 당사 서버에서 실행되는 <b>어시스턴트와의 대화</b>입니다. 휴대전화에 다운로드한 어시스턴트는 휴대전화 자체에서 실행되며, 날씨나 환율 같은 조회 요청만 당사 서버로 전송됩니다.</p>
+<p>암호화되지 않은 상태로 저장되는 것은 <b>채널</b>(공개되어 있으므로 암호화해도 숨겨지는 것은 없고 검색과 미리보기만 작동하지 않게 됩니다), <b>스티커</b>(스티커의 상점 코드만 전송됩니다), 그리고 당사 서버에서 실행되는 <b>어시스턴트와의 대화</b>입니다. 휴대전화에 다운로드한 어시스턴트는 휴대전화 자체에서 실행되며, 날씨나 환율 같은 조회 요청만 당사 서버로 전송됩니다. 자신의 모델을 연결하면 대화는 당사 서버를 거치지 않고 해당 모델의 서비스로 직접 전송됩니다(<a href="/ko/privacy/#own-model">개인정보 처리방침</a> 참조).</p>
 
 <h2>4. 알아 두셔야 할 한계</h2>
 <ul>

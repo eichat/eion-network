@@ -3,7 +3,7 @@ App: EION. Entwickler: Oleksandr Chemerys, Einzelunternehmer (FOP), support@eion
 Möglichkeit 1 - in der App
 Öffnen Sie EION und melden Sie sich bei Ihrem Konto an.
 Gehen Sie zu den <b>Profileinstellungen</b> (Profilsymbol).
-Wählen Sie <b>„Konto löschen“</b> und bestätigen Sie mit Ihrem Passwort.
+Wählen Sie <b>„Konto löschen“</b> und bestätigen Sie mit Ihrem Passwort. Hat Ihr Konto kein Passwort, bestätigen Sie mit einem Einmalcode oder durch erneute Anmeldung mit Google.
 Möglichkeit 2 - auf Anfrage
 Wenn Sie keinen Zugriff auf die App haben, schreiben Sie von der mit dem Konto verknüpften Adresse an <a href="mailto:support@eion.network">support@eion.network</a> und nennen Sie Ihren Nickname. Wir löschen das Konto innerhalb von 30 Tagen und bestätigen es Ihnen.
 Was gelöscht wird

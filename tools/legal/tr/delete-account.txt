@@ -3,7 +3,7 @@ Uygulama: EION. Geliştirici: Oleksandr Chemerys, şahıs işletmesi sahibi (FOP
 1. seçenek - uygulamada
 EION'u açın ve hesabınıza giriş yapın.
 <b>Profil ayarları</b> bölümüne gidin (profil simgesi).
-<b>“Hesabı sil”</b> seçeneğini seçin ve şifrenizle onaylayın.
+<b>“Hesabı sil”</b> seçeneğini seçin ve şifrenizle onaylayın. Hesabınızın şifresi yoksa tek kullanımlık kodla veya Google ile yeniden oturum açarak onaylayın.
 2. seçenek - talep üzerine
 Uygulamaya erişemiyorsanız, hesapta kayıtlı adresten <a href="mailto:support@eion.network">support@eion.network</a> adresine takma adınızı belirterek yazın. Hesabı 30 gün içinde siler ve size onay göndeririz.
 Neler silinir

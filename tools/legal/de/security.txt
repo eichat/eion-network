@@ -1,5 +1,5 @@
 Sicherheit und Verschlüsselung
-Aktualisiert am 27. Dezember 2026.
+Aktualisiert am 29. Dezember 2026.
 Diese Seite erklärt, wie EION Ihre Unterhaltungen schützt: was verschlüsselt wird, mit welchen Algorithmen, was unser Server sehen kann und wo der Schutz endet. Wir nennen auch, was noch fehlt, damit Sie sich selbst ein Urteil bilden können.
 @4-20
 1. Schlüssel
@@ -22,7 +22,7 @@ wer wem wann schreibt (Metadaten);
 Gruppenmitgliedschaften;
 Name und Größe einer Datei, Länge und Wellenform einer Sprachnachricht;
 den Nickname des Absenders oder den Gruppennamen in der Push-Benachrichtigung, die Google (Firebase) zustellt, wenn Sie offline sind. Der Nachrichtentext steht nicht in der Benachrichtigung.
-Unverschlüsselt gespeichert werden <b>Kanäle</b> (sie sind öffentlich - Verschlüsselung würde nichts verbergen, aber Suche und Vorschau unbrauchbar machen), <b>Sticker</b> (gesendet wird nur der Shop-Code des Stickers) und <b>Gespräche mit dem Assistenten</b>, wenn er auf unserem Server läuft. Ein auf Ihr Telefon heruntergeladener Assistent läuft auf dem Telefon selbst; an unseren Server gehen nur Abfragen wie Wetter oder Wechselkurse.
+Unverschlüsselt gespeichert werden <b>Kanäle</b> (sie sind öffentlich - Verschlüsselung würde nichts verbergen, aber Suche und Vorschau unbrauchbar machen), <b>Sticker</b> (gesendet wird nur der Shop-Code des Stickers) und <b>Gespräche mit dem Assistenten</b>, wenn er auf unserem Server läuft. Ein auf Ihr Telefon heruntergeladener Assistent läuft auf dem Telefon selbst; an unseren Server gehen nur Abfragen wie Wetter oder Wechselkurse. Wenn Sie Ihr eigenes Modell verbinden, geht das Gespräch direkt an dessen Dienst, nicht über unseren Server (siehe <a href="/privacy/#own-model-en">Datenschutzerklärung</a>).
 4. Grenzen, die Sie kennen sollten
 <b>Noch keine Codes zur Schlüsselprüfung.</b> Öffentliche Schlüssel verteilt unser Server. Die Verschlüsselung schützt vor Datenbankdiebstahl und Zugriff von außen, aber derzeit können Sie nicht selbst prüfen, ob der Schlüssel Ihres Kontakts ausgetauscht wurde.
 <b>Keine Forward Secrecy.</b> Ein Geräteschlüssel ist langlebig: Wird er gestohlen, lässt sich damit entschlüsseln, was der Server noch speichert (bis zu 7 Tage bei Direktchats und 30 bei Gruppen).

@@ -1,5 +1,5 @@
 Bảo mật và mã hóa
-Cập nhật ngày 27 tháng Mười Hai năm 2026.
+Cập nhật ngày 29 tháng Mười Hai năm 2026.
 Trang này giải thích EION bảo vệ các cuộc trò chuyện của bạn như thế nào: những gì được mã hóa, bằng thuật toán nào, máy chủ của chúng tôi thấy được gì và sự bảo vệ dừng ở đâu. Chúng tôi cũng nêu những gì chưa có để bạn tự đánh giá.
 @4-20
 1. Khóa
@@ -22,7 +22,7 @@ ai viết cho ai và khi nào (siêu dữ liệu);
 thành phần của nhóm;
 tên và kích thước tệp, độ dài và dạng sóng của tin nhắn thoại;
 biệt danh người gửi hoặc tên nhóm trong thông báo đẩy mà Google (Firebase) chuyển tới khi bạn ngoại tuyến. Trong thông báo không có nội dung tin nhắn.
-Những gì được lưu không mã hóa: <b>kênh</b> (kênh là công khai - mã hóa sẽ không giấu được gì mà còn làm hỏng tìm kiếm và bản xem trước), <b>nhãn dán</b> (chỉ gửi mã của nhãn dán trong cửa hàng) và <b>cuộc trò chuyện với trợ lý</b> khi trợ lý chạy trên máy chủ của chúng tôi. Trợ lý tải về điện thoại chạy ngay trên điện thoại; chỉ những truy vấn như thời tiết hay tỷ giá mới đến máy chủ của chúng tôi.
+Những gì được lưu không mã hóa: <b>kênh</b> (kênh là công khai - mã hóa sẽ không giấu được gì mà còn làm hỏng tìm kiếm và bản xem trước), <b>nhãn dán</b> (chỉ gửi mã của nhãn dán trong cửa hàng) và <b>cuộc trò chuyện với trợ lý</b> khi trợ lý chạy trên máy chủ của chúng tôi. Trợ lý tải về điện thoại chạy ngay trên điện thoại; chỉ những truy vấn như thời tiết hay tỷ giá mới đến máy chủ của chúng tôi. Nếu bạn kết nối mô hình của riêng mình, cuộc trò chuyện được gửi thẳng tới dịch vụ của mô hình đó, không qua máy chủ của chúng tôi (xem <a href="/privacy/#own-model-en">Chính sách quyền riêng tư</a>).
 4. Những giới hạn bạn nên biết
 <b>Chưa có mã xác minh khóa.</b> Khóa công khai do máy chủ của chúng tôi phân phối. Mã hóa bảo vệ khỏi việc đánh cắp cơ sở dữ liệu và truy cập từ bên ngoài, nhưng hiện bạn chưa thể tự kiểm tra xem khóa của người kia có bị tráo hay không.
 <b>Không có bảo mật chuyển tiếp.</b> Khóa thiết bị là khóa dài hạn: nếu bị đánh cắp, nó có thể giải mã những gì máy chủ còn lưu (tối đa 7 ngày với trò chuyện riêng và 30 ngày với nhóm).

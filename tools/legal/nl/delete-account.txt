@@ -3,7 +3,7 @@ App: EION. Ontwikkelaar: Oleksandr Chemerys, individueel ondernemer (FOP), suppo
 Optie 1 - in de app
 Open EION en log in op uw account.
 Ga naar <b>Profielinstellingen</b> (profielpictogram).
-Kies <b>“Account verwijderen”</b> en bevestig met uw wachtwoord.
+Kies <b>“Account verwijderen”</b> en bevestig met uw wachtwoord. Heeft uw account geen wachtwoord, bevestig dan met een eenmalige code of door opnieuw in te loggen met Google.
 Optie 2 - op verzoek
 Als u geen toegang tot de app hebt, mail dan naar <a href="mailto:support@eion.network">support@eion.network</a> vanaf het e-mailadres dat aan het account is gekoppeld en vermeld uw bijnaam. Wij verwijderen het account binnen 30 dagen en sturen u een bevestiging.
 Wat wordt verwijderd

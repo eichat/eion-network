@@ -3,7 +3,7 @@ App: EION. Sviluppatore: Oleksandr Chemerys, imprenditore individuale (FOP), sup
 Opzione 1 - nell’app
 Apra EION e acceda al Suo account.
 Vada alle <b>impostazioni profilo</b> (icona del profilo).
-Scelga <b>«Elimina account»</b> e confermi con la password.
+Scelga <b>«Elimina account»</b> e confermi con la password. Se il Suo account non ha una password, confermi con un codice monouso o accedendo di nuovo con Google.
 Opzione 2 - su richiesta
 Se non può accedere all’app, scriva a <a href="mailto:support@eion.network">support@eion.network</a> dall’indirizzo associato all’account, indicando il Suo nickname. Elimineremo l’account entro 30 giorni e Le invieremo una conferma.
 Che cosa viene eliminato

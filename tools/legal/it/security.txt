@@ -1,5 +1,5 @@
 Sicurezza e crittografia
-Aggiornato il 27 dicembre 2026.
+Aggiornato il 29 dicembre 2026.
 Questa pagina spiega come EION protegge le Sue conversazioni: che cosa è crittografato, con quali algoritmi, che cosa può vedere il nostro server e dove finisce la protezione. Elenchiamo anche ciò che ancora manca, così può giudicare da sé.
 @4-20
 1. Chiavi
@@ -22,7 +22,7 @@ chi scrive a chi e quando (metadati);
 la composizione dei gruppi;
 nome e dimensione di un file, durata e forma d’onda di un messaggio vocale;
 il nickname del mittente o il nome del gruppo nella notifica push che Google (Firebase) recapita quando Lei è offline. Il testo del messaggio non è nella notifica.
-Sono conservati non crittografati i <b>canali</b> (sono pubblici - la crittografia non nasconderebbe nulla, ma comprometterebbe la ricerca e le anteprime), gli <b>sticker</b> (viene inviato solo il codice dello sticker nel negozio) e le <b>conversazioni con l’assistente</b> quando funziona sul nostro server. Un assistente scaricato sul telefono funziona sul telefono stesso; al nostro server arrivano solo le richieste di informazioni come il meteo o i tassi di cambio.
+Sono conservati non crittografati i <b>canali</b> (sono pubblici - la crittografia non nasconderebbe nulla, ma comprometterebbe la ricerca e le anteprime), gli <b>sticker</b> (viene inviato solo il codice dello sticker nel negozio) e le <b>conversazioni con l’assistente</b> quando funziona sul nostro server. Un assistente scaricato sul telefono funziona sul telefono stesso; al nostro server arrivano solo le richieste di informazioni come il meteo o i tassi di cambio. Se collega un Suo modello, la conversazione va direttamente al servizio di quel modello, senza passare dal nostro server (veda l’<a href="/privacy/#own-model-en">Informativa sulla privacy</a>).
 4. Limiti da conoscere
 <b>Non ci sono ancora codici di verifica delle chiavi.</b> Le chiavi pubbliche sono distribuite dal nostro server. La crittografia protegge dal furto del database e dall’accesso esterno, ma per ora non può controllare da sé che la chiave del Suo contatto non sia stata sostituita.
 <b>Non c’è forward secrecy.</b> La chiave di un dispositivo è a lungo termine: se viene rubata, può decifrare ciò che il server conserva ancora (fino a 7 giorni per le chat private e 30 per i gruppi).

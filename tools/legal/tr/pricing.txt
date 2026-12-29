@@ -1,5 +1,5 @@
 Fiyatlar
-Uygulama: EION - Android ve Linux için mesajlaşma uygulaması. Satıcı: Oleksandr Chemerys, şahıs işletmesi sahibi (FOP), support@eion.network
+Uygulama: EION - Android ve Linux için mesajlaşma uygulaması. Geliştirici: Oleksandr Chemerys, şahıs işletmesi sahibi (FOP), support@eion.network
 EION ücretsizdir: mesajlar, aramalar, gruplar ve kanallar için ücret alınmaz. Yalnızca ek özellikler ücretlidir ve uygulamanın iç birimi olan <b>jetonlarla</b> ödenir.
 Jeton
 Paket

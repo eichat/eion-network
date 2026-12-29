@@ -1,5 +1,5 @@
 Güvenlik ve şifreleme
-Güncelleme: 27 Aralık 2026.
+Güncelleme: 29 Aralık 2026.
 Bu sayfa EION'un yazışmalarınızı nasıl koruduğunu açıklar: nelerin, hangi algoritmalarla şifrelendiğini, sunucumuzun neleri görebildiğini ve korumanın nerede bittiğini. Kendiniz değerlendirebilmeniz için henüz olmayanları da listeliyoruz.
 @4-20
 1. Anahtarlar
@@ -22,7 +22,7 @@ kimin kime ne zaman yazdığı (meta veriler);
 grup üyeliği;
 dosyanın adı ve boyutu, sesli mesajın süresi ve dalga biçimi;
 siz çevrimdışıyken Google'ın (Firebase) ilettiği anlık bildirimdeki gönderen takma adı veya grup adı. Mesaj metni bildirimde yer almaz.
-Şifrelenmeden saklananlar: <b>kanallar</b> (herkese açıktırlar - şifreleme hiçbir şeyi gizlemez, ama aramayı ve önizlemeleri bozardı), <b>çıkartmalar</b> (yalnızca çıkartmanın mağazadaki kodu gönderilir) ve sunucumuzda çalıştığında <b>asistanla yapılan konuşmalar</b>. Telefonunuza indirilen asistan telefonun kendisinde çalışır; sunucumuza yalnızca hava durumu veya döviz kuru gibi sorgular gider.
+Şifrelenmeden saklananlar: <b>kanallar</b> (herkese açıktırlar - şifreleme hiçbir şeyi gizlemez, ama aramayı ve önizlemeleri bozardı), <b>çıkartmalar</b> (yalnızca çıkartmanın mağazadaki kodu gönderilir) ve sunucumuzda çalıştığında <b>asistanla yapılan konuşmalar</b>. Telefonunuza indirilen asistan telefonun kendisinde çalışır; sunucumuza yalnızca hava durumu veya döviz kuru gibi sorgular gider. Kendi modelinizi bağlarsanız konuşma, sunucumuza uğramadan doğrudan o modelin hizmetine gider (bkz. <a href="/privacy/#own-model-en">Gizlilik Politikası</a>).
 4. Bilmeniz gereken sınırlar
 <b>Henüz anahtar doğrulama kodları yok.</b> Açık anahtarları sunucumuz dağıtır. Şifreleme, veritabanının çalınmasına ve dışarıdan erişime karşı korur, ancak kişinizin anahtarının değiştirilmediğini şimdilik kendiniz kontrol edemezsiniz.
 <b>İleriye dönük gizlilik yok.</b> Cihaz anahtarı uzun ömürlüdür: çalınırsa, sunucunun hâlâ sakladıklarının şifresini çözebilir (birebir sohbetlerde 7, gruplarda 30 güne kadar).

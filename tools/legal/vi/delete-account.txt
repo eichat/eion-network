@@ -3,7 +3,7 @@ Xóa tài khoản và dữ liệu
 Cách 1 - trong ứng dụng
 Mở EION và đăng nhập vào tài khoản của bạn.
 Vào <b>cài đặt hồ sơ</b> (biểu tượng hồ sơ).
-Chọn <b>"Xóa tài khoản"</b> và xác nhận bằng mật khẩu.
+Chọn <b>"Xóa tài khoản"</b> và xác nhận bằng mật khẩu. Nếu tài khoản không có mật khẩu, hãy xác nhận bằng mã dùng một lần hoặc đăng nhập lại bằng Google.
 Cách 2 - gửi yêu cầu
 Nếu bạn không truy cập được ứng dụng, hãy gửi email tới <a href="mailto:support@eion.network">support@eion.network</a> từ địa chỉ gắn với tài khoản và ghi rõ biệt danh của bạn. Chúng tôi sẽ xóa tài khoản trong vòng 30 ngày và gửi xác nhận cho bạn.
 Những gì bị xóa

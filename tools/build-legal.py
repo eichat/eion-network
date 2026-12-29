@@ -87,6 +87,7 @@ def build():
             loc = json.loads(rd('locales', 'en.json')); loc.update(json.loads(rd('locales', f'{l}.json')))
             sec = uk_sec if l == 'uk' else translated(l, page, parts, loc)
             sec = re.sub(r'id="([\w-]+)-en"', r'id="\1"', sec)
+            sec = re.sub(r'(href="[^"]*#[\w-]+)-en"', r'\1"', sec)
             for x in PAGES:
                 sec = sec.replace(f'href="/{x}/', f'href="/{l}/{x}/')
             title = re.sub(r'<[^>]+>', '', re.search(r'<h1[^>]*>(.*?)</h1>', sec, re.S)[1]).strip() + ' - EION'

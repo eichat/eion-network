@@ -16,19 +16,19 @@
   "f2_desc": "Soruları yanıtlar, taslak yazar, çevirir, fotoğrafları ve metin dosyalarını okur.",
   "f3_title": "HD Görüntülü Aramalar",
   "f3_desc": "Sınırsız ve ücretsiz sesli ve görüntülü arama.",
-  "f4_title": "Gruplar",
+  "f4_title": "Gruplar ve kanallar",
   "f4_desc": "Roller, yorumlar, tepkiler, ücretli abonelikler, YouTube ve Twitch canlı yayınları.",
   "f5_title": "Uçtan uca şifreleme",
-  "f5_desc": "Özel sohbetleri ve grupları yalnızca siz ve konuştuğunuz kişiler okuyabilir, aramaları yalnızca siz duyabilirsiniz. Anahtar cihazınızda kalır, sunucu yalnızca şifreli metni görür. Kanallar herkese açık olduğu için şifrelenmez.",
+  "f5_desc": "Özel sohbetleri ve grupları yalnızca siz ve konuştuğunuz kişiler okuyabilir, aramaları da yalnızca siz ve onlar duyabilir. Anahtar cihazınızda kalır, sunucu yalnızca şifreli metni görür. Kanallar herkese açık olduğu için şifrelenmez.",
   "f6_title": "Jeton",
   "f6_desc": "Premium, çıkartma paketleri ve ücretli kanallar için bir iç para birimi; kullanıcılar arası transferler de var. Kendi çıkartma paketinizi mağazada yayımlayıp her satıştan %70 alabilirsiniz.",
   "dl_label": "Uygulamayı Al",
   "dl_title": "<span>EION</span>'u İndir",
   "dl_soon": "Yakında",
-  "dl_qr": "Telefonunun kamerasını buraya tut",
+  "dl_qr": "Telefonunuzun kamerasını buraya tutun",
   "dl_news": "iOS ve Windows sürümlerini kanalımızda duyuracağız:",
   "dl_check": "İndirilen dosyayı doğrula",
-  "dl_check_text": "Dosyanın SHA-256 sağlama toplamını bununla karşılaştır. Farklıysa dosyayı yükleme.",
+  "dl_check_text": "Dosyanızın SHA-256 sağlama toplamını bununla karşılaştırın. Farklıysa dosyayı yüklemeyin.",
   "tok_label": "Jeton",
   "tok_title": "<span>Jeton</span>",
   "tok_free": "Günlük ücretsiz hak",
@@ -57,7 +57,7 @@
   "rm_1_1": "Android ve Linux uygulamaları",
   "rm_1_2": "Sohbetler, gruplar, kanallar, yayınlar",
   "rm_1_3": "Şifreli aramalar, yapay zekâ asistanı",
-  "rm_1_4": "Coin, premium, çıkartma mağazası",
+  "rm_1_4": "Jeton, premium, çıkartma mağazası",
   "rm_ph2": "Aşama 2 - tamamlandı",
   "rm_h2": "Sürüm 1.0",
   "rm_2_1": "Google Play’de yayınlama",
@@ -82,7 +82,7 @@
   "faq": [
     {
       "q": "EION nedir?",
-      "a": "Bir mesajlaşma uygulaması: sohbetler, gruplar, yorumlu ve yayınlı kanallar, şifreli aramalar, yerleşik yapay zekâ asistanı ve uygulama içi coin’ler."
+      "a": "Bir mesajlaşma uygulaması: sohbetler, gruplar, yorumlu ve yayınlı kanallar, şifreli aramalar, yerleşik yapay zekâ asistanı ve uygulama içi jetonlar."
     },
     {
       "q": "EION ücretsiz mi?",
@@ -90,11 +90,11 @@
     },
     {
       "q": "Mesajlarım şifreli mi?",
-      "a": "<p>Evet, özel sohbetler, gruplar ve aramalar uçtan uca şifrelidir.</p><p><b>Şifreli:</b></p><ul><li>Özel sohbetler ve gruplar: metin, fotoğraf, video, sesli mesaj, belge</li><li>Aramalar</li></ul><p><b>Şifreli değil:</b></p><ul><li>Kanallar: herkese açıktır, isteyen abone olabilir</li><li>Sunucumuzdan yanıt verdiğinde asistanla konuşmalar</li><li>255’ten fazla cihazın olduğu veya birinin eski EION sürümü kullandığı gruplar</li></ul><p><b>Henüz olmayanlar:</b></p><ul><li>Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendin kontrol edemezsin</li><li>Bağımsız güvenlik denetimi</li><li>İleri gizlilik: çalınan bir cihaz anahtarıyla sunucuda hâlâ duranların şifresi çözülebilir</li></ul><p><a href=\"/security/\">Nasıl şifreliyoruz</a></p>"
+      "a": "<p>Evet, özel sohbetler, gruplar ve aramalar uçtan uca şifrelidir.</p><p><b>Şifreli:</b></p><ul><li>Özel sohbetler ve gruplar: metin, fotoğraf, video, sesli mesaj, belge</li><li>Aramalar</li></ul><p><b>Şifreli değil:</b></p><ul><li>Kanallar: herkese açıktır, isteyen abone olabilir</li><li>Sunucumuzdan yanıt verdiğinde asistanla konuşmalar</li><li>255’ten fazla cihazın olduğu veya birinin eski EION sürümü kullandığı gruplar</li></ul><p><b>Henüz olmayanlar:</b></p><ul><li>Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendiniz kontrol edemezsiniz</li><li>Bağımsız güvenlik denetimi</li><li>İleri gizlilik: çalınan bir cihaz anahtarıyla sunucuda hâlâ duranların şifresi çözülebilir</li></ul><p><a href=\"/security/\">Nasıl şifreliyoruz</a></p>"
     },
     {
       "q": "Jeton nedir?",
-      "a": "Uygulamanın iç para birimi: premium, çıkartma paketleri, ücretli kanal abonelikleri, kullanıcılar arası transferler ve günlük ücretsiz hakkın üstündeki her şey - yapay zekâ istekleri, yüklemeler, otomatik çeviri. Kayıt olunca 🪙 50 verilir. Bunlar para da kripto para da değildir ve şu an paraya çevrilemez; kazanılan coinlerin çekilmesi planlanıyor. Davet ettiğiniz her arkadaşın satın alımlarının %10'unu 12 ay boyunca kazanılmış jeton olarak alırsınız."
+      "a": "Uygulamanın iç para birimi: premium, çıkartma paketleri, ücretli kanal abonelikleri, kullanıcılar arası transferler ve günlük ücretsiz hakkın üstündeki her şey - yapay zekâ istekleri, yüklemeler, otomatik çeviri. Kayıt olunca 🪙 50 verilir. Bunlar para da kripto para da değildir ve şu an paraya çevrilemez; kazanılan jetonların çekilmesi planlanıyor. Davet ettiğiniz her arkadaşın satın alımlarının %10'unu 12 ay boyunca kazanılmış jeton olarak alırsınız."
     },
     {
       "q": "Hangi platformlar destekleniyor?",
@@ -156,16 +156,16 @@
   "nav_dome": "KUBBE",
   "dome_label": "Oyun",
   "dome_title": "KUBBE: <span>EION içinde bir oyun</span>",
-  "dome_desc": "Kubbe altında bir şehir, kurnaz olanın hayatta kaldığı sokaklar ve kendi dövüşçün. Varoşlarda zayıf bir acemi olarak başla, Sanayi bölgesine kadar yüksel. Oynamak ücretsiz.",
+  "dome_desc": "Kubbe altında bir şehir, kurnaz olanın hayatta kaldığı sokaklar ve kendi dövüşçünüz. Varoşlarda zayıf bir acemi olarak başlayın, Sanayi bölgesine kadar yükselin. Oynamak ücretsiz.",
   "d1_title": "Sıra tabanlı dövüşler",
-  "d1_desc": "Vuruş, kaçınma, atış ve geri çekilme aksiyon puanı harcar; hızlı parmaklar değil, akıl kazanır. Botlarla ve farelerle, arkadaşlarınla veya diğer oyuncularla dövüş.",
+  "d1_desc": "Vuruş, kaçınma, atış ve geri çekilme aksiyon puanı harcar; hızlı parmaklar değil, akıl kazanır. Botlarla ve farelerle, arkadaşlarınızla veya diğer oyuncularla dövüşün.",
   "d2_title": "Eşya ve büyü",
-  "d2_desc": "Silahlar, giysiler, takılar ve büyüler. Dövüşçü, nişancı veya büyücü ol. Eşyalar bulunabilir, satın alınabilir veya diğer oyunculara satılabilir.",
+  "d2_desc": "Silahlar, giysiler, takılar ve büyüler. Dövüşçü, nişancı veya büyücü olun. Eşyalar bulunabilir, satın alınabilir veya diğer oyunculara satılabilir.",
   "d3_title": "Çeteler",
-  "d3_desc": "Kendi bayrağı, amblemi ve sohbeti olan çeteni kur.",
+  "d3_desc": "Kendi bayrağı, amblemi ve sohbeti olan çetenizi kurun.",
   "d4_title": "Karakteri olan bir şehir",
-  "d4_desc": "Buluntularla dolu bir çöplük, atölye, arena, günlük görevler, renkli dükkâncılar ve sana söylemeyeceğimiz sırlar.",
-  "dome_how": "Nasıl başlanır: EION’u aç, üstteki 🎮 simgesine dokun ve KUBBE’yi seç.",
+  "d4_desc": "Buluntularla dolu bir çöplük, atölye, arena, günlük görevler, renkli dükkâncılar ve size söylemeyeceğimiz sırlar.",
+  "dome_how": "Nasıl başlanır: EION’u açın, üstteki 🎮 simgesine dokunun ve KUBBE’yi seçin.",
   "dome_more": "Oyun hakkında daha fazlası",
   "hero_other": "Diğer platformlar",
   "rm_ready": "Tamamlananlar",
@@ -216,9 +216,9 @@
   "enc_srv1": "Kimin kime ne zaman yazdığını, kimin hangi grupta olduğunu",
   "enc_srv2": "Dosyanın adını ve boyutunu, sesli mesajın süresini",
   "enc_todo": "Henüz olmayanlar",
-  "enc_todo1": "Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendin kontrol edemezsin",
+  "enc_todo1": "Doğrulama kodları: kişinin anahtarının değiştirilmediğini şimdilik kendiniz kontrol edemezsiniz",
   "enc_todo2": "Bağımsız güvenlik denetimi",
-  "enc_you": "Senin cihazın",
+  "enc_you": "Sizin cihazınız",
   "enc_peer": "Karşı tarafın cihazı",
   "enc_server": "EION sunucusu",
   "enc_key": "Anahtar burada",

@@ -1,5 +1,5 @@
 कीमतें
-ऐप: EION - Android और Linux के लिए मैसेंजर। विक्रेता: Oleksandr Chemerys, व्यक्तिगत उद्यमी (FOP), support@eion.network
+ऐप: EION - Android और Linux के लिए मैसेंजर। डेवलपर: Oleksandr Chemerys, व्यक्तिगत उद्यमी (FOP), support@eion.network
 EION निःशुल्क है: संदेश, कॉल, समूह और चैनल के लिए कुछ नहीं देना पड़ता। केवल अतिरिक्त सुविधाओं का भुगतान होता है, और वह <b>सिक्कों</b> से - ये ऐप की आंतरिक इकाइयां हैं।
 सिक्के
 पैक

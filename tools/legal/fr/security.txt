@@ -1,5 +1,5 @@
 Sécurité et chiffrement
-Mis à jour le 27 décembre 2026.
+Mis à jour le 29 décembre 2026.
 Cette page explique comment EION protège vos conversations : ce qui est chiffré, avec quels algorithmes, ce que notre serveur peut voir et où s’arrête la protection. Nous indiquons aussi ce qui n’existe pas encore, pour que vous puissiez juger par vous-même.
 @4-20
 1. Clés
@@ -22,7 +22,7 @@ qui écrit à qui et quand (métadonnées) ;
 la composition des groupes ;
 le nom et la taille d’un fichier, la durée et la forme d’onde d’un message vocal ;
 le pseudo de l’expéditeur ou le nom du groupe dans la notification push que Google (Firebase) distribue lorsque vous êtes hors ligne. Le texte du message ne figure pas dans la notification.
-Sont stockés non chiffrés : <b>les chaînes</b> (elles sont publiques - le chiffrement ne cacherait rien, mais empêcherait la recherche et les aperçus), <b>les stickers</b> (seul le code du sticker dans la boutique est envoyé) et <b>les conversations avec l’assistant</b> lorsqu’il fonctionne sur notre serveur. Un assistant téléchargé sur votre téléphone fonctionne sur le téléphone lui-même ; seules les recherches d’informations comme la météo ou les taux de change passent par notre serveur.
+Sont stockés non chiffrés : <b>les chaînes</b> (elles sont publiques - le chiffrement ne cacherait rien, mais empêcherait la recherche et les aperçus), <b>les stickers</b> (seul le code du sticker dans la boutique est envoyé) et <b>les conversations avec l’assistant</b> lorsqu’il fonctionne sur notre serveur. Un assistant téléchargé sur votre téléphone fonctionne sur le téléphone lui-même ; seules les recherches d’informations comme la météo ou les taux de change passent par notre serveur. Si vous connectez votre propre modèle, la conversation va directement au service de ce modèle, sans passer par notre serveur (voir la <a href="/privacy/#own-model-en">Politique de confidentialité</a>).
 4. Limites à connaître
 <b>Pas encore de codes de vérification des clés.</b> Les clés publiques sont distribuées par notre serveur. Le chiffrement protège contre le vol de la base de données et les accès extérieurs, mais pour l’instant vous ne pouvez pas vérifier vous-même que la clé de votre contact n’a pas été remplacée.
 <b>Pas de confidentialité persistante.</b> La clé d’un appareil est durable : si elle est volée, elle peut déchiffrer ce que le serveur conserve encore (jusqu’à 7 jours pour les discussions privées et 30 pour les groupes).

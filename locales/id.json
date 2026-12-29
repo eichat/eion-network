@@ -16,7 +16,7 @@
   "f2_desc": "Menjawab pertanyaan, menulis draf, menerjemahkan, membaca foto dan file teks.",
   "f3_title": "Panggilan Video HD",
   "f3_desc": "Audio dan video tanpa batas dan tanpa biaya.",
-  "f4_title": "Grup",
+  "f4_title": "Grup dan kanal",
   "f4_desc": "Peran, komentar, reaksi, langganan berbayar, serta siaran langsung YouTube dan Twitch.",
   "f5_title": "Enkripsi ujung ke ujung",
   "f5_desc": "Hanya Anda dan lawan bicara yang dapat membaca obrolan pribadi dan grup atau mendengar panggilan. Kunci tetap di perangkat Anda, server hanya melihat teks terenkripsi. Kanal terbuka karena bersifat publik.",
@@ -90,18 +90,18 @@
     },
     {
       "q": "Apakah pesan saya terenkripsi?",
-      "a": "<p>Ya, chat pribadi, grup, dan panggilan dienkripsi ujung ke ujung.</p><p><b>Terenkripsi:</b></p><ul><li>Chat pribadi dan grup: teks, foto, video, pesan suara, dokumen</li><li>Panggilan</li></ul><p><b>Tidak terenkripsi:</b></p><ul><li>Kanal: bersifat publik dan siapa pun bisa berlangganan</li><li>Percakapan dengan asisten saat ia menjawab dari server kami</li><li>Grup dengan lebih dari 255 perangkat atau yang anggotanya memakai versi EION lama</li></ul><p><b>Yang belum ada:</b></p><ul><li>Kode verifikasi: untuk saat ini Anda belum bisa memeriksa sendiri apakah kunci kontak Anda telah ditukar</li><li>Audit keamanan independen</li><li>Forward secrecy: kunci perangkat yang dicuri dapat mendekripsi apa yang masih disimpan server</li></ul><p><a href=\"/security/\">Cara kami mengenkripsi</a></p>"
+      "a": "<p>Ya, obrolan pribadi, grup, dan panggilan dienkripsi ujung ke ujung.</p><p><b>Terenkripsi:</b></p><ul><li>Obrolan pribadi dan grup: teks, foto, video, pesan suara, dokumen</li><li>Panggilan</li></ul><p><b>Tidak terenkripsi:</b></p><ul><li>Kanal: bersifat publik dan siapa pun bisa berlangganan</li><li>Percakapan dengan asisten saat ia menjawab dari server kami</li><li>Grup dengan lebih dari 255 perangkat atau yang anggotanya memakai versi EION lama</li></ul><p><b>Yang belum ada:</b></p><ul><li>Kode verifikasi: untuk saat ini Anda belum bisa memeriksa sendiri apakah kunci kontak Anda telah ditukar</li><li>Audit keamanan independen</li><li>Forward secrecy: kunci perangkat yang dicuri dapat mendekripsi apa yang masih disimpan server</li></ul><p><a href=\"/security/\">Cara kami mengenkripsi</a></p>"
     },
     {
       "q": "Apa itu koin EION?",
-      "a": "Mata uang internal aplikasi: premium, paket stiker, langganan kanal berbayar, transfer antar pengguna, dan segala sesuatu di atas jatah gratis harian - permintaan AI, unggahan, terjemahan otomatis. Pendaftaran memberi 🪙 50. Ini bukan uang dan bukan mata uang kripto, dan saat ini belum dapat ditukar dengan uang; pencairan koin yang diperoleh sedang direncanakan. Untuk setiap teman yang Anda undang, Anda mendapat 10% dari pembeliannya selama 12 bulan, sebagai koin hasil."
+      "a": "Mata uang internal aplikasi: premium, paket stiker, langganan kanal berbayar, transfer antarpengguna, dan segala sesuatu di atas jatah gratis harian - permintaan AI, unggahan, terjemahan otomatis. Pendaftaran memberi 🪙 50. Ini bukan uang dan bukan mata uang kripto, dan saat ini belum dapat ditukar dengan uang; pencairan koin yang diperoleh sedang direncanakan. Untuk setiap teman yang Anda undang, Anda mendapat 10% dari pembeliannya selama 12 bulan, dalam bentuk koin yang diperoleh."
     },
     {
       "q": "Platform apa saja yang didukung?",
       "a": "Android - di Google Play, atau APK dari situs ini untuk ponsel tanpa Google Play. Linux - AppImage / .deb. iOS dan Windows direncanakan."
     }
   ],
-  "footer_tagline": "Bicara. Berbagi. Datamu milikmu.",
+  "footer_tagline": "Bicara. Berbagi. Data Anda milik Anda.",
   "footer_support": "Dukungan",
   "intro_sub": "jaringan yang menghubungkan",
   "intro_skip": "lewati ↓",
@@ -137,7 +137,7 @@
   "tok_protect_v": "memindahkan koin butuh kata sandi akun",
   "tok_translate": "Terjemahan",
   "tok_translate_v": "Android - di ponsel, tanpa batas · Linux - 200 per hari, lalu 🪙 1 / 10",
-  "prem_f8": "Terjemahan otomatis chat; di Linux 1000 terjemahan per hari, bukan 200",
+  "prem_f8": "Terjemahan otomatis obrolan; di Linux 1000 terjemahan per hari, bukan 200",
   "rm_done": "sudah jalan",
   "rm_wip": "sedang dikerjakan",
   "rm_todo": "direncanakan",
@@ -156,13 +156,13 @@
   "nav_dome": "KUBAH",
   "dome_label": "Game",
   "dome_title": "KUBAH: <span>game di dalam EION</span>",
-  "dome_desc": "Kota di bawah kubah, jalanan tempat yang cerdik bertahan, dan petarung milikmu sendiri. Mulailah sebagai pemula lemah di Kawasan Kumuh dan capai Kawasan industri. Gratis dimainkan.",
+  "dome_desc": "Kota di bawah kubah, jalanan tempat yang cerdik bertahan, dan petarung milik Anda sendiri. Mulailah sebagai pemula lemah di Kawasan Kumuh dan capai Kawasan industri. Gratis dimainkan.",
   "d1_title": "Pertarungan bergiliran",
   "d1_desc": "Pukulan, elakan, lemparan, dan mundur memakai poin aksi, jadi otak mengalahkan kecepatan jari. Lawan bot dan tikus, teman, atau pemain lain.",
   "d2_title": "Perlengkapan dan sihir",
   "d2_desc": "Senjata, pakaian, perhiasan, dan mantra. Jadilah petarung, penembak, atau penyihir. Barang bisa ditemukan, dibeli, atau dijual ke pemain lain.",
   "d3_title": "Geng",
-  "d3_desc": "Bangun gengmu sendiri dengan bendera, lambang, dan obrolan sendiri.",
+  "d3_desc": "Bangun geng Anda sendiri dengan bendera, lambang, dan obrolan sendiri.",
   "d4_title": "Kota yang berkarakter",
   "d4_desc": "Tempat sampah penuh temuan, bengkel, arena, tugas harian, pemilik toko yang unik, dan rahasia yang tidak akan kami ceritakan.",
   "dome_how": "Cara mulai: buka EION, ketuk 🎮 di atas, lalu pilih KUBAH.",
@@ -204,9 +204,9 @@
   "coins_lead": "Stiker, kanal berbayar, dan semua yang melebihi jatah gratis. 100 🪙 ≈ $1.",
   "paid_month": "/ bulan",
   "paid_year": "/ tahun",
-  "enc_lead": "Ya, chat pribadi, grup, dan panggilan dienkripsi ujung ke ujung.",
+  "enc_lead": "Ya, obrolan pribadi, grup, dan panggilan dienkripsi ujung ke ujung.",
   "enc_yes": "Terenkripsi",
-  "enc_yes1": "Chat pribadi dan grup: teks, foto, video, pesan suara, dokumen",
+  "enc_yes1": "Obrolan pribadi dan grup: teks, foto, video, pesan suara, dokumen",
   "enc_yes2": "Panggilan",
   "enc_no": "Tidak terenkripsi",
   "enc_no1": "Kanal: bersifat publik dan siapa pun bisa berlangganan",

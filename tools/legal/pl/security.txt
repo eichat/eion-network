@@ -1,5 +1,5 @@
 Bezpieczeństwo i szyfrowanie
-Zaktualizowano 27 grudnia 2026 r.
+Zaktualizowano 29 grudnia 2026 r.
 Ta strona wyjaśnia, jak EION chroni Twoje rozmowy: co jest szyfrowane, jakimi algorytmami, co może zobaczyć nasz serwer i gdzie kończy się ochrona. Wymieniamy też to, czego jeszcze nie ma, aby każdy mógł ocenić to samodzielnie.
 @4-20
 1. Klucze
@@ -22,7 +22,7 @@ kto do kogo pisze i kiedy (metadane);
 skład grup;
 nazwa i rozmiar pliku, długość wiadomości głosowej i jej wykres dźwięku;
 nick nadawcy lub nazwa grupy w powiadomieniu push, które Google (Firebase) dostarcza, gdy jesteś offline. Treści wiadomości nie ma w powiadomieniu.
-Bez szyfrowania przechowywane są <b>kanały</b> (są publiczne - szyfrowanie niczego by nie ukryło, a uniemożliwiłoby wyszukiwanie i podgląd), <b>naklejki</b> (wysyłany jest tylko kod naklejki ze sklepu) oraz <b>rozmowy z asystentem</b>, gdy działa on na naszym serwerze. Asystent pobrany na telefon działa na samym telefonie; na nasz serwer trafiają tylko zapytania, na przykład o pogodę lub kursy walut.
+Bez szyfrowania przechowywane są <b>kanały</b> (są publiczne - szyfrowanie niczego by nie ukryło, a uniemożliwiłoby wyszukiwanie i podgląd), <b>naklejki</b> (wysyłany jest tylko kod naklejki ze sklepu) oraz <b>rozmowy z asystentem</b>, gdy działa on na naszym serwerze. Asystent pobrany na telefon działa na samym telefonie; na nasz serwer trafiają tylko zapytania, na przykład o pogodę lub kursy walut. Jeśli podłączysz własny model, rozmowa trafia bezpośrednio do usługi tego modelu, z pominięciem naszego serwera (zob. <a href="/privacy/#own-model-en">Politykę prywatności</a>).
 4. Ograniczenia, o których warto wiedzieć
 <b>Nie ma jeszcze kodów weryfikacyjnych kluczy.</b> Klucze publiczne rozsyła nasz serwer. Szyfrowanie chroni przed kradzieżą bazy danych i dostępem z zewnątrz, ale na razie nie możesz samodzielnie sprawdzić, czy klucz rozmówcy nie został podmieniony.
 <b>Nie ma utajniania z wyprzedzeniem.</b> Klucz urządzenia jest długoterminowy: jeśli zostanie skradziony, można nim odszyfrować to, co serwer jeszcze przechowuje (do 7 dni w czatach prywatnych i 30 w grupach).

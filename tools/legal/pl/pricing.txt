@@ -1,5 +1,5 @@
 Cennik
-Aplikacja: EION - komunikator na Androida i Linuksa. Sprzedawca: Oleksandr Chemerys, indywidualny przedsiębiorca (FOP), support@eion.network
+Aplikacja: EION - komunikator na Androida i Linuksa. Deweloper: Oleksandr Chemerys, indywidualny przedsiębiorca (FOP), support@eion.network
 EION jest bezpłatny: wiadomości, połączenia, grupy i kanały nic nie kosztują. Płatne są tylko funkcje dodatkowe, za które płaci się <b>monetami</b> - wewnętrznymi jednostkami aplikacji.
 Monety
 Pakiet

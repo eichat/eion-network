@@ -1,5 +1,5 @@
 Prezzi
-App: EION - un messenger per Android e Linux. Venditore: Oleksandr Chemerys, imprenditore individuale (FOP), support@eion.network
+App: EION - un messenger per Android e Linux. Sviluppatore: Oleksandr Chemerys, imprenditore individuale (FOP), support@eion.network
 EION è gratuito: messaggi, chiamate, gruppi e canali non costano nulla. Si pagano solo le funzioni aggiuntive, con le <b>monete</b> - le unità interne dell’app.
 Monete
 Pacchetto

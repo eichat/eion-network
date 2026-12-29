@@ -12,11 +12,11 @@
   "feat_title": "Lahat ng kailangan mo <span>sa isang app</span>",
   "f1_title": "Mga chat",
   "f1_desc": "Text, larawan, video, file at voice message. Mga reply, reaction, pag-forward at mabilis na paghahanap.",
-  "f2_title": "Katulong na AI",
+  "f2_title": "AI assistant",
   "f2_desc": "Sumasagot sa mga tanong, gumagawa ng draft, nagsasalin, nagbabasa ng larawan at text file.",
   "f3_title": "Mga HD video call",
   "f3_desc": "Audio at video na walang limitasyon at walang bayad.",
-  "f4_title": "Mga Grupo",
+  "f4_title": "Mga Grupo at Channel",
   "f4_desc": "Mga role, komento, reaction, bayad na subscription at live stream mula sa YouTube at Twitch.",
   "f5_title": "End-to-end na pag-encrypt",
   "f5_desc": "Ikaw at ang mga kausap mo lang ang makakabasa ng pribadong chat at grupo o makakarinig ng mga tawag. Nananatili ang susi sa iyong device at naka-encrypt na text lang ang nakikita ng server. Bukas ang mga channel dahil pampubliko ang mga ito.",
@@ -94,7 +94,7 @@
     },
     {
       "q": "Ano ang coins?",
-      "a": "Panloob na pera ng app: premium, mga sticker pack, bayad na subscription sa channel, paglilipat sa pagitan ng mga user, at lahat ng lampas sa libreng pang-araw-araw na alawans - kahilingan sa AI, upload, awtomatikong pagsasalin. Sa pagpaparehistro ay 🪙 50. Hindi ito pera ni cryptocurrency, at sa ngayon ay hindi ito mapapalitan ng pera; nakaplano ang pag-withdraw ng kinitang coin. Sa bawat kaibigang inimbitahan mo, makakakuha ka ng 10% ng kanyang mga binili sa loob ng 12 buwan, bilang kinitang coin."
+      "a": "Panloob na pera ng app: premium, mga sticker pack, bayad na subscription sa channel, paglilipat sa pagitan ng mga user, at lahat ng lampas sa libreng pang-araw-araw na alawans - kahilingan sa AI, upload, awtomatikong pagsasalin. May 🪙 50 ka sa pagrehistro. Hindi ito pera ni cryptocurrency, at sa ngayon ay hindi ito mapapalitan ng pera; nakaplano ang pag-withdraw ng kinitang coin. Sa bawat kaibigang inimbitahan mo, makakakuha ka ng 10% ng kanyang mga binili sa loob ng 12 buwan, bilang kinitang coin."
     },
     {
       "q": "Anong mga platform ang suportado?",
@@ -126,7 +126,7 @@
   "tok_disclaimer": "Sa ngayon, ang coins ay panloob na yunit ng pagtutuos ng serbisyo. Hindi ito pera, sekyuridad o cryptocurrency. Sa ngayon ay hindi ito mapapalitan ng pera; nakaplano ang pag-withdraw ng kinitang coins. Ang pahinang ito ay hindi alok na mamuhunan.",
   "footer_privacy": "Patakaran sa Privacy",
   "footer_terms": "Mga Tuntunin ng Paggamit",
-  "footer_delete": "Burahin ang account",
+  "footer_delete": "Tanggalin ang account",
   "footer_security": "Seguridad",
   "cookie_text": "Gumagamit kami ng Google Analytics para bilangin ang mga pagbisita sa site na ito. Ang app mismo ay walang analytics.",
   "cookie_ok": "Tanggapin",
@@ -157,7 +157,7 @@
   "dome_label": "Laro",
   "dome_title": "SIMBORYO: <span>laro sa loob ng EION</span>",
   "dome_desc": "Isang lungsod sa ilalim ng simboryo, mga kalyeng ang tuso ang nabubuhay, at sarili mong mandirigma. Magsimula bilang mahinang baguhan sa Iskwater at umabot sa Industriyal na sona. Libreng laruin.",
-  "d1_title": "Salitang laban",
+  "d1_title": "Turn-based na laban",
   "d1_desc": "May katumbas na action points ang suntok, iwas, hagis at atras, kaya utak ang panalo, hindi bilis ng daliri. Labanan ang mga bot at daga, kaibigan o ibang manlalaro.",
   "d2_title": "Gamit at mahika",
   "d2_desc": "Mga sandata, damit, alahas at engkanto. Maging mambubuno, mamamaril o salamangkero. Ang gamit ay puwedeng mahanap, mabili o maibenta sa ibang manlalaro.",

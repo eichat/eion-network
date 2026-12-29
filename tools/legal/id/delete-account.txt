@@ -3,7 +3,7 @@ Aplikasi: EION. Pengembang: Oleksandr Chemerys, pengusaha perorangan (FOP), supp
 Opsi 1 - di aplikasi
 Buka EION dan masuk ke akun Anda.
 Buka <b>pengaturan profil</b> (ikon profil).
-Pilih <b>"Hapus akun"</b> dan konfirmasi dengan kata sandi Anda.
+Pilih <b>"Hapus akun"</b> dan konfirmasi dengan kata sandi Anda. Jika akun Anda tidak memiliki kata sandi, konfirmasi dengan kode sekali pakai atau dengan masuk lagi melalui Google.
 Opsi 2 - melalui permintaan
 Jika Anda tidak dapat mengakses aplikasi, kirim email ke <a href="mailto:support@eion.network">support@eion.network</a> dari alamat yang tercantum di akun, dengan menyebutkan nama panggilan Anda. Kami akan menghapus akun dalam waktu 30 hari dan mengirimkan konfirmasi kepada Anda.
 Apa yang dihapus

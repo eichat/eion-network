@@ -1,5 +1,5 @@
 Bảng giá
-Ứng dụng: EION - ứng dụng nhắn tin cho Android và Linux. Người bán: Oleksandr Chemerys, cá nhân kinh doanh (FOP), support@eion.network
+Ứng dụng: EION - ứng dụng nhắn tin cho Android và Linux. Nhà phát triển: Oleksandr Chemerys, cá nhân kinh doanh (FOP), support@eion.network
 EION miễn phí: tin nhắn, cuộc gọi, nhóm và kênh không mất tiền. Chỉ các tính năng bổ sung là có phí, trả bằng <b>xu</b> - đơn vị nội bộ của ứng dụng.
 Xu
 Gói
