@@ -1,0 +1,160 @@
+<!-- Згенеровано tools/build-legal.py - не правити вручну. -->
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Безопасность и шифрование - EION</title>
+<meta name="description" content="Эта страница объясняет, как EION защищает вашу переписку: что шифруется, какими алгоритмами, что видит наш сервер и где защита заканчивается. Мы также пише">
+<link rel="canonical" href="https://eion.network/ru/security/">
+<meta property="og:title" content="Безопасность и шифрование - EION">
+<meta property="og:description" content="Эта страница объясняет, как EION защищает вашу переписку: что шифруется, какими алгоритмами, что видит наш сервер и где защита заканчивается. Мы также пише">
+<meta property="og:url" content="https://eion.network/ru/security/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EION">
+<meta property="og:image" content="https://eion.network/img/og/ru.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{--neon:#00d4ff;--bg:#020c14;--bg2:#0a1628;--text:#e8f4f8;--text2:#7ab8cc;--line:rgba(0,212,255,.16);--card:rgba(10,22,40,.5)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Onest',system-ui,-apple-system,sans-serif;line-height:1.72;font-size:16px}
+.glow{position:fixed;top:-40vh;left:50%;transform:translateX(-50%);width:120vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at center,rgba(0,212,255,.08),transparent 62%)}
+.wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 22px 90px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;
+  letter-spacing:.14em;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.brand:hover{color:var(--neon)}
+.lang{display:flex;gap:8px}
+.lang button{font:inherit;font-size:13px;padding:7px 15px;border:1px solid var(--line);background:var(--card);
+  color:var(--text2);border-radius:9px;cursor:pointer;transition:.2s}
+.lang button:hover{color:var(--neon);border-color:var(--neon)}
+.lang button[aria-pressed="true"]{background:var(--neon);border-color:var(--neon);color:#02121c;font-weight:600}
+h1{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.01em;
+  margin:26px 0 6px;line-height:1.25}
+h2{font-size:clamp(15px,2.4vw,18px);font-weight:700;letter-spacing:-.01em;
+  margin:40px 0 12px;color:var(--neon)}
+h3{font-size:16px;font-weight:600;margin:26px 0 7px;color:var(--text)}
+p,li{color:var(--text2)}
+p{margin-bottom:12px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin:5px 0}
+b,strong{color:var(--text);font-weight:600}
+.meta{color:var(--text2);font-size:14px;opacity:.75;margin-bottom:30px}
+.testnote{border:1px solid #d99a2b;border-radius:10px;padding:14px 16px;margin:0 0 28px;background:rgba(217,154,43,.08);font-size:15px;line-height:1.55}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--neon);
+  border-radius:12px;padding:18px 22px;margin:22px 0}
+.box p:last-child{margin-bottom:0}
+a{color:var(--neon);text-decoration:none;border-bottom:1px solid rgba(0,212,255,.3)}
+a:hover{border-bottom-color:var(--neon)}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:14.5px;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:10px 13px;text-align:left;vertical-align:top;white-space:normal}
+th{background:var(--card);color:var(--text);font-weight:600;font-size:13px;letter-spacing:.03em}
+footer{border-top:1px solid var(--line);margin-top:52px;padding-top:24px;color:var(--text2);font-size:14px;text-align:center}
+footer a{margin:0 9px;border-bottom:none;color:var(--text2)}
+footer a:hover{color:var(--neon)}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
+</style>
+<link rel="stylesheet" href="/service.css">
+</head>
+<body class="lang-ru">
+<nav id="nav"><a class="brand" href="/ru/">EION</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/ru/#features">Функции</a></li>
+    <li><a href="/ru/#download">Скачать</a></li>
+    <li><a href="/ru/dome/">КУПОЛ</a></li>
+    <li><a href="/ru/pricing/">Цены</a></li>
+    <li><a href="/ru/#roadmap">Дорожная карта</a></li>
+    <li><a href="/ru/#faq">FAQ</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang"><select id="langSel" aria-label="Language"><option value="/security/" lang="en">English</option><option value="/ru/security/" lang="ru" selected>Русский</option><option value="/uk/security/" lang="uk">Українська</option></select></div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+<div class="wrap">
+<div class="glow"></div>
+<section role="main">
+<h1>Безопасность и шифрование</h1>
+<p class="meta">Обновлено 27 декабря 2026 года.</p>
+<p>Эта страница объясняет, как EION защищает вашу переписку: что шифруется, какими алгоритмами, что видит наш сервер и где защита заканчивается. Мы также пишем, чего пока нет, чтобы вы могли судить сами.</p>
+
+<!--enc-en--><div class="enc"><div class="enc-flow"><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="you">Ваше устройство</b><div class="enc-msg"><span data-enc="msg">Встретимся в семь?</span></div><small data-enc="key">Ключ здесь</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node enc-mid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><b data-enc="server">Сервер EION</b><div class="enc-msg"><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code></div><small data-enc="cipher">Ключа нет</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="peer">Устройство собеседника</b><div class="enc-msg"><span data-enc="msg">Встретимся в семь?</span></div><small data-enc="key">Ключ здесь</small></div></div><div class="enc-cards"><div class="enc-card ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg><h2 data-enc="yes">Зашифровано</h2><ul><li data-enc="yes1">Личные чаты и группы: текст, фото, видео, голосовые, документы</li><li data-enc="yes2">Звонки</li></ul></div><div class="enc-card no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 9.6-2M5 11h14v10H5z"/></svg><h2 data-enc="no">Не зашифровано</h2><ul><li data-enc="no1">Каналы: они публичные, подписаться может кто угодно</li><li data-enc="no2">Разговоры с ассистентом, когда он отвечает с сервера</li><li data-enc="no3">Группы, где больше 255 устройств или у кого-то устаревшая версия EION</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h2 data-enc="srv">Что видит сервер</h2><ul><li data-enc="srv1">Кто кому пишет и когда, кто в какой группе</li><li data-enc="srv2">Имя и размер файла, длительность голосового</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 data-enc="todo">Чего ещё нет</h2><ul><li data-enc="todo1">Кодов сверки: пока вы не можете сами убедиться, что ключ собеседника не подменён</li><li data-enc="todo2">Независимого аудита безопасности</li><li data-enc="todo3">Прямой секретности: если украдут ключ устройства, им можно расшифровать то, что сервер ещё хранит</li></ul></div></div></div><!--/enc-->
+
+<h2>1. Ключи</h2>
+<ul>
+  <li>У каждого устройства своя пара ключей <b>X25519</b>, созданная на самом устройстве, когда она понадобилась впервые.</li>
+  <li>Закрытый ключ хранится в защищённом хранилище операционной системы (Android Keystore; Secret Service на Linux), а на случай, если системное хранилище теряет записи, - ещё и в закрытых настройках приложения. На сервер закрытый ключ не отправляется никогда.</li>
+  <li>На Android облачное копирование данных приложения отключено, поэтому ключ не попадает и в резервные копии Google.</li>
+  <li>На сервер отправляется только открытый ключ устройства, чтобы другие могли шифровать для него.</li>
+  <li>Восстановить ключ нельзя: если удалить приложение, недоставленные сообщения, зашифрованные для старого ключа, прочитать не получится. Копии ключа нет нигде, кроме устройства, - так задумано.</li>
+</ul>
+
+<h2>2. Как шифруется сообщение</h2>
+<ol>
+  <li>Для каждого сообщения приложение создаёт новую случайную пару ключей X25519.</li>
+  <li>Общий секрет с ключом каждого устройства получателя вычисляется через X25519 (ECDH) и превращается в ключ шифрования с помощью <b>HKDF-SHA256</b> (соль - одноразовый открытый ключ, поэтому у каждого сообщения свой ключ).</li>
+  <li>Содержимое шифруется <b>AES-256-GCM</b>, который проверяет и целостность: изменённый по дороге шифротекст не расшифруется.</li>
+  <li>Если у получателя несколько устройств (и для ваших собственных других устройств), ключ сообщения шифруется отдельно для каждого - до 255 устройств.</li>
+</ol>
+<p><b>Вложения</b> (фото, видео, голосовые, документы) шифруются на устройстве до загрузки: файл - одним случайным ключом AES-256-GCM, а этот ключ - для каждого устройства получателя, как описано выше. В хранилище попадает только шифротекст.</p>
+<p>У <b>групп</b> нет общего ключа: каждое сообщение шифруется для всех устройств всех, кто состоит в группе в момент отправки. Удалённый участник не прочитает новые сообщения, а новый видит только отправленное после вступления (за этим следит и сервер). Если в группе больше 255 устройств или у кого-то версия приложения без ключа шифрования, сообщения в этой группе отправляются незашифрованными.</p>
+<p><b>Звонки</b> используют WebRTC с обязательным шифрованием <b>DTLS-SRTP</b>. Серверы-ретрансляторы, которые помогают установить соединение, передают только зашифрованный поток.</p>
+
+<h2>3. Что видит наш сервер</h2>
+<p>Даже в зашифрованных чатах серверу нужны некоторые данные, чтобы доставлять сообщения:</p>
+<ul>
+  <li>кто кому и когда пишет (метаданные);</li>
+  <li>состав групп;</li>
+  <li>имя и размер файла, длительность и форма волны голосового сообщения;</li>
+  <li>ник отправителя или название группы в push-уведомлении, которое доставляет Google (Firebase), когда вы не в сети. Текста сообщения в уведомлении нет.</li>
+</ul>
+<p>Без шифрования хранятся <b>каналы</b> (они публичные: шифрование ничего бы не скрыло, но сломало бы поиск и превью), <b>стикеры</b> (передаётся только код стикера из магазина) и <b>разговоры с ассистентом</b>, когда он работает на нашем сервере. Ассистент, скачанный на телефон, работает на самом телефоне; к нашему серверу идут только запросы вроде погоды или курсов валют.</p>
+
+<h2>4. Ограничения, о которых стоит знать</h2>
+<ul>
+  <li><b>Пока нет кодов проверки ключей.</b> Открытые ключи раздаёт наш сервер. Шифрование защищает от кражи базы и доступа извне, но проверить самостоятельно, не подменён ли ключ собеседника, пока нельзя.</li>
+  <li><b>Нет прямой секретности (forward secrecy).</b> Ключ устройства долговременный: если его украдут, им можно расшифровать то, что ещё хранится на сервере (до 7 дней для личных чатов и 30 для групп).</li>
+  <li><b>Самое слабое место - устройство.</b> На устройстве сообщения хранятся расшифрованными. Их прочитает любой, у кого есть доступ к вашему разблокированному телефону или учётной записи на компьютере.</li>
+</ul>
+
+<h2>5. Сервер и данные</h2>
+<ul>
+  <li>Доступ к базе данных есть только у нашего сервера; для запроса ваших данных приложению нужен токен сессии.</li>
+  <li>Пароли хранятся только в виде хешей bcrypt.</li>
+  <li>Файлы лежат в закрытом хранилище и выдаются по ссылкам с ограниченным сроком действия.</li>
+  <li>Ежедневная копия базы шифруется нашим ключом до отправки в хранилище копий.</li>
+  <li>Действия с монетами (переводы, платные подписки и т. п.) дополнительно требуют пароль аккаунта, который не хранится на устройстве.</li>
+</ul>
+
+<h2>6. Независимый аудит</h2>
+<p>Независимого аудита безопасности у EION пока не было. Мы к нему готовимся и опубликуем результаты здесь. До тех пор это описание - наше собственное, и мы отвечаем за его точность.</p>
+
+<h2>7. Сообщить об уязвимости</h2>
+<p>Если вы нашли проблему безопасности в приложении, на сервере или на этом сайте, напишите на <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> с темой «Security». Можно на английском или украинском.</p>
+<ul>
+  <li>Опишите, что уязвимо, как это воспроизвести и к чему это может привести. Помогут версия приложения и модель устройства.</li>
+  <li>Мы подтвердим получение в течение 7 дней и сообщим, когда проблема будет исправлена.</li>
+  <li>Пожалуйста, не публикуйте подробности, пока исправление не вышло и люди не успели обновиться.</li>
+  <li>Во время проверки не обращайтесь к чужим данным и не меняйте их, не перегружайте сервис и не рассылайте спам. Используйте собственные аккаунты.</li>
+</ul>
+<p>Мы не будем преследовать по закону тех, кто исследует добросовестно и соблюдает эти правила. Платной программы вознаграждений пока нет, но с вашего согласия мы поблагодарим вас публично.</p>
+<p>Контакт для исследователей безопасности в стандартном формате: <a href="/.well-known/security.txt">security.txt</a>.</p>
+</section>
+<footer>
+  <a href="/ru/">eion.network</a>·<a href="/ru/privacy/">Политика конфиденциальности</a>·<a href="/ru/terms/">Условия использования</a>·<a href="/ru/pricing/">Цены</a>·<a href="/ru/refunds/">Возврат средств</a>·<a href="/ru/security/">Безопасность</a>·<a href="/ru/delete-account/">Удалить аккаунт</a>
+  <p style="margin-top:14px">© 2026 EION</p>
+</footer>
+</div>
+<script src="/service.js"></script>
+</body>
+</html>

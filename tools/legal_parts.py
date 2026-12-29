@@ -10,7 +10,7 @@ PAGES = ['privacy', 'terms', 'pricing', 'refunds', 'security', 'delete-account']
 
 
 def section(page_html):
-    m = re.search(r'<section id="en" role="main" hidden>\n(.*?)\n</section>', page_html, re.S)
+    m = re.search(r'<section id="en" role="main">\n(.*?)\n</section>', page_html, re.S)
     return m.group(1)
 
 

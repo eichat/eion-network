@@ -9,7 +9,7 @@ nav a{border:0}
 .nav-links a:hover,.nav-links a[aria-current]{color:var(--neon)}
 .nav-right{display:flex;align-items:center;gap:10px}
 .lang{gap:4px;padding:3px;border:1px solid rgba(0,212,255,.25);border-radius:10px}
-.lang button{padding:6px 12px;border:0;background:none;border-radius:7px;line-height:1.4}
+.lang select{font:inherit;font-size:.9rem;color:var(--text);background:#04101c;border:0;border-radius:7px;padding:6px 8px;cursor:pointer;max-width:150px}
 .burger{display:none;width:44px;height:44px;border:1px solid rgba(0,212,255,.25);border-radius:10px;background:rgba(0,212,255,.06);cursor:pointer;padding:0;position:relative}
 .burger i{position:absolute;left:11px;right:11px;height:2px;border-radius:2px;background:var(--neon);transition:transform .25s,opacity .2s}
 .burger i:nth-child(1){top:14px}.burger i:nth-child(2){top:20px}.burger i:nth-child(3){top:26px}
@@ -17,7 +17,7 @@ nav.open .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}nav.open
 @media(max-width:900px){
   nav{padding:12px 20px}
   .burger{display:block}
-  .lang button{min-height:36px}
+  .lang select{min-height:36px}
   .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:6px 20px 14px;background:#04101c;border-bottom:1px solid rgba(0,212,255,.2);max-height:calc(100vh - 80px);overflow:auto}
   nav.open .nav-links{display:flex}
   .nav-links a{display:block;padding:14px 4px;font-size:1.08rem;color:var(--text);border-bottom:1px solid rgba(0,212,255,.09)}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="uk">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -67,18 +67,15 @@ footer a:hover{color:var(--neon)}
 <body>
 <nav id="nav"><a class="brand" href="/" data-home="">EION</a>
   <ul class="nav-links" id="navLinks">
-    <li><a href="/#features" data-home="#features" data-uk="Можливості" data-en="Features">Можливості</a></li>
-    <li><a href="/#download" data-home="#download" data-uk="Завантажити" data-en="Download">Завантажити</a></li>
-    <li><a href="/#dome" data-home="#dome" data-uk="КУПОЛ" data-en="DOME">КУПОЛ</a></li>
-    <li><a href="/pricing/" data-uk="Ціни" data-en="Pricing">Ціни</a></li>
-    <li><a href="/#roadmap" data-home="#roadmap" data-uk="Плани" data-en="Roadmap">Плани</a></li>
-    <li><a href="/#faq" data-home="#faq" data-uk="Питання" data-en="FAQ">Питання</a></li>
+    <li><a href="/#features" data-home="#features">Features</a></li>
+    <li><a href="/#download" data-home="#download">Download</a></li>
+    <li><a href="/#dome" data-home="#dome">DOME</a></li>
+    <li><a href="/pricing/">Pricing</a></li>
+    <li><a href="/#roadmap" data-home="#roadmap">Roadmap</a></li>
+    <li><a href="/#faq" data-home="#faq">FAQ</a></li>
   </ul>
   <div class="nav-right">
-    <div class="lang">
-      <button id="b-uk" type="button" aria-pressed="true" aria-label="UA - Українська">UA</button>
-      <button id="b-en" type="button" aria-pressed="false" aria-label="EN - English">EN</button>
-    </div>
+    <div class="lang"><select id="langSel" aria-label="Language"><option value="/delete-account/" lang="en" selected>English</option><option value="/ru/delete-account/" lang="ru">Русский</option><option value="/uk/delete-account/" lang="uk">Українська</option></select></div>
     <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
   </div>
 </nav>
@@ -86,7 +83,7 @@ footer a:hover{color:var(--neon)}
 
 <div class="glow"></div>
 
-<section id="uk" role="main">
+<section id="uk" role="main" hidden>
 <h1>Видалення акаунта й даних</h1>
 <p class="meta">Застосунок: EION. Розробник: ФОП Чемерис Олександр Вікторович, support@eion.network</p>
 
@@ -120,7 +117,7 @@ footer a:hover{color:var(--neon)}
 <p><a href="/privacy/">Політика конфіденційності</a> · <a href="/terms/">Умови використання</a></p>
 </section>
 
-<section id="en" role="main" hidden>
+<section id="en" role="main">
 <h1>Account and Data Deletion</h1>
 <p class="meta">App: EION. Developer: Oleksandr Chemerys, individual entrepreneur (FOP), support@eion.network</p>
 
@@ -156,7 +153,7 @@ footer a:hover{color:var(--neon)}
 
 
 <footer>
-  <a href="/" data-home="">eion.network</a>·<a href="/privacy/" data-uk="Політика конфіденційності" data-en="Privacy">Privacy</a>·<a href="/terms/" data-uk="Умови використання" data-en="Terms">Terms</a>·<a href="/pricing/" data-uk="Ціни" data-en="Pricing">Pricing</a>·<a href="/refunds/" data-uk="Повернення коштів" data-en="Refunds">Refunds</a>·<a href="/delete-account/" data-uk="Видалити акаунт" data-en="Delete account">Delete account</a>·<a href="/security/" data-uk="Безпека" data-en="Security">Security</a>·<a href="mailto:support@eion.network">support@eion.network</a>
+  <a href="/" data-home="">eion.network</a>·<a href="/privacy/">Privacy</a>·<a href="/terms/">Terms</a>·<a href="/pricing/">Pricing</a>·<a href="/refunds/">Refunds</a>·<a href="/delete-account/">Delete account</a>·<a href="/security/">Security</a>·<a href="mailto:support@eion.network">support@eion.network</a>
   <p style="margin-top:14px">© 2026 EION</p>
 </footer>
 </div>

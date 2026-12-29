@@ -60,6 +60,7 @@ def sub1(s, pat, rep):
 def main():
     src = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
     loc = {l: json.load(open(os.path.join(ROOT, 'locales', f'{l}.json'), encoding='utf-8')) for l in LANGS}
+    legal = runpy.run_path(os.path.join(ROOT, 'tools', 'build-legal.py'))
     for l in LANGS:
         if l == 'en':
             continue
@@ -83,6 +84,9 @@ def main():
         s = sub1(s, r'<script>\n', f'<script>window.EION_PAGE_LANG = {json.dumps(l)};</script>\n<script>\n')
         if l in ('uk', 'ru'):  # знімки застосунку є трьома мовами
             s = s.replace('/img/app/en-', f'/img/app/{l}-')
+        if l in legal['ready']():
+            for p in OTHER_PAGES:
+                s = s.replace(f'href="/{p}/"', f'href="/{l}/{p}/"')
         s = sub1(s, r'href="/dome/"', f'href="/{l}/dome/"')
         s = s.replace('<body>', f'<body class="lang-{l}">', 1)
         os.makedirs(os.path.join(ROOT, l), exist_ok=True)
@@ -96,7 +100,12 @@ def main():
         f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/dome/"/>'
     items = [f'  <url>\n    <loc>{url(l)}</loc>{alts}\n  </url>' for l in LANGS]
     items += [f'  <url>\n    <loc>{u}</loc>{dalts}\n  </url>' for u in dome.values()]
-    items += [f'  <url>\n    <loc>{SITE}/{p}/</loc>\n  </url>' for p in OTHER_PAGES]
+    legal['build']()
+    for p in OTHER_PAGES:
+        us = {l: SITE + legal['href'](l, p) for l in legal['ready']()}
+        a = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{u}"/>' for l, u in us.items()) + \
+            f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/{p}/"/>'
+        items += [f'  <url>\n    <loc>{u}</loc>{a}\n  </url>' for u in us.values()]
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

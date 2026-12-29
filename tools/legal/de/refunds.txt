@@ -1,0 +1,25 @@
+Erstattungsrichtlinie
+Gültig ab 8. November 2026. App: EION. Entwickler: Oleksandr Chemerys, Einzelunternehmer (FOP), support@eion.network
+1. Wer verkauft
+Käufe in EION erfolgen in der App: unter Android über <b>Google Play</b>, auf dem iPhone über den <b>App Store</b>, sobald die iOS-App erscheint (sie ist noch nicht verfügbar). Der Kauf am Computer ist noch nicht möglich: Auf dem Telefon gekaufte Münzen und Premium gelten auf allen Ihren Geräten. Erstattungen bearbeitet, wer die Zahlung entgegengenommen hat; wir helfen in jedem Fall.
+2. Münzen
+Sie können innerhalb von 14 Tagen nach dem Kauf eine <b>vollständige Erstattung</b> verlangen, wenn die Münzen aus diesem Kauf nicht ausgegeben wurden.
+Wurde ein Teil ausgegeben, erstatten wir den nicht ausgegebenen Teil.
+Nach einer Erstattung werden die gekauften Münzen automatisch <b>von Ihrem Guthaben abgezogen</b>.
+Erstattet werden nur die von Ihnen gezahlten Beträge. Bonusmünzen und verdiente Münzen können nicht gegen Geld getauscht werden.
+3. Premium-Abo
+Sie können jederzeit kündigen: <b>Geldbörse → Premium → Abo kündigen</b>. Premium bleibt bis zum Ende des bezahlten Zeitraums aktiv, und es wird nichts mehr abgebucht.
+Die Erstattung der <b>ersten Zahlung</b> eines Abos können Sie innerhalb von 14 Tagen verlangen. Angebrochene Zeiträume werden nicht anteilig erstattet, außer wenn das Gesetz es verlangt.
+Nach einer Erstattung wird Premium abgeschaltet.
+Mit Münzen bezahltes Premium (auch bei automatischer Verlängerung) wird nicht in Geld erstattet; für Premium ausgegebene Münzen schreiben wir nur dann wieder gut, wenn die Abbuchung unser Fehler war.
+4. Käufe bei Google Play und im App Store
+Für Käufe unter Android und auf dem iPhone gelten die Regeln des Stores: bei Google Play über die Bestellseite in Google Play; im App Store (sobald die iOS-App erscheint) unter reportaproblem.apple.com. Auch wir können helfen - schreiben Sie uns einfach. Vom Store erstattete Käufe werden automatisch von Ihrem Guthaben abgezogen.
+5. So beantragen Sie eine Erstattung
+Schreiben Sie an <a href="mailto:support@eion.network">support@eion.network</a> mit Ihrem EION-Nickname und der Bestellnummer aus der Quittungs-E-Mail (oder Datum und Betrag). Wir antworten innerhalb von 3 Werktagen.
+6. Fehlerhafte Abbuchungen
+Wurde Ihnen doppelt oder irrtümlich etwas berechnet, erstatten wir diese Zahlung vollständig.
+7. Rückbuchungen und Erstattungen durch den Store
+Wird eine Zahlung bei Ihrer Bank angefochten oder über Google Play oder den App Store erstattet, werden die gekauften Münzen von Ihrem Guthaben abgezogen, Premium wird abgeschaltet und das Abo beendet. Haben Sie mit diesen Münzen bereits andere bezahlt, wird der Betrag von den Empfängern zurückgeholt, Ihre Werbung gestoppt und Ihr Konto bis zur Prüfung gesperrt. Bitte schreiben Sie zuerst uns - so geht die Erstattung schneller und ohne Sperre.
+8. Ihre Rechte
+Diese Richtlinie schränkt Ihre Rechte nach dem Verbraucherschutzrecht Ihres Landes nicht ein. Wenn Sie sich in der EU oder im Vereinigten Königreich befinden: Bei digitalen Inhalten erlischt das Widerrufsrecht, sobald Münzen oder Premium mit Ihrer Zustimmung bereitgestellt wurden - die oben beschriebenen Erstattungen bleiben davon unberührt.
+<a href="/terms/">Nutzungsbedingungen</a> · <a href="/privacy/">Datenschutzerklärung</a>

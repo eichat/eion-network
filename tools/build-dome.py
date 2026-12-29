@@ -12,6 +12,12 @@ SIZES = {'cossack': 86, 'kunoichi': 76, 'knight': 86, 'flamenca': 78, 'samurai':
 CITY = [('shop', 'shop'), ('bar', 'bar'), ('fort', 'mage'), ('work', 'workshop'), ('dump', 'dump'), ('arena', 'arena'), ('tower', 'tower'), ('yard', 'yard')]
 
 
+def legal(l):
+    """Початок адреси службової сторінки: /de/ - якщо вона вже перекладена."""
+    d = os.path.join(ROOT, 'tools', 'legal', l)
+    return f'/{l}/' if l == 'uk' or l != 'en' and os.path.isdir(d) and len(os.listdir(d)) == 6 else '/'
+
+
 def url(l):
     return '/dome/' if l == 'en' else f'/{l}/dome/'
 
@@ -93,7 +99,7 @@ def build(langs, loc):
 <section class="join"><div class="in qa"><div><h3>{e('q1')}</h3><p>{e('a1')}</p></div><div><h3>{e('q2')}</h3><p>{e('a2')}</p></div></div></section>
 <section class="end"><div class="in"><p>{c['dome_how']}</p>{btn}</div></section>
 </main>
-<footer><a href="{home}">eion.network</a><a href="/privacy/">{c['footer_privacy']}</a><a href="/terms/">{c['footer_terms']}</a><a href="mailto:support@eion.network">{c['footer_support']}</a><div>© 2026 EION</div></footer>
+<footer><a href="{home}">eion.network</a><a href="{legal(l)}privacy/">{c['footer_privacy']}</a><a href="{legal(l)}terms/">{c['footer_terms']}</a><a href="mailto:support@eion.network">{c['footer_support']}</a><div>© 2026 EION</div></footer>
 <script src="/dome.js"></script>
 </body>
 </html>

@@ -1,0 +1,160 @@
+<!-- Згенеровано tools/build-legal.py - не правити вручну. -->
+<!doctype html>
+<html lang="uk" dir="ltr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Безпека й шифрування - EION</title>
+<meta name="description" content="Тут описано, як EION захищає ваше листування: що саме шифрується, якими алгоритмами, що бачить наш сервер і де пролягають межі захисту. Ми пишемо й про те,">
+<link rel="canonical" href="https://eion.network/uk/security/">
+<meta property="og:title" content="Безпека й шифрування - EION">
+<meta property="og:description" content="Тут описано, як EION захищає ваше листування: що саме шифрується, якими алгоритмами, що бачить наш сервер і де пролягають межі захисту. Ми пишемо й про те,">
+<meta property="og:url" content="https://eion.network/uk/security/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EION">
+<meta property="og:image" content="https://eion.network/img/og/uk.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{--neon:#00d4ff;--bg:#020c14;--bg2:#0a1628;--text:#e8f4f8;--text2:#7ab8cc;--line:rgba(0,212,255,.16);--card:rgba(10,22,40,.5)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Onest',system-ui,-apple-system,sans-serif;line-height:1.72;font-size:16px}
+.glow{position:fixed;top:-40vh;left:50%;transform:translateX(-50%);width:120vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at center,rgba(0,212,255,.08),transparent 62%)}
+.wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 22px 90px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;
+  letter-spacing:.14em;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.brand:hover{color:var(--neon)}
+.lang{display:flex;gap:8px}
+.lang button{font:inherit;font-size:13px;padding:7px 15px;border:1px solid var(--line);background:var(--card);
+  color:var(--text2);border-radius:9px;cursor:pointer;transition:.2s}
+.lang button:hover{color:var(--neon);border-color:var(--neon)}
+.lang button[aria-pressed="true"]{background:var(--neon);border-color:var(--neon);color:#02121c;font-weight:600}
+h1{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.01em;
+  margin:26px 0 6px;line-height:1.25}
+h2{font-size:clamp(15px,2.4vw,18px);font-weight:700;letter-spacing:-.01em;
+  margin:40px 0 12px;color:var(--neon)}
+h3{font-size:16px;font-weight:600;margin:26px 0 7px;color:var(--text)}
+p,li{color:var(--text2)}
+p{margin-bottom:12px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin:5px 0}
+b,strong{color:var(--text);font-weight:600}
+.meta{color:var(--text2);font-size:14px;opacity:.75;margin-bottom:30px}
+.testnote{border:1px solid #d99a2b;border-radius:10px;padding:14px 16px;margin:0 0 28px;background:rgba(217,154,43,.08);font-size:15px;line-height:1.55}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--neon);
+  border-radius:12px;padding:18px 22px;margin:22px 0}
+.box p:last-child{margin-bottom:0}
+a{color:var(--neon);text-decoration:none;border-bottom:1px solid rgba(0,212,255,.3)}
+a:hover{border-bottom-color:var(--neon)}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:14.5px;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:10px 13px;text-align:left;vertical-align:top;white-space:normal}
+th{background:var(--card);color:var(--text);font-weight:600;font-size:13px;letter-spacing:.03em}
+footer{border-top:1px solid var(--line);margin-top:52px;padding-top:24px;color:var(--text2);font-size:14px;text-align:center}
+footer a{margin:0 9px;border-bottom:none;color:var(--text2)}
+footer a:hover{color:var(--neon)}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:15px}.wrap{padding-bottom:60px}}
+</style>
+<link rel="stylesheet" href="/service.css">
+</head>
+<body class="lang-uk">
+<nav id="nav"><a class="brand" href="/uk/">EION</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/uk/#features">Можливості</a></li>
+    <li><a href="/uk/#download">Завантажити</a></li>
+    <li><a href="/uk/dome/">КУПОЛ</a></li>
+    <li><a href="/uk/pricing/">Ціни</a></li>
+    <li><a href="/uk/#roadmap">Плани</a></li>
+    <li><a href="/uk/#faq">Питання</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang"><select id="langSel" aria-label="Language"><option value="/security/" lang="en">English</option><option value="/ru/security/" lang="ru">Русский</option><option value="/uk/security/" lang="uk" selected>Українська</option></select></div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+<div class="wrap">
+<div class="glow"></div>
+<section role="main">
+<h1>Безпека й шифрування</h1>
+<p class="meta">Оновлено 27 грудня 2026 року.</p>
+<p>Тут описано, як EION захищає ваше листування: що саме шифрується, якими алгоритмами, що бачить наш сервер і де пролягають межі захисту. Ми пишемо й про те, чого ще немає, - щоб ви могли судити самі.</p>
+
+<!--enc-uk--><div class="enc"><div class="enc-flow"><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="you">Ваш пристрій</b><div class="enc-msg"><span data-enc="msg">Зустрінемось о сьомій?</span></div><small data-enc="key">Ключ тут</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node enc-mid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.500h.01M7 16.500h.01"/></svg><b data-enc="server">Сервер EION</b><div class="enc-msg"><code dir="ltr" aria-hidden="true">q7Xv 2mZk 9Hc4 tR1w</code></div><small data-enc="cipher">Ключа немає</small></div><div class="enc-arrow" aria-hidden="true">→</div><div class="enc-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-enc="peer">Пристрій співрозмовника</b><div class="enc-msg"><span data-enc="msg">Зустрінемось о сьомій?</span></div><small data-enc="key">Ключ тут</small></div></div><div class="enc-cards"><div class="enc-card ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg><h2 data-enc="yes">Зашифровано</h2><ul><li data-enc="yes1">Особисті чати й групи: текст, фото, відео, голосові, документи</li><li data-enc="yes2">Дзвінки</li></ul></div><div class="enc-card no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 9.6-2M5 11h14v10H5z"/></svg><h2 data-enc="no">Не зашифровано</h2><ul><li data-enc="no1">Канали: вони публічні, підписатися може будь-хто</li><li data-enc="no2">Розмови з асистентом, коли він відповідає із сервера</li><li data-enc="no3">Групи, де понад 255 пристроїв або в когось застаріла версія EION</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h2 data-enc="srv">Що бачить сервер</h2><ul><li data-enc="srv1">Хто кому пише й коли, хто в якій групі</li><li data-enc="srv2">Назву й розмір файлу, тривалість голосового</li></ul></div><div class="enc-card "><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 data-enc="todo">Чого ще немає</h2><ul><li data-enc="todo1">Кодів звірки: поки що ви не можете самі переконатися, що ключ співрозмовника не підмінено</li><li data-enc="todo2">Незалежного аудиту безпеки</li><li data-enc="todo3">Прямої секретності: якщо викрадуть ключ пристрою, ним можна розшифрувати те, що сервер ще зберігає</li></ul></div></div></div><!--/enc-->
+
+<h2>1. Ключі</h2>
+<ul>
+  <li>Кожен пристрій має власну пару ключів <b>X25519</b>. Вона створюється на пристрої під час першого використання.</li>
+  <li>Закритий ключ зберігається в захищеному сховищі операційної системи (Android Keystore, на Linux - Secret Service) і, як запасна копія на випадок, коли системне сховище втрачає записи, у приватних налаштуваннях застосунку. На сервер закритий ключ не передається ніколи.</li>
+  <li>Резервне копіювання даних застосунку в хмару на Android вимкнено, тож ключ не потрапляє й у копії Google.</li>
+  <li>На сервер передається лише відкритий ключ пристрою - щоб інші могли шифрувати для нього.</li>
+  <li>Ключ не відновлюється: якщо видалити застосунок, повідомлення, зашифровані для старого ключа й ще не доставлені, прочитати не вийде. Копії ключа ніде, крім пристрою, немає - це свідомий вибір.</li>
+</ul>
+
+<h2>2. Як шифрується повідомлення</h2>
+<ol>
+  <li>Для кожного повідомлення застосунок створює нову випадкову пару X25519.</li>
+  <li>Спільний секрет із ключем кожного пристрою-одержувача обчислюється за X25519 (ECDH) і перетворюється на ключ шифрування функцією <b>HKDF-SHA256</b> (сіль - одноразовий відкритий ключ, тож кожне повідомлення має власний ключ).</li>
+  <li>Вміст шифрується <b>AES-256-GCM</b> - алгоритмом, що водночас перевіряє цілісність: змінений по дорозі шифротекст не розшифрується.</li>
+  <li>Якщо в одержувача кілька пристроїв (і ваші власні інші пристрої), ключ повідомлення окремо «загортається» для кожного з них - до 255 пристроїв.</li>
+</ol>
+<p><b>Вкладення</b> (фото, відео, голосові, документи) шифруються на пристрої до вивантаження: файл - одним випадковим ключем AES-256-GCM, а цей ключ - для кожного пристрою-одержувача так само, як вище. У сховище потрапляє лише шифротекст.</p>
+<p><b>Групи</b> не мають спільного ключа: кожне повідомлення шифрується для всіх пристроїв усіх, хто є в групі на момент надсилання. Тому вилучений учасник не прочитає нових повідомлень, а новий бачить лише надіслане після вступу (це додатково перевіряє сервер). Якщо в групі понад 255 пристроїв або хтось користується версією застосунку без ключа шифрування, повідомлення в такій групі надсилаються відкрито.</p>
+<p><b>Дзвінки</b> йдуть через WebRTC з обов'язковим шифруванням <b>DTLS-SRTP</b>. Проміжні сервери, які допомагають з'єднатися, передають лише зашифрований потік.</p>
+
+<h2>3. Що бачить наш сервер</h2>
+<p>Навіть у зашифрованих чатах серверу потрібні деякі дані, щоб доставляти повідомлення:</p>
+<ul>
+  <li>хто кому пише й коли (метадані);</li>
+  <li>склад груп;</li>
+  <li>ім'я файла, його розмір, тривалість голосового й форму звукової хвилі;</li>
+  <li>нік відправника або назву групи в push-сповіщенні, яке доставляє Google (Firebase), коли ви офлайн. Тексту повідомлення в сповіщенні немає.</li>
+</ul>
+<p>Відкритими зберігаються <b>канали</b> (вони публічні - шифрування нічого б не сховало, але зламало б пошук і прев'ю), <b>наліпки</b> (передається лише код наліпки з магазину) і <b>розмови з асистентом</b>, коли він працює на сервері. Асистент, завантажений на телефон, працює на самому телефоні; лише довідки на кшталт погоди чи курсу валют він запитує в сервера.</p>
+
+<h2>4. Межі, які варто знати</h2>
+<ul>
+  <li><b>Немає кодів звірки ключів.</b> Відкриті ключі роздає наш сервер. Шифрування захищає від крадіжки бази даних і стороннього доступу, але поки ви не можете самі переконатися, що ключ співрозмовника не підмінено.</li>
+  <li><b>Немає прямої секретності (forward secrecy).</b> Ключ пристрою сталий: якщо його викрадуть, ним можна розшифрувати те, що сервер ще зберігає (до 7 днів для особистих чатів і до 30 - для груп).</li>
+  <li><b>Пристрій - найслабше місце.</b> На пристрої повідомлення зберігаються розшифрованими. Хто має доступ до розблокованого телефона чи облікового запису комп'ютера, той може їх прочитати.</li>
+</ul>
+
+<h2>5. Сервер і дані</h2>
+<ul>
+  <li>Доступ до бази даних має лише наш сервер; запити застосунку до ваших даних вимагають токена сесії.</li>
+  <li>Паролі зберігаються лише як хеш bcrypt.</li>
+  <li>Файли лежать у приватному сховищі й видаються за посиланнями з обмеженим строком дії.</li>
+  <li>Щоденна резервна копія бази шифрується нашим ключем ще до відправлення в сховище копій.</li>
+  <li>Дії з монетами (переказ, платна підписка тощо) додатково вимагають пароль акаунта, який не зберігається на пристрої.</li>
+</ul>
+
+<h2>6. Незалежний аудит</h2>
+<p>Незалежного аудиту безпеки EION ще не проходив. Ми готуємося до нього й опублікуємо висновок тут, коли він буде. До того цей опис - наш власний, і ми відповідаємо за його точність.</p>
+
+<h2>7. Як повідомити про вразливість</h2>
+<p>Якщо ви знайшли ваду безпеки в застосунку, сервері чи сайті, напишіть на <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> з темою «Security». Можна українською або англійською.</p>
+<ul>
+  <li>Опишіть, що саме вразливе, як це відтворити й до чого це може призвести. Версія застосунку й пристрій допоможуть.</li>
+  <li>Ми підтвердимо отримання протягом 7 днів і повідомимо, коли вада буде виправлена.</li>
+  <li>Будь ласка, не публікуйте подробиці, доки виправлення не вийде й користувачі не встигнуть оновитися.</li>
+  <li>Під час дослідження не відкривайте й не змінюйте чужі дані, не перевантажуйте сервіс і не розсилайте спам. Перевіряйте на власних акаунтах.</li>
+</ul>
+<p>Проти тих, хто досліджує сумлінно й дотримується цих правил, ми не вживатимемо юридичних заходів. Платної програми винагород поки немає, але, з вашої згоди, ми подякуємо вам публічно.</p>
+<p>Контакт для дослідників безпеки у стандартному форматі: <a href="/.well-known/security.txt">security.txt</a>.</p>
+</section>
+<footer>
+  <a href="/uk/">eion.network</a>·<a href="/uk/privacy/">Політика конфіденційності</a>·<a href="/uk/terms/">Умови використання</a>·<a href="/uk/pricing/">Ціни</a>·<a href="/uk/refunds/">Повернення коштів</a>·<a href="/uk/security/">Безпека</a>·<a href="/uk/delete-account/">Видалити акаунт</a>
+  <p style="margin-top:14px">© 2026 EION</p>
+</footer>
+</div>
+<script src="/service.js"></script>
+</body>
+</html>

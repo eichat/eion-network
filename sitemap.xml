@@ -1052,20 +1052,128 @@
   </url>
   <url>
     <loc>https://eion.network/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/privacy/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/ru/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/privacy/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/uk/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/privacy/"/>
   </url>
   <url>
     <loc>https://eion.network/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/terms/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/ru/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/terms/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/uk/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/terms/"/>
   </url>
   <url>
     <loc>https://eion.network/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/pricing/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/ru/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/pricing/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/uk/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/pricing/"/>
   </url>
   <url>
     <loc>https://eion.network/refunds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/refunds/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/refunds/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/refunds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/refunds/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/ru/refunds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/refunds/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/refunds/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/refunds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/refunds/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/uk/refunds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/refunds/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/refunds/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/refunds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/refunds/"/>
   </url>
   <url>
     <loc>https://eion.network/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/security/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/security/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/security/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/ru/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/security/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/security/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/security/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/uk/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/security/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/security/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/security/"/>
   </url>
   <url>
     <loc>https://eion.network/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/delete-account/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/ru/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/delete-account/"/>
+  </url>
+  <url>
+    <loc>https://eion.network/uk/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eion.network/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eion.network/ru/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://eion.network/uk/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eion.network/delete-account/"/>
   </url>
 </urlset>

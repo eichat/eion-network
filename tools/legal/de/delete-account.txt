@@ -1,0 +1,19 @@
+Löschung von Konto und Daten
+App: EION. Entwickler: Oleksandr Chemerys, Einzelunternehmer (FOP), support@eion.network
+Möglichkeit 1 - in der App
+Öffnen Sie EION und melden Sie sich bei Ihrem Konto an.
+Gehen Sie zu den <b>Profileinstellungen</b> (Profilsymbol).
+Wählen Sie <b>„Konto löschen“</b> und bestätigen Sie mit Ihrem Passwort.
+Möglichkeit 2 - auf Anfrage
+Wenn Sie keinen Zugriff auf die App haben, schreiben Sie von der mit dem Konto verknüpften Adresse an <a href="mailto:support@eion.network">support@eion.network</a> und nennen Sie Ihren Nickname. Wir löschen das Konto innerhalb von 30 Tagen und bestätigen es Ihnen.
+Was gelöscht wird
+Profil: Nickname, E-Mail, Telefonnummer, Avatar, Status.
+Ihre Nachrichten, Kommentare, Reaktionen und hochgeladenen Dateien.
+EION-Münzguthaben und Premium-Status - <b>ohne Entschädigung</b>.
+Sitzungs- und Push-Token, Kanalabos, Gruppenmitgliedschaften.
+Was bleiben kann
+Kopien von Nachrichten auf den Geräten anderer Nutzer - darauf haben wir keinen Zugriff.
+Anonymisierte technische Protokolle und Absturzberichte - für begrenzte Zeit, ohne Ihren Namen.
+Aufzeichnungen, zu deren Aufbewahrung wir gesetzlich verpflichtet sind.
+<b>Die Löschung ist unwiderruflich.</b> Konten, Nachrichtenverläufe und Münzen können danach nicht wiederhergestellt werden.
+<a href="/privacy/">Datenschutzerklärung</a> · <a href="/terms/">Nutzungsbedingungen</a>
