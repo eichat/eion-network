@@ -1,0 +1,45 @@
+Sicherheit und Verschlüsselung
+Aktualisiert am 27. Dezember 2026.
+Diese Seite erklärt, wie EION Ihre Unterhaltungen schützt: was verschlüsselt wird, mit welchen Algorithmen, was unser Server sehen kann und wo der Schutz endet. Wir nennen auch, was noch fehlt, damit Sie sich selbst ein Urteil bilden können.
+@4-20
+1. Schlüssel
+Jedes Gerät hat ein eigenes <b>X25519</b>-Schlüsselpaar, das auf dem Gerät erzeugt wird, sobald es zum ersten Mal gebraucht wird.
+Der private Schlüssel liegt im sicheren Speicher des Betriebssystems (Android Keystore; Secret Service unter Linux) und, falls der Systemspeicher Einträge verliert, zusätzlich in den privaten Einstellungen der App. Der private Schlüssel wird niemals an den Server gesendet.
+Unter Android ist die Cloud-Sicherung der App-Daten deaktiviert, sodass der Schlüssel auch nicht in Google-Backups landet.
+Hochgeladen wird nur der öffentliche Schlüssel des Geräts, damit andere für dieses Gerät verschlüsseln können.
+Der Schlüssel lässt sich nicht wiederherstellen: Wenn Sie die App deinstallieren, können noch nicht zugestellte Nachrichten, die für den alten Schlüssel verschlüsselt wurden, nicht gelesen werden. Eine Kopie des Schlüssels gibt es nirgends außer auf dem Gerät - das ist so gewollt.
+2. Wie eine Nachricht verschlüsselt wird
+Für jede Nachricht erzeugt die App ein neues zufälliges X25519-Schlüsselpaar.
+Mit dem Schlüssel jedes Empfängergeräts wird per X25519 (ECDH) ein gemeinsames Geheimnis berechnet und mit <b>HKDF-SHA256</b> in einen Verschlüsselungsschlüssel umgewandelt (Salt ist der einmalige öffentliche Schlüssel, daher hat jede Nachricht einen eigenen Schlüssel).
+Der Inhalt wird mit <b>AES-256-GCM</b> verschlüsselt, das auch die Unversehrtheit prüft: Unterwegs veränderter Geheimtext lässt sich nicht entschlüsseln.
+Hat der Empfänger mehrere Geräte (und für Ihre eigenen anderen Geräte), wird der Nachrichtenschlüssel für jedes davon einzeln verschlüsselt - bis zu 255 Geräte.
+<b>Anhänge</b> (Fotos, Videos, Sprachnachrichten, Dokumente) werden vor dem Hochladen auf dem Gerät verschlüsselt: die Datei mit einem zufälligen AES-256-GCM-Schlüssel und dieser Schlüssel wie oben für jedes Empfängergerät. In den Speicher gelangt nur Geheimtext.
+<b>Gruppen</b> haben keinen gemeinsamen Schlüssel: Jede Nachricht wird für alle Geräte aller verschlüsselt, die zum Zeitpunkt des Sendens in der Gruppe sind. Ein entferntes Mitglied kann neue Nachrichten nicht lesen, ein neues sieht nur, was nach seinem Beitritt gesendet wurde (darauf achtet auch der Server). Hat eine Gruppe mehr als 255 Geräte oder nutzt jemand eine App-Version ohne Verschlüsselungsschlüssel, werden die Nachrichten in dieser Gruppe unverschlüsselt gesendet.
+<b>Anrufe</b> nutzen WebRTC mit verpflichtender <b>DTLS-SRTP</b>-Verschlüsselung. Relay-Server, die beim Verbindungsaufbau helfen, leiten nur den verschlüsselten Datenstrom weiter.
+3. Was unser Server sehen kann
+Auch in verschlüsselten Chats braucht der Server einige Daten, um Nachrichten zuzustellen:
+wer wem wann schreibt (Metadaten);
+Gruppenmitgliedschaften;
+Name und Größe einer Datei, Länge und Wellenform einer Sprachnachricht;
+den Nickname des Absenders oder den Gruppennamen in der Push-Benachrichtigung, die Google (Firebase) zustellt, wenn Sie offline sind. Der Nachrichtentext steht nicht in der Benachrichtigung.
+Unverschlüsselt gespeichert werden <b>Kanäle</b> (sie sind öffentlich - Verschlüsselung würde nichts verbergen, aber Suche und Vorschau unbrauchbar machen), <b>Sticker</b> (gesendet wird nur der Shop-Code des Stickers) und <b>Gespräche mit dem Assistenten</b>, wenn er auf unserem Server läuft. Ein auf Ihr Telefon heruntergeladener Assistent läuft auf dem Telefon selbst; an unseren Server gehen nur Abfragen wie Wetter oder Wechselkurse.
+4. Grenzen, die Sie kennen sollten
+<b>Noch keine Codes zur Schlüsselprüfung.</b> Öffentliche Schlüssel verteilt unser Server. Die Verschlüsselung schützt vor Datenbankdiebstahl und Zugriff von außen, aber derzeit können Sie nicht selbst prüfen, ob der Schlüssel Ihres Kontakts ausgetauscht wurde.
+<b>Keine Forward Secrecy.</b> Ein Geräteschlüssel ist langlebig: Wird er gestohlen, lässt sich damit entschlüsseln, was der Server noch speichert (bis zu 7 Tage bei Direktchats und 30 bei Gruppen).
+<b>Das Gerät ist der schwächste Punkt.</b> Auf dem Gerät sind Nachrichten entschlüsselt gespeichert. Wer Zugriff auf Ihr entsperrtes Telefon oder Ihr Computerkonto hat, kann sie lesen.
+5. Server und Daten
+Nur unser Server hat Zugriff auf die Datenbank; Anfragen der App nach Ihren Daten erfordern ein Sitzungstoken.
+Passwörter werden nur als bcrypt-Hashes gespeichert.
+Dateien liegen in einem privaten Speicher und werden über zeitlich begrenzte Links ausgeliefert.
+Die tägliche Datenbanksicherung wird mit unserem Schlüssel verschlüsselt, bevor sie an den Backup-Speicher geht.
+Aktionen mit Münzen (Überweisungen, bezahlte Abos usw.) erfordern zusätzlich Ihr Kontopasswort, das nicht auf dem Gerät gespeichert wird.
+6. Unabhängige Prüfung
+EION wurde noch nicht unabhängig auf Sicherheit geprüft. Wir bereiten uns darauf vor und werden die Ergebnisse hier veröffentlichen. Bis dahin ist diese Beschreibung unsere eigene, und wir stehen für ihre Richtigkeit ein.
+7. Eine Schwachstelle melden
+Wenn Sie ein Sicherheitsproblem in der App, auf dem Server oder auf dieser Website gefunden haben, schreiben Sie an <a href="mailto:support@eion.network?subject=Security">support@eion.network</a> mit dem Betreff „Security“. Gern auf Englisch oder Ukrainisch.
+Beschreiben Sie, was angreifbar ist, wie es sich reproduzieren lässt und wozu es führen könnte. App-Version und Gerät helfen uns weiter.
+Wir bestätigen Ihre Meldung innerhalb von 7 Tagen und sagen Ihnen Bescheid, wenn das Problem behoben ist.
+Bitte veröffentlichen Sie keine Einzelheiten, bevor die Korrektur erschienen ist und die Nutzer Zeit zum Aktualisieren hatten.
+Greifen Sie beim Testen nicht auf Daten anderer zu und verändern Sie sie nicht, überlasten Sie den Dienst nicht und versenden Sie keinen Spam. Verwenden Sie eigene Konten.
+Wir gehen nicht rechtlich gegen Personen vor, die in gutem Glauben forschen und diese Regeln einhalten. Ein bezahltes Prämienprogramm gibt es noch nicht, aber mit Ihrer Erlaubnis danken wir Ihnen öffentlich.
+Kontakt für Sicherheitsforscher im Standardformat: <a href="/.well-known/security.txt">security.txt</a>.

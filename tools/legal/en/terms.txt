@@ -72,5 +72,6 @@ You may delete your account at any time in profile settings. We may suspend or r
 We may, at our discretion, update these terms and change prices, rates, the shares of authors and channel owners, limits and the set of paid features. The date above shows the current version; we will announce material changes in the app. Changes do not shorten an already paid Premium period. Continued use after changes means acceptance; if you do not agree, you can stop using EION and delete your account.
 14. Governing law
 These terms are governed by the law of Ukraine. This does not deprive consumers of the protection afforded by mandatory rules of the country of their habitual residence.
+These terms are available in several languages for your convenience. If the texts differ, the English one applies, and for users in Ukraine the Ukrainian one, to the extent the law of your country allows.
 15. Contact
 <a href="mailto:support@eion.network">support@eion.network</a>
